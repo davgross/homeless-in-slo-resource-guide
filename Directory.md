@@ -1587,6 +1587,7 @@
 - **Website:** [thehavenag.com](https://thehavenag.com/)
 - **Location:** <a href="#" class="map-link" data-lat="35.277121" data-lon="-120.667745" data-zoom="17" data-label="The Haven Thrift Store">532 Higuera St., SLO</a> <!-- Source: https://thehavenag.com/ -->
 - **Phone:** [805-858-0963](tel:+1-805-858-0963) <!-- Source: https://thehavenag.com/ -->
+- **Email:** [thehavenslo@gmail.com](mailto:thehavenslo@gmail.com) <!-- Source: https://thehavenag.com/ -->
 - **Hours:** M–F 11am–5pm, Sa 10am–5pm <!-- Source: https://www.fredandbettys.org/ -->
 
 ## <a id="Healing-and-Restoration-Campus">Healing and Restoration Campus</a>
