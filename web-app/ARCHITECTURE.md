@@ -9,10 +9,10 @@ and offline functionality.
 
 ## Technology Stack
 
-- **Build Tool**: Vite 6.0.5
-- **Markdown Parser**: Marked 14.1.3
-- **HTML Sanitizer**: DOMPurify 3.2.2
-- **PWA Plugin**: vite-plugin-pwa 0.21.1
+- **Build Tool**: Vite 8.4 (bundles with Rolldown)
+- **Markdown Parser**: Marked 18.4
+- **HTML Sanitizer**: DOMPurify 3.5
+- **PWA Plugin**: vite-plugin-pwa 2.0 (Workbox 7.4)
 - **CSS**: Vanilla CSS with mobile-first approach
 - **JavaScript**: ES6+ modules (no framework)
 
@@ -594,6 +594,23 @@ generates JavaScript data files for map pages
 - Automatically runs after `npm run build` (unless using `build:novalidate`)
 - Validates both source `index.html` and built `dist/index.html`
 
+#### scripts/check-precache.mjs
+
+**Purpose**: Confirms the generated service worker (`dist/sw.js`) precaches
+the files the app needs offline: the app shell, the vendor chunk, Leaflet,
+the self-hosted fonts, and the map pages.
+
+**Why**: Workbox only *warns* when it cannot glob `dist/`; the build still
+succeeds. In December 2026 a routine `npm update` produced a lockfile in which
+workbox-build failed this way, so `sw.js` precached 8 entries instead of 51.
+The installed app would have lost its offline copy of the guide.
+
+**When to run**:
+
+- Automatically runs during `npm run build`, before HTML validation
+- Runs in the Accessibility workflow after `build:novalidate`
+- Can run manually with `npm run check:precache` after any build
+
 ### 16. Map Helper URL Plugin
 
 **Purpose**: Custom Vite plugin that prints the URL of the Map Data Helper
@@ -964,12 +981,15 @@ npm run build
 1. Extracts map data from markdown (`extract-map-data.js`)
 2. Vite bundles all code
 3. Imports markdown as raw text (minified via custom plugin)
-4. Splits vendor code into separate chunk
-5. Minifies JS and CSS
+4. Splits vendor code (marked, DOMPurify) into a separate chunk with a
+   Rolldown `codeSplitting` group (Vite 8 removed the object form of
+   `manualChunks`)
+5. Minifies JS and CSS (CSS via Lightning CSS)
 6. Generates service worker
 7. Creates PWA manifest
 8. Outputs to `dist/`
-9. Validates HTML output (`validate-html.js`)
+9. Checks the service worker's precache list (`check-precache.mjs`)
+10. Validates HTML output (`validate-html.js`)
 
 **Alternative build command**:
 
@@ -977,7 +997,8 @@ npm run build
 npm run build:novalidate
 ```
 
-Same as above, but skips the HTML validation step (faster for development
+Same as above, but skips the markdown lint, precache check, and HTML
+validation steps (faster for development
 iterations).
 
 ### Build Output
@@ -1079,7 +1100,7 @@ See README.md for Apache/Nginx configs
 ### Build Failures
 
 - Run `npm install` to update dependencies
-- Check Node.js version (22.12+ required)
+- Check Node.js version (22.22+ or 24.8+ required; html-validate 11 needs it)
 - Clear `node_modules/` and reinstall
 
 ### Service Worker Issues
@@ -1104,14 +1125,14 @@ See README.md for Apache/Nginx configs
 
 ### Frontend Dependencies
 
-#### marked (14.1.3)
+#### marked (18.4)
 
 - Converts markdown to HTML
 - Supports GitHub Flavored Markdown
 - Configurable with extensions
 - Used in: `markdownParser.js`
 
-#### DOMPurify (3.2.2)
+#### DOMPurify (3.5)
 
 - Sanitizes HTML to prevent XSS
 - Removes dangerous tags/attributes
@@ -1127,14 +1148,14 @@ See README.md for Apache/Nginx configs
 - High error correction levels (L, M, Q, H)
 - Used in: `shareButton.js`
 
-#### vite (6.0.5)
+#### vite (8.4)
 
 - Build tool and dev server
 - Hot module replacement
 - ES modules support
 - Tree shaking and minification
 
-#### vite-plugin-pwa (0.21.1)
+#### vite-plugin-pwa (2.0)
 
 - Generates service worker
 - Creates PWA manifest
@@ -1143,7 +1164,7 @@ See README.md for Apache/Nginx configs
 
 ### Backend Dependencies (Email Worker)
 
-#### mimetext (3.0.27)
+#### mimetext (3.0.28)
 
 - RFC-5322 compliant MIME message builder
 - Used to construct properly formatted emails
@@ -1192,10 +1213,33 @@ For questions about this architecture:
 
 ---
 
-*Last updated: 2026-09-28*
-*Document version: 1.7*
+*Last updated: 2026-12-02*
+*Document version: 1.8*
 
 ## Changelog
+
+### Version 1.8 (2026-12-02)
+
+Dependency refresh after a two-month gap:
+
+- Major upgrades: Vite 6 → 8, vite-plugin-pwa 0.21 → 2.0, marked 14 → 18,
+  html-validate 10 → 11, puppeteer-core 25 → 26. Minor/patch bumps to
+  DOMPurify and sharp. `npm audit` is clean in both `web-app/` and the root.
+- `vite.config.js`: `build.rollupOptions` → `build.rolldownOptions`, and the
+  vendor chunk is now a `codeSplitting` group instead of `manualChunks`.
+- marked 18's output differs from 14's only in ways the DOM ignores (blank
+  lines between blocks, `&` vs `&amp;` inside `href`, `&#xA0;` vs a literal
+  no-break space). Verified by rendering all six markdown files with both
+  versions and diffing after whitespace normalization.
+- The `glob` override moved from `^10.4.0` to `^14.0.7` (glob ≤ 13.0.7 has
+  advisories). The root package overrides `unified-args` to `^12.0.0`
+  because remark-cli 12.0.1 still pins the vulnerable chain; lint output was
+  checked identical before and after.
+- Added `scripts/check-precache.mjs` (see Build Scripts).
+- Node.js minimum is now 22.22 (or 24.8+), for html-validate 11.
+- Lightning CSS (Vite 8's CSS minifier) warns that `:contains()` in the
+  "In this section:" rules is not a valid pseudo-class. It never was:
+  browsers have always dropped those two rules. Left as-is for now.
 
 ### Version 1.7 (2026-09-10)
 
