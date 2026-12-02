@@ -62,7 +62,7 @@ const WHITELIST = new Set([
 
   // Personal Names
   'Anna', 'Judson', 'DeVaul', 'Spooner', 'Macadero', 'Cleaver', 'Clark', 'Halcyon', 'Willow', 'Madonna',
-  'Marvin', 'Lizzie', 'Betty', 'Bettys', 'Woodson', 'Grayson', 'Ariana', 'Nielson', 'Lamore',
+  'Marvin', 'Lizzie', 'Woodson', 'Grayson', 'Ariana', 'Nielson', 'Lamore',
   'Vania', 'Agama', 'Layne', 'Rupe', 'Jauregui', 'Bruse', 'Rossi', 'Villalobos', 'Dowler',
   'Rocio', 'Anaya', 'Butz', 'Scurich', 'Beres', 'LeGrande', 'Ashlynn', 'Deanna', 'Esther',
   'Pascual',

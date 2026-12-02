@@ -1182,7 +1182,7 @@
 - **Correo electrónico:**
    - [lisa@childrensresourcenetwork.org](mailto:lisa@childrensresourcenetwork.org) <!-- Source: https://www.volunteerslo.org/agency/detail/?agency_id=31613 -->
    - [info@childrensresourcenetwork.org](mailto:info@childrensresourcenetwork.org) <!-- Source: https://clothingcloset.org/contact/ -->
-- **Horario** (Children’s Closet): Ma 2–4pm <!-- Source: https://www.findhelp.org/provider/children's-resource-network-of-the-central-coast--arroyo-grande-ca/5071021801996288 — third-party listing, not yet confirmed with the agency; hours are not listed on clothingcloset.org -->
+- **Horario** (Children’s Closet): Ma 2–4pm <!-- Source: https://www.findhelp.org/provider/children's-resource-network-of-the-central-coast--arroyo-grande-ca/5071021801996288 — third-party listing, not yet confirmed with the agency; hours are not listed on clothingcloset.org -->
 - Nota: No necesita cita ni referencia. Puede entrar sin cita. <!-- Source: https://www.findhelp.org/provider/children's-resource-network-of-the-central-coast--arroyo-grande-ca/5071021801996288 -->
 - Nota: opera “Outreach Apparel” y “The Teen’s Closet”
 
@@ -1706,13 +1706,6 @@
 - **Teléfono:** [805-772-8800](tel:+1-805-772-8800) <!-- Source: https://www.morrobay.org/directory/foxys-thrift-shop/ -->
 - **Horario:** diariamente 10am–5pm
 
-## <a id="Fred-and-Bettys">Fred & Betty’s Thrift Store</a>
-
-- **Sitio web:** [fredandbettys.org](https://www.fredandbettys.org)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.277121" data-lon="-120.667745" data-zoom="17" data-label="Fred and Betty’s Thrift Store">532 Higuera St., SLO</a> <!-- Source: https://www.fredandbettys.org/ -->
-- **Teléfono:** [805-593-0255](tel:+1-805-593-0255) <!-- Source: https://www.fredandbettys.org/ -->
-- **Horario:** L–S 10am–5pm <!-- Source: https://www.fredandbettys.org/ -->
-
 ## <a id="French-Hospital-Medical-Center">French Hospital Medical Center</a>
 
 > *Vea también [**Dignity Health**](#Dignity-Health)*
@@ -1902,6 +1895,13 @@
 ## HASLO (Housing Authority of SLO)
 
 > *Vea [**Housing Authority of SLO (HASLO)**](#HASLO)*
+
+## <a id="Fred-and-Bettys">The Haven</a>
+
+- **Sitio web:** [thehavenag.com](https://thehavenag.com/)
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.277121" data-lon="-120.667745" data-zoom="17" data-label="The Haven Thrift Store">532 Higuera St., SLO</a> <!-- Source: https://thehavenag.com/ -->
+- **Teléfono:** [805-858-0963](tel:+1-805-858-0963) <!-- Source: https://thehavenag.com/ -->
+- **Horario:** L–V 11am–5pm, Sa 10am–5pm <!-- Source: https://thehavenag.com/ -->
 
 ## <a id="Healing-and-Restoration-Campus">Healing and Restoration Campus</a>
 
