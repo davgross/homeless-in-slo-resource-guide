@@ -28,11 +28,16 @@ export default defineConfig({
     target: 'esnext',
     // Allow importing markdown files as raw text
     assetsInlineLimit: 0,
-    rollupOptions: {
+    // Vite 8 bundles with Rolldown: `rollupOptions` became `rolldownOptions`,
+    // and the object form of `manualChunks` was removed in favor of
+    // `codeSplitting` groups.
+    rolldownOptions: {
       output: {
-        manualChunks: {
-          // Split vendor dependencies into separate chunk
-          'vendor': ['marked', 'dompurify'],
+        codeSplitting: {
+          groups: [
+            // Split vendor dependencies into separate chunk
+            { name: 'vendor', test: /[\\/]node_modules[\\/](marked|dompurify)[\\/]/ }
+          ]
         }
       }
     }

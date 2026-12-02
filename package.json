@@ -25,5 +25,8 @@
   },
   "dependencies": {
     "xml2js": "^0.6.2"
+  },
+  "overrides": {
+    "unified-args": "^12.0.0"
   }
 }

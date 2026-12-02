@@ -24,10 +24,10 @@ jobs:
     timeout-minutes: 15
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: '22'
           cache: 'npm'
@@ -41,7 +41,9 @@ jobs:
         working-directory: web-app
         # build:novalidate skips the markdown lint and HTML validation that
         # other jobs already cover, so this job only pays for the build itself.
-        run: npm run build:novalidate
+        # check:precache fails the job if the service worker lost its offline
+        # file list (a dependency bump once broke this without failing the build).
+        run: npm run build:novalidate && npm run check:precache
 
       - name: Locate Chrome
         id: chrome
@@ -110,7 +112,7 @@ jobs:
 
       - name: Upload test output
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: a11y-test-output
           path: /tmp/a11y.txt
