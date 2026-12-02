@@ -1525,7 +1525,7 @@ Traiga su tarjeta de seguro, identificación y una lista de los medicamentos que
 ### <a id="health-insurance">Seguro Médico</a>
 
 Puede obtener ayuda gratis por teléfono o en persona si tiene problemas para conseguir o mantener su seguro médico, o si tiene problemas con su proveedor de seguro médico.
-Llame a [Health Consumer Alliance](https://healthconsumer.org/es) al [888-804-3536](tel:+1-888-804-3536) (TTY: [877-735-2929](tel:+1-877-735-2929)).
+Llame a [Health Consumer Alliance](https://healthconsumer.org/) al [888-804-3536](tel:+1-888-804-3536) (TTY: [877-735-2929](tel:+1-877-735-2929)).
 
 #### Medi-Cal (Medicaid)
 

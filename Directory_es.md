@@ -3177,11 +3177,11 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 
 ## <a id="Second-Chances-Thrift-Store">Second Chances Thrift Store</a>
 
-- **Sitio web:** [captivehearts.org/second-chances-store.html](https://www.captivehearts.org/second-chances-store.html)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.121353" data-lon="-120.620453" data-zoom="17" data-label="Second Chances Thrift Store">892 W. Grand Ave., Grover Beach</a> <!-- Source: https://www.captivehearts.org/second-chances-store.html -->
-- **Teléfono:** [805-202-8800](tel:+1-805-202-8800) <!-- Source: https://www.captivehearts.org/second-chances-store.html -->
-- **Horario:** L–S 10am–4:30pm <!-- Source: https://www.captivehearts.org/second-chances-store.html -->
-- Nota: operado por [Captive Hearts](#Captive-Hearts) <!-- Source: https://www.captivehearts.org/second-chances-store.html -->
+- **Sitio web:** [captivehearts.org/second-chances-store](https://www.captivehearts.org/second-chances-store)
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.121353" data-lon="-120.620453" data-zoom="17" data-label="Second Chances Thrift Store">892 W. Grand Ave., Grover Beach</a> <!-- Source: https://www.captivehearts.org/second-chances-store -->
+- **Teléfono:** [805-202-8800](tel:+1-805-202-8800) <!-- Source: https://www.captivehearts.org/second-chances-store -->
+- **Horario:** L–S 10am–4:30pm <!-- Source: https://www.captivehearts.org/second-chances-store -->
+- Nota: operado por [Captive Hearts](#Captive-Hearts) <!-- Source: https://www.captivehearts.org/second-chances-store -->
 
 ## <a id="Seneca-Central-Coast">Seneca Central Coast</a>
 
@@ -3494,7 +3494,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Correo electrónico:** [smallclaims@slolaf.org](mailto:smallclaims@slolaf.org)
 - **Cómo obtener el servicio:** puede hacer una cita usando uno de estos enlaces:
    - Paso Robles: [Calendly](https://calendly.com/smallclaims-slolaf/small-claims-paso-robles)
-   - SLO: [Calendly](https://calendly.com/smallclaims-slolaf/30min)
+   - SLO: [Calendly](https://calendly.com/smallclaims-slolaf)
 
 ## <a id="SLO-County-YMCA">SLO County YMCA</a>
 
