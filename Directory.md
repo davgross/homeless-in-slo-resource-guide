@@ -3111,11 +3111,11 @@ If you see one listed here that is no longer in service, please use the feedback
 
 ## <a id="Second-Chances-Thrift-Store">Second Chances Thrift Store</a>
 
-- **Website:** [captivehearts.org/second-chances-store.html](https://www.captivehearts.org/second-chances-store.html)
-- **Location:** <a href="#" class="map-link" data-lat="35.121353" data-lon="-120.620453" data-zoom="17" data-label="Second Chances Thrift Store">892 W. Grand Ave., Grover Beach</a> <!-- Source: https://www.captivehearts.org/second-chances-store.html -->
-- **Phone:** [805-202-8800](tel:+1-805-202-8800) <!-- Source: https://www.captivehearts.org/second-chances-store.html -->
-- **Hours:** M–Sa 10am–4:30pm <!-- Source: https://www.captivehearts.org/second-chances-store.html -->
-- Note: Operated by [Captive Hearts](#Captive-Hearts) <!-- Source: https://www.captivehearts.org/second-chances-store.html -->
+- **Website:** [captivehearts.org/second-chances-store](https://www.captivehearts.org/second-chances-store)
+- **Location:** <a href="#" class="map-link" data-lat="35.121353" data-lon="-120.620453" data-zoom="17" data-label="Second Chances Thrift Store">892 W. Grand Ave., Grover Beach</a> <!-- Source: https://www.captivehearts.org/second-chances-store -->
+- **Phone:** [805-202-8800](tel:+1-805-202-8800) <!-- Source: https://www.captivehearts.org/second-chances-store -->
+- **Hours:** M–Sa 10am–4:30pm <!-- Source: https://www.captivehearts.org/second-chances-store -->
+- Note: Operated by [Captive Hearts](#Captive-Hearts) <!-- Source: https://www.captivehearts.org/second-chances-store -->
 
 ## <a id="Seneca-Central-Coast">Seneca Central Coast</a>
 
@@ -3472,7 +3472,7 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Email:** [smallclaims@slolaf.org](mailto:smallclaims@slolaf.org)
 - **How to access:** make an appointment by using of these links:
    - Paso Robles: [Calendly](https://calendly.com/smallclaims-slolaf/small-claims-paso-robles)
-   - SLO: [Calendly](https://calendly.com/smallclaims-slolaf/30min)
+   - SLO: [Calendly](https://calendly.com/smallclaims-slolaf)
 
 ## <a id="SLO-County-UndocuSupport">SLO County UndocuSupport</a>
 
