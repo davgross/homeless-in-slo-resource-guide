@@ -1420,13 +1420,6 @@
 - **Phone:** [805-772-8800](tel:+1-805-772-8800) <!-- Source: https://www.morrobay.org/directory/foxys-thrift-shop/ -->
 - **Hours:** Daily 10am–5pm
 
-## <a id="Fred-and-Bettys">Fred & Betty’s Thrift Store</a>
-
-- **Website:** [fredandbettys.org](https://www.fredandbettys.org)
-- **Location:** <a href="#" class="map-link" data-lat="35.277121" data-lon="-120.667745" data-zoom="17" data-label="Fred and Betty’s Thrift Store">532 Higuera St., SLO</a> <!-- Source: https://www.fredandbettys.org/ -->
-- **Phone:** [805-593-0255](tel:+1-805-593-0255) <!-- Source: https://www.fredandbettys.org/ -->
-- **Hours:** M–Sa 10am–5pm <!-- Source: https://www.fredandbettys.org/ -->
-
 ## <a id="French-Hospital-Medical-Center">French Hospital Medical Center</a>
 
 > *See also [**Dignity Health**](#Dignity-Health)*
@@ -1588,6 +1581,14 @@
 ## HASLO (Housing Authority of SLO)
 
 > *See [**Housing Authority of SLO (HASLO)**](#HASLO)*
+
+## <a id="Fred-and-Bettys">The Haven Thrift Store</a>
+
+- **Website:** [thehavenag.com](https://thehavenag.com/)
+- **Location:** <a href="#" class="map-link" data-lat="35.277121" data-lon="-120.667745" data-zoom="17" data-label="The Haven Thrift Store">532 Higuera St., SLO</a> <!-- Source: https://thehavenag.com/ -->
+- **Phone:** [805-858-0963](tel:+1-805-858-0963) <!-- Source: https://thehavenag.com/ -->
+- **Email:** [thehavenslo@gmail.com](mailto:thehavenslo@gmail.com) <!-- Source: https://thehavenag.com/ -->
+- **Hours:** M–F 11am–5pm, Sa 10am–5pm <!-- Source: https://www.fredandbettys.org/ -->
 
 ## <a id="Healing-and-Restoration-Campus">Healing and Restoration Campus</a>
 
