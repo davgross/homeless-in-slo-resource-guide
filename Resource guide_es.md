@@ -3213,7 +3213,6 @@ Los grupos de Toastmasters en el Condado de SLO incluyen:
 
 | Club | Hora de Reunión | Ubicación |
 | ---- | --------------- | --------- |
-| [SLO Toastmasters Club 83](https://slotoastmasters.toastmastersclubs.org/) | J 6:30–7:30am | <a href="#" class="map-link" data-lat="35.280401" data-lon="-120.662255" data-zoom="17" data-label="Toastmasters">872 Higuera St., SLO</a> |
 | [SLO Noontime Toastmasters Club (5204)](https://www.toastmasters.org/Find-a-Club/00005204-slo-noontime-toastmasters-club-5204) | Ma mediodía–1pm | Iglesia Luterana Mt. Carmel, <a href="#" class="map-link" data-lat="35.292670" data-lon="-120.654628" data-zoom="17" data-label="Mt. Carmel Lutheran Church">1701 Fredericks St., SLO</a> |
 | [SLO Motion Toastmasters Club](https://slomotion.toastmastersclubs.org/) | L mediodía–1pm | Caltrans sala de conferencias “Sand,” <a href="#" class="map-link" data-lat="35.260680" data-lon="-120.669333" data-zoom="17" data-label="Caltrans">2885 S. Higuera St., SLO</a> |
 | [Cal Poly Toastmasters](https://www.toastmasters.org/Find-a-Club/28676059-cal-poly-toastmasters) | Mi mediodía–1pm | <a href="#" class="map-link" data-lat="35.303892" data-lon="-120.659629" data-zoom="17" data-label="Toastmasters">Bldg. 70 (Facilities)</a>, sala 110 en el campus de Cal Poly San Luis Obispo |
