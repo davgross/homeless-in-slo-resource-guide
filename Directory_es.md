@@ -2465,10 +2465,10 @@
 ## <a id="Narcotics-Anonymous">Narcotics Anonymous</a>
 
 - **Sitio web:** [centralcoastna.org](https://centralcoastna.org/)
-- **Ubicaciones:** [varias ubicaciones](https://www.centralcoastna.org/directory/) en Arroyo Grande, Atascadero, Cambria, Guadalupe, Lompoc, Orcutt, Paso Robles, San Luis Obispo y Santa Maria <!-- https://www.centralcoastna.org/directory/ -->
+- **Ubicaciones:** [varias ubicaciones](https://www.centralcoastna.org/directory/) en Arroyo Grande, Atascadero, Cambria, Guadalupe, Lompoc, Orcutt, Paso Robles, San Luis Obispo y Santa Maria <!-- Source: https://www.centralcoastna.org/directory/ -->
    - También tiene algunas reuniones virtuales (Zoom)
 - **Teléfono:** [805-549-7730](tel:+1-805-549-7730) <!-- Source: https://www.centralcoastna.org/ -->
-- **Correo electrónico:** [website@centralcoastna.org](mailto:website@centralcoastna.org) <!-- https://www.centralcoastna.org/directory/ -->
+- **Correo electrónico:** [website@centralcoastna.org](mailto:website@centralcoastna.org) <!-- Source: https://www.centralcoastna.org/directory/ -->
 
 ## <a id="NCI-Affiliates-Thrift">NCI Affiliates Thrift</a>
 
