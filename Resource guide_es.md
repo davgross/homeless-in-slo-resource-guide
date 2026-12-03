@@ -813,7 +813,7 @@ Note: Investigated “Westside Neighborhood Center” (805-897-2560) (October 20
 | Cal Poly     | [**Front Porch**](Directory.md#Front-Porch)                               | cena miércoles                |
 | Grover Beach | [**People’s Kitchen (Grover Beach)**](Directory.md#Peoples-Kitchen-GB)    | almuerzo mediodía diario      |
 | Los Osos     | [**Los Osos Cares**](Directory.md#Los-Osos-Cares)                         | 5pm miércoles                 |
-| Morro Bay    | [**Morro Bay Lions Foundation**](Directory.md#Morro-Bay-Lions-Foundation) | 3:45pm lunes                  |
+| Morro Bay    | [**Morro Bay Lions Foundation**](Directory.md#Morro-Bay-Lions-Foundation) | 4:30pm lunes                  |
 | Paso Robles  | [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO)           | 5pm diario                    |
 | Paso Robles  | [**Paso Cares**](Directory.md#Paso-Cares)                                 | 5pm lunes–viernes             |
 | Paso Robles  | Salón parroquial de St. James Episcopal Church (<a href="#" class="map-link" data-lat="35.628286" data-lon="-120.693358" data-zoom="17" data-label="Parish Hall">Mapa</a>) | mediodía sábado |
@@ -885,7 +885,7 @@ Algunas le dan una caja o bolsa de alimentos preparada, otras le permiten selecc
 <!-- Cerrando temporalmente en julio de 2026; no se sabe cuándo regresará
 | Paso Robles    | The Link, <a href="#" class="map-link" data-lat="35.641194" data-lon="-120.693955" data-zoom="17" data-label="The Link">665 26th St.</a>, [805-503-9638](tel:+1-805-503-9638) | L–J 9am–3pm; V 9am–1pm | -->
 
-[City Farm](https://www.cityfarmslo.org/) en la ciudad de SLO tiene un [puesto agrícola de pago a voluntad](https://www.cityfarmslo.org/farmstand) los miércoles 2:30–6:30pm y los sábados 10am–1pm en <a href="#" class="map-link" data-lat="35.251980" data-lon="-120.679901" data-zoom="17" data-label="City Farm">1221 Calle Joaquín</a>.
+[City Farm](https://www.cityfarmslo.org/) en la ciudad de SLO tiene un [puesto agrícola de pago a voluntad](https://www.cityfarmslo.org/farmstand) los miércoles 2:30–5:30pm y los sábados 10am–1pm en <a href="#" class="map-link" data-lat="35.251980" data-lon="-120.679901" data-zoom="17" data-label="City Farm">1221 Calle Joaquín</a>.
 Te ofrece $30 de descuento en la compra de frutas y verduras (tus primeros $30 en frutas y verduras son gratis).
 Para aprovechar esta oferta, solo pregúntales.
 (Esta oferta no aplica a otros productos como carnes, pan y flores cortadas).
@@ -1289,8 +1289,8 @@ También operan el “Traveling Children’s Closet,” “The Teen’s Closet�
 La [**Assistance League of SLO County**](Directory.md#Assistance-League-of-SLO-County) opera el programa “Operation School Bell”, que da créditos a estudiantes necesitados con los cuales pueden comprar ropa escolar nueva en tiendas. <!-- Source: https://alchapters.org/san-luis-obispo-county/operation-school-bell/ -->
 Pida a las autoridades de la escuela del niño que lo refieran al programa. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/forms-documents/maternal-child-health/2025-resource-guide/navslo-english/seasonal-resources, https://pasoroblespress.com/news/nonprofit/operation-school-bell/ -->
 
-[Coats for Kids of SLO County](https://www.coatsforkidsslocounty.org/) realiza una distribución una vez al año (en diciembre) en Paso Robles de ropa para clima frío como abrigos, chaquetas, suéteres y sudaderas. <!-- Source: https://www.coatsforkidsslocounty.org/ -->
-Vea su sitio web para detalles sobre la próxima distribución, o use su [formulario de contacto](https://www.coatsforkidsslocounty.org/contact) o llame al [805-703-1762](tel:+1-805-703-1762) si tiene preguntas. <!-- Source: https://www.coatsforkidsslocounty.org/contact -->
+[Coats for Kids of SLO County](https://www.coatsforkidsslocounty.org/) realiza una distribución una vez al año (en diciembre) en Paso Robles y en Atascadero de ropa para clima frío como abrigos, chaquetas, suéteres y sudaderas. <!-- Source: https://www.coatsforkidsslocounty.org/ -->
+Vea su sitio web para detalles sobre la próxima distribución, o use su [formulario de contacto](https://www.coatsforkidsslocounty.org/contact) si tiene preguntas. <!-- Source: https://www.coatsforkidsslocounty.org/contact -->
 
 ### <a id="thrift-stores">Tiendas de Segunda Mano</a>
 
@@ -3716,7 +3716,7 @@ Se reúne todos los jueves de 11:30am a 1:00pm en la Iglesia Luterana Mount Carm
 Varias iglesias del Condado de SLO albergan [grupos de apoyo GriefShare](https://griefshare.org/) con un enfoque cristiano en el duelo.
 
 [**Woods Humane Society**](Directory.md#Woods-Humane-Society) organiza un grupo de apoyo gratuito y mensual, “Paws to Remember”, para dueños de mascotas que están de duelo por la pérdida o la pérdida inminente de una mascota. <!-- Source: https://atascaderonews.com/nonprofit/woods-humane-society-hospice-slo-county-launch-monthly-pet-loss-support-group/ -->
-Este grupo se reúne el último jueves de cada mes de 3–4pm en la Sala Comunitaria de Woods Humane Society. <!-- Source: https://woodshumanesociety.org/resources/pet-loss/ -->
+Este grupo se reúne el quarto jueves de cada mes de 3–4pm en la Sala Comunitaria de Woods Humane Society. <!-- Source: https://woodshumanesociety.org/resources/pet-loss/ -->
 Comuníquese con [rcoleman@woodshumanesociety.org](mailto:rcoleman@woodshumanesociety.org) si tiene preguntas. <!-- Source: https://woodshumanesociety.org/resources/pet-loss/ -->
 
 [**Hospice SLO County**](Directory.md#Hospice-SLO) tiene grupos de apoyo para el duelo, pero discriminan explícitamente contra las personas sin hogar y las personas en situaciones de vivienda insegura, por lo que no se recomiendan. <!-- "support group participation is limited to... those who live in safe and stable housing" https://hospiceslo.org/support-groups -->

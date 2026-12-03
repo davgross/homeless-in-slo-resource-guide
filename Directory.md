@@ -749,7 +749,7 @@
 - **Location:** <a href="#" class="map-link" data-lat="35.282685" data-lon="-120.657396" data-zoom="17" data-label="CARD">1212 Marsh St. #1, SLO</a> <!-- Source: https://centerforautism.com/locations/san-luis-obispo-california/ -->
 - **Phone:** [805-703-2120](tel:+1-805-703-2120) <!-- Source: https://centerforautism.com/locations/san-luis-obispo-california/ -->
 - **Email:** [Info@centerforautism.com](mailto:Info@centerforautism.com) <!-- Source: https://centerforautism.com/locations/san-luis-obispo-california/ -->
-- **Hours:** M–F 8am–7pm (weekend hours vary) <!-- Source: https://centerforautism.com/locations/san-luis-obispo-california/ -->
+- **Hours:** M–F 8am–7pm, Sa 9am–4pm <!-- Source: https://centerforautism.com/locations/san-luis-obispo-california/ -->
 - **How to access:**
    - Enroll at [this web page](https://admissions.centerforautism.com/)
    - or call [877-448-4747](tel:+1-877-448-4747) <!-- Source: https://centerforautism.com/contact/ -->
@@ -778,13 +778,10 @@
 | Location | Phone | Hours |
 | -------- | ----- | ----- |
 | <a href="#" class="map-link" data-lat="35.120865" data-lon="-120.597299" data-zoom="17" data-label="The Center">1152 E. Grand Ave., Arroyo Grande</a> | [805-489-4026](tel:+1-805-489-4026) | M–F 8:30am–5:30m <!-- Source: https://capslo.org/the-center/ --> |
-| Health Care on Wheels: <a href="#" class="map-link" data-lat="35.613052" data-lon="-120.675974" data-zoom="17" data-label="SLO Noor Foundation">400 Oak Hill Rd., Paso Robles</a> | [805-544-2478](tel:+1-805-544-2478) | Wednesdays, 9am–5pm |
+| Health Care on Wheels: <a href="#" class="map-link" data-lat="35.613052" data-lon="-120.675974" data-zoom="17" data-label="SLO Noor Foundation">400 Oak Hill Rd., Paso Robles</a> | [805-595-0639](tel:+1-805-595-0639) | Mondays/Wednesdays/Fridays, 9am–5pm |
 | <a href="#" class="map-link" data-lat="35.290116" data-lon="-120.653550" data-zoom="17" data-label="The Center">705 Grand Ave., SLO</a> | [805-544-2478](tel:+1-805-544-2478) | M–F 8:30am–5:30pm <!-- Source: https://capslo.org/the-center/ --> |
 | Health Care on Wheels: <a href="#" class="map-link" data-lat="35.256218" data-lon="-120.672031" data-zoom="17" data-label="40 Prado Homeless Services Center">40 Prado Rd., SLO</a> | [805-544-2478](tel:+1-805-544-2478) | Fridays |
 
-- **Phone:**
-   - Arroyo Grande: [805-489-4026](tel:+1-805-489-4026) <!-- Source: https://capslo.org/the-center/ -->
-   - SLO: [805-422-2478](tel:+1-805-422-2478) <!-- Source: https://capslo.org/the-center/ -->
 - **How to access:** Walk-ins OK, but appointments recommended. <!-- Source: https://capslo.org/the-center/ -->
 - Notes:
    - Operated by [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO)
@@ -1932,7 +1929,9 @@
    - Paso Robles: <a href="#" class="map-link" data-lat="35.641077" data-lon="-120.693910" data-zoom="17" data-label="The Link Family Resource Center (Paso Robles)">665 26th St., Paso Robles</a> <!-- Source: https://linkslo.org/ (moved from the former 1802 Chestnut St. address; verified 1 Aug. 2026) -->
 - **Phone:** [805-466-5404](tel:+1-805-466-5404) <!-- Source: https://linkslo.org/ -->
    - Family Advocate Services: [805-794-0217](tel:+1-805-794-0217) <!-- Source: https://linkslo.org/ -->
-- **Hours:** M–F 9am–5pm <!-- Source: https://linkslo.org/ -->
+- **Hours:**
+  - Atascadero: M–F 9am–5pm <!-- Source: https://linkslo.org/ -->
+  - Paso Robles: M–Th 9am–5pm, F 9am–Noon <!-- Source: https://linkslo.org/ -->
 - **How to access:** accepts self-referrals, school referrals, and community agency referrals
 - Notes:
    - Operated by [**Center for Family Strengthening (CFS)**](#CFS)
@@ -2465,6 +2464,7 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Locations:** [various locations](https://www.centralcoastna.org/directory/) in Arroyo Grande, Atascadero, Cambria, Guadalupe, Lompoc, Orcutt, Paso Robles, San Luis Obispo, and Santa Maria <!-- https://www.centralcoastna.org/directory/ -->
    - Also has some virtual (Zoom) meetings
 - **Phone:** [805-549-7730](tel:+1-805-549-7730) <!-- Source: https://www.centralcoastna.org/ -->
+- **Email:** [website@centralcoastna.org](mailto:website@centralcoastna.org) <!-- https://www.centralcoastna.org/directory/ -->
 
 ## <a id="NCI-Affiliates-Thrift">NCI Affiliates Thrift</a>
 
@@ -2617,6 +2617,7 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Location:** <a href="#" class="map-link" data-lat="35.636651" data-lon="-120.688752" data-zoom="16" data-label="Paso Cares">Riverside & 24th St. parking lot, Paso Robles</a> <!-- Source: https://www.pasocares.org/services -->
 - **Hours:** M–F 5–6pm <!-- Source: https://www.pasocares.org/services -->
 - **Phone:** [805-591-0078](tel:+1-805-591-0078) <!-- Source: https://www.pasocares.org/ and other pages on that site -->
+   - Warming center info: [805-236-1007](tel:+1-805-236-1007) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/homeless-services-division -->
 - **Email:** [pasocares@gmail.com](mailto:pasocares@gmail.com) <!-- Source: https://www.pasocares.org/ -->
 
 ## <a id="North-County-Family-Resource-Center">Paso Robles Family Resource Center</a>
@@ -2719,7 +2720,7 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Website:** [pshhc.org](https://www.pshhc.org/)
 - **Location:** <a href="#" class="map-link" data-lat="35.236784" data-lon="-120.633302" data-zoom="17" data-label="People’s Self-Help Housing">1060 Kendall Road, SLO</a> <!-- Source: https://www.pshhc.org/ -->
 - **Phone:** [805-781-3088](tel:+1-805-781-3088) <!-- Source: https://www.pshhc.org/ -->
-- **Email:** [info@pshhc.org](mailto:info@pshhc.org) <!-- Source: https://www.pshhc.org/ -->
+- **Email:** [leasing@pshhc.org](mailto:leasing@pshhc.org) <!-- Source: https://www.pshhc.org/ -->
 - **Hours:** M–F 8am–5pm
 - **How to access:** Submit a rental application at their website, or download it, complete it, and submit it by email, mail, or in person <!-- Source: https://www.pshhc.org/apply/ -->
 - Notes:
@@ -3272,7 +3273,7 @@ If you see one listed here that is no longer in service, please use the feedback
       - Adult Drug and Alcohol Services: <a href="#" class="map-link" data-lat="35.274910" data-lon="-120.646191" data-zoom="17" data-label="SLO County Behavioral Health">2180 Johnson Ave.</a> — [805-781-4275](tel:+1-805-781-4275) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/contact-us -->
       - Adult Mental Health Services: <a href="#" class="map-link" data-lat="35.275337" data-lon="-120.646539" data-zoom="17" data-label="SLO County Behavioral Health">2178 Johnson Ave.</a> — [805-781-4700](tel:+1-805-781-4700) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/contact-us -->
       - Psychiatric Health Facility: <a href="#" class="map-link" data-lat="35.275431" data-lon="-120.646555" data-zoom="17" data-label="SLO County Behavioral Health">2178 Johnson Ave.</a> — [800-838-1381](tel:+1-800-838-1381) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/contact-us -->
-      - Prevention and Outreach Services: <a href="#" class="map-link" data-lat="35.268064" data-lon="-120.666476" data-zoom="17" data-label="SLO County Drug and Alcohol Services">277 South St. #T, SLO</a> — [805-781-4754](tel:+1-805-781-4754) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/contact-us -->
+      - Prevention and Outreach Services: <a href="#" class="map-link" data-lat="35.263382" data-lon="-120.648288" data-zoom="17" data-label="SLO County Behavioral Health">2925 McMillan Ave. #108, SLO</a> — [805-781-4754](tel:+1-805-781-4754) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/contact-us -->
       - Youth Drug and Alcohol Services: <a href="#" class="map-link" data-lat="35.268064" data-lon="-120.666476" data-zoom="17" data-label="SLO County Drug and Alcohol Services">277 South St. #T, SLO</a> — [805-781-4754](tel:+1-805-781-4754) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/contact-us -->
       - Youth Mental Health Services: <a href="#" class="map-link" data-lat="35.263533" data-lon="-120.648100" data-zoom="17" data-label="SLO County Behavioral Health">2975 McMillan #160</a> — [805-781-4179](tel:+1-805-781-4179) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/contact-us -->
       - Martha’s Place Children’s Center (Ages 0–5): <a href="#" class="map-link" data-lat="35.263382" data-lon="-120.648288" data-zoom="17" data-label="SLO County Behavioral Health">2925 McMillan Ave. #108</a> — [805-781-4948](tel:+1-805-781-4948) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/contact-us -->
@@ -3289,7 +3290,7 @@ If you see one listed here that is no longer in service, please use the feedback
    - Operates [**SLO County Behavioral Health Mental Health Services**](#SLO-County-Mental-Health-Services)
    - Operates “SLO County Behavioral Health Access and Crisis Services”
    - Operates “SLO County Behavioral Health Justice Services”
-   - Operates “SLO County Behavioral Health Prevention and Outreach Services” <i>(temporarily closed as of 8 January 2026)</i>
+   - Operates “SLO County Behavioral Health Prevention and Outreach Services”
    - [**Genoa Pharmacy**](#Genoa-Pharmacy) is the on-site pharmacy for SLO County Behavioral Health
    - Runs the “SAFE System of Care” (Services Affirming Family Empowerment) with schools, CAPSLO, and other agencies; it helps families with children find services. <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/behavioral-health/all-behavioral-health-services/mental-health-youth-services/services-affirming-family-empowerment-(safe) -->
       - Call the SAFE team, or go to a Family Resource Center: [**The Link Family Resource Center**](#Link-Family-Resource-Center), [**Paso Robles Family Resource Center**](#North-County-Family-Resource-Center), [**San Luis Obispo Family Resource Center**](#SLO-Family-Resource-Center), or the [**SAFE Family Resource Centers**](#SAFE-Family-Resource-Centers) in South County <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/behavioral-health/all-behavioral-health-services/mental-health-youth-services/services-affirming-family-empowerment-(safe) -->
@@ -3349,7 +3350,7 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Phone:**
    - [805-781-5080](tel:+1-805-781-5080) <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/contact-us -->
    - [805-461-6041](tel:+1-805-461-6041) (North County office) <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/contact-us -->
-- **Hours:** SLO office only: M–F 8am–4pm (transactions end 30 minutes before closing) <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/contact-us -->
+- **Hours:** SLO office only: M–F 8am–4pm <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/contact-us -->
 
 ## <a id="SLO-County-Department-of-Social-Services">SLO County Department of Social Services</a>
 
