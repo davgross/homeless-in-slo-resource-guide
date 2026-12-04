@@ -1200,7 +1200,7 @@
 - **Sitio web:** [vituitycares.org](https://vituitycares.org/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.282263" data-lon="-120.662223" data-zoom="17" data-label="Clínica Móvil de Vituity Cares">995 Palm St., SLO</a>
 - **Teléfono:** [480-828-4319](tel:+1-480-828-4319) <!-- Source: https://vituitycares.org/contact-us/ -->
-- **Correo electrónico:** [vituitycares@gmail.com](mailto:vituitycares@gmail.com) <!-- Source: https://vituitycares.org/contact-us/ -->
+- **Correo electrónico:** [information@vituitycares.org](mailto:information@vituitycares.org) <!-- Source: https://vituitycares.org/contact-us/ -->
 - **Horario:** el segundo domingo del mes, 10am–1pm
 
 ## <a id="Central-Coast-Coalition-for-Undocumented-Student-Success">Coalición para el Éxito de Estudiantes Indocumentados de la Costa Central</a>
@@ -2238,6 +2238,9 @@
 - **Teléfono:** [805-461-1504](tel:+1-805-461-1504) <!-- Source: https://alffoodpantry.org/ -->
 - **Correo electrónico:** [contact@alffoodpantry.org](mailto:contact@alffoodpantry.org) <!-- Source: https://alffoodpantry.org/ -->
 - **Horario** (despensa de alimentos): L–V 1–3pm <!-- Source: https://alffoodpantry.org/need-food -->
+- **Cómo obtener el servicio:** No necesita cita. <!-- Source: https://alffoodpantry.org/need-food -->
+  Los clientes nuevos deben traer una identificación con foto y un comprobante de domicilio. <!-- Source: https://alffoodpantry.org/need-food -->
+  Solo para personas que viven en el área de Atascadero / Templeton / Creston / Santa Margarita / California Valley. <!-- Source: https://alffoodpantry.org/need-food -->
 - Notas:
    - no afiliado con [**Loaves & Fishes (Paso Robles)**](#Loaves-and-Fishes-Paso-Robles)
    - también conocido como “ALF Food Pantry”

@@ -1752,9 +1752,6 @@ The [**Healthcare for the Homeless Program**](Directory.md#HCHP) offers contrace
 
 ### <a id="pregnancy-childbirth-lactation">Pregnancy, Childbirth, Lactation</a>
 
-[**Adventist Health**](Directory.md#Adventist-Health-Sierra-Vista) ([805-434-4644](tel:+1-805-434-4644)) <!-- Source: https://www.adventisthealth.org/central-coast/events/ahtc-lactation-clinic-private-consultation -->
-offers free breastfeeding support by phone.
-
 [**The Center for Health and Prevention**](Directory.md#The-Center) offers pregnancy testing and counseling. <!-- Source: https://capslo.org/the-center/ -->
 
 [**Community Health Centers of the Central Coast**](Directory.md#CHC)’s 1057 E. Grand Ave. (Arroyo Grande), 1551 Bishop St. (SLO), and 292 Posada Ln. (Templeton) locations offer the Wellness Pregnancy Program / Comprehensive Perinatal Services Program. <!-- Source: https://www.communityhealthcenters.org/locations/ and sub-pages -->
@@ -2616,10 +2613,10 @@ If you cannot renew by mail (for example, if your passport is lost, stolen, dama
 If your passport is lost or stolen, follow these steps to get a new one:
 
 1. **Report it immediately:**
-  Report your passport lost or stolen as soon as possible. <!-- Source: https://travel.state.gov/content/travel/en/passports/have-passport/lost-stolen.html -->
-  This protects you from identity theft. <!-- Source: https://travel.state.gov/content/travel/en/passports/have-passport/lost-stolen.html -->
-  You can report [online using Form DS-64](https://pptform.state.gov/), by calling [877-487-2778](tel:+1-877-487-2778) (TTY [888-874-7793](tel:+1-888-874-7793)), or in person when you apply for a replacement. <!-- SOURCE NEEDED (https://travel.state.gov/content/travel/en/passports/have-passport/lost-stolen.html does not include phone as option here) -->
-  Note that if you report your passport lost or stolen, you can no longer use it for travel even if you find it later. <!-- Source: https://travel.state.gov/content/travel/en/passports/have-passport/lost-stolen.html -->
+  Report your passport lost or stolen as soon as possible. <!-- Source: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html -->
+  This protects you from identity theft. <!-- Source: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html -->
+  You can report [online using Form DS-64](https://pptform.state.gov/), by calling [877-487-2778](tel:+1-877-487-2778) (TTY [888-874-7793](tel:+1-888-874-7793)), or in person when you apply for a replacement. <!-- SOURCE NEEDED (https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html does not include phone as option here) -->
+  Note that if you report your passport lost or stolen, you can no longer use it for travel even if you find it later. <!-- Source: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html -->
 
 1. **Apply for a replacement:**
   To replace a lost or stolen passport, apply in person at an authorized passport acceptance facility.
@@ -4034,7 +4031,7 @@ Your report is routed to the correct department where people can address your co
 | Morro Bay     | [CitySourced](https://www.morrobayca.gov/983/Service-Request) |
 | Paso Robles   | [SeeClickFix](https://seeclickfix.com/web_portal/mWPmZTZqbheqdCAtKircrZNq/issues/map) |
 | Pismo Beach   | [Pismo Pulse](https://iframe.publicstuff.com/#?client_id=1428) <!-- Broken on 11 Dec 2025 --> |
-| SLO           | [AskSLO](https://www.slocity.org/services/how-do-i/ask-slo-copy/report-request) |
+| SLO           | [GOGov](https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell) |
 
 Some cities have special contacts specifically for issues concerning homelessness.
 For homeless-specific questions in Paso Robles, contact [homelessinfo@prcity.com](mailto:homelessinfo@prcity.com).
@@ -4046,7 +4043,7 @@ The following table shows how you can submit such complaints online:
 
 | Shelter                | How to submit a complaint |
 | ---------------------- | ------------------------- |
-| 40 Prado               | Submit a “Field Investigation Request” via [Ask SLO](https://www.slocity.org/services/how-do-i/ask-slo-copy/report-request) |
+| 40 Prado               | Submit a “Code Enforcement” request via [GOGov](https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell) |
 | 5Cities Warming Center | Submit a request via [Arroyo Grande’s CitizenServe Portal](https://www.citizenserve.com/arroyogrande) |
 | ECHO                   | Submit a request via [MyPaso Request Tracker](https://www.prcity.com/RequestTracker.aspx) |
 | Paso Cares             | Submit a request via [MyPaso Request Tracker](https://www.prcity.com/RequestTracker.aspx) |
@@ -4095,7 +4092,6 @@ You may want to carefully consider the pros and cons before filing misconduct co
 
 | Department           | Complaint Method |
 | -------------------- | ---------------- |
-| Arroyo Grande police | [Citizen Complaint](https://ca-arroyogrande.civicplus.com/464/Citizen-Complaint) |
 | Cal Poly police      | [police@calpoly.edu](mailto:police@calpoly.edu) |
 | CHP (highways)       | [Commend or Complain Form](https://www.chp.ca.gov/notify-chp/commend-or-complain/) |
 | Grover Beach police  | [Citizen Feedback](https://www.grover.org/252/Citizen-Feedback---Compliments-or-Compla) |
