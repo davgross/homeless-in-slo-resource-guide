@@ -97,7 +97,7 @@ Si desea sugerir correcciones o mejoras, o unirse al equipo de desarrollo de Viv
    <tr><td><a href="sms:838255">838255</a> (mensaje de texto)</td><td>Línea de Texto de Crisis para Veteranos</td></tr> <!-- Source: https://www.veteranscrisisline.net/es/ -->
    <tr><td><a href="tel:+1-800-985-5990;ext=2">800-985-5990&#xA0;x2</a></td><td>Línea de Ayuda para los Afectados por Catástrofe (en caso de angustia emocional debido a desastres naturales o causados por el hombre)</td></tr><!-- Source: https://www.fema.gov/ht/node/686553 -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom: 0;">⇨ Información de Salud y Salud del Comportamiento:</th></tr>
-   <tr><td><a href="tel:+1-800-222-1222">800-222-1222</a></td><td>Línea Gratuita de Ayuda por Intoxicación: asesoramiento de tratamiento de expertos en cuidado de envenenamientos</td></tr><!-- Source: https://calpoison.org/ -->
+   <tr><td><a href="tel:+1-800-222-1222">800-222-1222</a></td><td>Línea de ayuda para casos de intoxicación o envenenamiento</td></tr><!-- Source: https://calpoison.org/es -->
    <tr><td><a href="tel:+1-800-838-1381">800-838-1381</a></td><td>Línea de Acceso de Salud y Bienestar del Condado de SLO: número principal para programar citas y obtener información sobre todos los servicios de salud del comportamiento, incluyendo navegación y apoyo entre pares</td></tr><!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health -->
    <tr><td><a href="tel:+1-805-540-6576">800-540-6576</a></td><td>Navegación de Salud Mental: obtenga ayuda con recursos y sistemas de salud mental del condado</td></tr><!-- Source: https://www.t-mha.org/program-details.php?id=20 -->
    <tr><td><a href="tel:+1-833-317-4673">833-317-4673</a></td><td>The Warm Line: apoyo emocional gratuito y confidencial (o en línea en <a href="https://www.mentalhealthsf.org/warm-line">mentalhealthsf.org/warm-line</a>) L/Ma/Mi/V 7am–11pm; J 8am–10pm</td></tr><!-- Source: https://www.calhope.org/ -->
@@ -1752,9 +1752,6 @@ El [**Healthcare for the Homeless Program**](Directory.md#HCHP) ofrece anticonce
 
 ### <a id="pregnancy-childbirth-lactation">Embarazo, Parto y Lactancia</a>
 
-[**Adventist Health**](Directory.md#Adventist-Health-Sierra-Vista) ([805-434-4644](tel:+1-805-434-4644)) <!-- Source: https://www.adventisthealth.org/central-coast/events/ahtc-lactation-clinic-private-consultation -->
-ofrece apoyo gratuito para lactancia por teléfono.
-
 [**The Center for Health and Prevention**](Directory.md#The-Center) ofrece pruebas de embarazo y asesoramiento. <!-- Source: https://capslo.org/the-center/ -->
 
 Las ubicaciones de [**Community Health Centers of the Central Coast**](Directory.md#CHC) en 1057 E. Grand Ave. (Arroyo Grande), 1551 Bishop St. (SLO) y 292 Posada Ln. (Templeton) ofrecen el Programa de Embarazo Saludable / Programa Integral de Servicios Perinatales. <!-- Source: https://www.communityhealthcenters.org/locations/ and sub-pages -->
@@ -2616,10 +2613,10 @@ Si no puede renovar por correo (por ejemplo, si su pasaporte está perdido, roba
 Si su pasaporte está perdido o robado, siga estos pasos para obtener uno nuevo:
 
 1. **Repórtelo inmediatamente:**
-  Reporte su pasaporte como perdido o robado tan pronto como sea posible. <!-- Source: https://travel.state.gov/content/travel/en/passports/have-passport/lost-stolen.html -->
-  Esto lo protege del robo de identidad. <!-- Source: https://travel.state.gov/content/travel/en/passports/have-passport/lost-stolen.html -->
-  Puede reportarlo [en línea usando el Formulario DS-64](https://pptform.state.gov/), llamando al [877-487-2778](tel:+1-877-487-2778) (TTY [888-874-7793](tel:+1-888-874-7793)) o en persona cuando solicite un reemplazo. <!-- SOURCE NEEDED (https://travel.state.gov/content/travel/en/passports/have-passport/lost-stolen.html does not include phone as option here) -->
-  Tenga en cuenta que si reporta su pasaporte como perdido o robado, ya no puede usarlo para viajar incluso si lo encuentra más tarde. <!-- Source: https://travel.state.gov/content/travel/en/passports/have-passport/lost-stolen.html -->
+  Reporte su pasaporte como perdido o robado tan pronto como sea posible. <!-- Source: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html -->
+  Esto lo protege del robo de identidad. <!-- Source: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html -->
+  Puede reportarlo [en línea usando el Formulario DS-64](https://pptform.state.gov/), llamando al [877-487-2778](tel:+1-877-487-2778) (TTY [888-874-7793](tel:+1-888-874-7793)) o en persona cuando solicite un reemplazo. <!-- SOURCE NEEDED (https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html does not include phone as option here) -->
+  Tenga en cuenta que si reporta su pasaporte como perdido o robado, ya no puede usarlo para viajar incluso si lo encuentra más tarde. <!-- Source: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html -->
 
 1. **Solicite un reemplazo:**
   Para reemplazar un pasaporte perdido o robado, solicite en persona en una instalación autorizada de aceptación de pasaportes.
@@ -4035,7 +4032,7 @@ Su reporte es enrutado al departamento correcto donde las personas pueden aborda
 | Morro Bay     | [CitySourced](https://www.morrobayca.gov/983/Service-Request) |
 | Paso Robles   | [SeeClickFix](https://seeclickfix.com/web_portal/mWPmZTZqbheqdCAtKircrZNq/issues/map) |
 | Pismo Beach   | [Pismo Pulse](https://iframe.publicstuff.com/#?client_id=1428) |
-| SLO           | [AskSLO](https://www.slocity.org/services/how-do-i/ask-slo-copy/report-request) |
+| SLO           | [GOGov](https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell) |
 
 Algunas ciudades tienen contactos especiales específicamente para problemas relacionados con la falta de hogar.
 Para preguntas específicas sobre personas sin hogar en Paso Robles, contacte a [homelessinfo@prcity.com](mailto:homelessinfo@prcity.com).
@@ -4047,7 +4044,7 @@ La siguiente tabla muestra cómo puede enviar dichas quejas en línea:
 
 | Albergue               | Cómo enviar una queja |
 | ---------------------- | --------------------- |
-| 40 Prado               | Envíe una “Field Investigation Request” (Solicitud de Investigación de Campo) a través de [Ask SLO](https://www.slocity.org/services/how-do-i/ask-slo-copy/report-request) |
+| 40 Prado               | Envíe una solicitud de “Code Enforcement” a través de [GOGov](https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell) |
 | 5Cities Warming Center | Envíe una solicitud a través del [Portal CitizenServe de Arroyo Grande](https://www.citizenserve.com/arroyogrande) |
 | ECHO                   | Envíe una solicitud a través del [MyPaso Request Tracker](https://www.prcity.com/RequestTracker.aspx) |
 | Paso Cares             | Envíe una solicitud a través del [MyPaso Request Tracker](https://www.prcity.com/RequestTracker.aspx) |
@@ -4096,7 +4093,6 @@ Puede querer considerar cuidadosamente los pros y contras antes de presentar que
 
 | Departamento               | Método de Queja |
 | -------------------------- | --------------- |
-| Policía de Arroyo Grande   | [Citizen Complaint](https://ca-arroyogrande.civicplus.com/464/Citizen-Complaint) (Queja Ciudadana) |
 | Policía de Cal Poly        | [police@calpoly.edu](mailto:police@calpoly.edu) |
 | CHP (carreteras)           | [Commend or Complain Form](https://www.chp.ca.gov/notify-chp/commend-or-complain/) (Formulario de Elogio o Queja) |
 | Policía de Grover Beach    | [Citizen Feedback](https://www.grover.org/252/Citizen-Feedback---Compliments-or-Compla) (Retroalimentación Ciudadana) |

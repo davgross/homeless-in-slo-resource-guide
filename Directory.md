@@ -2215,6 +2215,7 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Phone:** [805-461-1504](tel:+1-805-461-1504) <!-- Source: https://alffoodpantry.org/ -->
 - **Email:** [contact@alffoodpantry.org](mailto:contact@alffoodpantry.org) <!-- Source: https://alffoodpantry.org/ -->
 - **Hours** (food pantry): M–F 1–3pm <!-- Source: https://alffoodpantry.org/need-food -->
+- **How to access:** No appointment necessary; bring a photo ID and proof that you are from Atascadero / Templeton / Creston / Santa Margarita / California Valley area
 - Notes:
    - Not affiliated with [**Loaves & Fishes (Paso Robles)**](#Loaves-and-Fishes-Paso-Robles)
    - Also known as “ALF Food Pantry”
@@ -4042,7 +4043,7 @@ There are several urgent care options, including:
 - **Website:** [vituitycares.org](https://vituitycares.org/)
 - **Location:** <a href="#" class="map-link" data-lat="35.282263" data-lon="-120.662223" data-zoom="17" data-label="Vituity Cares Mobile Clinic">995 Palm St., SLO</a>
 - **Phone:** [480-828-4319](tel:+1-480-828-4319) <!-- Source: https://vituitycares.org/contact-us/ -->
-- **Email:** [vituitycares@gmail.com](mailto:vituitycares@gmail.com) <!-- Source: https://vituitycares.org/contact-us/ -->
+- **Email:** [information@vituitycares.org](mailto:information@vituitycares.org) <!-- Source: https://vituitycares.org/contact-us/ -->
 - **Hours:** Second Sunday of the month, 10am–1pm
 
 <!-- Defunct as of September 2026
