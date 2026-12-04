@@ -1930,8 +1930,8 @@
 - **Phone:** [805-466-5404](tel:+1-805-466-5404) <!-- Source: https://linkslo.org/ -->
    - Family Advocate Services: [805-794-0217](tel:+1-805-794-0217) <!-- Source: https://linkslo.org/ -->
 - **Hours:**
-  - Atascadero: M–F 9am–5pm <!-- Source: https://linkslo.org/ -->
-  - Paso Robles: M–Th 9am–5pm, F 9am–Noon <!-- Source: https://linkslo.org/ -->
+   - Atascadero: M–F 9am–5pm <!-- Source: https://linkslo.org/ -->
+   - Paso Robles: M–Th 9am–5pm, F 9am–Noon <!-- Source: https://linkslo.org/ -->
 - **How to access:** accepts self-referrals, school referrals, and community agency referrals
 - Notes:
    - Operated by [**Center for Family Strengthening (CFS)**](#CFS)
@@ -2215,7 +2215,9 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Phone:** [805-461-1504](tel:+1-805-461-1504) <!-- Source: https://alffoodpantry.org/ -->
 - **Email:** [contact@alffoodpantry.org](mailto:contact@alffoodpantry.org) <!-- Source: https://alffoodpantry.org/ -->
 - **Hours** (food pantry): M–F 1–3pm <!-- Source: https://alffoodpantry.org/need-food -->
-- **How to access:** No appointment necessary; bring a photo ID and proof that you are from Atascadero / Templeton / Creston / Santa Margarita / California Valley area
+- **How to access:** No appointment necessary. <!-- Source: https://alffoodpantry.org/need-food -->
+  New clients bring a photo ID and proof of address. <!-- Source: https://alffoodpantry.org/need-food -->
+  Only for people who live in the Atascadero / Templeton / Creston / Santa Margarita / California Valley area. <!-- Source: https://alffoodpantry.org/need-food -->
 - Notes:
    - Not affiliated with [**Loaves & Fishes (Paso Robles)**](#Loaves-and-Fishes-Paso-Robles)
    - Also known as “ALF Food Pantry”

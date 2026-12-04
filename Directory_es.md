@@ -2238,7 +2238,9 @@
 - **Teléfono:** [805-461-1504](tel:+1-805-461-1504) <!-- Source: https://alffoodpantry.org/ -->
 - **Correo electrónico:** [contact@alffoodpantry.org](mailto:contact@alffoodpantry.org) <!-- Source: https://alffoodpantry.org/ -->
 - **Horario** (despensa de alimentos): L–V 1–3pm <!-- Source: https://alffoodpantry.org/need-food -->
-- **Cómo obtener el servicio:** No necesita cita; traiga una identificación con foto y un comprobante de que vive en el área de Atascadero / Templeton / Creston / Santa Margarita / California Valley
+- **Cómo obtener el servicio:** No necesita cita. <!-- Source: https://alffoodpantry.org/need-food -->
+  Los clientes nuevos deben traer una identificación con foto y un comprobante de domicilio. <!-- Source: https://alffoodpantry.org/need-food -->
+  Solo para personas que viven en el área de Atascadero / Templeton / Creston / Santa Margarita / California Valley. <!-- Source: https://alffoodpantry.org/need-food -->
 - Notas:
    - no afiliado con [**Loaves & Fishes (Paso Robles)**](#Loaves-and-Fishes-Paso-Robles)
    - también conocido como “ALF Food Pantry”
