@@ -1125,7 +1125,6 @@
 - **Website:** [cdrslo.org](https://www.cdrslo.org/)
 - **Phone:** [805-439-4096](tel:+1-805-439-4096)
 - **Email:** [cdrinfo@slolaw.org](mailto:cdrinfo@slolaw.org)
-- **Services:** Free mediation and conflict coaching for people representing themselves in small claims court. Community mediation for other conflicts is available as resources permit. <!-- Source: https://slobar.org/legal-resources/listing/creative-mediation/ -->
 
 ## <a id="CSF-Medical-Non-Profit-Foundation">CSF Medical Non Profit Foundation</a>
 

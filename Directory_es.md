@@ -1391,7 +1391,6 @@
 - **Sitio web:** [cdrslo.org](https://www.cdrslo.org/)
 - **Teléfono:** [805-439-4096](tel:+1-805-439-4096)
 - **Correo electrónico:** [cdrinfo@slolaw.org](mailto:cdrinfo@slolaw.org)
-- **Servicios:** Mediación y asesoramiento sobre conflictos gratuitos para personas que se representan a sí mismas en la corte de reclamos menores. La mediación comunitaria para otros conflictos está disponible según lo permitan los recursos. <!-- Source: https://slobar.org/legal-resources/listing/creative-mediation/ -->
 
 ## <a id="Red-Cross">Cruz Roja</a>
 
