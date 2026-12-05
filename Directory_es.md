@@ -1551,6 +1551,30 @@
 - **Correo electrónico:** [SLOCal@eckerd.org](mailto:SLOCal@eckerd.org)
 - **Horario:** L–V 9am–4pm (SLO)
 
+## <a id="EECU">Educational Employees Credit Union (EECU)</a>
+
+- **Sitio web:** [myeecu.org](https://www.myeecu.org/)
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.583087" data-lon="-120.697303" data-zoom="17" data-label="EECU">2341 Theatre Dr., Paso Robles</a> <!-- Source: https://www.myeecu.org/about/contact-us/branch-locations-atms -->
+<!-- EECU plans to open a branch at 3991 S. Higuera St., SLO, in early 2027; an EECU ATM already operates there. Add this location once the branch opens. See GitHub issue #465. Source: https://thebusinessjournal.com/eecu-san-luis-obispo-branch-opening-2027/ -->
+- **Teléfono:** [800-538-3328](tel:+1-800-538-3328) (Centro de Servicio a Socios) <!-- Source: https://www.myeecu.org/about/contact-us/contact -->
+- **Correo electrónico:** [info@myeecu.org](mailto:info@myeecu.org) (no envíe información personal por correo electrónico) <!-- Source: https://www.myeecu.org/about/contact-us/contact -->
+- **Horario:**
+   - Sucursal de Paso Robles: L–J 9am–5pm, V 10am–6pm <!-- Source: https://www.myeecu.org/about/contact-us/branch-locations-atms -->
+   - Centro de Servicio a Socios (teléfono): L–V 7am–7pm, S 9am–1pm <!-- Source: https://www.myeecu.org/about/contact-us/contact -->
+- **Elegibilidad:** *No todos pueden hacerse socios.* <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+Puede hacerse socio si trabaja o estudia en una escuela o distrito escolar del Condado de SLO (o de algunos otros condados del centro de California). <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+También puede hacerse socio si se jubiló de una de esas escuelas, si trabaja para Adventist Health Central Coast u otros empleadores, o si es pariente o vive en el mismo hogar que un socio de EECU. <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+Vea la [lista completa de quién puede hacerse socio](https://www.myeecu.org/about/about-us/become-a-member).
+Vivir en el Condado de SLO *no* es suficiente por sí solo. <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+- **Qué traer:** número de Seguro Social, una licencia de manejo u otra identificación del gobierno, una segunda identificación (como una factura o un estado de cuenta bancario con su nombre) y un comprobante de que puede hacerse socio (como un talón de pago o una identificación escolar) <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+- **Costo:** $5 para abrir una cuenta de ahorros, más $5 adicionales para una cuenta de cheques <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+- **Nota:** La cuenta “Right Start Checking” no tiene cargo mensual, no requiere saldo mínimo y no tiene cargos por sobregiro. <!-- Source: https://www.myeecu.org/accounts/checking/checking-account -->
+Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/accounts/checking/checking-account -->
+
+## EECU
+
+> *Vea [**Educational Employees Credit Union (EECU)**](#EECU)*
+
 ## <a id="ECHO">El Camino Homeless Organization (ECHO)</a>
 
 - **Sitio web:** [www.echoshelter.org](https://www.echoshelter.org/)

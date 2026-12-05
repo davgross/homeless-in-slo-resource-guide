@@ -2754,6 +2754,7 @@ A menudo pueden ser más acomodaticias que los bancos para personas de bajos ing
 Las cooperativas de crédito en el Condado de SLO incluyen:
 
 - [**CoastHills Credit Union**](Directory.md#CoastHills-Credit-Union)
+- [**Educational Employees Credit Union (EECU)**](Directory.md#EECU) — solo para personas que trabajan o estudian en una escuela, y algunas otras (vea la entrada del Directorio)
 - [**Golden 1 Credit Union**](Directory.md#Golden-1-Credit-Union)
 - [**SESLOC Credit Union**](Directory.md#SESLOC-Credit-Union)
 - [**SLO Credit Union**](Directory.md#SLO-Credit-Union)

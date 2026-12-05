@@ -1264,6 +1264,30 @@
 - **Email:** [SLOCal@eckerd.org](mailto:SLOCal@eckerd.org)
 - **Hours:** M–F 9am–4pm (SLO)
 
+## <a id="EECU">Educational Employees Credit Union (EECU)</a>
+
+- **Website:** [myeecu.org](https://www.myeecu.org/)
+- **Location:** <a href="#" class="map-link" data-lat="35.583087" data-lon="-120.697303" data-zoom="17" data-label="EECU">2341 Theatre Dr., Paso Robles</a> <!-- Source: https://www.myeecu.org/about/contact-us/branch-locations-atms -->
+<!-- EECU plans to open a branch at 3991 S. Higuera St., SLO, in early 2027; an EECU ATM already operates there. Add this location once the branch opens. See GitHub issue #465. Source: https://thebusinessjournal.com/eecu-san-luis-obispo-branch-opening-2027/ -->
+- **Phone:** [800-538-3328](tel:+1-800-538-3328) (Member Service Center) <!-- Source: https://www.myeecu.org/about/contact-us/contact -->
+- **Email:** [info@myeecu.org](mailto:info@myeecu.org) (do not send personal information by email) <!-- Source: https://www.myeecu.org/about/contact-us/contact -->
+- **Hours:**
+   - Paso Robles branch: M–Th 9am–5pm, F 10am–6pm <!-- Source: https://www.myeecu.org/about/contact-us/branch-locations-atms -->
+   - Member Service Center (phone): M–F 7am–7pm, Sa 9am–1pm <!-- Source: https://www.myeecu.org/about/contact-us/contact -->
+- **Eligibility:** *Not everyone can join.* <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+You can join if you work at or go to a school or school district in SLO County (or in some other Central California counties). <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+You can also join if you retired from one of those schools, if you work for Adventist Health Central Coast or some other employers, or if you are a relative or household member of an EECU member. <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+See the [full list of who can join](https://www.myeecu.org/about/about-us/become-a-member).
+Living in SLO County is *not* enough by itself. <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+- **What to bring:** Social Security number, a driver’s license or other government ID, a second ID (like a bill or bank statement with your name), and proof that you can join (like a pay stub or school ID) <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+- **Cost:** $5 to open a savings account, plus $5 more for a checking account <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+- **Note:** The “Right Start Checking” account has no monthly fee, no minimum balance, and no overdraft fees. <!-- Source: https://www.myeecu.org/accounts/checking/checking-account -->
+It is a “Bank On” certified account. <!-- Source: https://www.myeecu.org/accounts/checking/checking-account -->
+
+## EECU
+
+> *See [**Educational Employees Credit Union (EECU)**](#EECU)*
+
 ## <a id="ECHO">El Camino Homeless Organization (ECHO)</a>
 
 - **Website:** [www.echoshelter.org](https://www.echoshelter.org/)
