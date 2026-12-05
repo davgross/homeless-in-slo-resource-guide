@@ -2316,22 +2316,21 @@ If you are the victim of sexual assault or intimate partner violence, [**Lumina 
 [**CASA (Court Appointed Special Advocates)**](Directory.md#CASA) helps to advocate on behalf of abused or neglected children in the court system. <!-- Source: https://slocasa.org/ -->
 CASA advocates are court-appointed; you cannot request their services directly. <!-- SOURCE NEEDED -->
 
-<!-- NOTE: Creative Mediation was apparently a project of Wilshire, which went bankrupt
 ### <a id="mediation">Mediation</a>
 
 If you have a dispute with someone else, mediation is a way to resolve that dispute without having to go to court.
 This doesn’t always work, but when it does it can be much less costly and cumbersome than filing a lawsuit.
 
-Mediators are professionals who help people in conflict to resolve their dispute.
+Mediators are trained neutral third parties who help people in conflict to resolve their dispute.
 You can use mediation for many types of conflicts, including those that have to do with family, employment, housing, neighbors, relationship, contracting, or consumer disputes.
 
-[**Creative Mediation**](Directory.md#Creative-Mediation) is a non-profit mediation service that offers free services to SLO County residents.
+The [**Center for Dispute Resolution at San Luis Obispo College of Law**](Directory.md#Center-for-Dispute-Resolution) offers free mediation and conflict coaching for people representing themselves in small claims court. <!-- Source: https://slobar.org/legal-resources/listing/creative-mediation/ -->
+You can contact the center before you file a small claims case or after you file but before your trial date.
+Mediators may also be available remotely on the day of your trial.
+As resources permit, the center also offers community mediation for conflicts outside small claims court.
 
-When Creative Mediation receives your request for their mediation assistance, they will contact you for more information.
-Then they will contact the person you are having a dispute with.
-If that person agrees to handle your dispute by means of mediation, a mediation session will be scheduled at a time that works for you.
-A neutral mediator will be assigned to your case to help you resolve it.
--->
+Mediation is voluntary and confidential.
+If both parties agree to try it, the center will arrange an in-person or remote session depending on mediator availability and the location of the parties.
 
 ### <a id="legal-self-help">Legal Self-Help / Law Libraries</a>
 
