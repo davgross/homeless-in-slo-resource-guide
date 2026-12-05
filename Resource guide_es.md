@@ -3241,7 +3241,8 @@ El [**Paso Robles Senior Center**](Directory.md#Paso-Robles-Senior-Center) tiene
 Las [**SLO County Public Libraries**](Directory.md#SLO-County-Public-Libraries) tienen no solo libros, sino bases de datos de investigación en línea, computadoras con acceso a internet, sesiones de práctica de conversación en inglés y varios programas de [aprendizaje en línea](https://catalog.slolibrary.org/online-learning).
 <!-- Sources: https://catalog.slolibrary.org/tlc and https://catalog.slolibrary.org/online-learning -->
 
-El programa [Branch Out Library Van](https://catalog.slolibrary.org/branch-out-library-van) de las [**SLO County Public Libraries**](Directory.md#SLO-County-Public-Libraries) lleva materiales a DeVaul Park en SLO los segundos y terceros sábados por la tarde, de 1–2:30pm. <!-- Source: https://catalog.slolibrary.org/branch-out-library-van -->
+El programa [Branch Out Library Van](https://catalog.slolibrary.org/branch-out-library-van) de las SLO County Public Libraries lleva materiales a dos parques: DeVaul Park en SLO y Templeton Park en Templeton. <!-- Sources: https://catalog.slolibrary.org/devaul-park-SLO-branch-out-van and https://catalog.slolibrary.org/templeton-park-branch-out-van -->
+Los días y horarios están en [**SLO County Public Libraries**](Directory.md#SLO-County-Public-Libraries), en el Directorio.
 
 La [Robert E. Kennedy Library](https://library.calpoly.edu/) de Cal Poly es un recurso no solo para estudiantes y profesores de Cal Poly sino para los habitantes de la Costa Central en general. <!-- Source: https://library.calpoly.edu/about/policies -->
 La biblioteca apoya el principio de acceso abierto a sus colecciones por la comunidad y la región. <!-- Source: https://library.calpoly.edu/about/policies -->

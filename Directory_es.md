@@ -2861,7 +2861,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 > *Vea [**40 Prado Homeless Services Center**](#40-Prado)*
 
 - **Sitio web:** [capslo.org/safe-parking](https://capslo.org/safe-parking/)
-- **Ubicación:** (varias; aplicar en<a href="#" class="map-link" data-lat="35.256164" data-lon="-120.672655" data-zoom="17" data-label="40 Prado Homeless Services Center">40 Prado Rd., SLO</a>)
+- **Ubicación:** (varias; aplicar en <a href="#" class="map-link" data-lat="35.256164" data-lon="-120.672655" data-zoom="17" data-label="40 Prado Homeless Services Center">40 Prado Rd., SLO</a>)
 - **Teléfono:**
    - [805-544-4004](tel:+1-805-544-4004) (principal 40 Prado)
    - [805-459-1073](tel:+1-805-459-1073) (Sam Neal, Outreach & Engagement Supervisor) <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
@@ -3457,21 +3457,23 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 | Ubicación | Teléfono | Horario |
 | --------- | -------- | ------- |
 | Arroyo Grande: <a href="#" class="map-link" data-lat="35.124445" data-lon="-120.589730" data-zoom="17" data-label="SLO County Public Library">800 W. Branch St.</a> <!-- temporary as main building is being renovated; unclear when this will be completed --> | [805-473-7161](tel:+1-805-473-7161) | Ma/Mi 1–6pm, V/S 1–5pm |
-| Atascadero: <a href="#" class="map-link" data-lat="35.489127" data-lon="-120.663909" data-zoom="17" data-label="SLO County Public Library">6555 Capistrano Ave.</a> | [805-461-6161](tel:+1-805-461-6161) | Ma/Mi 10am–6pm, J/S 9am–5pm, V1–5pm |
-| Cambria: <a href="#" class="map-link" data-lat="35.564950" data-lon="-121.096263" data-zoom="17" data-label="SLO County Public Library">1043 Main St.</a> | [805-927-4336](tel:+1-805-927-4336) | Ma/Mi 10am–6pm, J 9am–5pm, V1–5pm, S9am–1pm |
+| Atascadero: <a href="#" class="map-link" data-lat="35.489127" data-lon="-120.663909" data-zoom="17" data-label="SLO County Public Library">6555 Capistrano Ave.</a> | [805-461-6161](tel:+1-805-461-6161) | Ma/Mi 10am–6pm, J/S 9am–5pm, V 1–5pm |
+| Cambria: <a href="#" class="map-link" data-lat="35.564950" data-lon="-121.096263" data-zoom="17" data-label="SLO County Public Library">1043 Main St.</a> | [805-927-4336](tel:+1-805-927-4336) | Ma/Mi 10am–6pm, J 9am–5pm, V 1–5pm, S 9am–1pm |
 | Cayucos: <a href="#" class="map-link" data-lat="35.452277" data-lon="-120.905580" data-zoom="17" data-label="SLO County Public Library">310 B St.</a> | [805-995-3312](tel:+1-805-995-3312) | Ma/Mi 9am–5pm (cerrado mediodía–1pm) |
 | Creston: <a href="#" class="map-link" data-lat="35.518522" data-lon="-120.523509" data-zoom="17" data-label="SLO County Public Library">6290 Adams St.</a> | [805-237-3010](tel:+1-805-237-3010) | Ma 1–6pm, Mi/J mediodía–5pm |
 | Los Osos: <a href="#" class="map-link" data-lat="35.313232" data-lon="-120.837558" data-zoom="17" data-label="SLO County Public Library">2075 Palisades Ave.</a> | [805-528-1862](tel:+1-805-528-1862) | Ma/Mi 10am–6pm, J 9am–5pm, V/S 1–5pm |
-| Morro Bay: <a href="#" class="map-link" data-lat="35.367165" data-lon="-120.846235" data-zoom="17" data-label="SLO County Public Library">625 Harbor St.</a> | [805-772-6394](tel:+1-805-772-6394) | Ma/Mi 10am–6pm, J 9am–5pm, V1–5pm, S9am–1pm |
+| Morro Bay: <a href="#" class="map-link" data-lat="35.367165" data-lon="-120.846235" data-zoom="17" data-label="SLO County Public Library">625 Harbor St.</a> | [805-772-6394](tel:+1-805-772-6394) | Ma/Mi 10am–6pm, J 9am–5pm, V 1–5pm, S 9am–1pm |
 | Nipomo: <a href="#" class="map-link" data-lat="35.028904" data-lon="-120.497031" data-zoom="17" data-label="SLO County Public Library">918 W. Tefft St.</a> | [805-929-3994](tel:+1-805-929-3994) | Ma/Mi/J 10am–6pm, V/S 10am–5pm |
 | Oceano: <a href="#" class="map-link" data-lat="35.102919" data-lon="-120.610154" data-zoom="17" data-label="SLO County Public Library">1511 19th St.</a> | [805-474-7478](tel:+1-805-474-7478) | Ma/Mi/J 9am–1pm y 2–5pm |
-| SLO: <a href="#" class="map-link" data-lat="35.282263" data-lon="-120.662223" data-zoom="17" data-label="SLO County Public Library">995 Palm St.</a> | [805-781-5991](tel:+1-805-781-5991) | Ma/Mi 10am–6pm, J/S 9am–5pm, V1–5pm |
-| San Miguel: <a href="#" class="map-link" data-lat="35.751188" data-lon="-120.698263" data-zoom="17" data-label="SLO County Public Library">254 13th St.</a> | [805-467-3224](tel:+1-805-467-3224) | Mi 11am–6pm (cerrado 12:30–1pm), J 10am–5pm (cerrado 12:30–1pm), V1–5pm, S10am–5pm (cerrado 12:30–1pm) |
-| Santa Margarita: <a href="#" class="map-link" data-lat="35.388044" data-lon="-120.608302" data-zoom="17" data-label="SLO County Public Library">9630 Murphy Ave.</a> | [805-438-5622](tel:+1-805-438-5622) | Ma/Mi 10am–6pm (cerrado 12:30–1pm), S9am–5pm (cerrado 12:30–1pm) |
-| Shandon: <a href="#" class="map-link" data-lat="35.656573" data-lon="-120.376358" data-zoom="17" data-label="SLO County Public Library">195 N. 2nd St.</a> | [805-237-3009](tel:+1-805-237-3009) | Ma/Mi 10am–6pm (cerrado 12:30–1pm), S9am–5pm (cerrado 12:30–1pm) |
-| Shell Beach: <a href="#" class="map-link" data-lat="35.154648" data-lon="-120.669678" data-zoom="17" data-label="SLO County Public Library">230 Leeward Ave.</a> | [805-773-2263](tel:+1-805-773-2263) | Ma/Mi 10am–1pm y 2–6pm, S9am–5pm |
+| SLO: <a href="#" class="map-link" data-lat="35.282263" data-lon="-120.662223" data-zoom="17" data-label="SLO County Public Library">995 Palm St.</a> | [805-781-5991](tel:+1-805-781-5991) | Ma/Mi 10am–6pm, J/S 9am–5pm, V 1–5pm |
+| San Miguel: <a href="#" class="map-link" data-lat="35.751188" data-lon="-120.698263" data-zoom="17" data-label="SLO County Public Library">254 13th St.</a> | [805-467-3224](tel:+1-805-467-3224) | Mi 11am–6pm (cerrado 12:30–1pm), J 10am–5pm (cerrado 12:30–1pm), V 1–5pm, S 10am–5pm (cerrado 12:30–1pm) |
+| Santa Margarita: <a href="#" class="map-link" data-lat="35.388044" data-lon="-120.608302" data-zoom="17" data-label="SLO County Public Library">9630 Murphy Ave.</a> | [805-438-5622](tel:+1-805-438-5622) | Ma/Mi 10am–6pm (cerrado 12:30–1pm), S 9am–5pm (cerrado 12:30–1pm) |
+| Shandon: <a href="#" class="map-link" data-lat="35.656573" data-lon="-120.376358" data-zoom="17" data-label="SLO County Public Library">195 N. 2nd St.</a> | [805-237-3009](tel:+1-805-237-3009) | Ma/Mi 10am–6pm (cerrado 12:30–1pm), S 9am–5pm (cerrado 12:30–1pm) |
+| Shell Beach: <a href="#" class="map-link" data-lat="35.154648" data-lon="-120.669678" data-zoom="17" data-label="SLO County Public Library">230 Leeward Ave.</a> | [805-773-2263](tel:+1-805-773-2263) | Ma/Mi 10am–1pm y 2–6pm, S 9am–5pm |
 
-- **Branch Out Library Van:** <a href="#" class="map-link" data-lat="35.254738" data-lon="-120.69423" data-zoom="17" data-label="Branch Out Library Van">DeVaul Park, 1651 Spooner Dr., SLO</a>, los segundos y terceros sábados por la tarde de 1–2:30pm <!-- Source: https://catalog.slolibrary.org/branch-out-library-van -->
+- **Branch Out Library Van:**
+   - <a href="#" class="map-link" data-lat="35.254738" data-lon="-120.69423" data-zoom="17" data-label="Branch Out Library Van">DeVaul Park, 1651 Spooner Dr., SLO</a>, los segundos y terceros sábados de 3–4pm <!-- Source: https://catalog.slolibrary.org/devaul-park-SLO-branch-out-van -->
+   - <a href="#" class="map-link" data-lat="35.549504" data-lon="-120.707616" data-zoom="17" data-label="Branch Out Library Van">Templeton Park, 550 Crocker St., Templeton</a>, sábados, 9am–12:30pm <!-- Source: https://catalog.slolibrary.org/templeton-park-branch-out-van -->
    - **Sitio web:** [catalog.slolibrary.org/branch-out-library-van](https://catalog.slolibrary.org/branch-out-library-van)
 
 - Nota: [**Transitions Mental Health Association (TMHA)**](#TMHA) tiene un “Equipo de Alcance de Biblioteca” que conecta a los usuarios de la biblioteca que están experimentando la falta de vivienda con un trabajador social y administrador de casos para ayudarles a superar las barreras para acceder a servicios sociales cruciales. Puede reunirse con el Equipo de Alcance de Biblioteca en las siguientes sucursales de biblioteca (este horario está sujeto a cambios; contacte a [mvargas@t-mha.org](mailto:mvargas@t-mha.org) para el horario más actualizado):

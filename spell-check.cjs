@@ -47,7 +47,7 @@ const WHITELIST = new Set([
 
   // Street types and names
   'St', 'Ave', 'Rd', 'Dr', 'Blvd', 'Ln', 'Ct', 'Cir', 'Pkwy', 'Pl', 'Higuera', 'Monterey',
-  'Foothill', 'Broad', 'Prado', 'Marsh', 'Johnson', 'Phillips', 'Kendall', 'Southwood', 'Oceano',
+  'Foothill', 'Crocker', 'Broad', 'Prado', 'Marsh', 'Johnson', 'Phillips', 'Kendall', 'Southwood', 'Oceano',
   'Brizzolara', 'Chorro', 'Trouville', 'Oceanaire', 'Tefft', 'Zaca', 'Aerovista', 'Leff', 'Islay',
   'Quintana', 'Calle', 'Manzanita', 'Sunnyside', 'Madera', 'Tulare', 'Fredericks', 'Dalidio',
   'Loomis', 'Tolosa', 'Curbaril', 'Paseo', 'Parkview', 'Lawton', 'Longbranch', 'Hollister', 'Napa',
