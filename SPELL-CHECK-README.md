@@ -2,18 +2,42 @@
 
 A markdown-aware spell checker for the Resource Guide project.
 
+## Requirements
+
+The checker uses [aspell](http://aspell.net/) with English and Spanish dictionaries:
+
+```bash
+sudo apt-get install aspell aspell-en aspell-es
+```
+
+If the Spanish dictionary (`aspell-es`) is not installed, the Spanish files are skipped with a warning.
+
 ## Usage
 
 Run the spell checker:
 
 ```bash
-node spell-check.cjs
+node spell-check.cjs                      # all content files
+node spell-check.cjs "Directory_es.md"    # specific files
+node spell-check.cjs --require-spanish    # fail if aspell-es is missing (used in CI)
 ```
 
-This will check:
-- `Directory.md`
-- `Resource guide.md`
-- `About.md`
+With no file arguments, it checks:
+- `Directory.md`, `Resource guide.md`, `About.md` (English)
+- `Directory_es.md`, `Resource guide_es.md`, `About_es.md` (Spanish)
+
+Exit status: `0` = no issues, `1` = possible misspellings, `2` = aspell could not run.
+
+The pre-commit hook runs the checker on the staged version of whichever of these files you are committing, and the PR checks run it on all of them.
+
+## Spanish Pages
+
+Files whose names end in `_es.md` are checked with the Spanish dictionary.
+Because the Spanish pages properly keep many English names (of agencies, programs, buildings, streets), a word on a Spanish page is reported only if **neither** the Spanish nor the English dictionary knows it (and it is not in a whitelist).
+This means an English word left untranslated is not reported as a misspelling; the Spanish remark rules in `remark-style-guide.js` catch some of those cases instead.
+
+The `aspell-es` dictionary was last updated in 2008 and lacks some modern words (e.g. *membresía*, *naloxona*, *ciberseguridad*).
+Add valid Spanish words like these to `SPANISH_WHITELIST` in `spell-check.cjs`; they are accepted only on the Spanish pages.
 
 ## How It Works
 
@@ -112,7 +136,7 @@ const SKIP_PATTERNS = [
 ## Limitations
 
 This is a basic spell checker that:
-- Doesn't use a full English dictionary (relies on pattern matching)
+- Checks words one at a time, so it can't catch a real word used in the wrong place (e.g. "there" for "their")
 - May miss some typos (false negatives)
 - May flag valid words (false positives)
 - Works best when the whitelist is well-maintained
@@ -136,9 +160,7 @@ For best results, combine with:
 ## Future Improvements
 
 Possible enhancements:
-- Use a real English dictionary (like Hunspell)
 - Interactive mode to add words to whitelist
 - Configuration file for whitelist (separate from code)
 - Ignore specific line ranges or sections
 - Output formats (JSON, CSV, etc.)
-- Integration with CI/CD

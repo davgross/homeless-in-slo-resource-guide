@@ -114,6 +114,30 @@ const WHITELIST = new Set([
   'corazón', 'listos',
 ]);
 
+// Extra words accepted only on the Spanish pages (Spanish words the
+// Spanish aspell dictionary lacks; English names are already accepted via
+// the English dictionary and WHITELIST)
+const SPANISH_WHITELIST = new Set([
+  // Valid Spanish words missing from the aspell-es dictionary (last updated 2008)
+  'amiotrófica', 'anticoncepción', 'autoayuda', 'bungaló', 'buprenorfina', 'carritos',
+  'ciberseguridad', 'conductual', 'congelantes', 'contras', 'copago', 'currículums', 'cápita',
+  'desactualizada', 'desescalada', 'discontinuarlo', 'empoderamiento', 'enrutado', 'fentanilo',
+  'habitacionales', 'hidrocortisona', 'intoxicantes', 'kínder', 'lijadoras', 'mamografías',
+  'membresía', 'membresías', 'membretado', 'menopáusicos', 'mentoría', 'metadona', 'microcréditos',
+  'multipropósito', 'naloxona', 'opioides', 'optometría', 'papanicolaou', 'paramédicos', 'pimpón',
+  'postparto', 'postraumático', 'prepagada', 'póker', 'quiropráctico', 'reacondicionada',
+  'reacondicionadas', 'realojamiento', 'recortador', 'rehabilitativa', 'sanitizador', 'serle',
+  'softbol', 'subrepresentados', 'subsección', 'terminalmente', 'toallitas', 'tutoriales',
+  'íconos',
+
+  // Proper names in their Spanish form
+  'Haití', 'Paúl',
+].map(w => w.toLowerCase()));
+
+function shouldSkipSpanish(word) {
+  return SPANISH_WHITELIST.has(word) || SPANISH_WHITELIST.has(word.toLowerCase());
+}
+
 // Simple dictionary of common words (you could expand this or use a larger dictionary)
 const BASIC_DICTIONARY = new Set([
   // This would normally be much larger, but for demonstration purposes
@@ -222,7 +246,7 @@ function extractWords(markdown) {
     text = text.replace(/[*_~]/g, '');
 
     // Split into words
-    const lineWords = text.split(/[\s,;:.()\[\]{}"”!?—–-]+/);
+    const lineWords = text.split(/[\s,;:.()\[\]{}"“”!?¡¿«»—–-]+/);
 
     for (const word of lineWords) {
       if (word.length === 0) continue;
@@ -275,7 +299,7 @@ function shouldSkip(word) {
 
 // Use aspell to check if words are misspelled
 // Returns a Set of misspelled words
-function checkWithAspell(words) {
+function checkWithAspell(words, lang = 'en_US') {
   if (words.length === 0) return new Set();
 
   // Create unique list of words to check
@@ -284,18 +308,20 @@ function checkWithAspell(words) {
   // Join words with newlines for aspell input
   const input = uniqueWords.join('\n');
 
-  // Run aspell in list mode
-  // -a = interactive mode that lists misspelled words
-  // list mode outputs one word per line for unrecognized words
-  const result = spawnSync('aspell', ['list'], {
+  // Run aspell in list mode: it outputs one word per line for unrecognized words
+  const result = spawnSync('aspell', [`--lang=${lang}`, '--encoding=utf-8', 'list'], {
     input: input,
     encoding: 'utf8'
   });
 
   if (result.error) {
     console.error('Error running aspell:', result.error.message);
-    console.error('Make sure aspell is installed: sudo apt-get install aspell');
-    process.exit(1);
+    console.error('Make sure aspell is installed: sudo apt-get install aspell aspell-en');
+    process.exit(2);
+  }
+  if (result.status !== 0) {
+    console.error(`Error running aspell (--lang=${lang}):`, result.stderr.trim());
+    process.exit(2);
   }
 
   // Parse aspell output - it returns misspelled words, one per line
@@ -309,8 +335,20 @@ function checkWithAspell(words) {
   return misspelled;
 }
 
+// Is an aspell dictionary for this language installed?
+function hasAspellDictionary(lang) {
+  const result = spawnSync('aspell', [`--lang=${lang}`, '--encoding=utf-8', 'list'], {
+    input: 'hola\n',
+    encoding: 'utf8'
+  });
+  return !result.error && result.status === 0;
+}
+
 // Main function
-function checkSpelling(filePath) {
+// lang: 'en' or 'es'. Spanish pages keep many English names of agencies,
+// programs, and places, so on Spanish pages a word is reported only if
+// neither the Spanish nor the English dictionary knows it.
+function checkSpelling(filePath, lang = 'en') {
   console.log(`\nChecking ${filePath}...`);
 
   const content = fs.readFileSync(filePath, 'utf8');
@@ -322,7 +360,7 @@ function checkSpelling(filePath) {
   const candidateWords = []; // unique words to send to aspell
 
   for (const { word, line } of words) {
-    if (shouldSkip(word)) continue;
+    if (shouldSkip(word) || (lang === 'es' && shouldSkipSpanish(word))) continue;
 
     if (!wordsToCheck.has(word)) {
       wordsToCheck.set(word, []);
@@ -337,7 +375,11 @@ function checkSpelling(filePath) {
   }
 
   // Second pass: check with aspell
-  const misspelled = checkWithAspell(candidateWords);
+  let misspelled = checkWithAspell(candidateWords, lang === 'es' ? 'es' : 'en_US');
+  if (lang === 'es' && misspelled.size > 0) {
+    // Keep only words that are not English either
+    misspelled = checkWithAspell([...misspelled], 'en_US');
+  }
 
   // Filter to only words that aspell thinks are misspelled
   const suspiciousWords = new Map();
@@ -369,14 +411,39 @@ function checkSpelling(filePath) {
   return suspiciousWords.size;
 }
 
-// Run on specified files
-const files = ['Directory.md', 'Resource guide.md', 'About.md'];
+// Usage: node spell-check.cjs [--require-spanish] [file ...]
+// With no files, checks all English and Spanish content files.
+// Files whose names end in _es.md are checked as Spanish.
+// --require-spanish: fail (instead of skipping the Spanish files) if the
+//   Spanish aspell dictionary is not installed (used in CI).
+// Exit status: 0 = no issues, 1 = possible misspellings, 2 = aspell error.
+const args = process.argv.slice(2);
+const requireSpanish = args.includes('--require-spanish');
+const fileArgs = args.filter(a => !a.startsWith('--'));
+const files = fileArgs.length > 0 ? fileArgs : [
+  'Directory.md', 'Resource guide.md', 'About.md',
+  'Directory_es.md', 'Resource guide_es.md', 'About_es.md',
+];
+const isSpanish = file => /_es\.md$/i.test(file);
+
+let spanishAvailable = true;
+if (files.some(isSpanish) && !hasAspellDictionary('es')) {
+  spanishAvailable = false;
+  const msg = 'The Spanish aspell dictionary is not installed (sudo apt-get install aspell-es).';
+  if (requireSpanish) {
+    console.error(`Error: ${msg}`);
+    process.exit(2);
+  }
+  console.log(`\nWarning: ${msg}\nSkipping the Spanish files.`);
+}
+
 let totalIssues = 0;
 
 for (const file of files) {
-  const filePath = path.join(__dirname, file);
+  const filePath = path.isAbsolute(file) ? file : path.join(__dirname, file);
+  if (isSpanish(file) && !spanishAvailable) continue;
   if (fs.existsSync(filePath)) {
-    totalIssues += checkSpelling(filePath);
+    totalIssues += checkSpelling(filePath, isSpanish(file) ? 'es' : 'en');
   } else {
     console.log(`\nWarning: ${file} not found`);
   }
@@ -385,4 +452,7 @@ for (const file of files) {
 console.log(`\n${'='.repeat(60)}`);
 console.log(`Total potentially misspelled words: ${totalIssues}`);
 console.log(`\nNote: Using aspell for spell checking with custom whitelist.`);
-console.log(`Add domain-specific terms to the WHITELIST in spell-check.cjs`);
+console.log(`Add domain-specific terms to the WHITELIST (or, for Spanish-only`);
+console.log(`terms, SPANISH_WHITELIST) in spell-check.cjs`);
+
+process.exit(totalIssues > 0 ? 1 : 0);

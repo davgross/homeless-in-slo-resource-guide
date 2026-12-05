@@ -114,18 +114,46 @@ if [ ${#REMARK_TARGETS[@]} -gt 0 ]; then
   fi
 fi
 
-# Check 3: Spell check
-echo "→ Running spell check..."
-if [ -f "spell-check.cjs" ]; then
-  if ! node spell-check.cjs 2>&1 | head -20; then
+# Check 3: Spell check on the same staged content files (English and
+# Spanish). Spanish files are skipped with a warning if the Spanish aspell
+# dictionary is not installed (sudo apt-get install aspell-es).
+if [ ${#REMARK_TARGETS[@]} -gt 0 ] && [ -f "spell-check.cjs" ]; then
+  echo "→ Running spell check on staged content files..."
+  # Check the staged versions: copy them to a temporary directory under
+  # their own names (so _es.md files are still recognized as Spanish).
+  SPELL_TMP=$(mktemp -d)
+  trap 'rm -rf "$SPELL_TMP"' EXIT
+  SPELL_FILES=()
+  for f in "${REMARK_TARGETS[@]}"; do
+    git show ":$f" > "$SPELL_TMP/$f"
+    SPELL_FILES+=("$SPELL_TMP/$f")
+  done
+  set +e
+  SPELL_OUTPUT=$(node spell-check.cjs "${SPELL_FILES[@]}" 2>&1)
+  SPELL_STATUS=$?
+  set -e
+  if [ "$SPELL_STATUS" -ne 0 ]; then
+    MAX_LINES=40
+    TOTAL_LINES=$(printf '%s\n' "$SPELL_OUTPUT" | wc -l)
+    printf '%s\n' "$SPELL_OUTPUT" | sed "s|$SPELL_TMP/||" | head -n "$MAX_LINES" | sed 's/^/  /'
+    if [ "$TOTAL_LINES" -gt "$MAX_LINES" ]; then
+      echo "  ... ($((TOTAL_LINES - MAX_LINES)) more lines; run 'node spell-check.cjs' to see all)"
+    fi
     echo ""
-    echo "  ⚠️  Spelling errors found"
+    if [ "$SPELL_STATUS" -eq 1 ]; then
+      echo "  ⚠️  Possible spelling errors found"
+    else
+      echo "  ⚠️  Spell check could not run"
+    fi
     echo "  Continue anyway? (y/n)"
     read_response
     if [[ ! "$response" =~ ^[Yy]$ ]]; then
       echo "Commit aborted."
       exit 1
     fi
+  else
+    printf '%s\n' "$SPELL_OUTPUT" | grep -E "^Warning|^Skipping" | sed 's/^/  /' || true
+    echo "  ✓ No spelling errors"
   fi
 fi
 
