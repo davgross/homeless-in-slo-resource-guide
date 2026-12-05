@@ -1116,18 +1116,16 @@
 
 > *See [**SLO County Public Libraries**](#SLO-County-Public-Libraries)*
 
-<!-- NOTE: Apparently Creative Mediation was a project of Wilshire, which went bankrupt in 2025
-## <a id="Creative-Mediation">Creative Mediation</a>
-
-- **Website:** [slobar.org/legal-resources/listing/creative-mediation](https://slobar.org/legal-resources/listing/creative-mediation/)
-- **Location:** <a href="#" class="map-link" data-lat="35.269138" data-lon="-120.666145" data-zoom="17" data-label="Creative Mediation">285 South St. #P, SLO</a>
-- **Phone:** [805-549-0442](tel:+1-805-549-0442)
-- **Hours:** M/W/Th/F 9am–5pm, Tu 8am–5pm
--->
-
 ## Court Appointed Special Advocates (CASA)
 
 > *See [**CASA (Court Appointed Special Advocates)**](#CASA)*
+
+## <a id="Center-for-Dispute-Resolution">Center for Dispute Resolution at San Luis Obispo College of Law</a>
+
+- **Website:** [cdrslo.org](https://www.cdrslo.org/)
+- **Phone:** [805-439-4096](tel:+1-805-439-4096)
+- **Email:** [cdrinfo@slolaw.org](mailto:cdrinfo@slolaw.org)
+- **Services:** Free mediation and conflict coaching for people representing themselves in small claims court. Community mediation for other conflicts is available as resources permit. <!-- Source: https://slobar.org/legal-resources/listing/creative-mediation/ -->
 
 ## <a id="CSF-Medical-Non-Profit-Foundation">CSF Medical Non Profit Foundation</a>
 

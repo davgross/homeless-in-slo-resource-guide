@@ -2316,22 +2316,21 @@ Si es víctima de asalto sexual o violencia de pareja íntima, [**Lumina Allianc
 [**CASA (Court Appointed Special Advocates)**](Directory.md#CASA) ayuda a abogar en nombre de niños abusados o descuidados en el sistema judicial. <!-- Source: https://slocasa.org/ -->
 Los defensores de CASA son designados por la corte; no puede solicitar sus servicios directamente. <!-- SOURCE NEEDED -->
 
-<!-- NOTE: Creative Mediation was apparently a project of Wilshire, which went bankrupt
 ### <a id="mediation">Mediación</a>
 
 Si tiene una disputa con otra persona, la mediación es una manera de resolver esa disputa sin tener que ir a la corte.
 Esto no siempre funciona, pero cuando funciona puede ser mucho menos costoso y engorroso que presentar una demanda.
 
-Los mediadores son profesionales que ayudan a personas en conflicto a resolver su disputa.
+Los mediadores son terceros neutrales capacitados que ayudan a las personas en conflicto a resolver su disputa.
 Puede usar la mediación para muchos tipos de conflictos, incluyendo aquellos que tienen que ver con familia, empleo, vivienda, vecinos, relaciones, contratación o disputas de consumidores.
 
-[**Creative Mediation**](Directory.md#Creative-Mediation) (Mediación Creativa) es un servicio de mediación sin fines de lucro que ofrece servicios gratuitos a residentes del Condado de SLO.
+El [**Center for Dispute Resolution at San Luis Obispo College of Law**](Directory_es.md#Center-for-Dispute-Resolution) ofrece mediación y asesoramiento sobre conflictos gratuitos para las personas que se representan a sí mismas en la corte de reclamos menores. <!-- Source: https://slobar.org/legal-resources/listing/creative-mediation/ -->
+Puede comunicarse con el centro antes de presentar un caso de reclamos menores o después de presentarlo, pero antes de la fecha de su juicio.
+Los mediadores también pueden estar disponibles de forma remota el día de su juicio.
+Según lo permitan los recursos, el centro también ofrece mediación comunitaria para conflictos fuera de la corte de reclamos menores.
 
-Cuando Creative Mediation recibe su solicitud de asistencia de mediación, lo contactarán para obtener más información.
-Luego contactarán a la persona con la que tiene una disputa.
-Si esa persona acepta manejar su disputa por medio de mediación, se programará una sesión de mediación en un momento que funcione para usted.
-Se asignará un mediador neutral a su caso para ayudarlo a resolverlo.
--->
+La mediación es voluntaria y confidencial.
+Si ambas partes aceptan intentarla, el centro organizará una sesión presencial o remota según la disponibilidad de mediadores y la ubicación de las partes.
 
 ### <a id="legal-self-help">Autoayuda Legal / Bibliotecas de Derecho</a>
 

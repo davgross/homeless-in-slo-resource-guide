@@ -1386,14 +1386,12 @@
 
 > *Vea [**CASA (Court Appointed Special Advocates)**](#CASA)*
 
-<!-- NOTE: Apparently Creative Mediation was a project of Wilshire, which went bankrupt in 2025
-## <a id="Creative-Mediation">Creative Mediation</a>
+## <a id="Center-for-Dispute-Resolution">Center for Dispute Resolution at San Luis Obispo College of Law</a>
 
-- **Sitio web:** [slobar.org/legal-resources/listing/creative-mediation](https://slobar.org/legal-resources/listing/creative-mediation/)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.269138" data-lon="-120.666145" data-zoom="17" data-label="Creative Mediation">285 South St. #P, SLO</a>
-- **Teléfono:** [805-549-0442](tel:+1-805-549-0442)
-- **Horario:** L/Mi/J/V 9am–5pm, Ma 8am–5pm
--->
+- **Sitio web:** [cdrslo.org](https://www.cdrslo.org/)
+- **Teléfono:** [805-439-4096](tel:+1-805-439-4096)
+- **Correo electrónico:** [cdrinfo@slolaw.org](mailto:cdrinfo@slolaw.org)
+- **Servicios:** Mediación y asesoramiento sobre conflictos gratuitos para personas que se representan a sí mismas en la corte de reclamos menores. La mediación comunitaria para otros conflictos está disponible según lo permitan los recursos. <!-- Source: https://slobar.org/legal-resources/listing/creative-mediation/ -->
 
 ## <a id="Red-Cross">Cruz Roja</a>
 
