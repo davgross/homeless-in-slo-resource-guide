@@ -6,7 +6,7 @@
   "scripts": {
     "lint:remark": "remark . --quiet --frail",
     "lint:remark:verbose": "remark .",
-    "lint:sources": "remark 'About.md' 'Directory.md' 'Resource guide.md' --quiet --frail"
+    "lint:sources": "remark 'About.md' 'About_es.md' 'Directory.md' 'Directory_es.md' 'Resource guide.md' 'Resource guide_es.md' --quiet --frail"
   },
   "keywords": [
     "homeless",

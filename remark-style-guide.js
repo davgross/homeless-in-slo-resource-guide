@@ -1,8 +1,90 @@
 // remark-style-guide.js
 import { visitParents } from "unist-util-visit-parents";
 
+// Rules in the `problems` list (inside the plugin) apply only to English-language files
+// unless they set `allLanguages: true` (typographic rules that make sense in
+// any language). A file is treated as Spanish if its name ends in `_es.md`
+// (e.g. "Directory_es.md"). Image alt-text checks apply to all languages.
+function isEnglishFile(file) {
+    const path = file.path || (file.history && file.history[file.history.length - 1]) || "";
+    return !/_es\.md$/i.test(path);
+}
+
+// Spanish-only rules, applied to `_es.md` files in addition to the
+// `allLanguages` rules above. These are deliberately conservative: the
+// Spanish pages keep many English names of agencies, programs, buildings,
+// and streets, so rules skip matches that look like part of a name (for
+// example, a word next to another capitalized word).
+
+// One-letter / two-letter day codes. Spanish pages use L, M, Mi, J, V, S, D;
+// the English-only codes are Tu, W, Th, F, Sa, Su. ("M" and "S" are valid
+// in both languages, so they are never flagged on their own.)
+const DAY_CODE = String.raw`(?:L|M|Mi|X|J|V|S|D|Tu|W|Th|F|Sa|Su)`;
+const ENGLISH_DAY_CODE = String.raw`(?:Tu|W|Th|F|Sa|Su)`;
+const DAY_SEP = String.raw`\s?[–/,-]\s?`;
+
+// Accented lowercase/uppercase letters, for word-boundary-ish lookarounds
+const LOWER = "a-záéíóúñü";
+const UPPER = "A-ZÁÉÍÓÚÑÜ";
+
+const spanishProblems = [
+    {
+        // An English-only day code next to another day code (L–Sa, M–F,
+        // Sa/Su) or followed by a time (Sa 10am). Skips things like
+        // "#F" (suite numbers) and "W-2" (tax forms).
+        pattern: new RegExp(
+            String.raw`(?<![#\w-])${ENGLISH_DAY_CODE}(?=${DAY_SEP}${DAY_CODE}\b|\s\d{1,2}(?::\d{2})?(?:am|pm)\b)` +
+            String.raw`|(?<=\b${DAY_CODE}${DAY_SEP})${ENGLISH_DAY_CODE}\b(?![-\w])`
+        ),
+        message: `Use Spanish day abbreviations (L, M, Mi, J, V, S, D) rather than English ones (Tu, W, Th, F, Sa, Su)`,
+    },
+    {
+        // English day name, unless it is next to another capitalized word
+        // (likely a name, e.g. "Monday Club", "SLO Thursday Group")
+        pattern: new RegExp(
+            String.raw`(?<![${UPPER}][\w’']*\s)\b(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)days?\b(?!\s+[${UPPER}])`
+        ),
+        message: `Use Spanish day names (lunes, martes, miércoles, jueves, viernes, sábado, domingo) rather than English ones`,
+    },
+    {
+        // English month name, unless next to another capitalized word.
+        // ("May" is left out: it is also an ordinary English word.)
+        pattern: new RegExp(
+            String.raw`(?<![${UPPER}][\w’']*\s)\b(?:January|February|March|April|June|July|August|September|October|November|December)\b(?!\s+[${UPPER}])`
+        ),
+        message: `Use Spanish month names (enero, febrero, marzo, …) rather than English ones`,
+    },
+    {
+        // Spanish day/month names are lowercase in Spanish. Flag a
+        // capitalized one that follows a lowercase word (so not at the
+        // start of a sentence) and is not part of a name such as
+        // "Viernes Santo", "Domingo de Ramos", "Santo Domingo", "Cinco de Mayo".
+        pattern: new RegExp(
+            String.raw`(?<=(?:^|[\s(])[${LOWER}][\w${LOWER}]*,?\s)(?<!Cinco de )` +
+            String.raw`(?:Lunes|Martes|Miércoles|Jueves|Viernes|Sábados?|Domingos?|Enero|Febrero|Marzo|Abril|Mayo|Junio|Julio|Agosto|Septiembre|Setiembre|Octubre|Noviembre|Diciembre)\b` +
+            String.raw`(?!\s+[${UPPER}])(?!\s+de\s+[${UPPER}])`
+        ),
+        message: `In Spanish, write day and month names in lowercase (e.g. "martes", "enero") except at the start of a sentence or in a proper name`,
+    },
+    {
+        // "email"/"e-mail" as a word (not part of an address, URL, or "Gmail")
+        pattern: /(?<![\w.@/-])[Ee]-?[Mm]ails?\b(?![.@/]\w)/,
+        message: `Use "correo electrónico" rather than "email" or "e-mail"`,
+    },
+    {
+        // Untranslated field labels (the colon is required, so that e.g.
+        // the Spanish verb form "Note y celebre…" is not flagged)
+        pattern: new RegExp(
+            String.raw`(?<![\w’'])(?:Notes?|Phone|Text|Hours|Website|Locations?|Mailing address|How to access|Social media|Fax|Address)\s?:`
+        ),
+        message: `Translate this label (e.g. "Nota:", "Teléfono:", "Mensaje de texto:", "Horario:", "Sitio web:", "Ubicación:", "Redes sociales:")`,
+    },
+];
+
 export default function remarkStyleGuide() {
     return (tree, file) => {
+        const english = isEnglishFile(file);
+
         // Traverse the AST and add messages (linter warnings)
 
         /***********/
@@ -70,7 +152,7 @@ export default function remarkStyleGuide() {
                     message: `Use "U.S." rather than "US"`,
                 },
                 {
-                    pattern: /\bUSA\b/i,
+                    pattern: /\bUSA\b/,
                     message: `Use "U.S.A." rather than "USA"`,
                 },
                 {
@@ -1630,14 +1712,17 @@ export default function remarkStyleGuide() {
                 {
                     pattern: /["']/,
                     message: `Use typographic quotation marks or apostrophes (e.g., “ ” ‘ ’) instead of straight quotes (" ')`,
+                    allLanguages: true,
                 },
                 {
                     pattern: /\(c\)/i,
                     message: `Use © rather than (c) for the copyright symbol`,
+                    allLanguages: true,
                 },
                 {
                     pattern: /[^-]--[^-]/, // triple-or-more-hyphens probably is a table head/body divider
                     message: `Use an em dash (—) instead of double hyphens (--)`,
+                    allLanguages: true,
                 },
                 {
                     // Match digit-hyphen-digit patterns, but exclude phone numbers
@@ -1648,18 +1733,22 @@ export default function remarkStyleGuide() {
                     // This way "5-10" or "57-145" matches, but parts of "805-457-1451" do not
                     pattern: /(?<!\d-)\d+-\d+(?!-\d)/,
                     message: `Use a minus (for subtraction) or an en-dash (for ranges) between numbers, rather than a hyphen`,
+                    allLanguages: true,
                 },
                 {
                     pattern: /\.\.\./,
                     message: `Use an ellipsis character (…) instead of three dots "..."`,
+                    allLanguages: true,
                 },
                 {
                     pattern: /[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫ]/i,
                     message: `Use ordinary alphabetical characters rather than special roman numeral characters for roman numerals`,
+                    allLanguages: true,
                 },
                 {
                     pattern: /[æœﬆﬅǌǉĳﬂﬁﬄﬃﬀǳ㏌№]/i,
                     message: `Use ordinary combinations of alphabetical characters rather than ligatures`,
+                    allLanguages: true,
                 },
             ];
 
@@ -1674,7 +1763,12 @@ export default function remarkStyleGuide() {
             // Examples: example.com, .us, http://example.org/path
             const looksLikeURL = /\S*\.\S+/.test(value);
 
-            for (const { pattern, message } of problems) {
+            // English files get every rule in `problems`; Spanish files get
+            // only the `allLanguages` ones plus `spanishProblems`.
+            const rules = english
+                ? problems
+                : [...problems.filter(r => r.allLanguages), ...spanishProblems];
+            for (const { pattern, message } of rules) {
                 // Skip the hyphen check if the value contains a phone number
                 if (looksLikePhoneNumber && message.includes("en-dash")) {
                     continue;
@@ -1688,6 +1782,27 @@ export default function remarkStyleGuide() {
                 }
             }
         });
+
+        /*****************************************************************
+         ** Spanish: a question needs an opening ¿ as well as a closing ? **
+         *****************************************************************/
+        // Checked per paragraph/heading/table cell rather than per text
+        // node, because bold or links inside a question split it into
+        // several text nodes ("¿Necesita **ayuda**?").
+        if (!english) {
+            const checkInvertedQuestion = node => {
+                const parts = [];
+                visit(node, "text", t => { parts.push(t.value); });
+                // Drop URL-, email- and path-like tokens ("index.jsp?id=3")
+                const text = parts.join("").replace(/\S*[.@/]\S*/g, " ");
+                const closing = (text.match(/\?/g) || []).length;
+                const opening = (text.match(/¿/g) || []).length;
+                if (closing > opening) {
+                    file.message(`Start each Spanish question with "¿" (found more "?" than "¿")`, node);
+                }
+            };
+            visit(tree, ["paragraph", "heading", "tableCell"], checkInvertedQuestion);
+        }
     };
 }
 

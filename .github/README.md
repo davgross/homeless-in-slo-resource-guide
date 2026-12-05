@@ -22,8 +22,18 @@ Automated checks that run on all pull requests to the `main` branch. These check
    - Does NOT block the merge
 
 3. **Markdown Lint** (Fails on error)
-   - Runs `npm run lint:sources` using remark
-   - Checks markdown formatting and style
+   - Runs `npm run lint:sources` using remark, on the English and Spanish
+     content files (About, Directory, Resource guide, and their `_es.md` versions)
+   - Checks markdown formatting and style using the rules in `remark-style-guide.js`
+   - English files get all rules; Spanish (`*_es.md`) files get only the
+     typographic rules marked `allLanguages: true` (straight quotes, `--`,
+     `...`, hyphens in number ranges, etc.) plus image alt-text checks
+   - Spanish files also get Spanish-only rules (`spanishProblems` in
+     `remark-style-guide.js`): English day abbreviations in schedules (Sa,
+     F, …), English day and month names, capitalized Spanish day/month
+     names mid-sentence, "email"/"e-mail", untranslated labels ("Note:",
+     "Phone:", …), and questions missing the opening "¿". These rules skip
+     matches that look like part of an English proper name.
    - WILL block merge if errors are found (should be fixed)
 
 4. **Spell Check** (Fails on error)
@@ -59,7 +69,9 @@ chmod +x .git/hooks/pre-commit
 
 This hook will:
 - Check translation sync
-- Run markdown lint
+- Run remark lint on whichever public-facing content files are staged
+  (About, Directory, Resource guide, and their `_es.md` versions), checking
+  the staged version of each file
 - Run spell check
 - Prompt you to continue or abort if issues are found
 
