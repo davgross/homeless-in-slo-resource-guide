@@ -2754,6 +2754,7 @@ They can often be more accommodating than banks to people with low incomes and t
 Credit unions in SLO County include:
 
 - [**CoastHills Credit Union**](Directory.md#CoastHills-Credit-Union)
+- [**Educational Employees Credit Union (EECU)**](Directory.md#EECU) — only for people who work at or go to a school, and some others (see the Directory entry)
 - [**Golden 1 Credit Union**](Directory.md#Golden-1-Credit-Union)
 - [**SESLOC Credit Union**](Directory.md#SESLOC-Credit-Union)
 - [**SLO Credit Union**](Directory.md#SLO-Credit-Union)
