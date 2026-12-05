@@ -1,8 +1,19 @@
 // remark-style-guide.js
 import { visitParents } from "unist-util-visit-parents";
 
+// Rules in the `problems` list below apply only to English-language files
+// unless they set `allLanguages: true` (typographic rules that make sense in
+// any language). A file is treated as Spanish if its name ends in `_es.md`
+// (e.g. "Directory_es.md"). Image alt-text checks apply to all languages.
+function isEnglishFile(file) {
+    const path = file.path || (file.history && file.history[file.history.length - 1]) || "";
+    return !/_es\.md$/i.test(path);
+}
+
 export default function remarkStyleGuide() {
     return (tree, file) => {
+        const english = isEnglishFile(file);
+
         // Traverse the AST and add messages (linter warnings)
 
         /***********/
@@ -70,7 +81,7 @@ export default function remarkStyleGuide() {
                     message: `Use "U.S." rather than "US"`,
                 },
                 {
-                    pattern: /\bUSA\b/i,
+                    pattern: /\bUSA\b/,
                     message: `Use "U.S.A." rather than "USA"`,
                 },
                 {
@@ -1630,14 +1641,17 @@ export default function remarkStyleGuide() {
                 {
                     pattern: /["']/,
                     message: `Use typographic quotation marks or apostrophes (e.g., “ ” ‘ ’) instead of straight quotes (" ')`,
+                    allLanguages: true,
                 },
                 {
                     pattern: /\(c\)/i,
                     message: `Use © rather than (c) for the copyright symbol`,
+                    allLanguages: true,
                 },
                 {
                     pattern: /[^-]--[^-]/, // triple-or-more-hyphens probably is a table head/body divider
                     message: `Use an em dash (—) instead of double hyphens (--)`,
+                    allLanguages: true,
                 },
                 {
                     // Match digit-hyphen-digit patterns, but exclude phone numbers
@@ -1648,18 +1662,22 @@ export default function remarkStyleGuide() {
                     // This way "5-10" or "57-145" matches, but parts of "805-457-1451" do not
                     pattern: /(?<!\d-)\d+-\d+(?!-\d)/,
                     message: `Use a minus (for subtraction) or an en-dash (for ranges) between numbers, rather than a hyphen`,
+                    allLanguages: true,
                 },
                 {
                     pattern: /\.\.\./,
                     message: `Use an ellipsis character (…) instead of three dots "..."`,
+                    allLanguages: true,
                 },
                 {
                     pattern: /[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫ]/i,
                     message: `Use ordinary alphabetical characters rather than special roman numeral characters for roman numerals`,
+                    allLanguages: true,
                 },
                 {
                     pattern: /[æœﬆﬅǌǉĳﬂﬁﬄﬃﬀǳ㏌№]/i,
                     message: `Use ordinary combinations of alphabetical characters rather than ligatures`,
+                    allLanguages: true,
                 },
             ];
 
@@ -1674,7 +1692,11 @@ export default function remarkStyleGuide() {
             // Examples: example.com, .us, http://example.org/path
             const looksLikeURL = /\S*\.\S+/.test(value);
 
-            for (const { pattern, message } of problems) {
+            for (const { pattern, message, allLanguages } of problems) {
+                // Skip English-specific rules on non-English files
+                if (!english && !allLanguages) {
+                    continue;
+                }
                 // Skip the hyphen check if the value contains a phone number
                 if (looksLikePhoneNumber && message.includes("en-dash")) {
                     continue;
