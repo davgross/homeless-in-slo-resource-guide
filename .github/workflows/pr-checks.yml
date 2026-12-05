@@ -129,6 +129,7 @@ jobs:
       - name: Run remark lint
         id: remark
         run: |
+          set -o pipefail  # otherwise "| tee" hides remark's exit status
           echo "## Markdown Lint Results" >> $GITHUB_STEP_SUMMARY
           if npm run lint:sources 2>&1 | tee lint-output.txt; then
             echo "✅ No markdown linting errors found" >> $GITHUB_STEP_SUMMARY
@@ -160,12 +161,18 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Install aspell (English and Spanish dictionaries)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq aspell aspell-en aspell-es
+
       - name: Run spell check
         id: spell
         run: |
+          set -o pipefail  # otherwise "| tee" hides the spell checker's exit status
           echo "## Spell Check Results" >> $GITHUB_STEP_SUMMARY
           if [ -f "spell-check.cjs" ]; then
-            if node spell-check.cjs 2>&1 | tee spell-output.txt; then
+            if node spell-check.cjs --require-spanish 2>&1 | tee spell-output.txt; then
               echo "✅ No spelling errors found" >> $GITHUB_STEP_SUMMARY
             else
               echo "⚠️ **Spelling errors found:**" >> $GITHUB_STEP_SUMMARY

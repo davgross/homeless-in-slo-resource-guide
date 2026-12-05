@@ -96,7 +96,7 @@ Aquí hay algunos de esos métodos:
 
 #### Firefox en el Escritorio
 
-Firefox en ordenadores de escritorio no permite actualmente la instalación de aplicaciones web.
+Firefox en computadoras de escritorio no permite actualmente la instalación de aplicaciones web.
 Puedes en su lugar guardar esta página en tus marcadores para acceder rápidamente: pulsa <kbd>Ctrl</kbd>+<kbd>D</kbd> (Windows/Linux) o <kbd>Cmd</kbd>+<kbd>D</kbd> / <kbd>⌘</kbd>+<kbd>D</kbd> (Mac).
 
 #### Mac (Safari)

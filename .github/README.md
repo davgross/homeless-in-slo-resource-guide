@@ -32,12 +32,16 @@ Automated checks that run on all pull requests to the `main` branch. These check
      `remark-style-guide.js`): English day abbreviations in schedules (Sa,
      F, …), English day and month names, capitalized Spanish day/month
      names mid-sentence, "email"/"e-mail", untranslated labels ("Note:",
-     "Phone:", …), and questions missing the opening "¿". These rules skip
+     "Phone:", …), questions missing the opening "¿", *vosotros* and *vos*
+     forms, "a por", vocabulary mainly used in Spain ("ordenador", "coche",
+     "coger", …), and the Oxford comma ("A, B, y C"). These rules skip
      matches that look like part of an English proper name.
    - WILL block merge if errors are found (should be fixed)
 
 4. **Spell Check** (Fails on error)
-   - Runs `node spell-check.cjs`
+   - Installs aspell with English and Spanish dictionaries, then runs
+     `node spell-check.cjs --require-spanish` on the English and Spanish
+     content files (see `SPELL-CHECK-README.md`)
    - Checks for spelling errors
    - WILL block merge if errors are found (should be fixed)
 
@@ -72,7 +76,9 @@ This hook will:
 - Run remark lint on whichever public-facing content files are staged
   (About, Directory, Resource guide, and their `_es.md` versions), checking
   the staged version of each file
-- Run spell check
+- Run spell check on the same staged files (Spanish files are skipped with a
+  warning unless the Spanish dictionary is installed:
+  `sudo apt-get install aspell-es`)
 - Prompt you to continue or abort if issues are found
 
 To skip the hook for a specific commit:

@@ -106,7 +106,7 @@
 
 - **Sitio web:** [accesssupportnetwork.org/san-luis-obispo](https://accesssupportnetwork.org/san-luis-obispo/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.2764744" data-lon="-120.6639145" data-zoom="17" data-label="Access Support Network">1320 Nipomo St., SLO</a> <!-- Source: https://accesssupportnetwork.org/san-luis-obispo/ -->
-   - También tiene una furgoneta móvil de divulgación:
+   - También tiene una camioneta móvil de divulgación:
       - cada lunes alternativo, 1:30–4pm en [**40 Prado**](#40-Prado) en SLO<a href="#" class="map-link" data-lat="35.256495" data-lon="-120.672000" data-zoom="17" data-label="Access Support Network">Map</a> <!-- Source: https://accesssupportnetwork.org/san-luis-obispo/ -->
       - los martes 9:30–11:30am en <a href="#" class="map-link" data-lat="35.013497" data-lon="-120.488581" data-zoom="17" data-label="Access Support Network">1320 Nipomo St. in SLO</a> <!-- Source: https://accesssupportnetwork.org/san-luis-obispo/ -->
       - los miércoles 11:30am–1:30pm en Paso Robles [**ECHO**](#ECHO) Refugio (<a href="#" class="map-link" data-lat="35.645387" data-lon="-120.687569" data-zoom="17" data-label="El Camino Homeless Organization">1134 Black Oak Dr.</a>) <!-- Source: https://accesssupportnetwork.org/san-luis-obispo/ -->
@@ -579,7 +579,7 @@
    - Cayucos:
       - <a href="#" class="map-link" data-lat="35.441637" data-lon="-120.891423" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">84 13th St.</a>
       - <a href="#" class="map-link" data-lat="35.441671" data-lon="-120.893139" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">1175 Cass Ave.</a>
-      - <a href="#" class="map-link" data-lat="35.448532" data-lon="-120.901740" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">151 VSt.</a>
+      - <a href="#" class="map-link" data-lat="35.448532" data-lon="-120.901740" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">151 F St.</a>
       - <a href="#" class="map-link" data-lat="35.448889" data-lon="-120.910614" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">517 Lucerne Rd.</a>
       - <a href="#" class="map-link" data-lat="35.445027" data-lon="-120.896035" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">625 S. Ocean Ave.</a>
    - Grover Beach:
@@ -1955,7 +1955,7 @@
    - TMHA: [805-540-6500](tel:+1-805-540-6500) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/mental-health-adult-services/homeless-outreach-full-service-partnership -->
    - Línea de acceso a la salud conductual: [800-838-1361](tel:+1-800-838-1361) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/mental-health-adult-services/homeless-outreach-full-service-partnership -->
 - **Correo electrónico:** [info@t-mha.org](mailto:info@t-mha.org) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/mental-health-adult-services/homeless-outreach-full-service-partnership -->
-- **Cómo acceder:** Contácte a [**Transitions Mental Health Association**](#TMHA) al número de teléfono o dirección de correo electrónico indicados anteriormente. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/mental-health-adult-services/homeless-outreach-full-service-partnership -->
+- **Cómo acceder:** Contacte a [**Transitions Mental Health Association**](#TMHA) al número de teléfono o dirección de correo electrónico indicados anteriormente. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/mental-health-adult-services/homeless-outreach-full-service-partnership -->
 
 ## <a id="HomeShare-SLO">HomeShare SLO</a>
 

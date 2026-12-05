@@ -26,6 +26,7 @@ const DAY_SEP = String.raw`\s?[–/,-]\s?`;
 // Accented lowercase/uppercase letters, for word-boundary-ish lookarounds
 const LOWER = "a-záéíóúñü";
 const UPPER = "A-ZÁÉÍÓÚÑÜ";
+const LETTER = `A-Za-z${LOWER.slice(3)}${UPPER.slice(3)}`;
 
 const spanishProblems = [
     {
@@ -78,6 +79,65 @@ const spanishProblems = [
             String.raw`(?<![\w’'])(?:Notes?|Phone|Text|Hours|Website|Locations?|Mailing address|How to access|Social media|Fax|Address)\s?:`
         ),
         message: `Translate this label (e.g. "Nota:", "Teléfono:", "Mensaje de texto:", "Horario:", "Sitio web:", "Ubicación:", "Redes sociales:")`,
+    },
+    {
+        // vosotros verb forms and pronouns (used in Spain, not Latin America).
+        // Accented -áis/-éis endings are almost always vosotros verb forms.
+        pattern: new RegExp(
+            String.raw`(?<![${LETTER}])(?:[Vv]osotr[oa]s|[Vv]uestr[oa]s?|[${LETTER}]+(?:áis|éis)|[Ss]ois|[Vv]ais|[Oo]s)(?![${LETTER}])`
+        ),
+        message: `Avoid "vosotros" forms (vosotros, vuestro, os, -áis/-éis verb endings), which are used in Spain; use "ustedes" forms instead`,
+    },
+    {
+        // voseo (Argentina, Uruguay, parts of Central America)
+        pattern: new RegExp(
+            String.raw`(?<![${LETTER}])(?:[Vv]os|[Ss]os|tenés|podés|querés|sabés|hacés|necesitás|vení|tené|andá|mirá)(?![${LETTER}])`
+        ),
+        message: `Avoid "vos" forms (vos, sos, tenés, podés…); use "usted" forms, which are understood everywhere`,
+    },
+    {
+        pattern: new RegExp(String.raw`(?<![${LETTER}])a por(?![${LETTER}])`, "i"),
+        message: `"a por" is used in Spain; in Latin America use "por" or "a buscar" (e.g. "vaya por ayuda")`,
+    },
+    // Vocabulary that is standard in Spain but uncommon (or, for "coger",
+    // vulgar) in Latin America. Words that are also normal in Mexico and
+    // Central America (e.g. "conducir" in "licencia de conducir",
+    // "alquiler", "autobús", "piso" for a building floor) are not flagged.
+    // Each entry: [regex for the word, word as shown in the message, suggestion]
+    ...[
+        [String.raw`ordenador(?:es)?`, `"ordenador"`, `"computadora"`],
+        [String.raw`(?:teléfonos?|el|un|su|tu|mi|al|del) móvil(?:es)?`, `"móvil" (for a phone)`, `"celular" or "teléfono celular"`],
+        [String.raw`coches?(?! de beb[eé])`, `"coche"`, `"carro" or "auto"`],
+        [String.raw`gafas`, `"gafas"`, `"lentes" or "anteojos"`],
+        [String.raw`aparca(?:r|miento|mientos|do|da)`, `"aparcar"/"aparcamiento"`, `"estacionar" or "estacionamiento"`],
+        [String.raw`(?:coger|coge|coges|cogen|cogemos|cogí|cogió|cogido|cogida|cogiendo|cogerá|cogerán)`, `"coger"`, `"tomar" or "agarrar" ("coger" is vulgar in much of Latin America)`],
+        [String.raw`furgonetas?`, `"furgoneta"`, `"camioneta" or "van"`],
+        [String.raw`billetes? de`, `"billete" (for a ticket)`, `"boleto"`],
+        [String.raw`carn[eé]t? de conducir`, `"carné de conducir"`, `"licencia de conducir"`],
+        [String.raw`zumos?`, `"zumo"`, `"jugo"`],
+        [String.raw`patatas?`, `"patata"`, `"papa"`],
+        [String.raw`fontaner[oa]s?`, `"fontanero"`, `"plomero"`],
+        [String.raw`neveras?`, `"nevera"`, `"refrigerador"`],
+        [String.raw`(?:jerséis|jersey)`, `"jersey"`, `"suéter"`],
+        [String.raw`bañador(?:es)?`, `"bañador"`, `"traje de baño"`],
+    ].map(([word, name, suggestion]) => ({
+        pattern: new RegExp(String.raw`(?<![${LETTER}])${word}(?![${LETTER}])`, "i"),
+        message: `${name} is mainly used in Spain; in Latin America use ${suggestion}`,
+    })),
+    {
+        // Oxford comma: Spanish puts no comma before the last "y"/"o" in a
+        // list ("A, B y C"). Conservative: flags only a list of at least
+        // three items where the item before the comma contains no
+        // conjunction of its own (so "comida, ropa y baños, y duchas" is
+        // fine) and the last item is short (at most four words, then the
+        // end of the sentence), so a comma before a new clause is not
+        // flagged. "ya sea X, o Y" is also allowed.
+        pattern: new RegExp(
+            String.raw`(?<=[^,.;:]+, (?!ya sea )(?:(?! (?:y|o|e|u|ni) )[^,.;:()]){1,40}), (?:y|o|e|u) ` +
+            String.raw`(?=(?:\(?[^\s,.;:()]+\)?(?: |(?=[.;:)!?]|$))){1,4}(?:[.;:)!?]|$))`,
+            "u"
+        ),
+        message: `Spanish does not use a comma before the last "y"/"o" in a list (write "A, B y C", not "A, B, y C")`,
     },
 ];
 

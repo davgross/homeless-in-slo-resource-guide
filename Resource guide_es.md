@@ -83,7 +83,7 @@ Si desea sugerir correcciones o mejoras, o unirse al equipo de desarrollo de Viv
    <tr><td><a href="tel:+1-866-488-7386">866-488-7386</a> (TTY: <a href="tel:+1-866-803-3699">866-803-3699</a>) o envíe mensaje de texto “START” a <a href="sms:678678?&body=START">678678</a></td><td>Línea Trevor: intervención en crisis y prevención del suicidio para jóvenes LGBTQ+</td></tr><!-- Source: https://www.thetrevorproject.org/get-help/ -->
    <tr><td><a href="tel:+1-877-565-8860">877-565-8860</a></td><td>Trans Lifeline: línea de crisis para personas trans</td></tr><!-- Source: https://translifeline.org/es/ -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom: 0;">⇨ Para Víctimas de Agresión Sexual y Violencia de Pareja:</th></tr>
-   <tr><td><a href="tel:+1-805-545-8888">805-545-8888</a></td><td>Línea de crisis e información local para agresiónes sexuales y violencia de pareja</td></tr><!-- Source: https://luminaalliance.org/24-hour-crisis-and-information-line -->
+   <tr><td><a href="tel:+1-805-545-8888">805-545-8888</a></td><td>Línea de crisis e información local para agresiones sexuales y violencia de pareja</td></tr><!-- Source: https://luminaalliance.org/24-hour-crisis-and-information-line -->
    <tr><td><a href="tel:+1-800-799-7233">800-799-SAFE</a> o envíe mensaje de texto “START” a <a href="sms:88788?&body=START">88788</a></td><td>La Línea Nacional sobre Violencia Doméstica</td></tr><!-- Source: https://www.thehotline.org/ -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom: 0;">⇨ Para Padres:</th></tr>
    <tr><td><a href="tel:+1-833-852-6262">833-TLC-MAMA</a> / <a href="sms:1-833-852-6262">833-TLC-MAMA</a></td><td>Línea Nacional de Asistencia a la Salud Mental Materna (llame o envíe mensaje de texto)</td></tr><!-- Source: https://mchb.hrsa.gov/programs-impact/national-maternal-mental-health-hotline -->
@@ -954,7 +954,7 @@ También puede aplicar en persona en el [**SLO County Department of Social Servi
 
 Si es estudiante de Cal Poly, puede obtener asistencia del [Cal Poly CalFresh Program](https://www.calfreshcalpoly.org/) ([805-399-0236](tel:+1-805-399-0236) o [calfresh@calpoly.edu](mailto:calfresh@calpoly.edu)).
 
-Necesitará algún documento de identificación, comprobante de ingresos, y (para estudiantes) indicación de estado de estudiante y (para no ciudadanos) estado migratorio. <!-- Source: https://www.getcalfresh.org/en/faq -->
+Necesitará algún documento de identificación, comprobante de ingresos, (para estudiantes) indicación de estado de estudiante y (para no ciudadanos) estado migratorio. <!-- Source: https://www.getcalfresh.org/en/faq -->
 Los comprobantes de ingresos adecuados incluyen recibos de pago de los últimos 30 días, una carta del empleador en papel membretado de la compañía, formularios de impuestos (1040, W-2, 1099), declaración de ganancias/pérdidas de trabajo por cuenta propia o libro mayor, o una declaración escrita firmada si no tiene esos documentos. <!-- SOURCE NEEDED -->
 Vea [calfresh.guide](https://calfresh.guide/verifications-the-calfresh-office-requires/) para más detalles.
 
@@ -1844,7 +1844,7 @@ Si usa lenguaje de señas americano, [**Lifesigns**](Directory.md#Lifesigns) pue
 #### Personas con VIH o Hepatitis C
 
 La [**Access Support Network**](Directory.md#ASN) tiene una variedad de servicios para personas impactadas por VIH y Hepatitis C. <!-- Source: https://accesssupportnetwork.org/san-luis-obispo/ -->
-Estos incluyen pruebas, tratamiento, asesoramiento de beneficios, ayuda con seguro, reducción de daños (incluyendo Narcan y suboxona), prevención de infecciones y cuidado de heridas. <!-- Sources: https://accesssupportnetwork.org/programs/hiv/ and https://accesssupportnetwork.org/programs/hep-c/ -->
+Estos incluyen pruebas, tratamiento, asesoramiento de beneficios, ayuda con seguro, reducción de daños (incluyendo Narcan y suboxone), prevención de infecciones y cuidado de heridas. <!-- Sources: https://accesssupportnetwork.org/programs/hiv/ and https://accesssupportnetwork.org/programs/hep-c/ -->
 
 [**The Center for Health & Prevention**](Directory.md#The-Center) ofrece pruebas de VIH/Hepatitis C. <!-- Source: https://capslo.org/the-center/ -->
 
@@ -1929,9 +1929,9 @@ Si nota enrojecimiento creciente que se extiende más allá del área de la quem
 
 > Nota: El término algo confuso “salud del comportamiento” a menudo describe programas para personas que usan drogas adictivas o dañinas y quieren ayuda.
 
-[**Access Support Network**](Directory.md#ASN) ofrece tratamiento con suboxona (buprenorfina) y entrenamiento para la prevención de sobredosis de opioides. <!-- Sources: https://accesssupportnetwork.org/programs/harm-reduction-programs/#moud and #opioid-->
+[**Access Support Network**](Directory.md#ASN) ofrece tratamiento con suboxone (buprenorfina) y entrenamiento para la prevención de sobredosis de opioides. <!-- Sources: https://accesssupportnetwork.org/programs/harm-reduction-programs/#moud and #opioid-->
 
-[**Aegis Treatment Centers**](Directory.md#Aegis-Treatment-Centers) es un Programa de Tratamiento de Opioides (OTP) que ofrece Tratamiento Asistido por Medicamentos que usa metadona, Suboxona y medicinas similares. <!-- Source: https://pinnacletreatment.com/opioid-treatment-program-otp/ -->
+[**Aegis Treatment Centers**](Directory.md#Aegis-Treatment-Centers) es un Programa de Tratamiento de Opioides (OTP) que ofrece Tratamiento Asistido por Medicamentos que usa metadona, Suboxone y medicinas similares. <!-- Source: https://pinnacletreatment.com/opioid-treatment-program-otp/ -->
 Proporcionan servicios especializados para mujeres embarazadas, para veteranos, para personas con ingresos bajos y para personas con trastornos de salud mental. <!-- Source: https://pinnacletreatment.com/opioid-treatment-program-otp/ -->
 Aceptan Medi-Cal, Medicare y la mayoría de los seguros comerciales. <!-- Source: https://pinnacletreatment.com/opioid-treatment-program-otp/ -->
 <!-- Walk-ins are welcome and same-day admissions are available. { SOURCE NEEDED } -->
@@ -1952,7 +1952,7 @@ Opera el [**Centro de Sobriedad SLO**](Directory.md#SLO-Sobering-Center) para so
 Algunos de sus servicios están disponibles sin cita previa. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/drug-alcohol-services-walk-in-clinics -->
 Cobran una tarifa variable dependiendo de la capacidad de pago (“ningún cliente es rechazado del acceso a servicios debido a la incapacidad de pagar”). <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/drug-and-alcohol-services -->
 
-[**French Hospital Medical Center**](Directory.md#French-Hospital-Medical-Center) y [**Arroyo Grande Community Hospital**](Directory.md#Arroyo-Grande-Community-Hospital) ofrecen tratamiento con suboxona sin cita en sus salas de emergencia. <!-- SOURCE NEEDED (issue #77) -->
+[**French Hospital Medical Center**](Directory.md#French-Hospital-Medical-Center) y [**Arroyo Grande Community Hospital**](Directory.md#Arroyo-Grande-Community-Hospital) ofrecen tratamiento con suboxone sin cita en sus salas de emergencia. <!-- SOURCE NEEDED (issue #77) -->
 
 [**Transitions Mental Health Association**](Directory.md#TMHA) tiene grupos de apoyo para el uso de sustancias para personas que también tienen otras necesidades de salud mental. <!-- Source: https://www.t-mha.org/wellness-calendars.php -->
 
@@ -2227,7 +2227,7 @@ Debe esperar hasta que el juez le asigne un defensor público en particular ante
 
 Si ha estado en la cárcel o prisión y está reingresando a la comunidad después de cumplir su condena o ser liberado en libertad condicional, [**Restorative Partners**](Directory.md#Restorative-Partners) puede ayudar a que su reingreso sea exitoso.
 Pueden darle asistencia de vivienda incluyendo casas de vida limpia y sobria, y ayuda para regresar a la fuerza laboral. <!-- Source: https://restorativepartners.org/about/ -->
-Puede visitar su centro de entrada sin cita para obtener ayuda con obtener una identificación, satisfacer necesidades de transporte, construir su currículum y encontrar un trabajo, ahorrar dinero, volver a la escuela, obtener capacitación laboral, y más. <!-- Source: flyer posted in SLO Library -->
+Puede visitar su centro de entrada sin cita para obtener ayuda con obtener una identificación, satisfacer necesidades de transporte, construir su currículum y encontrar un trabajo, ahorrar dinero, volver a la escuela, obtener capacitación laboral y más. <!-- Source: flyer posted in SLO Library -->
 
 Si tiene un historial criminal que hace difícil que encuentre empleo o vivienda, puede ser capaz de limpiar ese historial. <!-- Source: https://peoplesjusticeproject.org/record-clearing-%26-sealing -->
 “Clean Slate Clinics” son ofrecidas periódicamente por [**People’s Justice Project**](Directory.md#Peoples-Justice-Project) <!-- Source (example): https://crla.org/articles/san-luis-obispo-county-residents-clear-criminal-records-help-echo-peoples-justice-project and https://crla.org/articles/san-luis-obispo-county-residents-clear-criminal-records-help-crla-and-local-partners and https://montereylaw.edu/clinics/indexslocl.html -->
@@ -3347,7 +3347,7 @@ Las personas en el ejército de los Estados Unidos, veteranos militares de los E
 
 ## <a id="phones">Teléfonos y Servicio Telefónico</a>
 
-El [Programa California LifeLine](https://www.californialifeline.com/es) ([866-272-0357](tel:+1-866-272-0357) o use su [chat en línea](https://www.californialifeline.com/es/contact)) da a hogares de bajos ingresos descuentos en servicio de teléfono residencial, internet de banda ancha, o celular.
+El [Programa California LifeLine](https://www.californialifeline.com/es) ([866-272-0357](tel:+1-866-272-0357) o use su [chat en línea](https://www.californialifeline.com/es/contact)) da a hogares de bajos ingresos descuentos en servicio de teléfono residencial, internet de banda ancha o celular.
 En muchos casos los descuentos son suficientes para hacer el servicio gratuito. <!-- SOURCE NEEDED -->
 Solicita este programa a través de un proveedor de servicio telefónico comercial que apoye el programa. <!-- Source: https://www.californialifeline.com/en/faq -->
 Algunos proveedores también le dan un teléfono gratuito cuando se registra para California LifeLine a través de su servicio, por ejemplo [AirTalk Wireless](https://airtalkwireless.com/es/lifeline-application), [enTouch Wireless](https://entouchwireless.com/states/california-lifeline-free-phone-service/) o [Gen Mobile](https://www.genmobile.com/pages/lifeline-program).
