@@ -639,11 +639,11 @@ Se da prioridad a los veteranos sin hogar, veteranos que reciben beneficios insu
 A veces el programa también tiene RVs disponibles para personas sin hogar que no son veteranos. <!-- SOURCE NEEDED -->
 Los RVs están en buenas condiciones, sin fugas; usted debe obtener seguro. <!-- SOURCE NEEDED -->
 
+> Vea [Seguro y Reparación de Automóviles](#auto-insurance-and-repair) para consejos sobre cómo obtener seguro de automóvil de bajo costo.
+
 Los veteranos sin hogar pueden obtener ayuda del programa V.A. Supportive Housing (VASH) del Departamento de Vivienda y Desarrollo Urbano de los Estados Unidos, que puede darle vales para pagar vivienda permanente. <!-- Source: https://www.va.gov/homeless/hud-vash.asp -->
 Llame al [877-4AID-VET](tel:+1-877-424-3838) <!-- Source: https://www.va.gov/homeless/nationalcallcenter.asp -->
 o solicite ayuda de [**SLO County Veterans Services**](Directory.md#Veterans-Services). <!-- SOURCE NEEDED -->
-
-> Vea [Seguro y Reparación de Automóviles](#auto-insurance-and-repair) para consejos sobre cómo obtener seguro de automóvil de bajo costo.
 
 ### <a id="sober-living-homes">Casas de Vida Sobria y Opciones de Tratamiento Residencial</a>
 
@@ -3146,7 +3146,7 @@ Para encontrar una tienda así cerca de usted, use el formulario de búsqueda en
 Hay algunas formas de ganar pequeñas cantidades de dinero haciendo varias tareas en internet, como responder encuestas, ver videos o probar aplicaciones.
 Algunas de estas son estafas, y la mayoría no pagan mucho, pero pueden ser formas de ganar unos dólares aquí y allá si no puede encontrar o comprometerse con un trabajo estable.
 
-El [“beermoney" subreddit](https://www.reddit.com/r/beermoney/) mantiene [una lista curada de tales oportunidades](https://www.reddit.com/r/beermoney/comments/ab0dyv/most_common_beer_money_sites_do_not_create/).
+El [“beermoney” subreddit](https://www.reddit.com/r/beermoney/) mantiene [una lista curada de tales oportunidades](https://www.reddit.com/r/beermoney/comments/ab0dyv/most_common_beer_money_sites_do_not_create/).
 Ese sitio también incluye comentarios de participantes sobre sus experiencias.
 
 El sitio [FlexJobs](https://www.flexjobs.com/) es otra forma de encontrar trabajos remotos con horarios flexibles.
