@@ -58,19 +58,58 @@ else
   fi
 fi
 
-# Check 2: Markdown lint (only on staged .md files)
-if echo "$STAGED_FILES" | grep -q '\.md$'; then
-  echo "→ Running markdown lint..."
-  if [ -f "package.json" ]; then
-    if ! npm run lint:sources 2>&1 | head -20; then
+# Check 2: remark lint on staged public-facing content files.
+# Lints the *staged* version of each file (not the working tree), so the
+# results match what is actually being committed. Other .md files
+# (CLAUDE.md, CONTRIBUTING.md, etc.) are not checked.
+PUBLIC_MD_FILES=(
+  "About.md" "About_es.md"
+  "Directory.md" "Directory_es.md"
+  "Resource guide.md" "Resource guide_es.md"
+)
+REMARK_BIN="node_modules/.bin/remark"
+REMARK_TARGETS=()
+for f in "${PUBLIC_MD_FILES[@]}"; do
+  if git diff --cached --name-only --diff-filter=ACMR -- "$f" | grep -qxF "$f"; then
+    REMARK_TARGETS+=("$f")
+  fi
+done
+
+if [ ${#REMARK_TARGETS[@]} -gt 0 ]; then
+  echo "→ Running remark lint on staged content files..."
+  if [ ! -x "$REMARK_BIN" ]; then
+    echo "  (Skipping: remark not installed; run 'npm install' in the repo root)"
+  else
+    REMARK_FAILED=0
+    REMARK_OUTPUT=""
+    for f in "${REMARK_TARGETS[@]}"; do
+      # Capture output and exit status separately (a pipe into head/tee
+      # would hide remark's exit status).
+      if ! out=$(git show ":$f" | "$REMARK_BIN" --file-path "$f" --quiet --frail --no-stdout --no-color 2>&1); then
+        REMARK_FAILED=1
+      fi
+      if [ -n "$out" ]; then
+        REMARK_OUTPUT="${REMARK_OUTPUT}${out}"$'\n\n'
+      fi
+    done
+
+    if [ "$REMARK_FAILED" -ne 0 ]; then
+      MAX_LINES=60
+      TOTAL_LINES=$(printf '%s' "$REMARK_OUTPUT" | wc -l)
+      printf '%s' "$REMARK_OUTPUT" | head -n "$MAX_LINES" | sed 's/^/  /'
+      if [ "$TOTAL_LINES" -gt "$MAX_LINES" ]; then
+        echo "  ... ($((TOTAL_LINES - MAX_LINES)) more lines; run 'npx remark <file>' to see all)"
+      fi
       echo ""
-      echo "  ⚠️  Markdown linting errors found"
+      echo "  ⚠️  remark found problems in staged content files"
       echo "  Continue anyway? (y/n)"
       read_response
       if [[ ! "$response" =~ ^[Yy]$ ]]; then
         echo "Commit aborted."
         exit 1
       fi
+    else
+      echo "  ✓ No remark warnings"
     fi
   fi
 fi
