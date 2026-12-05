@@ -28,6 +28,12 @@ Automated checks that run on all pull requests to the `main` branch. These check
    - English files get all rules; Spanish (`*_es.md`) files get only the
      typographic rules marked `allLanguages: true` (straight quotes, `--`,
      `...`, hyphens in number ranges, etc.) plus image alt-text checks
+   - Spanish files also get Spanish-only rules (`spanishProblems` in
+     `remark-style-guide.js`): English day abbreviations in schedules (Sa,
+     F, …), English day and month names, capitalized Spanish day/month
+     names mid-sentence, "email"/"e-mail", untranslated labels ("Note:",
+     "Phone:", …), and questions missing the opening "¿". These rules skip
+     matches that look like part of an English proper name.
    - WILL block merge if errors are found (should be fixed)
 
 4. **Spell Check** (Fails on error)
