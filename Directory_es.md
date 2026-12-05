@@ -25,7 +25,7 @@
    - Centro de Calefacción: 7pm–8am (sólo en los días en que esté en funcionamiento el centro de calentamiento) <!-- Source: https://capslo.org/40-prado-warming-center/ -->
    - Centro de Enfriamiento: 8am–6pm (sólo en los días en que esté en funcionamiento el centro de enfriamiento) <!-- Source: https://capslo.org/40-prado-warming-center/ -->
    - Estacionamiento Seguro: 6pm–7pm <!-- Source: https://capslo.org/safe-parking/ -->
-- **Cómo obtener el servicio:** venga al refugio durante las horas de inscripción
+- **Cómo acceder:** venga al refugio durante las horas de inscripción
    - Para usar el refugio, debe estar sin hogar, debe tener una identificación con foto válida y no debe tener un registro criminal de delincuente sexual P.C. 290. Debe poder cuidarse de sí mismo independientemente (bañarse, alimentarse, vestirse, etc.). Hay un número limitado de camas; se da prioridad a los residentes del condado de SLO.
    - No es necesario estar sin hogar para utilizar el Centro de Acceso / servicios diurnos.
 - Notas:
@@ -160,7 +160,7 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.256200" data-lon="-120.668801" data-zoom="17" data-label="Administración del Seguro Social">3240 S. Higuera St., SLO</a> <!-- Source: https://secure.ssa.gov/ICON/ic001.action -->
 - **Teléfono:** [855-207-4865](tel:+1-855-207-4865) (TTY: [800-325-0778](tel:+1-800-325-0778))<!-- Source: https://secure.ssa.gov/ICON/ic001.action -->
 - **Horario:** L–V 9am–4pm <!-- Source: https://secure.ssa.gov/ICON/ic001.action -->
-- **Cómo obtener el servicio:** Llame para programar una cita
+- **Cómo acceder:** Llame para programar una cita
 
 ## Adult School
 
@@ -197,7 +197,7 @@
       - L–J: 6am–4pm <!-- Source: https://pinnacletreatment.com/location/california/atascadero/aegis-treatment-centers-atascadero/ -->
       - V: 6am–2:30pm <!-- Source: https://pinnacletreatment.com/location/california/atascadero/aegis-treatment-centers-atascadero/ -->
       - S/días festivos: 7am–11am <!-- Source: https://pinnacletreatment.com/location/california/atascadero/aegis-treatment-centers-atascadero/ -->
-- **Cómo obtener el servicio:** Se aceptan visitas sin cita; admisiones el mismo día disponibles <!-- Source: https://pinnacletreatment.com/location/california/atascadero/aegis-treatment-centers-atascadero/ -->
+- **Cómo acceder:** Se aceptan visitas sin cita; admisiones el mismo día disponibles <!-- Source: https://pinnacletreatment.com/location/california/atascadero/aegis-treatment-centers-atascadero/ -->
 
 ### SLO city
 
@@ -211,7 +211,7 @@
    - Administrativo:
       - L–V: 6am–2:30pm <!-- Source: https://pinnacletreatment.com/location/california/san-luis-obispo/aegis-san-luis-obispo-med-unit/ -->
       - S/D/días festivos: 6am–10am <!-- Source: https://pinnacletreatment.com/location/california/san-luis-obispo/aegis-san-luis-obispo-med-unit/ -->
-- **Cómo obtener el servicio:** Programe una visita [aquí](https://book.ptc.care/CA-SANLUISOBISPO-OTP)
+- **Cómo acceder:** Programe una visita [aquí](https://book.ptc.care/CA-SANLUISOBISPO-OTP)
 
 ## <a id="Aevum">Aevum Home Health y Aevum Hospice Care</a>
 
@@ -438,8 +438,8 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.488783" data-lon="-120.667081" data-zoom="17" data-label="Atascadero Senior Center">5905 East Mall, Atascadero</a> <!-- Source: https://atascaderoseniorcenter.org/ -->
 - **Teléfono:** [805-466-4674](tel:+1-805-466-4674) <!-- Source: https://atascaderoseniorcenter.org/faq --> <!-- Source: https://atascaderoseniorcenter.org/ -->
 - **Correo electrónico:** [seniorcenter93422@gmail.com](mailto:seniorcenter93422@gmail.com) <!-- Source: https://atascaderoseniorcenter.org/ -->
-- **Horario:** L–Sa 11am–3pm (algunas actividades en otros horarios) <!-- Source: https://atascaderoseniorcenter.org/faq -->
-- **Cómo obtener el servicio:** La mayoría de las actividades son gratuitas para los miembros ($2 para invitados)<!-- Source: https://atascaderoseniorcenter.org/activities --> ; afiliación ($20/año mínimo) abierto a personas mayores de 50 años.
+- **Horario:** L–S 11am–3pm (algunas actividades en otros horarios) <!-- Source: https://atascaderoseniorcenter.org/faq -->
+- **Cómo acceder:** La mayoría de las actividades son gratuitas para los miembros ($2 para invitados)<!-- Source: https://atascaderoseniorcenter.org/activities --> ; afiliación ($20/año mínimo) abierto a personas mayores de 50 años.
 - Nota: Un sitio de almuerzo para [**Meals that Connect**](#Meals-that-Connect)
 
 ## <a id="Auntie-Isabell-Foundation">Auntie Isabell Foundation</a>
@@ -461,7 +461,7 @@
    - Programa de acceso (tarifas reducidas para personas con bajos ingresos): [805-541-8797](tel:+1-805-541-8797)
    - Runabout Paratransit: [805-781-4833](tel:+1-805-781-4833)
 - **Correo electrónico:** [info@slorta.org](mailto:info@slorta.org) <!-- Source: https://www.slorta.org/ -->
-- **Horario** (oficina): L–J 8am–4pm; Friday solo con cita previa <!-- Source: https://www.slorta.org/about-rta/contact/ -->
+- **Horario** (oficina): L–J 8am–4pm; viernes solo con cita previa <!-- Source: https://www.slorta.org/about-rta/contact/ -->
 - Nota: también opera “Runabout Paratransit,” [**Senior Go! Shuttle**](#Senior-Go) y “Dial-A-Ride”
 
 ## <a id="Help-Me-Grow">Ayúdame a Crecer del Condado de SLO</a>
@@ -486,7 +486,7 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.111238" data-lon="-120.623521" data-zoom="17" data-label="Balay Ko on Barka">Barka St. in Grover Beach</a>
 - **Teléfono:** [805-305-3031](tel:+1-805-305-3031)
 - **Correo electrónico:** [shelter@5chc.org](mailto:shelter@5chc.org)
-- **Cómo obtener el servicio:** Solicite a través de [**5Cities Homeless Coalition**](#5CHC) para entrar en la lista de espera
+- **Cómo acceder:** Solicite a través de [**5Cities Homeless Coalition**](#5CHC) para entrar en la lista de espera
 
 ## <a id="Bargain-Boutique">Bargain Boutique</a>
 
@@ -734,7 +734,7 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.284710" data-lon="-120.660546" data-zoom="17" data-label="Boyd Bristol Medical Equipment Program">1161 Mill St., SLO</a>
    - Nota: también se puede organizar la entrega <!-- Source: https://post66slo.org/serving-veterans/ -->
 - **Teléfono:** [805-543-6445](tel:+1-805-543-6445) <!-- Source: https://post66slo.org/serving-veterans/ -->
-- **Cómo obtener el servicio:** Solo para veteranos y dependientes de veteranos. Solo con cita previa; llame para hacer una cita.
+- **Cómo acceder:** Solo para veteranos y dependientes de veteranos. Solo con cita previa; llame para hacer una cita.
 
 ## <a id="Brookside-Thrift">Brookside Thrift</a>
 
@@ -752,9 +752,9 @@
 
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.119777" data-lon="-120.612577" data-zoom="17" data-label="Cabins for Change">Rockaway Ave. a 16th St. en Grover Beach</a>
 - **Teléfono:** [805-305-3031](tel:+1-805-305-3031) <!-- Source: https://5chc.org/sites/default/files/2023-04/Cabins%20for%20Change%20FAQ%20v4%20041923_0.pdf -->
-- **Text:** [805-634-9906](sms:+1-805-634-9906) <!-- Source: https://forms.office.com/r/AHP82dRR1x -->
+- **Texto:** [805-634-9906](sms:+1-805-634-9906) <!-- Source: https://forms.office.com/r/AHP82dRR1x -->
 - **Correo electrónico:** [shelter@5chc.org](mailto:shelter@5chc.org) <!-- Source: https://forms.office.com/r/AHP82dRR1x -->
-- **Cómo obtener el servicio:** Solicite a través de [**5Cities Homeless Coalition**](#5CHC) para entrar en la lista de espera
+- **Cómo acceder:** Solicite a través de [**5Cities Homeless Coalition**](#5CHC) para entrar en la lista de espera
 
 ## <a id="California-Civil-Rights-Department">California Civil Rights Department</a>
 
@@ -763,7 +763,7 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="38.594598" data-lon="-121.497249" data-zoom="17" data-label="California Civil Rights Department">651 Bannon Street #200, Sacramento, CA 95811</a> <!-- Source: https://calcivilrights.ca.gov/ (closest regional office looks like Fresno) -->
 - **Teléfono:** [800-884-1684](tel:+1-800-884-1684) <!-- Source: https://calcivilrights.ca.gov/ -->
 - **Correo electrónico:** [contact.center@calcivilrights.ca.gov](mailto:contact.center@calcivilrights.ca.gov) <!-- Source: https://calcivilrights.ca.gov/ -->
-- **Cómo obtener el servicio:** a través de la plataforma en línea [California Civil Rights System](https://ccrs.calcivilrights.ca.gov/s/)
+- **Cómo acceder:** a través de la plataforma en línea [California Civil Rights System](https://ccrs.calcivilrights.ca.gov/s/)
 
 ## <a id="California-Connect">California Connect</a>
 
@@ -820,7 +820,7 @@
 
 ## <a id="Cal-Poly-Doggy-Days">Cal Poly “Doggy Days” Clínicas Veterinarias</a>
 
-- **Social media:**
+- **Redes sociales:**
    - Facebook: [facebook.com/calpolydoggydays](https://www.facebook.com/calpolydoggydays/)
    - Instagram: [@calpolydoggydays](https://instagram.com/calpolydoggydays)
 - **Teléfono:** [805-756-2419](tel:+1-805-756-2419) (Cal Poly Animal Science Department)
@@ -835,7 +835,7 @@
 - **Horario:**
    - L–V 8:30am–5pm (estudiantes de Cal Poly) <!-- Source: https://basicneeds.calpoly.edu/foodpantry -->
    - V 8:30am–5pm (empleados de Cal Poly) <!-- Source: https://basicneeds.calpoly.edu/foodpantry -->
-- **Cómo obtener el servicio:** todos los estudiantes y empleados de Cal Poly son bienvenidos; no hay requisitos de elegibilidad adicionales <!-- Source: https://basicneeds.calpoly.edu/foodpantry -->
+- **Cómo acceder:** todos los estudiantes y empleados de Cal Poly son bienvenidos; no hay requisitos de elegibilidad adicionales <!-- Source: https://basicneeds.calpoly.edu/foodpantry -->
 
 ## <a id="CalWORKs">CalWORKs Homeless Assistance Program</a>
 
@@ -843,7 +843,7 @@
 - **Ubicaciones:** Vea [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services)
 - **Teléfono:** [805-781-1600](tel:+1-805-781-1600)
 - **Horario:** L–V 8am–4pm (4–5pm solo con cita previa)
-- **Cómo obtener el servicio:** contacte con el [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services)
+- **Cómo acceder:** contacte con el [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services)
 
 ## <a id="Cambria-Recycling-Center">Cambria Recycling Center</a>
 
@@ -913,7 +913,7 @@
 - **Sitio web:** [careforsenioranddisabledanimals.org](https://careforsenioranddisabledanimals.org/)
 - **Teléfono:** [831-277-3800](tel:+1-831-277-3800)
 - **Correo electrónico:** [csada@csadainc.com](mailto:csada@csadainc.com)
-- **Cómo obtener el servicio:** Pídale a su veterinario o refugio que se comunique con ellos para preguntarles si le ayudarán a pagar el tratamiento o la adopción de su mascota.
+- **Cómo acceder:** Pídale a su veterinario o refugio que se comunique con ellos para preguntarles si le ayudarán a pagar el tratamiento o la adopción de su mascota.
 
 ## <a id="CASA">CASA (Court Appointed Special Advocates)</a>
 
@@ -976,7 +976,7 @@
    - Oficina comercial: [800-421-2560](tel:+1-800-421-2560) o [805-685-9525](tel:+1-805-685-9525) <!-- Source: https://www.cencalhealth.org/contact-us/ -->
    - Inscripción: [877-227-3051](tel:+1-877-227-3051) <!-- Source: https://www.cencalhealth.org/health-plans/careconnect/how-to-apply/ -->
    - Servicios para miembros: [805-562-1698&#xA0;x1](tel:+1-805-562-1698;ext=1) o [877-814-1861](tel:+1-877-814-1861) (L–V, 8am–5pm) (TTY: [833-556-2560](tel:+1-833-556-2560)) <!-- Sources: https://www.cencalhealth.org/providers/calaim/housing-homelessness-incentive-program/ and https://www.cencalhealth.org/health-plans/careconnect/how-to-apply/ -->
-- **Cómo obtener el servicio:** Puede enviar una solicitud en línea a través de [Covered California](https://www.coveredca.com/) o puede obtener ayuda para solicitarla del [**Departamento de Servicios Sociales del Condado de SLO**](#SLO-County-Department-of-Social-Services) <!-- Source: https://www.cencalhealth.org/contact-us/ -->
+- **Cómo acceder:** Puede enviar una solicitud en línea a través de [Covered California](https://www.coveredca.com/) o puede obtener ayuda para solicitarla del [**Departamento de Servicios Sociales del Condado de SLO**](#SLO-County-Department-of-Social-Services) <!-- Source: https://www.cencalhealth.org/contact-us/ -->
 - Notas:
    - el punto de entrada para “CalAIM”
    - un punto de entrada para [**Enhanced Care Management**](#Enhanced-Care-Management)
@@ -993,7 +993,7 @@
 - **Teléfono:** [805-703-2120](tel:+1-805-703-2120) <!-- Source: https://centerforautism.com/locations/san-luis-obispo-california/ -->
 - **Correo electrónico:** [Info@centerforautism.com](mailto:Info@centerforautism.com) <!-- Source: https://centerforautism.com/locations/san-luis-obispo-california/ -->
 - **Horario:** L–V 8am–7pm, S 9am–4pm <!-- Source: https://centerforautism.com/locations/san-luis-obispo-california/ -->
-- **Cómo obtener el servicio:**
+- **Cómo acceder:**
    - Inscríbase en [esta página web](https://admissions.centerforautism.com/)
    - o llame al [877-448-4747](tel:+1-877-448-4747) <!-- Source: https://centerforautism.com/contact/ -->
    - o envíe un correo a [CARDEnrollment@centerforautism.com](mailto:cardenrollment@centerforautism.com) <!-- Source: https://centerforautism.com/contact/ -->
@@ -1011,7 +1011,7 @@
 | <a href="#" class="map-link" data-lat="35.290116" data-lon="-120.653550" data-zoom="17" data-label="The Center">705 Grand Ave., SLO</a> | [805-544-2478](tel:+1-805-544-2478) | L–V 8:30am–5:30pm <!-- Source: https://capslo.org/the-center/ --> |
 | Health Care on Wheels: <a href="#" class="map-link" data-lat="35.256218" data-lon="-120.672031" data-zoom="17" data-label="40 Prado Homeless Services Center">40 Prado Rd., SLO</a> | [805-544-2478](tel:+1-805-544-2478) | Viernes |
 
-- **Cómo obtener el servicio:** Se aceptan visitas sin cita previa, pero se recomiendan citas. <!-- Source: https://capslo.org/the-center/ -->
+- **Cómo acceder:** Se aceptan visitas sin cita previa, pero se recomiendan citas. <!-- Source: https://capslo.org/the-center/ -->
 - Notas:
    - operado por [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO)
    - clínica para adolescentes el martes 3–6pm, el viernes 3–5:30pm en Arroyo Grande
@@ -1023,7 +1023,7 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="34.953354" data-lon="-120.437487" data-zoom="17" data-label="CCADRC">105 N. Lincoln St., Santa Maria</a>
 - **Teléfono:** [805-842-5148](tel:+1-805-842-5148)
 - **Horario:** L–V 8am–5pm (cerrado mediodía–1pm)
-- **Cómo obtener el servicio:** se aceptan visitas sin cita previa, pero es mejor llamar antes.
+- **Cómo acceder:** se aceptan visitas sin cita previa, pero es mejor llamar antes.
 - Notas:
    - un socio en [**Access Central Coast**](#Access-Central-Coast)
    - operado por [**Family Service Agency**](#Family-Service-Agency)
@@ -1033,7 +1033,7 @@
 - **Sitio web:** [ccatc.org](https://ccatc.org/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.258145" data-lon="-120.692577" data-zoom="17" data-label="CCATC">11491 Los Osos Valley Rd. #202, SLO</a> <!-- Source: https://ccatc.org/contact-us/ -->
 - **Teléfono:** [805-549-7420](tel:+1-805-549-7420) <!-- Source: https://ccatc.org/contact-us/ --> (TTY: [805-549-7424](tel:+1-805-549-7424))
-- **Cómo obtener el servicio:** llame para hacer una cita
+- **Cómo acceder:** llame para hacer una cita
 
 ## <a id="Central-Coast-Autism-Spectrum-Center">Central Coast Autism Spectrum Center</a>
 
@@ -1074,7 +1074,7 @@
 - **Horario:**
    - Grover Beach: L–V, 2–3:30pm
    - Oceano: Mi 1–2pm
-- **Cómo obtener el servicio:**
+- **Cómo acceder:**
    - para distribuciones de comida para mascotas, venga a las ubicaciones durante el horario de operación, o llámelos para opciones de entrega
    - para atención veterinaria de emergencia, llame, luego un administrador de casos realiza una entrevista para la calificación del “Emergency Vet Care Program” y referencias veterinarias
 -->
@@ -1113,7 +1113,7 @@
    - <a href="#" class="map-link" data-lat="35.276497" data-lon="-120.662980" data-zoom="17" data-label="El Centro de Consejería Comunitaria">676 Pismo St., SLO</a> <!-- Source: https://www.cccslo.org/locations.php -->
 - **Teléfono:** [805-543-7969](tel:+1-805-543-7969) <!-- Source: https://www.cccslo.org/what-we-do.php --->
 - **Horario:** L–V 9am–6pm <!-- Source: https://www.cccslo.org/locations.php -->
-- **Cómo obtener el servicio:** Llama para concertar una cita o utiliza su [formulario de contacto](https://www.cccslo.org/locations.php) <!-- Source: https://www.cccslo.org/locations.php -->
+- **Cómo acceder:** Llama para concertar una cita o utiliza su [formulario de contacto](https://www.cccslo.org/locations.php) <!-- Source: https://www.cccslo.org/locations.php -->
 
 ## <a id="Health-Projects-Center">Centro de Proyectos de Salud</a>
 
@@ -1122,8 +1122,8 @@
 - **Teléfono:**
    - [800-624-8304](tel:+1-800-624-8304) <!-- Source: https://www.hpcn.org/contact -->
    - [831-459-6639](tel:+1-831-459-6639) (Programa de Servicios Multipropósito para Personas Mayores) <!-- Source: https://www.hpcn.org/mssp -->
-- **Horario:** M–F 9am–5pm <!-- Source: https://www.hpcn.org/contact -->
-- **Cómo obtener el servicio:** Atención presencial solo con cita previa. Llame o utilice [el formulario de contacto de la web](https://www.hpcn.org/contact). <!-- Source: https://www.hpcn.org/contact -->
+- **Horario:** L–V 9am–5pm <!-- Source: https://www.hpcn.org/contact -->
+- **Cómo acceder:** Atención presencial solo con cita previa. Llame o utilice [el formulario de contacto de la web](https://www.hpcn.org/contact). <!-- Source: https://www.hpcn.org/contact -->
 - Notas:
    - ofrece [**Administración de la Atención Mejorada**](#Enhanced-Care-Management) <!-- Source: https://www.hpcn.org/ecm -->
    - ofrece “Programa de Servicios Multipropósito para Personas Mayores” (MSSP) <!-- Source: https://www.hpcn.org/mssp -->
@@ -1158,7 +1158,7 @@
 - **Sitio web:** [childrensresource.org](https://www.childrensresource.org/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.275653" data-lon="-120.644484" data-zoom="17" data-label="Child Development Resource Center">1720 Bishop St., SLO</a> <!-- Source: https://www.childrensresource.org/ -->
 - **Teléfono:** [805-544-0801](tel:+1-805-544-0801) <!-- Source: https://www.childrensresource.org/ -->
-- **Cómo obtener el servicio:** Complete [una solicitud](https://www.childrensresource.org/regristration) u obtenga una referencia de servicios de bienestar infantil o de un proveedor legal, médico, de servicios sociales o de refugio de emergencia. La matrícula se basa en una escala móvil según los ingresos. Hay ayuda financiera disponible.
+- **Cómo acceder:** Complete [una solicitud](https://www.childrensresource.org/regristration) u obtenga una referencia de servicios de bienestar infantil o de un proveedor legal, médico, de servicios sociales o de refugio de emergencia. La matrícula se basa en una escala móvil según los ingresos. Hay ayuda financiera disponible.
 <!-- Note: Hours of operation not publicly listed (as of October 2025); contact directly for hours -->
 
 ## <a id="Child-Support-Services">Child Support Services</a>
@@ -1219,7 +1219,7 @@
 - **Sitio web:** [slocountyparks.com/camp/coastal-dunes](https://slocountyparks.com/camp/coastal-dunes/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.113119" data-lon="-120.625704" data-zoom="16" data-label="Coastal Dunes RV Park">1001 Pacific Blvd., Oceano</a>
 - **Teléfono:**
-   - oficina de guardabosques del parque [805-781-4900](tel:+1-805-781-4900) <!-- Source: https://slocountyparks.com/camp/coastal-dunes/ --> L–J 8am–4:30pm; F–D 8am–6pm
+   - oficina de guardabosques del parque [805-781-4900](tel:+1-805-781-4900) <!-- Source: https://slocountyparks.com/camp/coastal-dunes/ --> L–J 8am–4:30pm; V–D 8am–6pm
    - Reservas: [805-781-5930](tel:+1-805-781-5930)
 
 ## <a id="CoastHills-Credit-Union">CoastHills Credit Union</a>
@@ -1319,8 +1319,8 @@
 | <a href="#" class="map-link" data-lat="35.553046" data-lon="-120.721773" data-zoom="17" data-label="Community Health Centers of the Central Coast">292 Posada Ln., Templeton</a> | [805-542-6701](tel:+1-805-542-6701) | Salud de la mujer: L–V 8am–5:30pm |
 
 - **Teléfono:** [866-614-4636](tel:+1-866-614-4636) <!-- Source: https://www.communityhealthcenters.org/about/contact-us/ -->
-   - Text: [805-361-8400](sms:+1-805-361-8400) <!-- Source: https://www.communityhealthcenters.org/about/contact-us/ -->
-- **Cómo obtener el servicio:** Los centros de atención inmediata o de urgencias aceptan pacientes sin cita previa. De lo contrario, solicite una cita.
+   - Texto: [805-361-8400](sms:+1-805-361-8400) <!-- Source: https://www.communityhealthcenters.org/about/contact-us/ -->
+- **Cómo acceder:** Los centros de atención inmediata o de urgencias aceptan pacientes sin cita previa. De lo contrario, solicite una cita.
    - Acepta pagos privados, seguros completos y parciales, Medi-Cal y Medicare. También ofrece una escala móvil de tarifas según los ingresos y el tamaño de la familia para personas sin seguro médico. <!-- Source: https://www.communityhealthcenters.org/patient-resources/payment-options-test/ -->
 - Notas:
    - También opera [**Healthcare for the Homeless Program**](#HCHP) en el [**40 Prado Homeless Services Center**](#40-Prado)
@@ -1334,7 +1334,7 @@
 - **Teléfono:** [805-925-8000](tel:+1-805-925-8000) <!-- Source: https://partnersincaring.org/ -->
 - **Correo electrónico:** [info@partnersincaring.org](mailto:info@partnersincaring.org) <!-- Source: https://partnersincaring.org/ -->
 - **Horario:** L–V 8:30am–5pm <!-- Source: https://partnersincaring.org/ -->
-- **Cómo obtener el servicio:** Complete los formularios de incorporación de clientes (que se pueden realizar a través de su sitio web) para acceder a los servicios. <!-- Source: https://partnersincaring.org/our-services/ -->
+- **Cómo acceder:** Complete los formularios de incorporación de clientes (que se pueden realizar a través de su sitio web) para acceder a los servicios. <!-- Source: https://partnersincaring.org/our-services/ -->
 - Nota: opera en Nipomo y el área de Five Cities, además del condado de Santa Bárbara.
 
 ## Community Safe Parking Program
@@ -1351,7 +1351,7 @@
    - [805-474-2062](tel:+1-805-474-2062) (South County)
    - [805-226-3249](tel:+1-805-226-3249) (North County)
 - **Horario:** L–V, 8am–5pm
-- **Cómo obtener el servicio:** se aceptan visitas sin cita
+- **Cómo acceder:** se aceptan visitas sin cita
    - obtener una referencia del [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services)
 - Notas:
    - es operado por [**Community Action Partnership San Luis Obispo**](#CAPSLO)
@@ -1360,7 +1360,7 @@
 
 ## <a id="CES">Coordinated Entry System (CES)</a>
 
-- **Cómo obtener el servicio:**
+- **Cómo acceder:**
    - South County: Contacta con [**5Cities Homeless Coalition**](#5CHC)
    - en todo el condado: Contacta con [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services)
    - O iniciar contacto a través de otras agencias participantes como [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO), [**Transitions Mental Health Association (TMHA)**](#TMHA), [**Good Samaritan Shelter**](#Good-Samaritan-Shelter), [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services) o [**SLO County Health Department**](#SLO-County-Health-Department)
@@ -1470,7 +1470,7 @@
       - [800-952-5544](tel:+1-800-952-5544) (voz) <!-- Source: https://www.dor.ca.gov/Home/ContactUs -->
       - [916-324-1313](tel:+1-916-324-1313) (voz) <!-- Source: https://www.dor.ca.gov/Home/ContactUs -->
       - [916-558-5673](tel:+1-916-558-5673) (TTY) <!-- Source: https://www.dor.ca.gov/Home/ContactUs -->
-- **Cómo obtener el servicio:** No se aceptan visitas sin cita previa. Llámelos para programar una orientación.
+- **Cómo acceder:** No se aceptan visitas sin cita previa. Llámelos para programar una orientación.
 - Nota: Pueden derivarte al programa de “Supported Employment”
 
 ## Department of Motor Vehicles (DMV)
@@ -1562,7 +1562,7 @@
    - <a href="#" class="map-link" data-lat="35.645387" data-lon="-120.687569" data-zoom="17" data-label="El Camino Homeless Organization">1134 Black Oak Dr., Paso Robles</a> <!-- Source: https://www.echoshelter.org/pasorobles -->
 - **Teléfono:** [805-462-FOOD](tel:+1-805-462-3663) <!-- Source: https://www.echoshelter.org/contact -->
 - **Correo electrónico:** [wlewis@echoshelter.org](mailto:wlewis@echoshelter.org) <!-- Source: https://www.echoshelter.org/contact -->
-- **Cómo obtener el servicio:**
+- **Cómo acceder:**
    - Para vivienda de transición, comuníquese con ECHO para ingresar en una lista de espera; para cenas, duchas y lavandería, solo asista a tiempo.
    - Inscripción para camas en refugios de emergencia únicamente en la ubicación de Paso Robles, 4:30–5:30pm <!-- Source: https://www.echoshelter.org/pasorobles -->
 - Notas:
@@ -1586,7 +1586,7 @@
 - **Teléfono:** [805-489-2504](tel:+1-805-489-2504)
 - **Correo electrónico:** [Elks2504@gmail.com](Elks2504@gmail.com)
 - **Horario:** L–J 9am–4pm
-- **Cómo obtener el servicio:** Se aceptan visitas sin cita, but it’s better to call ahead
+- **Cómo acceder:** Se aceptan visitas sin cita, but it’s better to call ahead
 -->
 
 ## <a id="Employment-Development-Department">Employment Development Department</a>
@@ -1626,7 +1626,7 @@
 - **Sitio web:** [aao.org/eyecare-america](https://aao.org/eyecare-america)
 - **Teléfono:** [877-887-6327](tel:+1-877-887-6327) (L–V 8am–2pm) <!-- Source: https://www.aao.org/eyecare-america -->
 - **Correo electrónico:** [eyecareamerica@aao.org](mailto:eyecareamerica@aao.org) <!-- Source: https://www.aao.org/eyecare-america -->
-- **Cómo obtener el servicio:** Para comenzar, complete un cuestionario en su sitio web.
+- **Cómo acceder:** Para comenzar, complete un cuestionario en su sitio web.
 
 ## <a id="Family-and-Industrial-Medical-Center">Family and Industrial Medical Center</a>
 
@@ -1641,7 +1641,7 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.236909" data-lon="-120.629489" data-zoom="17" data-label="Family Care">1255 Kendall Rd., SLO</a> <!-- Source: https://fcni.org -->
 - **Teléfono:** [805-781-3535](tel:+1-805-781-3535) <!-- Source: https://fcni.org -->
 - **Correo electrónico:** [Contact@fcni.org](mailto:Contact@fcni.org) <!-- Source: https://fcni.org -->
-- **Cómo obtener el servicio:** Debe ser elegible de acuerdo con las pautas del [**Department of Social Services**](#SLO-County-Department-of-Social-Services) y debe tener una referencia de una agencia del Condado. <!-- Source: email from Sarah Davenport of FCNI 12/15/25 -->
+- **Cómo acceder:** Debe ser elegible de acuerdo con las pautas del [**Department of Social Services**](#SLO-County-Department-of-Social-Services) y debe tener una referencia de una agencia del Condado. <!-- Source: email from Sarah Davenport of FCNI 12/15/25 -->
 - Nota: opera [**Housing Support Program (HSP)**](#Housing-Support-Program) <!-- Source: https://fcni.org/how-we-help/ensuring-stability/ -->
 
 ## FamilyPACT
@@ -1690,7 +1690,7 @@
 
 ## <a id="Food-Not-Bombs">Food Not Bombs</a>
 
-- **Social media:**
+- **Redes sociales:**
    - Facebook: [facebook.com/FoodNotBombsSLO](https://www.facebook.com/FoodNotBombsSLO/)
    - Instagram: [@foodnotbombs_slo](https://instagram.com/foodnotbombs_slo)
 - **Correo electrónico:** [slofoodnotbombs@gmail.com](mailto:slofoodnotbombs@gmail.com) <!-- Source: https://www.google.com/maps/d/u/0/viewer?mid=1KVbOaPBP2Xh1zk59DS9nI-BjjYnrwtwD&hl=en_US&ll=37.86769083204774%2C-118.11640276136268&z=6 -->
@@ -1721,7 +1721,7 @@
 - **Teléfono:** [805-316-4266](tel:+1-805-316-4266)
 - **Correo electrónico:** [hello@frontporchslo.org](mailto:hello@frontporchslo.org) <!-- Source: https://www.frontporchslo.org/ -->
 - **Horario:** L–J 7am–10pm, V 7am–4pm, D 7am–5pm (dependiendo de la disponibilidad de voluntarios; es probable que esté cerrado durante las vacaciones de Cal Poly.) <!-- Source: visited in person and saw those hours taped to the door -->
-- **Cómo obtener el servicio:** orientado a estudiantes de Cuesta College o Cal Poly, pero “Todos son bienvenidos.” <!-- Source: https://www.frontporchslo.org/ -->
+- **Cómo acceder:** orientado a estudiantes de Cuesta College o Cal Poly, pero “Todos son bienvenidos.” <!-- Source: https://www.frontporchslo.org/ -->
 
 ## <a id="SLO-Noor-Foundation">La Fundación SLO Noor</a>
 
@@ -1747,7 +1747,7 @@
 - Unidad móvil de salud primaria
    - **Teléfono:** [805-439-1797](tel:+1-805-439-1797) <!-- Source: https://www.slonoorfoundation.org/mhc -->
    - **Ubicaciones:** Atascadero, Nipomo, Oceano, Paso Robles <!-- Source: https://www.slonoorfoundation.org/mhc -->
-- **Cómo obtener el servicio:**
+- **Cómo acceder:**
    - Solo con cita previa
    - Traiga un comprobante de ingresos y una copia de su declaración de impuestos sobre la renta más reciente a su primera cita.
 
@@ -1799,7 +1799,7 @@
    - Citas de admisión al refugio 8:30am–5pm L–V
    - El refugio abre a las 4:30pm diariamente
    - Oficinas administrativas abiertas 9am–5pm L–V <!-- Source: https://www.goodsamaritanshelter.org/who-we-are-1 -->
-- **Cómo obtener el servicio:** (refugio) Llame L–V 8:30am–4:00pm, o llegue sin cita 9am–3pm, para establecer una cita de admisión <!-- Source: https://www.goodsamaritanshelter.org/emegency-shelter-crisis-response -->
+- **Cómo acceder:** (refugio) Llame L–V 8:30am–4:00pm, o llegue sin cita 9am–3pm, para establecer una cita de admisión <!-- Source: https://www.goodsamaritanshelter.org/emegency-shelter-crisis-response -->
 - Notas:
    - opera [**Welcome Home Village**](#Welcome-Home-Village)
    - punto de entrada para el [**Coordinated Entry System (CES)**](#CES)
@@ -1840,7 +1840,7 @@
 - **Teléfono:** [805-543-5451](tel:+1-805-543-5451) <!-- Source: https://fpcslo.org/ -->
 - **Correo electrónico:** [churchoffice@fpcslo.org](mailto:churchoffice@fpcslo.org) <!-- Source: https://fpcslo.org/ -->
 - **Horario:** Primer y tercer miércoles a la 1pm <!-- Source: https://fpcslo.org/greenpastures -->
-- **Cómo obtener el servicio:** el sistema de lotería: Los primeros ocho nombres sorteados recibirán asistencia. Es necesario estar presente para participar. <!-- Source: https://fpcslo.org/greenpastures -->
+- **Cómo acceder:** el sistema de lotería: Los primeros ocho nombres sorteados recibirán asistencia. Es necesario estar presente para participar. <!-- Source: https://fpcslo.org/greenpastures -->
 
 ## <a id="Grover-Beach-Community-Services">Grover Beach Community Services</a>
 
@@ -1899,7 +1899,7 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.277121" data-lon="-120.667745" data-zoom="17" data-label="The Haven Thrift Store">532 Higuera St., SLO</a> <!-- Source: https://thehavenag.com/ -->
 - **Teléfono:** [805-858-0963](tel:+1-805-858-0963) <!-- Source: https://thehavenag.com/ -->
 - **Correo electrónico:** [thehavenslo@gmail.com](mailto:thehavenslo@gmail.com) <!-- Source: https://thehavenag.com/ -->
-- **Horario:** L–V 11am–5pm, Sa 10am–5pm <!-- Source: https://thehavenag.com/ -->
+- **Horario:** L–V 11am–5pm, S 10am–5pm <!-- Source: https://thehavenag.com/ -->
 
 ## <a id="Healing-and-Restoration-Campus">Healing and Restoration Campus</a>
 
@@ -1949,7 +1949,7 @@
    - <a href="#" class="map-link" data-lat="34.953354" data-lon="-120.437487" data-zoom="17" data-label="HiCAP">105 N. Lincoln St., Santa Maria</a>
 - **Teléfono:** [805-842-5148](tel:+1-805-842-5148) <!-- Source: https://aging.fsacares.org/programs/medicare-counseling/request-an-appointment/ -->
 - **Correo electrónico:** [hicap@fsacares.org](mailto:hicap@fsacares.org) <!-- Source: https://aging.fsacares.org/programs/medicare-counseling/ -->
-- **Cómo obtener el servicio:** Solicita cita por teléfono o visitando la web.
+- **Cómo acceder:** Solicita cita por teléfono o visitando la web.
 
 ## <a id="Homeless-Outreach-Full-Service-Partnership">Homeless Outreach Full Service Partnership</a>
 
@@ -1958,7 +1958,7 @@
    - TMHA: [805-540-6500](tel:+1-805-540-6500) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/mental-health-adult-services/homeless-outreach-full-service-partnership -->
    - Línea de acceso a la salud conductual: [800-838-1361](tel:+1-800-838-1361) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/mental-health-adult-services/homeless-outreach-full-service-partnership -->
 - **Correo electrónico:** [info@t-mha.org](mailto:info@t-mha.org) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/mental-health-adult-services/homeless-outreach-full-service-partnership -->
-- **Cómo obtener el servicio:** Contácte a [**Transitions Mental Health Association**](#TMHA) al número de teléfono o dirección de correo electrónico indicados anteriormente. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/mental-health-adult-services/homeless-outreach-full-service-partnership -->
+- **Cómo acceder:** Contácte a [**Transitions Mental Health Association**](#TMHA) al número de teléfono o dirección de correo electrónico indicados anteriormente. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/mental-health-adult-services/homeless-outreach-full-service-partnership -->
 
 ## <a id="HomeShare-SLO">HomeShare SLO</a>
 
@@ -2005,7 +2005,7 @@
 - **Sitio web:** [housekeys.org](https://www.housekeys.org)
 - **Teléfono:** [877-460-5397](tel:+1-877-460-5397) <!-- Source: https://www.housekeys19.com/ -->
 - **Correo electrónico:** [customerservice@housekeys.org](mailto:customerservice@housekeys.org) <!-- Source: https://www.housekeys19.com/ -->
-- **Cómo obtener el servicio:** Crea una cuenta en MyHouseKeys para participar en sorteos y recibir notificaciones sobre unidades disponibles.
+- **Cómo acceder:** Crea una cuenta en MyHouseKeys para participar en sorteos y recibir notificaciones sobre unidades disponibles.
 
 ## <a id="HASLO">Housing Authority of SLO (HASLO)</a>
 
@@ -2014,7 +2014,7 @@
 - **Teléfono:** [805-543-4478](tel:+1-805-543-4478) <!-- https://www.haslo.org/contact -->
 - **Correo electrónico:** [info@haslo.org](mailto:info@haslo.org) <!-- https://www.haslo.org/contact -->
 - **Horario:** L–J 8am–5pm (también abierto cada viernes alternativo) <!-- https://www.haslo.org/contact -->
-- **Cómo obtener el servicio:** Envíe una solicitud en papel para ingresar a la lista de espera de apartamentos asequibles
+- **Cómo acceder:** Envíe una solicitud en papel para ingresar a la lista de espera de apartamentos asequibles
 - Notas:
    - opera “Halcyon Collective” (Arroyo Grande)
    - opera “Macadero Gardens” (Atascadero)
@@ -2040,7 +2040,7 @@
 
 ## <a id="Housing-Now">Housing Now</a>
 
-- **Cómo obtener el servicio:** via the [**Coordinated Entry System (CES)**](#CES)
+- **Cómo acceder:** via the [**Coordinated Entry System (CES)**](#CES)
 - Notas:
    - anteriormente conocido como “50 Now” y “70 Now”
    - operado por [**Transitions Mental Health Association (TMHA)**](#TMHA)
@@ -2052,7 +2052,7 @@
 - **Teléfono:** [805-781-3535](tel:+1-805-781-3535)  <!-- Source: https://fcni.org/ -->
 - **Correo electrónico:** [Contact@fcni.org](mailto:Contact@fcni.org) <!-- Source: https://fcni.org/ -->
 - **Horario:** L–V 8:30am–5pm
-- **Cómo obtener el servicio:** Obtenga una referencia de un especialista en recursos de empleo del [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services)
+- **Cómo acceder:** Obtenga una referencia de un especialista en recursos de empleo del [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services)
 - Notas:
    - operado por [**Family Care Network**](#Family-Care-Network)
    - puede hacer referencias a [**Programa para Personas sin Hogar con Fragilidad Médica**](#Medically-Fragile-Homeless-Program)
@@ -2062,7 +2062,7 @@
 - **Sitio web:** [immigranthopeag.org](https://immigranthopeag.org/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.118232" data-lon="-120.592895" data-zoom="17" data-label="Immigrant Hope">995 E. Grand Ave., Arroyo Grande</a> <!-- Source: https://immigranthopeag.org/ -->
 - **Teléfono:** [805-221-4319](tel:+1-805-221-4319) <!-- Source: https://immigranthopeag.org/ -->
-- **Cómo obtener el servicio:** Llama, visita la oficina o utiliza su [formulario de contacto web](https://immigranthopeag.org/contact-us/)
+- **Cómo acceder:** Llama, visita la oficina o utiliza su [formulario de contacto web](https://immigranthopeag.org/contact-us/)
 
 ## <a id="Immigrant-Legal-Defense">Immigrant Legal Defense (ILD)</a>
 
@@ -2070,7 +2070,7 @@
 - **Ubicación:** Cal Poly Dream Center, <a href="#" class="map-link" data-lat="35.297413" data-lon="-120.655391" data-zoom="17" data-label="Cal Poly Dream Center">yakʔitʸutʸu, Building 172, Room H1‒46</a>
 - **Teléfono:** [805-756-6362](tel:+1-805-756-6362)
 - **Correo electrónico:** [info@ild.org](mailto:info@ild.org) <!-- Source: https://calendly.com/csulegalservices/ild?month=2025-12 -->
-- **Cómo obtener el servicio:** Programe citas a través de Calendly en [calendly.com/csulegalservices/ild](https://calendly.com/csulegalservices/ild) o a través del sitio web del Dream Center en [dreamcenter.calpoly.edu/LegalServices](https://dreamcenter.calpoly.edu/LegalServices)
+- **Cómo acceder:** Programe citas a través de Calendly en [calendly.com/csulegalservices/ild](https://calendly.com/csulegalservices/ild) o a través del sitio web del Dream Center en [dreamcenter.calpoly.edu/LegalServices](https://dreamcenter.calpoly.edu/LegalServices)
 
 ## Independent Living Resource Center (ILRC)
 
@@ -2086,7 +2086,7 @@
 ## <a id="Jewish-Family-Services">Jewish Family Services</a>
 
 - **Sitio web:** [jccslo.com/jewish-family-services.html](https://www.jccslo.com/jewish-family-services.html)
-- **Cómo obtener el servicio:** Use el formulario en línea; no pueden procesar solicitudes de asistencia por teléfono o correo electrónico
+- **Cómo acceder:** Use el formulario en línea; no pueden procesar solicitudes de asistencia por teléfono o correo electrónico
 
 ## <a id="Judson-Terrace">Judson Terrace</a>
 
@@ -2206,7 +2206,7 @@
 - **Horario:**
    - Atascadero: L–V 9am–5pm <!-- Source: https://linkslo.org/ -->
    - Paso Robles: L–J 9am–5pm, V 9am–12pm <!-- Source: https://linkslo.org/ -->
-- **Cómo obtener el servicio:** acepta auto-referencias, referencias escolares y referencias de agencias comunitarias
+- **Cómo acceder:** acepta auto-referencias, referencias escolares y referencias de agencias comunitarias
 - Notas:
    - operado por [**Centro para el Fortalecimiento Familiar (CFS)**](#CFS)
    - la oficina de Paso Robles forma parte del “Sistema de Cuidado SAFE” del condado de SLO; vea [**SLO County Behavioral Health**](#SLO-County-Behavioral-Health) <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/behavioral-health/all-behavioral-health-services/mental-health-youth-services/services-affirming-family-empowerment-(safe) -->
@@ -2219,7 +2219,7 @@
 - **Sitio web:** [catalog.slolibrary.org/tlc](https://catalog.slolibrary.org/tlc)
 - **Teléfono:** [805-781-5077](tel:+1-805-781-5077) <!-- Source: https://catalog.slolibrary.org/tlc -->
 - **Correo electrónico:** [TLCinfo@slolibrary.org](mailto:TLCinfo@slolibrary.org) <!-- Source: https://catalog.slolibrary.org/tlc -->
-- **Cómo obtener el servicio:** Envíe un formulario en [el sitio web de la biblioteca](https://catalog.slolibrary.org/tlc) <!-- Source: https://catalog.slolibrary.org/tlc -->
+- **Cómo acceder:** Envíe un formulario en [el sitio web de la biblioteca](https://catalog.slolibrary.org/tlc) <!-- Source: https://catalog.slolibrary.org/tlc -->
 - Nota: programa de [**SLO County Public Libraries**](#SLO-County-Public-Libraries)
 
 ## <a id="Literacy-For-Life">Literacy For Life</a>
@@ -2238,7 +2238,7 @@
 - **Teléfono:** [805-461-1504](tel:+1-805-461-1504) <!-- Source: https://alffoodpantry.org/ -->
 - **Correo electrónico:** [contact@alffoodpantry.org](mailto:contact@alffoodpantry.org) <!-- Source: https://alffoodpantry.org/ -->
 - **Horario** (despensa de alimentos): L–V 1–3pm <!-- Source: https://alffoodpantry.org/need-food -->
-- **Cómo obtener el servicio:** No necesita cita. <!-- Source: https://alffoodpantry.org/need-food -->
+- **Cómo acceder:** No necesita cita. <!-- Source: https://alffoodpantry.org/need-food -->
   Los clientes nuevos deben traer una identificación con foto y un comprobante de domicilio. <!-- Source: https://alffoodpantry.org/need-food -->
   Solo para personas que viven en el área de Atascadero / Templeton / Creston / Santa Margarita / California Valley. <!-- Source: https://alffoodpantry.org/need-food -->
 - Notas:
@@ -2350,7 +2350,7 @@
 - **Teléfono:** [805-541-3312](tel:+1-805-541-3312) <!-- Source: https://mealsthatconnect.org/en/ -->
 - **Correo electrónico:** [info@mealsthatconnect.org](mailto:info@mealsthatconnect.org) <!-- Source: https://mealsthatconnect.org/en/ -->
 - **Horario:** (varía según el sitio)
-- **Cómo obtener el servicio:** abierto a personas de 60 años y mayores; complete una solicitud <!-- Source: https://mealsthatconnect.org/en/how-meals-work/#eligibility -->
+- **Cómo acceder:** abierto a personas de 60 años y mayores; complete una solicitud <!-- Source: https://mealsthatconnect.org/en/how-meals-work/#eligibility -->
 
 ## <a id="Medi-Cal">Medi-Cal</a>
 
@@ -2550,7 +2550,7 @@
 - **Teléfono:** [805-466-5404](tel:+1-805-466-5404) <!-- Source: https://cfsslo.org/north-county-neighboraid/ -->
 - **Correo electrónico:** [info@NoCoNeighborAid.org](mailto:info@NoCoNeighborAid.org) <!-- Source: https://cfsslo.org/north-county-neighboraid/ -->
 - **Horario:** Con cita previa
-- **Cómo obtener el servicio:** Haga una solicitud usando su [formulario web](https://cfsslo.org/north-county-neighboraid/)
+- **Cómo acceder:** Haga una solicitud usando su [formulario web](https://cfsslo.org/north-county-neighboraid/)
 - Nota: Iniciativa comunitaria gestionada por [**Centro para el Fortalecimiento Familiar (CFS)**](#CFS)
 
 ## <a id="North-County-Paws-Cause">North County Paws Cause</a>
@@ -2564,7 +2564,7 @@
 
 - **Sitio web:** [https://slocountyparks.com/camp/oceano/](https://slocountyparks.com/camp/oceano/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.104656" data-lon="-120.625624" data-zoom="17" data-label="Oceano Campground">494 Air Park Dr., Oceano</a>
-- **Teléfono:** [805-781-4900](tel:+1-805-781-4900) <!-- Source: https://slocountyparks.com/camp/oceano/ --> L–J 8am–4:30pm; F–D 8am–6pm, [805-781-5930](tel:+1-805-781-5930) (reservas)
+- **Teléfono:** [805-781-4900](tel:+1-805-781-4900) <!-- Source: https://slocountyparks.com/camp/oceano/ --> L–J 8am–4:30pm; V–D 8am–6pm, [805-781-5930](tel:+1-805-781-5930) (reservas)
 
 ## Office of Emergency Services
 
@@ -2584,7 +2584,7 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.276474" data-lon="-120.663915" data-zoom="17" data-label="Outreach and Engagement Services">1344 Nipomo St., SLO</a> <!-- Source: email from Cecil Hale 5 Jan 2026 -->
 - **Teléfono:** [805-543-0963](tel:+1-805-543-0963) <!-- Source: email from Cecil Hale 5 Jan 2026 -->
 - **Horario:** L–V 10am–3pm <!-- Source: email from Cecil Hale 5 Jan 2026 -->
-- **Cómo obtener el servicio:** Se aceptan visitas sin cita; los delincuentes sexuales registrados (290) no pueden ingresar al lugar.
+- **Cómo acceder:** Se aceptan visitas sin cita; los delincuentes sexuales registrados (290) no pueden ingresar al lugar.
 - Nota: operado por [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO)
 <!-- Note: No direct phone extension found (as of October 2025); program operated by CAPSLO -->
 
@@ -2611,7 +2611,7 @@
 
 - **Teléfono:** [805-543-3277](tel:+1-805-543-3277) <!-- Source: https://www.phpslo.org/ -->
 - **Correo electrónico:** [php@ucp-slo.org](mailto:php@ucp-slo.org) <!-- Source: https://www.phpslo.org/ -->
-- **Cómo obtener el servicio:** Llame o envíe un correo electrónico para preguntar sobre los servicios. <!-- Source: https://www.phpslo.org/en/referral/ -->
+- **Cómo acceder:** Llame o envíe un correo electrónico para preguntar sobre los servicios. <!-- Source: https://www.phpslo.org/en/referral/ -->
 - Notas:
    - Designado como Centro de Recursos Familiares (FRC, por sus siglas en inglés) y Centro de Empoderamiento Familiar (FEC); miembro de la red estatal [Family Resource Centers Network of California](https://frcnca.org/) <!-- Source: https://phpslo.org/en/about/ -->
    - Atiende a familias con niños con discapacidades o necesidades especiales, desde el nacimiento hasta la edad adulta <!-- Source: https://phpslo.org/en/about/ -->
@@ -2648,7 +2648,7 @@
 - **Teléfono:** [805-238-4015](tel:+1-805-238-4015) <!-- Source: https://pasoroblesha.org/ -->
 - **Correo electrónico:** [info@pasoroblesha.org](mailto:info@pasoroblesha.org) <!-- Source: https://pasoroblesha.org/ -->
 - **Horario:** L–V 9am–4:30pm (cerrado mediodía–1pm) <!-- Source: https://pasoroblesha.org/ -->
-- **Cómo obtener el servicio:** Llame o envíe correo electrónico
+- **Cómo acceder:** Llame o envíe correo electrónico
 - Notas:
    - opera propiedades de vivienda asequible incluyendo Oak Park 1–4, River Walk Terrace y Sunrise Villas <!-- Source: https://pasoroblesha.org/affordable-housing/ -->
    - ofrece servicios comunitarios incluyendo el [programa YouthWorks](https://pasoroblesha.org/community-services/youth-works/): capacitación laboral gratuita para jóvenes de 6 a 24 años en el norte del Condado de SLO <!-- Source: https://pasoroblesha.org/community-services/youth-works/ -->
@@ -2668,7 +2668,7 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.608089" data-lon="-120.655487" data-zoom="17" data-label="Paso Robles Senior Center">270 Scott St., Paso Robles</a> <!-- Source: https://www.prcity.com/293/Senior-Services -->
 - **Teléfono:** [805-237-3880](tel:+1-805-237-3880)<!-- Source: https://www.prcity.com/293/Senior-Services -->
 - **Horario:** L–V 8am–5pm <!-- Source: https://www.prcity.com/293/Senior-Services -->
-   - Despensa de alimentos: Segundo y cuarto Martes del mes a las 10am <!-- Source: https://www.prcity.com/293/Senior-Services -->
+   - Despensa de alimentos: Segundo y cuarto martes del mes a las 10am <!-- Source: https://www.prcity.com/293/Senior-Services -->
 - Notas:
    - un sitio de servicio de almuerzo para [**Meals that Connect**](#Meals-that-Connect) <!-- Source: https://www.prcity.com/293/Senior-Services -->
    - un sitio de despensa y distribución de cajas de alimentos de [**SLO Food Bank**](#SLO-Food-Bank) <!-- Source: https://www.prcity.com/293/Senior-Services -->
@@ -2720,7 +2720,7 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.256164" data-lon="-120.672655" data-zoom="17" data-label="People’s Kitchen">40 Prado Road, SLO</a> <!-- Source: https://www.slopeopleskitchen.org/serving-info -->
 - **Correo electrónico:** [mnparker539@gmail.com](mailto:mnparker539@gmail.com) <!-- Source: https://www.slopeopleskitchen.org/contact-us -->
 - **Horario:** Diariamente al mediodía <!-- Source: https://www.slopeopleskitchen.org/serving-info -->
-- **Cómo obtener el servicio:** Venga durante el horario de servicio. <!-- Source: https://www.slopeopleskitchen.org/serving-info -->
+- **Cómo acceder:** Venga durante el horario de servicio. <!-- Source: https://www.slopeopleskitchen.org/serving-info -->
 
 ## <a id="Peoples-Self-Help-Housing">Peoples’ Self-Help Housing</a>
 
@@ -2729,7 +2729,7 @@
 - **Teléfono:** [805-781-3088](tel:+1-805-781-3088) <!-- Source: https://www.pshhc.org/ -->
 - **Correo electrónico:** [leasing@pshhc.org](mailto:leasing@pshhc.org) <!-- Source: https://www.pshhc.org/ -->
 - **Horario:** L–V 8am–5pm
-- **Cómo obtener el servicio:** Envíe una solicitud de alquiler en su sitio web, o descárguela, complétela y envíela por correo electrónico, correo postal o en persona <!-- Source: https://www.pshhc.org/apply/ -->
+- **Cómo acceder:** Envíe una solicitud de alquiler en su sitio web, o descárguela, complétela y envíela por correo electrónico, correo postal o en persona <!-- Source: https://www.pshhc.org/apply/ -->
 - Notas:
    - opera “Broad Street Place”
    - opera “Sea Breeze Apartments”
@@ -2849,7 +2849,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Teléfono:** [805-541-3367](tel:+1-805-541-3367), [805-541-3367](sms:+1-805-541-3367) <!-- Source: https://www.ppsslo.org/blank -->
 - **Correo electrónico:** [info@ppsslo.org](mailto:info@ppsslo.org) <!-- Source: https://www.ppsslo.org/blank -->
 - **Horario:** L–V 10am–3pm <!-- Source: https://www.ppsslo.org/blank -->
-- **Cómo obtener el servicio:** Sólo con cita previa; llame o envíe mensaje de texto para hacer una cita <!-- Source: https://www.ppsslo.org/blank -->
+- **Cómo acceder:** Sólo con cita previa; llame o envíe mensaje de texto para hacer una cita <!-- Source: https://www.ppsslo.org/blank -->
 
 ## <a id="Medically-Fragile-Homeless-Program">Programa para Personas sin Hogar con Fragilidad Médica</a>
 
@@ -2868,7 +2868,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Teléfono:**
    - [805-544-4004](tel:+1-805-544-4004) (principal 40 Prado)
    - [805-459-1073](tel:+1-805-459-1073) (Sam Neal, Outreach & Engagement Supervisor) <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-- **Cómo obtener el servicio:** Debe primero completar la admisión en [**40 Prado Homeless Services Center**](#40-Prado), luego será referido al programa rotativo caso por caso
+- **Cómo acceder:** Debe primero completar la admisión en [**40 Prado Homeless Services Center**](#40-Prado), luego será referido al programa rotativo caso por caso
 - **Horario:** 7pm–7am solo durante la noche
 
 ## Public Health Department
@@ -2890,7 +2890,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
    - [dreyes@capslo.org](mailto:dreyes@capslo.org) <!-- Source: https://capslo.org/rcp/ -->
    - [rcp40prado@capslo.org](mailto:rcp40prado@capslo.org) <!-- Source: https://capslo.org/rcp/ -->
 - **Horario:** 24/7 <!-- Source: https://capslo.org/rcp/ -->
-- **Cómo obtener el servicio:** Debe ser referido por un profesional médico <!-- Source: https://capslo.org/rcp/ -->
+- **Cómo acceder:** Debe ser referido por un profesional médico <!-- Source: https://capslo.org/rcp/ -->
 
 ## <a id="Recycle-101">Recycle 101</a>
 
@@ -2962,7 +2962,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
       - LyonHeart Place (San Luis Obispo): Programa de vivienda de reingreso para hombres en libertad condicional estatal con Joseph House y Francis House proporcionando un ambiente estructurado clínicamente y de apoyo <!-- Source: https://restorativepartners.org/housing/ -->
       - **Teléfono:** [805-234-9074](tel:+1-805-234-9074)
       - **Correo electrónico:** [housing@restorativepartners.org](mailto:housing@restorativepartners.org) <!-- Source: https://restorativepartners.org/contact/ -->
-      - **Cómo obtener el servicio:** contacte a Restorative Partners para agregarse a la lista de espera
+      - **Cómo acceder:** contacte a Restorative Partners para agregarse a la lista de espera
 
 ## <a id="Ride-On-Transportation">Ride-On Transportation</a>
 
@@ -2975,7 +2975,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - Veterans Express Shuttle
    - **Teléfono:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: https://www.ride-on.org/ride-on-veterans-express-shuttle.php -->
 - **Horario:** L–V 6:30am–5:00pm (phone hours) <!-- Source: https://www.ride-on.org/ride-on-ride-request.php -->
-- **Cómo obtener el servicio:** Llame, o [envíe una solicitud de viaje en línea](https://www.ride-on.org/ride-on-ride-request.php)
+- **Cómo acceder:** Llame, o [envíe una solicitud de viaje en línea](https://www.ride-on.org/ride-on-ride-request.php)
 
 ## RISE
 
@@ -3011,7 +3011,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 <!-- Oceano phone corrected 15 Sept. 2026 from 805-474-3900 (a transposition error) to 805-474-3690, which is the number given both on https://capslo.org/s-a-f-e-family-resource-centers/ and on the county's SAFE System of Care page. -->
 <!-- The county's SAFE System of Care page still gives the old Oceano address (1511 19th St.) as of 15 Sept. 2026; capslo.org and CAPSLO staff say 1425 19th St. -->
 - **Correo electrónico:** [southcountysafe@capslo.org](mailto:southcountysafe@capslo.org) <!-- Source: https://capslo.org/s-a-f-e-family-resource-centers/ -->
-- **Cómo obtener el servicio:** Se aceptan visitas sin cita; se prefieren citas. <!-- Source: https://capslo.org/s-a-f-e-family-resource-centers/ -->
+- **Cómo acceder:** Se aceptan visitas sin cita; se prefieren citas. <!-- Source: https://capslo.org/s-a-f-e-family-resource-centers/ -->
 <!-- Hours not found on capslo.org or other reputable sources as of 1 Aug. 2026 -- call to confirm -->
 - Notas:
    - operado por [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO)
@@ -3059,7 +3059,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 
 - **Sitio web:** [www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/justice-services/behavioral-health-bridge-housing](https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/justice-services/behavioral-health-bridge-housing)
 - **Teléfono:** [805-540-6500](tel:+1-805-540-6500) (Mark Lamore, director de servicios para personas sin hogar a [**TMHA**](#TMHA)) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/justice-services/behavioral-health-bridge-housing -->
-- **Cómo obtener el servicio:** debe ser referido por otra agencia; llame para solicitar detalles <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/justice-services/behavioral-health-bridge-housing -->
+- **Cómo acceder:** debe ser referido por otra agencia; llame para solicitar detalles <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/justice-services/behavioral-health-bridge-housing -->
 
 ## <a id="Salvation-Army">Salvation Army</a>
 
@@ -3076,7 +3076,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 | <a href="#" class="map-link" data-lat="35.369278" data-lon="-120.845871" data-zoom="17" data-label="Salvation Army">540 Quintana Rd., Morro Bay</a> | [805-772-7062](tel:+1-805-772-7062) | Ma/J 1pm–3pm |
 -->
 
-- **Cómo obtener el servicio:** Para la despensa de alimentos, debe vivir en el área y debe registrarse con una identificación con foto en su primera visita.
+- **Cómo acceder:** Para la despensa de alimentos, debe vivir en el área y debe registrarse con una identificación con foto en su primera visita.
 - Nota: en SLO opera un “Programa de Realojamiento Rápido”
 
 ## <a id="San-Luis-Coastal-Adult-School">San Luis Coastal Adult School</a>
@@ -3085,7 +3085,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.281251" data-lon="-120.649489" data-zoom="17" data-label="San Luis Coastal Adult School">1500 Lizzie St., SLO</a> <!-- Source: https://ae.slcusd.org/ -->
 - **Teléfono:** [805-549-1222](tel:+1-805-549-1222) <!-- Source: https://ae.slcusd.org/ -->
 - **Correo electrónico:** [adultschool@slcusd.org](mailto:adultschool@slcusd.org)
-- **Cómo obtener el servicio:**
+- **Cómo acceder:**
    - Regístrese para clases en línea en [slcusd.asapconnected.com](https://slcusd.asapconnected.com/)
    - O, venga a la oficina durante el horario de oficina
    - O, llame durante el horario de oficina
@@ -3098,7 +3098,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
    - Clínica de Inmigración: [805-582-3600](tel:+1-805-582-3600) <!-- Source: https://montereylaw.edu/_resources/images/SLOCL%20Clinics%20-%20Spanish.pdf -->
 - **Correo electrónico:** [mclworkshops@montereylaw.edu](mailto:mclworkshops@montereylaw.edu)
 - **Horario:** L–J 9am–3pm (programación); consultas Ma 4:30–6:30pm
-- **Cómo obtener el servicio:** Solo citas telefónicas o por Zoom <!-- Source: https://montereylaw.edu/clinics/indexslocl.html -->
+- **Cómo acceder:** Solo citas telefónicas o por Zoom <!-- Source: https://montereylaw.edu/clinics/indexslocl.html -->
 
 ## <a id="Cal-Poly-Community-Counseling-Service">San Luis Obispo Counseling Service at Cal Poly</a>
 
@@ -3107,7 +3107,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Sitio web:** [slocounselingservice.calpoly.edu/about](https://slocounselingservice.calpoly.edu/about)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.300215" data-lon="-120.664443" data-zoom="17" data-label="San Luis Obispo Counseling Service at Cal Poly">Cotchett Education Bldg. 2, sala 125, Cal Poly SLO</a> <!-- Source: https://slocounselingservice.calpoly.edu/faq -->
 - **Teléfono:** [805-756-1532](tel:+1-805-756-1532) <!-- Source: https://slocounselingservice.calpoly.edu/about -->
-- **Cómo obtener el servicio:** No se aceptan visitas sin cita; llame para hacer una cita. <!-- Source: https://slocounselingservice.calpoly.edu/about -->
+- **Cómo acceder:** No se aceptan visitas sin cita; llame para hacer una cita. <!-- Source: https://slocounselingservice.calpoly.edu/about -->
 
 ## <a id="SLO-Family-Resource-Center">San Luis Obispo Family Resource Center</a>
 
@@ -3117,7 +3117,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
    - Deanna Martinez, Family Resource Specialist: [805-821-1025](tel:+1-805-821-1025) (llame o mande un mensaje de texto) <!-- Source: https://capslo.org/slo-frc/ -->
    - Esther Pascual De Jesus, Family Resource Specialist: [805-305-9508](tel:+1-805-305-9508) (llame o mande un mensaje de texto) <!-- Source: https://capslo.org/slo-frc/ -->
 - **Correo electrónico:** [southcountysafe@capslo.org](mailto:southcountysafe@capslo.org) <!-- Source: https://capslo.org/slo-frc/ -->
-- **Cómo obtener el servicio:** Necesita una cita. Llame o mande un mensaje de texto para hacer una. <!-- Source: https://capslo.org/slo-frc/ -->
+- **Cómo acceder:** Necesita una cita. Llame o mande un mensaje de texto para hacer una. <!-- Source: https://capslo.org/slo-frc/ -->
 <!-- Hours not published on capslo.org or on the county's SAFE System of Care page as of 15 Sept. 2026 -->
 - Notas:
    - operado por [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO)
@@ -3178,7 +3178,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Correo electrónico:** [info@smwisdomcenter.org](mailto:info@smwisdomcenter.org) <!-- Source: https://smwisdomcenter.org/ecm/ -->
    - Administración de la Atención Mejorada: [referrals@smwisdomcenter.org](mailto:referrals@smwisdomcenter.org)
 - **Horario:** L–V 9am–2pm <!-- Source: https://smwisdomcenter.org/ecm/ though I also see 8-3 and 8-5 in other places on their site -->
-- Note: ofrece [**Administración de la Atención Mejorada**](#Enhanced-Care-Management) <!-- Source: https://smwisdomcenter.org/ecm/ -->
+- Nota: ofrece [**Administración de la Atención Mejorada**](#Enhanced-Care-Management) <!-- Source: https://smwisdomcenter.org/ecm/ -->
 
 ## <a id="Second-Chances-Thrift-Store">Second Chances Thrift Store</a>
 
@@ -3231,7 +3231,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
    - Atascadero: [805-461-6110](tel:+1-805-461-6110) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/adult-services/services/in-home-supportive-services-%28ihss%29-program -->
    - Arroyo Grande: [805-474-2103](tel:+1-805-474-2103) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/adult-services/services/in-home-supportive-services-%28ihss%29-program -->
 - **Horario:** L–V 8am–5pm <!-- Source: https://www.slocounty.ca.gov/departments/social-services/adult-services/services/in-home-supportive-services-%28ihss%29-program -->
-- **Cómo obtener el servicio:** Por teléfono, o completando un [formulario de solicitud en línea](https://www.slocounty.ca.gov/Departments/Social-Services/Forms-Documents/Adult-Services/IHSS-Forms/Online-IHSS-Application-Form.aspx),<!-- Source: https://www.slocounty.ca.gov/departments/social-services/adult-services/services/in-home-supportive-services-%28ihss%29-program --> o visitando cualquier oficina de [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services) (no es necesaria cita) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/forms-documents/adult-services/apply-for-ihss/4-ways-to-apply -->
+- **Cómo acceder:** Por teléfono, o completando un [formulario de solicitud en línea](https://www.slocounty.ca.gov/Departments/Social-Services/Forms-Documents/Adult-Services/IHSS-Forms/Online-IHSS-Application-Form.aspx),<!-- Source: https://www.slocounty.ca.gov/departments/social-services/adult-services/services/in-home-supportive-services-%28ihss%29-program --> o visitando cualquier oficina de [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services) (no es necesaria cita) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/forms-documents/adult-services/apply-for-ihss/4-ways-to-apply -->
 
 ## Servicios de Drogas y Alcohol
 
@@ -3355,7 +3355,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Horario:**
    - Oficina: L/Ma/J/V 8am–5pm, Mi 8am–7pm; S 9am–5pm <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/animal-services/contact-us -->
    - Kennel: L/Ma/J/V/S 1pm–5pm; Mi 1pm–7pm <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/animal-services/contact-us -->
-- **Cómo obtener el servicio:** llame para hacer una cita
+- **Cómo acceder:** llame para hacer una cita
 
 ## <a id="SLO-County-Bar-Association">SLO County Bar Association Lawyer Referral and Information Service</a>
 
@@ -3497,7 +3497,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
    - Paso Robles: J 9am–1pm
    - SLO: Ma/Mi 9am–1pm
 - **Correo electrónico:** [smallclaims@slolaf.org](mailto:smallclaims@slolaf.org)
-- **Cómo obtener el servicio:** puede hacer una cita usando uno de estos enlaces:
+- **Cómo acceder:** puede hacer una cita usando uno de estos enlaces:
    - Paso Robles: [Calendly](https://calendly.com/smallclaims-slolaf/small-claims-paso-robles)
    - SLO: [Calendly](https://calendly.com/smallclaims-slolaf)
 
@@ -3516,7 +3516,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.282680" data-lon="-120.660770" data-zoom="17" data-label="SLO Court Self-Help Services">1050 Monterey St., Room 220, SLO</a>
 - **Teléfono:** [805-706-3617](tel:+1-805-706-3617) <!-- Source: https://www.slo.courts.ca.gov/self-help -->
 - **Horario:** L–V 8:30am–4:30pm <!-- Source: https://www.slo.courts.ca.gov/self-help -->
-- **Cómo obtener el servicio:** Por teléfono, o haga una cita en [calendly.com/self-help-center](https://calendly.com/self-help-center/) <!-- Source: https://www.slo.courts.ca.gov/self-help -->
+- **Cómo acceder:** Por teléfono, o haga una cita en [calendly.com/self-help-center](https://calendly.com/self-help-center/) <!-- Source: https://www.slo.courts.ca.gov/self-help -->
 - Nota: Incluye “Family Law Facilitator” y “Self-Help Center”
 
 ## <a id="SLO-Credit-Union">SLO Credit Union</a>
@@ -3562,7 +3562,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 
 - **Teléfono:** [800-838-1381](tel:+1-800-838-1381) (línea de acceso principal)
 - **Horario:** L–V 8am–5pm
-- **Cómo obtener el servicio:** se aceptan visitas sin cita en algunas clínicas (vea [Drug & Alcohol Services Walk In Clinics](https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/drug-alcohol-services-walk-in-clinics)), o llame a la línea de acceso principal para programar una cita
+- **Cómo acceder:** se aceptan visitas sin cita en algunas clínicas (vea [Drug & Alcohol Services Walk In Clinics](https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/drug-alcohol-services-walk-in-clinics)), o llame a la línea de acceso principal para programar una cita
 - Nota: operado por [**La Agencia de Salud del Condado de San Luis Obispo (SLOHA)**](#SLO-County-Behavioral-Health)
 
 ## <a id="SLO-County-Mental-Health-Services">SLOHA — Servicios de Salud Mental</a>
@@ -3586,7 +3586,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Horario:** L–V 8am–5pm
    - Horario sin cita previa (2178 Johnson, SLO): Ma/Mi 1–3pm
    - Horario sin cita previa (1350 E. Grand, AG): L/Mi 9–11am
-- **Cómo obtener el servicio:** llame primero, o consulte [esta página](https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/mental-health-adult-services-a9b0b9d7211256786d2fc94e1675d610) para conocer el horario de atención sin cita previa.
+- **Cómo acceder:** llame primero, o consulte [esta página](https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/mental-health-adult-services-a9b0b9d7211256786d2fc94e1675d610) para conocer el horario de atención sin cita previa.
 - Notas:
    - Punto de acceso central para todos los servicios de salud mental de [**Medi-Cal**](#Medi-Cal)
    - Puede referirlo al programa de “Empleo con Apoyo”
@@ -3600,7 +3600,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Teléfono:** [805-441-6589](tel:+1-805-441-6589) <!-- Source: https://capslo.org/slo-hub/ -->
 - **Correo electrónico:** [sreyes@capslo.org](mailto:sreyes@capslo.org) <!-- Source: https://capslo.org/slo-hub/ -->
 - **Horario:** L–V 9am–5pm
-- **Cómo obtener el servicio:** Solo con cita previa
+- **Cómo acceder:** Solo con cita previa
 - Nota: una colaboración entre [**CAPSLO**](#CAPSLO) y [**Restorative Partners**](#Restorative-Partners) <!-- Source: https://capslo.org/slo-hub/ -->
 
 ## <a id="SLO-Legal-Assistance-Foundation">SLO Legal Assistance Foundation (SLOLAF)</a>
@@ -3628,7 +3628,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.281851" data-lon="-120.661598" data-zoom="17" data-label="SLO Public Defenders">991 Osos Street #A, SLO</a> <!-- Source: https://slodefend.com/contact-us/ -->
 - **Teléfono:** [805-541-5715](tel:+1-805-541-5715) <!-- Source: https://slodefend.com/contact-us/ -->
 - **Horario:** L–J 8:30am–mediodía & 1pm–5pm; V 8:30am–mediodía & 1pm–4pm <!-- Source: https://slodefend.com/contact-us/ -->
-- **Cómo obtener el servicio:** Comparezca en la primera audiencia del tribunal y pida al juez que designe un abogado; reuniones solo con cita previa
+- **Cómo acceder:** Comparezca en la primera audiencia del tribunal y pida al juez que designe un abogado; reuniones solo con cita previa
 
 ## <a id="SLO-Senior-Center">SLO Senior Center</a>
 
@@ -3682,7 +3682,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Teléfono:** [805-782-9101](tel:+1-805-782-9101) <!-- Source: https://www.va.gov/san-luis-obispo-vet-center/ -->
    - 24/7: [877-927-8387](tel:+1-877-927-8387) <!-- Source: https://www.va.gov/san-luis-obispo-vet-center/ -->
 - **Horario:** L–V 8am–4:30pm <!-- Source: https://www.va.gov/san-luis-obispo-vet-center/ -->
-- **Cómo obtener el servicio:** llame para hacer una cita
+- **Cómo acceder:** llame para hacer una cita
 
 ## <a id="SmartShare-Housing-Solutions">SmartShare Housing Solutions</a>
 
@@ -3705,7 +3705,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.280750" data-lon="-120.665042" data-zoom="17" data-label="Sociedad de San Vicente de Paúl">751 Palm St., SLO</a> <!-- Source: https://fpcslo.org/assistance -->
 - **Teléfono:** [805-544-7041](tel:+1-805-544-7041) <!-- Source: https://fpcslo.org/assistance -->
 - **Horario:** los jueves en la Mission San Luis Obispo (<a href="#" class="map-link" data-lat="35.280750" data-lon="-120.665042" data-zoom="17" data-label="Sociedad de San Vicente de Paúl">751 Palm St., SLO</a>): 1–3pm solo con cita previa <!-- Source: https://fpcslo.org/assistance -->
-- **Cómo obtener el servicio:** llame para programar una cita
+- **Cómo acceder:** llame para programar una cita
 <!-- Note: No dedicated website found for local chapter (as of October 2025); they no longer offer services at 40 Prado (some online sources claim they do) according to Rich Hendrickson, Director StVdP in email to Desiree Miller 24 Aug. 2026 -->
 
 ## <a id="South-Bay-Community-Center">South Bay Community Center</a>
@@ -3763,7 +3763,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Teléfono:** [805-457-3331](tel:+1-805-457-3331) / [805-457-5150](tel:+1-805-457-5150) <!-- Source: https://sunstreetcenters.org/counseling/san-luis-obispo-residential-program/ -->
 - **Correo electrónico:** [atorrente@sunstreet.org](mailto:atorrente@sunstreet.org) <!-- Source: https://sunstreetcenters.org/counseling/san-luis-obispo-residential-program/ -->
 - **Horario:** 24/7 (entrada: L–V 8am–5pm) <!-- Source: https://sunstreetcenters.org/counseling/hours-locations/ -->
-- **Cómo obtener el servicio:** Obtenga una referencia de [**La Agencia de Salud del Condado de San Luis Obispo (SLOHA)**](#SLO-County-Behavioral-Health), de su proveedor de atención médica, o de su aseguradora de salud; también puede referirse usted mismo <!-- Source: https://sunstreetcenters.org/counseling/san-luis-obispo-residential-program/ -->
+- **Cómo acceder:** Obtenga una referencia de [**La Agencia de Salud del Condado de San Luis Obispo (SLOHA)**](#SLO-County-Behavioral-Health), de su proveedor de atención médica, o de su aseguradora de salud; también puede referirse usted mismo <!-- Source: https://sunstreetcenters.org/counseling/san-luis-obispo-residential-program/ -->
 
 ## Superior Court
 
@@ -3864,7 +3864,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 | <a href="#" class="map-link" data-lat="35.239987" data-lon="-120.634147" data-zoom="17" data-label="Tri Counties Regional Center">1146 Farmhouse Ln., SLO</a> | [805-543-2833](tel:+1-805-543-2833) |
 
 - **Horario:** L–V 8:30am–5pm <!-- Source: https://www.tri-counties.org/contact-us/office-locations/ -->
-- **Cómo obtener el servicio:** Solicite en [tri-counties.org/our-services/apply/](https://www.tri-counties.org/our-services/apply/)
+- **Cómo acceder:** Solicite en [tri-counties.org/our-services/apply/](https://www.tri-counties.org/our-services/apply/)
 
 ## <a id="Tri-County-GLAD">Tri-County GLAD</a>
 
@@ -3910,7 +3910,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Horario:**
    - We Care Foodshare despensa de alimentos: Mi 3–4:30pm <!-- Source: https://uuslo.org/care-for-our-neighbors#wcf -->
    - Refugee and Immigrant Services Education: primer y tercer domingo de cada mes, 12:30–2:30pm <!-- Source: https://uuslo.org/immigrant-advocacy#portal -->
-- **Cómo obtener el servicio:**
+- **Cómo acceder:**
    - We Care Foodshare despensa de alimentos: llegue durante el horario de operación <!-- Source: https://uuslo.org/care-for-our-neighbors -->
    - Refugee and Immigrant Services Education: llegue durante el horario de operación (no es necesaria cita) <!-- Source: https://uuslo.org/immigrant-advocacy#portal -->
 - Notas:
@@ -3961,7 +3961,7 @@ Hay varias opciones de atención de urgencias, incluyendo:
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.464970" data-lon="-120.648491" data-zoom="17" data-label="Urgent Care of Atascadero">9700 El Camino Real #100, Atascadero</a> <!-- Source: https://www.facebook.com/healthylife56/ -->
 - **Teléfono:** [805-466-1330](tel:+1-805-466-1330) <!-- Source: https://www.facebook.com/healthylife56/ -->
 - **Horario:** L–S 7am–6:30pm, D 8am–3:30pm <!-- Source: https://www.facebook.com/healthylife56/ -->
-- **Cómo obtener el servicio:** Se aceptan visitas sin cita hasta 30 minutos antes del cierre
+- **Cómo acceder:** Se aceptan visitas sin cita hasta 30 minutos antes del cierre
 - Nota: acepta Medicare y Medi-Cal; se acepta la mayoría de los seguros — llame para verificar cobertura
 
 ## <a id="Urgent-Care-of-Morro-Bay">Urgent Care of Morro Bay</a>
@@ -4017,7 +4017,7 @@ Hay varias opciones de atención de urgencias, incluyendo:
    - <a href="#" class="map-link" data-lat="35.288803" data-lon="-120.652687" data-zoom="17" data-label="Veterans Services">801 Grand Ave., SLO</a> (diariamente 8am–5pm) <!-- Source: https://www.slocounty.ca.gov/departments/veterans-services/contact-us -->
 - **Teléfono:** [805-781-5766](tel:+1-805-781-5766) <!-- Source: https://www.slocounty.ca.gov/departments/veterans-services -->
 - **Correo electrónico:** [slovets@co.slo.ca.us](mailto:slovets@co.slo.ca.us)
-- **Cómo obtener el servicio:** Solo citas en persona y por teléfono; no se aceptan visitas sin cita; reserve citas [en línea](https://sanluisobispocountyveteransservices.as.me/schedule/970de54e) o por teléfono
+- **Cómo acceder:** Solo citas en persona y por teléfono; no se aceptan visitas sin cita; reserve citas [en línea](https://sanluisobispocountyveteransservices.as.me/schedule/970de54e) o por teléfono
 - Nota: la oficina de SLO tiene una pequeña [despensa de alimentos](https://www.slocounty.ca.gov/departments/veterans-services/veterans-services-food-pantry)
 
 ## <a id="Veterans-Transportation-Service">Veterans Transportation Service</a>
@@ -4031,7 +4031,7 @@ Hay varias opciones de atención de urgencias, incluyendo:
 
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.123537" data-lon="-120.578580" data-zoom="17" data-label="Veterans Volunteer Services">Arroyo Grande</a>
 - **Teléfono:** [805-481-2622](tel:+1-805-481-2622)
-- **Cómo obtener el servicio:** No walk-ins; llame para hacer una cita
+- **Cómo acceder:** No walk-ins; llame para hacer una cita
 -->
 
 ## <a id="Victim-Witness-Assistance-Program">Victim Witness Assistance Program</a>
@@ -4066,7 +4066,7 @@ Hay varias opciones de atención de urgencias, incluyendo:
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.274108" data-lon="-120.645697" data-zoom="17" data-label="Welcome Home Village">Health Agency Campus, intersection of Johnson Ave. & Bishop St., SLO</a> <!-- Source: https://www.slocounty.ca.gov/departments/social-services/projects/welcome-home-village -->
 - **Teléfono:** [805-591-4544](tel:+1-805-591-4544) (Margaret Shepard-Moore, gerente de programa) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/projects/welcome-home-village -->
 - **Correo electrónico:** [mshepard-moore@co.slo.ca.us](mailto:mshepard-moore@co.slo.ca.us) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/projects/welcome-home-village -->
-- **Cómo obtener el servicio:** A través del [**Coordinated Entry System (CES)**](#CES) o contacte al Equipo de Respuesta a la Falta de Vivienda de la Ciudad de SLO para alcance
+- **Cómo acceder:** A través del [**Coordinated Entry System (CES)**](#CES) o contacte al Equipo de Respuesta a la Falta de Vivienda de la Ciudad de SLO para alcance
 - Nota: operado por [**Good Samaritan Shelter**](#Good-Samaritan-Shelter)
 
 ## Wellness Centers
@@ -4107,7 +4107,7 @@ Hay varias opciones de atención de urgencias, incluyendo:
 - **Teléfono:**
    - [805-781-5570](tel:+1-805-781-5570) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29 -->
    - Texto: [888-417-6180](sms:+1-888-417-6180) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29 -->
-- **Cómo obtener el servicio:** solo con cita previa (llame o envíe mensaje de texto para hacer una cita) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29 -->
+- **Cómo acceder:** solo con cita previa (llame o envíe mensaje de texto para hacer una cita) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29 -->
    - O visite la oficina principal del [**SLO Food Bank**](#SLO-Food-Bank) el tercer viernes del mes de 1–4pm
 - Elegibilidad: Este programa está restringido a personas para quienes ambos de los siguientes requisitos son verdaderos:
    - Está embarazada, amamantando, dio a luz o tuvo una pérdida de embarazo en los últimos seis meses, o cuida de un niño menor de cinco años
