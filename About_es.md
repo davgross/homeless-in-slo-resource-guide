@@ -45,12 +45,12 @@ Puedes instalar esta guía de recursos como aplicación en tu teléfono, tableta
 
 ### Si Ves el Botón de Instalación
 
-Si ves el botón "Instalar aplicación" (como se muestra en la tabla anterior) en la esquina inferior derecha de la pantalla, ¡simplemente tócalo!
+Si ves el botón “Instalar aplicación” (como se muestra en la tabla anterior) en la esquina inferior derecha de la pantalla, ¡simplemente tócalo!
 El botón solo aparece si su navegador admite la instalación directa.
 
 ### Si No Ves el Botón de Instalación
 
-Algunos navegadores, dispositivos y sistemas operativos no admiten el botón "Instalar aplicación".
+Algunos navegadores, dispositivos y sistemas operativos no admiten el botón “Instalar aplicación”.
 Para esos casos, debes guardar VivaSLO.org en tus marcadores o usar alguna otra técnica para guardarlo en tu pantalla de inicio.
 Aquí hay algunos de esos métodos:
 

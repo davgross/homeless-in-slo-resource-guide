@@ -638,11 +638,11 @@ Priority is given to homeless veterans, veterans who receive insufficient benefi
 Sometimes the program also has RVs available for people who are experiencing homelessness who are not veterans. <!-- SOURCE NEEDED -->
 The RVs are in working condition, with no leaks; you must obtain insurance. <!-- SOURCE NEEDED -->
 
+> See [Automobile Insurance and Repair](#auto-insurance-and-repair) for tips on how to obtain low-cost auto insurance.
+
 Homeless veterans can get help from the U.S. Department of Housing and Urban Development’s V.A. Supportive Housing (VASH) program, which can give you vouchers to pay for permanent housing. <!-- Source: https://www.va.gov/homeless/hud-vash.asp -->
 Call [877-4AID-VET](tel:+1-877-424-3838) <!-- Source: https://www.va.gov/homeless/nationalcallcenter.asp -->
 or ask for help from [**SLO County Veterans Services**](Directory.md#Veterans-Services). <!-- SOURCE NEEDED -->
-
-> See [Automobile Insurance and Repair](#auto-insurance-and-repair) for tips on how to obtain low-cost auto insurance.
 
 ### <a id="sober-living-homes">Sober Living Homes and Residential Treatment Options</a>
 
