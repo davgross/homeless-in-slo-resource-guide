@@ -1279,9 +1279,8 @@ You can join if you work at or go to a school or school district in SLO County (
 You can also join if you retired from one of those schools, if you work for Adventist Health Central Coast or some other employers, or if you are a relative or household member of an EECU member. <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
 See the [full list of who can join](https://www.myeecu.org/about/about-us/become-a-member).
 Living in SLO County is *not* enough by itself. <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
-- **What to bring:** Social Security number, a driver’s license or other government ID, a second ID (like a bill or bank statement with your name), and proof that you can join (like a pay stub or school ID) <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
-- **Cost:** $5 to open a savings account, plus $5 more for a checking account <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
-- **Note:** The “Right Start Checking” account has no monthly fee, no minimum balance, and no overdraft fees. <!-- Source: https://www.myeecu.org/accounts/checking/checking-account -->
+- **How to access:** Bring your Social Security number, a driver’s license or other government ID, a second ID (like a bill or bank statement with your name), and proof that you can join (like a pay stub or school ID) <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+- Note: The “Right Start Checking” account has no monthly fee, no minimum balance, and no overdraft fees. <!-- Source: https://www.myeecu.org/accounts/checking/checking-account -->
 It is a “Bank On” certified account. <!-- Source: https://www.myeecu.org/accounts/checking/checking-account -->
 
 ## EECU

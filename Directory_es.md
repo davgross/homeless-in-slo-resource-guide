@@ -1566,9 +1566,8 @@ Puede hacerse socio si trabaja o estudia en una escuela o distrito escolar del C
 También puede hacerse socio si se jubiló de una de esas escuelas, si trabaja para Adventist Health Central Coast u otros empleadores, o si es pariente o vive en el mismo hogar que un socio de EECU. <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
 Vea la [lista completa de quién puede hacerse socio](https://www.myeecu.org/about/about-us/become-a-member).
 Vivir en el Condado de SLO *no* es suficiente por sí solo. <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
-- **Qué traer:** número de Seguro Social, una licencia de manejo u otra identificación del gobierno, una segunda identificación (como una factura o un estado de cuenta bancario con su nombre) y un comprobante de que puede hacerse socio (como un talón de pago o una identificación escolar) <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
-- **Costo:** $5 para abrir una cuenta de ahorros, más $5 adicionales para una cuenta de cheques <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
-- **Nota:** La cuenta “Right Start Checking” no tiene cargo mensual, no requiere saldo mínimo y no tiene cargos por sobregiro. <!-- Source: https://www.myeecu.org/accounts/checking/checking-account -->
+- **Cómo acceder:** número de Seguro Social, una licencia de manejo u otra identificación del gobierno, una segunda identificación (como una factura o un estado de cuenta bancario con su nombre) y un comprobante de que puede hacerse socio (como un talón de pago o una identificación escolar) <!-- Source: https://www.myeecu.org/about/about-us/become-a-member -->
+- Nota: La cuenta “Right Start Checking” no tiene cargo mensual, no requiere saldo mínimo y no tiene cargos por sobregiro. <!-- Source: https://www.myeecu.org/accounts/checking/checking-account -->
 Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/accounts/checking/checking-account -->
 
 ## EECU
