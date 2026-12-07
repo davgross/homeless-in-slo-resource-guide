@@ -2466,8 +2466,8 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 - **Horario:** L–V 9am–4pm <!-- Source: https://morrobayseniors.org/about/ -->
 - Membresía: $25/año individual, $40/año por hogar (90+ gratis); abierto a personas de 55+ <!-- Source: https://morrobayseniors.org/about/ -->
 - Notas:
-   - alberga [**HiCAP**](#HiCAP)
-   - alberga [**Senior Legal Services Project**](#Senior-Legal-Services-Project) el primer viernes del mes
+   - alberga [**HiCAP**](#HiCAP) (llame al [800-434-0222](tel:+1-800-434-0222) para hacer una cita)
+   - alberga [**Senior Legal Services Project**](#Senior-Legal-Services-Project) todos los martes (llame al [805-852-5148](tel:+1-805-852-5148) para hacer una cita)
 
 ## My Home for Hope
 
