@@ -2462,8 +2462,8 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Hours:** M–F 9am–4pm <!-- Source: https://morrobayseniors.org/about/ -->
 - Membership: $25/year individual, $40/year household (90+ free); open to people 55+ <!-- Source: https://morrobayseniors.org/about/ -->
 - Notes:
-   - Hosts [**HiCAP**](#HiCAP)
-   - Hosts [**Senior Legal Services Project**](#Senior-Legal-Services-Project) on the first Friday of the month
+   - Hosts [**HiCAP**](#HiCAP) (call [800-434-0222](tel:+1-800-434-0222) for an appointment)
+   - Hosts [**Senior Legal Services Project**](#Senior-Legal-Services-Project) every Tuesday (call [805-852-5148](tel:+1-805-852-5148) for an appointment)
 
 ## My Home for Hope
 
