@@ -1549,6 +1549,23 @@ Si es paciente de Adventist Health, puede obtener ayuda de ellos llamando al [84
 
 Si es trabajador agrícola, también puede obtener ayuda para solicitar Medi-Cal del [Programa de Asistencia Civil](https://californiafarmworkers.org/what-we-do/civil-assistance-program/) de la California Farmworker Foundation. <!-- Sources: https://californiafarmworkers.org/what-we-do/ and https://plantingseedsblog.cdfa.ca.gov/wordpress/?p=28082 -->
 
+##### Ayuda para Mantener su Medi-Cal
+
+Las reglas de Medi-Cal están cambiando. <!-- Source: https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/ -->
+[Central Coast Coverage](https://es.centralcoastcoverage.org/) da ayuda gratis a los miembros de Medi-Cal en el condado de SLO y el condado de Santa Barbara. <!-- Source: https://www.centralcoastcoverage.org/about-us -->
+CenCal Health y grupos comunitarios locales lo administran juntos. <!-- Source: https://www.centralcoastcoverage.org/about-us -->
+Le pueden ayudar a:
+
+- renovar su Medi-Cal
+- usar [BenefitsCal.com](https://benefitscal.com/)
+- entender las cartas sobre su Medi-Cal y cumplir con las fechas límite que tienen
+- conocer las nuevas reglas de trabajo, estudio y voluntariado, y saber si usted no tiene que cumplirlas
+- conseguir los documentos que necesita <!-- Source: https://www.centralcoastcoverage.org/about-us -->
+
+Llame al [805-831-1055](tel:+1-805-831-1055), lunes–viernes 8:30am–5pm, o envíe un correo electrónico a [navigation@fsacares.org](mailto:navigation@fsacares.org). <!-- Source: https://www.centralcoastcoverage.org/about-us -->
+Le pueden ayudar en inglés o en español. <!-- Source: https://www.centralcoastcoverage.org/about-us -->
+También lo pueden conectar con un ayudante local de Medi-Cal (un “navegador”) que trabajará con usted en persona, uno a uno. <!-- Source: https://www.centralcoastcoverage.org/about-us -->
+
 ##### Medicamentos Recetados
 
 Para información sobre cómo obtener medicamentos con receta a través de Medi-Cal, contacte a [**Medi-Cal Rx**](Directory.md#Medi-Cal).

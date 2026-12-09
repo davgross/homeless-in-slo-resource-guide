@@ -1549,6 +1549,23 @@ If you are a patient of Adventist Health, you can get help from them by calling 
 
 If you are a farm laborer, you may also be able to get help applying for Medi-Cal from the [Civil Assistance Program](https://californiafarmworkers.org/what-we-do/civil-assistance-program/) of the California Farmworker Foundation. <!-- Sources: https://californiafarmworkers.org/what-we-do/ and https://plantingseedsblog.cdfa.ca.gov/wordpress/?p=28082 -->
 
+##### Help to Keep Your Medi-Cal
+
+Medi-Cal rules are changing. <!-- Source: https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/ -->
+[Central Coast Coverage](https://www.centralcoastcoverage.org/) gives free help to Medi-Cal members in SLO County and Santa Barbara County. <!-- Source: https://www.centralcoastcoverage.org/about-us -->
+CenCal Health and local community groups run it together. <!-- Source: https://www.centralcoastcoverage.org/about-us -->
+They can help you:
+
+- renew your Medi-Cal
+- use [BenefitsCal.com](https://benefitscal.com/)
+- understand letters about your Medi-Cal and meet the deadlines in them
+- learn about the new work, school, and volunteer rules, and see if you do not have to follow them
+- get the documents you need <!-- Source: https://www.centralcoastcoverage.org/about-us -->
+
+Call [805-831-1055](tel:+1-805-831-1055), Monday–Friday 8:30am–5pm, or email [navigation@fsacares.org](mailto:navigation@fsacares.org). <!-- Source: https://www.centralcoastcoverage.org/about-us -->
+They can help you in English or Spanish. <!-- Source: https://www.centralcoastcoverage.org/about-us -->
+They can also connect you with a local Medi-Cal helper (a “navigator”) who will work with you one-on-one. <!-- Source: https://www.centralcoastcoverage.org/about-us -->
+
 ##### Prescription Medication
 
 For information about obtaining prescription medicine through Medi-Cal, contact [**Medi-Cal Rx**](Directory.md#Medi-Cal).
