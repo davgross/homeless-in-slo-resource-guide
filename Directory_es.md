@@ -1414,7 +1414,7 @@
 - **Ubicaciones:**
    - Campus SLO: <a href="#" class="map-link" data-lat="35.329042" data-lon="-120.740620" data-zoom="15" data-label="Cuesta College">3000 Education Dr., SLO (at Highway 1)</a> <!-- Source: https://www.cuesta.edu/ -->
    - Campus North County: <a href="#" class="map-link" data-lat="35.650499" data-lon="-120.670746" data-zoom="15" data-label="Cuesta College">2800 Buena Vista Dr., Paso Robles</a> <!-- Source: https://www.cuesta.edu/ -->
-   - Centro South County: oficina A.G. High School, sala 900, esquina de <a href="#" class="map-link" data-lat="35.117021" data-lon="-120.577601" data-zoom="15" data-label="Cuesta College">Orchard St. y W. Cherry Ave, Arroyo Grande</a> <!-- Source: https://www.cuesta.edu/ -->
+   - Centro South County: oficina A.G. High School, sala 920, esquina de <a href="#" class="map-link" data-lat="35.117021" data-lon="-120.577601" data-zoom="15" data-label="Cuesta College">Orchard St. y W. Cherry Ave, Arroyo Grande</a> <!-- Source: https://www.cuesta.edu/ -->
 - **Teléfono:**
    - [805-546-3100](tel:+1-805-546-3100) (Campus SLO) <!-- Source: https://www.cuesta.edu/ -->
    - [805-591-6200](tel:+1-805-591-6200) (Campus North County) <!-- Source: https://www.cuesta.edu/ -->
