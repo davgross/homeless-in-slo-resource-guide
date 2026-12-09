@@ -2754,7 +2754,7 @@ A menudo pueden ser más acomodaticias que los bancos para personas de bajos ing
 Las cooperativas de crédito en el Condado de SLO incluyen:
 
 - [**CoastHills Credit Union**](Directory.md#CoastHills-Credit-Union)
-- [**Educational Employees Credit Union (EECU)**](Directory.md#EECU) — solo para personas que trabajan o estudian en una escuela, y algunas otras (vea la entrada del Directorio)
+- [**Educational Employees Credit Union (EECU)**](Directory.md#EECU) — solo para personas que trabajan o estudian en una escuela, y algunas otras (vea la entrada del Directorio)
 - [**Golden 1 Credit Union**](Directory.md#Golden-1-Credit-Union)
 - [**SESLOC Credit Union**](Directory.md#SESLOC-Credit-Union)
 - [**SLO Credit Union**](Directory.md#SLO-Credit-Union)
@@ -2804,7 +2804,7 @@ Evite usar preparadores de impuestos comerciales que cobran tarifas altas, o que
 Algunos de estos preparadores dan asesoramiento tributario de mala calidad, y la mayoría de ellos son malas ofertas comparadas con los servicios gratuitos.
 
 Si se le debe un reembolso de impuestos, obtendrá ese reembolso más rápidamente si tiene una cuenta bancaria que acepta depósito directo.
-El Servicio de Impuestos Internos de EE.UU. dejó de emitir cheques en papel de reembolso de impuestos en 2025. <!-- Source: https://www.irs.gov/newsroom/irs-to-phase-out-paper-tax-refund-checks-starting-with-individual-taxpayers -->
+El Servicio de Impuestos Internos de EE.UU. dejó de emitir cheques en papel de reembolso de impuestos en 2025, en la mayoría de los casos. <!-- Source: https://www.irs.gov/newsroom/irs-to-phase-out-paper-tax-refund-checks-starting-with-individual-taxpayers -->
 
 > Vea la sección de [Banca y Manejo de Dinero](#banking-and-money-management) de esta guía para ayuda al establecer una cuenta bancaria.
 
