@@ -101,7 +101,7 @@ Si desea sugerir correcciones o mejoras, o unirse al equipo de desarrollo de Viv
    <tr><td><a href="tel:+1-800-838-1381">800-838-1381</a></td><td>Línea de Acceso de Salud y Bienestar del Condado de SLO: número principal para programar citas y obtener información sobre todos los servicios de salud del comportamiento, incluyendo navegación y apoyo entre pares</td></tr><!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health -->
    <tr><td><a href="tel:+1-805-540-6576">800-540-6576</a></td><td>Navegación de Salud Mental: obtenga ayuda con recursos y sistemas de salud mental del condado</td></tr><!-- Source: https://www.t-mha.org/program-details.php?id=20 -->
    <tr><td><a href="tel:+1-833-317-4673">833-317-4673</a></td><td>The Warm Line: apoyo emocional gratuito y confidencial (o en línea en <a href="https://www.mentalhealthsf.org/warm-line">mentalhealthsf.org/warm-line</a>) L/Ma/Mi/V 7am–11pm; J 8am–10pm</td></tr><!-- Source: https://www.calhope.org/ -->
-   <tr><td><a href="tel:+1-800-300-8086">800-300-8086</a> o envíe mensaje de texto “Dejar de Fumar” a <a href="sms:66819?&body=Dejar+de+Fumar">66819</td><td>Kick It California, ayuda para dejar de fumar</td></tr><!-- Source: https://www.kickitca.org/ -->
+   <tr><td><a href="tel:+1-800-600-8191">800-600-8191</a> o envíe mensaje de texto “Dejar de Fumar” a <a href="sms:66819?&body=Dejar+de+Fumar">66819</td><td>Kick It California, ayuda para dejar de fumar</td></tr><!-- Source: https://www.kickitca.org/ -->
    <tr><td><a href="tel:+1-800-662-4357">800-662-4357</a></td><td>Línea Nacional de Ayuda de SAMHSA (gratuita, confidencial, 24/7 para referidos e información sobre tratamiento de abuso de sustancias)</td></tr><!-- Source: https://www.samhsa.gov/find-help/helplines/national-helpline -->
    <tr><td><a href="tel:+1-800-541-3211">800-541-3211</a></td><td>Línea de ayuda 24/7 de Alcohólicos Anónimos de la Costa Central</td></tr><!-- Source: https://www.sloaa.org/ -->
    <tr><td><a href="tel:+1-800-549-7730">800-549-7730</a></td><td>Línea de ayuda 24/7 de Narcóticos Anónimos de la Costa Central</td></tr><!-- Source: https://www.centralcoastna.org/ -->
@@ -2042,7 +2042,7 @@ También puede obtener naloxona gratis en cualquier momento de estas “NaloxBox
 
 ### <a id="tobacco-nicotine">Tabaco / Nicotina</a>
 
-El programa “Kick It California” puede ayudarle a dejar de fumar ([kickitca.org](https://kickitca.org/) al [800-300-8086](tel:+1-800-300-8086)). <!-- Source: https://kickitca.org/ -->
+El programa “Kick It California” puede ayudarle a dejar de fumar ([kickitca.org](https://kickitca.org/es/) al [800-600-8191](tel:+1-800-600-8191)). <!-- Source: https://kickitca.org/ -->
 El gobierno de Estados Unidos tiene un programa similar en [smokefree.gov](https://smokefree.gov/) o [800-QUIT-NOW](tel:+1-800-784-8669). <!-- Source: https://smokefree.gov/tools-tips-women/text-programs/faqs -->
 
 El [**Healthcare for the Homeless Program**](Directory.md#HCHP) <!-- Source: https://nhchc.org/grantee-directory/community-health-centers-of-the-central-coast/ -->
