@@ -667,7 +667,7 @@
 
 ## <a id="CSADA">Care for Senior and Disabled Animals</a>
 
-- **Website:** [careforsenioranddisabledanimals.org](https://careforsenioranddisabledanimals.org/)
+- **Website:** [csada.net](https://csada.net)
 - **Phone:** [831-277-3800](tel:+1-831-277-3800)
 - **Email:** [csada@csadainc.com](mailto:csada@csadainc.com)
 - **How to access:** Ask your veterinarian or shelter to contact them to ask if they will help to pay for treatment or adoption of your pet.
@@ -1598,14 +1598,6 @@ It is a “Bank On” certified account. <!-- Source: https://www.myeecu.org/acc
 ## HASLO (Housing Authority of SLO)
 
 > *See [**Housing Authority of SLO (HASLO)**](#HASLO)*
-
-## <a id="Fred-and-Bettys">The Haven Thrift Store</a>
-
-- **Website:** [thehavenag.com](https://thehavenag.com/)
-- **Location:** <a href="#" class="map-link" data-lat="35.277121" data-lon="-120.667745" data-zoom="17" data-label="The Haven Thrift Store">532 Higuera St., SLO</a> <!-- Source: https://thehavenag.com/ -->
-- **Phone:** [805-858-0963](tel:+1-805-858-0963) <!-- Source: https://thehavenag.com/ -->
-- **Email:** [thehavenslo@gmail.com](mailto:thehavenslo@gmail.com) <!-- Source: https://thehavenag.com/ -->
-- **Hours:** M–F 11am–5pm, Sa 10am–5pm <!-- Source: https://www.fredandbettys.org/ -->
 
 ## <a id="Healing-and-Restoration-Campus">Healing and Restoration Campus</a>
 
@@ -3492,14 +3484,12 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Locations:**
    - Paso Robles: <a href="#" class="map-link" data-lat="35.624257" data-lon="-120.690294" data-zoom="17" data-label="SLO Superior Court">SLO County Superior Court, 901 Park St., Paso Robles</a>
    - SLO: <a href="#" class="map-link" data-lat="35.283013" data-lon="-120.661085" data-zoom="17" data-label="Small Claims Advisor">SLO County Superior Court, 1035 Palm St., Third Floor, SLO</a>
-- **Phone:** [805-548-0678](tel:+1-805-548-0678)
+- **Phone:** [805-543-5140](tel:+1-805-543-5140) <!-- Source: https://www.slolaf.org/smallclaims -->
 - **Hours:**
    - Paso Robles: Th 9am–1pm
    - SLO: Tu/We 9am–1pm
 - **Email:** [smallclaims@slolaf.org](mailto:smallclaims@slolaf.org)
-- **How to access:** make an appointment by using of these links:
-   - Paso Robles: [Calendly](https://calendly.com/smallclaims-slolaf/small-claims-paso-robles)
-   - SLO: [Calendly](https://calendly.com/smallclaims-slolaf)
+- **How to access:** make an appointment by following the instructions on [this page](https://www.slolaf.org/smallclaims)
 
 ## <a id="SLO-County-UndocuSupport">SLO County UndocuSupport</a>
 
