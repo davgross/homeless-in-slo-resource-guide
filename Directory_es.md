@@ -910,7 +910,7 @@
 
 ## <a id="CSADA">Care for Senior and Disabled Animals</a>
 
-- **Sitio web:** [careforsenioranddisabledanimals.org](https://careforsenioranddisabledanimals.org/)
+- **Sitio web:** [csada.net](https://csada.net)
 - **Teléfono:** [831-277-3800](tel:+1-831-277-3800)
 - **Correo electrónico:** [csada@csadainc.com](mailto:csada@csadainc.com)
 - **Cómo acceder:** Pídale a su veterinario o refugio que se comunique con ellos para preguntarles si le ayudarán a pagar el tratamiento o la adopción de su mascota.
@@ -3514,14 +3514,12 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Ubicaciones:**
    - Paso Robles: <a href="#" class="map-link" data-lat="35.624257" data-lon="-120.690294" data-zoom="17" data-label="SLO Superior Court">SLO County Superior Court, 901 Park St., Paso Robles</a>
    - SLO: <a href="#" class="map-link" data-lat="35.283013" data-lon="-120.661085" data-zoom="17" data-label="Small Claims Advisor">SLO County Superior Court, 1035 Palm St., 3er piso, SLO</a>
-- **Teléfono:** [805-548-0678](tel:+1-805-548-0678)
+- **Teléfono:** [805-548-5140](tel:+1-805-548-5140) <!-- Source: https://www.slolaf.org/smallclaims -->
 - **Horario:**
    - Paso Robles: J 9am–1pm
    - SLO: Ma/Mi 9am–1pm
 - **Correo electrónico:** [smallclaims@slolaf.org](mailto:smallclaims@slolaf.org)
-- **Cómo acceder:** puede hacer una cita usando uno de estos enlaces:
-   - Paso Robles: [Calendly](https://calendly.com/smallclaims-slolaf/small-claims-paso-robles)
-   - SLO: [Calendly](https://calendly.com/smallclaims-slolaf)
+- **Cómo acceder:** Solicite una cita siguiendo las instrucciones que aparecen en [esta página](https://www.slolaf.org/es/smallclaims).
 
 ## <a id="SLO-County-YMCA">SLO County YMCA</a>
 
@@ -3550,12 +3548,12 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 
 ## <a id="SLO-Food-Bank">SLO Food Bank</a>
 
-- **Sitio web:** [slofoodbank.org](https://www.slofoodbank.org/)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.237752" data-lon="-120.630593" data-zoom="17" data-label="SLO Food Bank">1180 Kendall Rd., SLO</a> <!-- Source: https://slofoodbank.org/en/contact/ -->
-   - También tiene [muchos sitios de distribución de alimentos en el condado de SLO](https://slofoodbank.org/en/food-locator/#neighborhood-food-distributions)
-- **Teléfono:** [805-238-4664](tel:+1-805-238-4664) <!-- Source: https://slofoodbank.org/en/contact/ -->
-- **Horario:** L–V 9:30am–4pm <!-- Source: https://slofoodbank.org/en/contact/ -->
-   - Despensa de alimentos: L/Mi/V mediodía–5pm <!-- Source: https://slofoodbank.org/en/contact/ -->
+- **Sitio web:** [slofoodbank.org](https://www.slofoodbank.org/es)
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.237752" data-lon="-120.630593" data-zoom="17" data-label="SLO Food Bank">1180 Kendall Rd., SLO</a> <!-- Source: https://slofoodbank.org/es/pongase-en-contacto-con/ -->
+   - También tiene [muchos sitios de distribución de alimentos en el condado de SLO](https://www.slofoodbank.org/es/localizador-de-comida/#neighborhood-food-distributions)
+- **Teléfono:** [805-238-4664](tel:+1-805-238-4664) <!-- Source: https://slofoodbank.org/es/pongase-en-contacto-con/ -->
+- **Horario:** L–V 9:30am–4pm <!-- Source: https://slofoodbank.org/es/pongase-en-contacto-con/ -->
+   - Despensa de alimentos: L/Mi/V mediodía–5pm <!-- Source: https://slofoodbank.org/es/pongase-en-contacto-con/ -->
 
 ## <a id="SLO4Home">SLO for HOME</a>
 
@@ -3627,7 +3625,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 
 ## <a id="SLO-Legal-Assistance-Foundation">SLO Legal Assistance Foundation (SLOLAF)</a>
 
-- **Sitio web:** [slolaf.org](https://www.slolaf.org/)
+- **Sitio web:** [slolaf.org](https://www.slolaf.org/es)
 - **Ubicaciones:**
    - <a href="#" class="map-link" data-lat="35.256866" data-lon="-120.668734" data-zoom="17" data-label="SLO Legal Assistance Foundation">3232 S. Higuera St. #101D, SLO</a> <!-- Source: https://www.slolaf.org/ -->
    - <a href="#" class="map-link" data-lat="35.614368" data-lon="-120.692636" data-zoom="17" data-label="SLO Legal Assistance Foundation">102 S. Vine St. #C, Paso Robles</a> <!-- Source: https://www.slolaf.org/ -->

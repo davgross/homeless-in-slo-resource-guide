@@ -598,7 +598,6 @@ Las opciones de vivienda asequible para personas mayores con vales de Section 8 
 Las opciones de vivienda asequible para personas mayores con discapacidades se pueden encontrar en:
 
 - [California Manor](https://www.buckinghampm.com/homes/california-manor) (<a href="#" class="map-link" data-lat="35.462401" data-lon="-120.645271" data-zoom="17" data-label="California Manor">10165 El Camino Real, Atascadero</a>) — [805-466-0759](tel:+1-805-466-0759) <!-- Source: https://centralcoastseniors.org/wp-content/uploads/subsidized-housing-list-slo.pdf -->
-- [Hacienda Del Norte](https://www.mbspminc.com/property/1606/Hacienda-Del-Norte/) (<a href="#" class="map-link" data-lat="35.624894" data-lon="-120.693013" data-zoom="17" data-label="Hacienda Del Norte">529 10th St., Paso Robles</a>) — [805-238-5793](tel:+1-805-238-5793) <!-- Source: https://centralcoastseniors.org/wp-content/uploads/subsidized-housing-list-slo.pdf -->
 - Brizzolara St. Apartments (<a href="#" class="map-link" data-lat="35.280660" data-lon="-120.668432" data-zoom="17" data-label="Brizzolara Street Apartments">611 Brizzolara, SLO</a>) <!-- SOURCE NEEDED -->
 - Marvin Gardens (<a href="#" class="map-link" data-lat="35.262116" data-lon="-120.642638" data-zoom="17" data-label="Marvin Gardens">1105 Laurel Lane, SLO</a>) <!-- Source: https://centralcoastseniors.org/wp-content/uploads/subsidized-housing-list-slo.pdf -->
 
