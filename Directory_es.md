@@ -1913,14 +1913,6 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 
 > *Vea [**Housing Authority of SLO (HASLO)**](#HASLO)*
 
-## <a id="Fred-and-Bettys">The Haven</a>
-
-- **Sitio web:** [thehavenag.com](https://thehavenag.com/)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.277121" data-lon="-120.667745" data-zoom="17" data-label="The Haven Thrift Store">532 Higuera St., SLO</a> <!-- Source: https://thehavenag.com/ -->
-- **Teléfono:** [805-858-0963](tel:+1-805-858-0963) <!-- Source: https://thehavenag.com/ -->
-- **Correo electrónico:** [thehavenslo@gmail.com](mailto:thehavenslo@gmail.com) <!-- Source: https://thehavenag.com/ -->
-- **Horario:** L–V 11am–5pm, S 10am–5pm <!-- Source: https://thehavenag.com/ -->
-
 ## <a id="Healing-and-Restoration-Campus">Healing and Restoration Campus</a>
 
 <!-- Source: https://www.sloharc.org/ and https://www.newtimesslo.com/news/slos-sunny-acres-could-become-a-health-campus-by-restorative-partners-and-homekey-funds-16578959 -->

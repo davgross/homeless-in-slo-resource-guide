@@ -1333,7 +1333,6 @@ Thrift stores sell second-hand (used) clothing at low prices.
 - [**Assistance League Thrift Store**](Directory.md#Assistance-League-Thrift-Store)
 - [**Bargain Boutique**](Directory.md#Bargain-Boutique)
 - [**Goodwill Outlet**](Directory.md#Goodwill) and [**Goodwill Store**](Directory.md#Goodwill)
-- [**The Haven**](Directory.md#Fred-and-Bettys)
 - [**Lumina Thrift**](Directory.md#Lumina-Thrift)
 - [**Mission Thrift**](Directory.md#Mission-Thrift)
 - [**SLO Thrift**](Directory.md#SLO-Thrift)

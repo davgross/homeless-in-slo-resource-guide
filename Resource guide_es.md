@@ -1333,7 +1333,6 @@ Las tiendas de segunda mano venden ropa usada a precios bajos.
 - [**Assistance League Thrift Store**](Directory.md#Assistance-League-Thrift-Store)
 - [**Bargain Boutique**](Directory.md#Bargain-Boutique)
 - [**Goodwill Outlet**](Directory.md#Goodwill) y [**Goodwill Store**](Directory.md#Goodwill)
-- [**The Haven**](Directory.md#Fred-and-Bettys)
 - [**Lumina Thrift**](Directory.md#Lumina-Thrift)
 - [**Mission Thrift**](Directory.md#Mission-Thrift)
 - [**SLO Thrift**](Directory.md#SLO-Thrift)
