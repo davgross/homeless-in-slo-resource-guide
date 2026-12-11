@@ -1969,7 +1969,7 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
    - <a href="#" class="map-link" data-lat="34.953354" data-lon="-120.437487" data-zoom="17" data-label="HiCAP">105 N. Lincoln St., Santa Maria</a>
 - **Teléfono:** [805-842-5148](tel:+1-805-842-5148) <!-- Source: https://aging.fsacares.org/programs/medicare-counseling/request-an-appointment/ -->
 - **Correo electrónico:** [hicap@fsacares.org](mailto:hicap@fsacares.org) <!-- Source: https://aging.fsacares.org/programs/medicare-counseling/ -->
-- **Cómo acceder:** Solicita cita por teléfono o visitando la web.
+- **Cómo acceder:** Solicite una cita por teléfono o visitando la web.
 
 ## <a id="Homeless-Outreach-Full-Service-Partnership">Homeless Outreach Full Service Partnership</a>
 
