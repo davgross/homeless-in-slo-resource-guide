@@ -112,7 +112,10 @@ web-app/
 
 **Key Functions**:
 
-- `parseMarkdown(markdown)`: Converts markdown to sanitized HTML
+- `parseMarkdown(markdown)`: Converts markdown to sanitized HTML. It also
+  gives each paragraph that holds only a bold "In this section:" /
+  "En esta sección:" label the class `section-mini-toc`, which `style.css`
+  uses to style a section's mini table of contents (CSS cannot select by text)
 - `extractDirectoryEntries(markdown)`: Finds all `<a id="...">` anchors in Directory
 - `normalizeTitle(title)`: Cleans entry names for matching
 
@@ -1213,10 +1216,18 @@ For questions about this architecture:
 
 ---
 
-*Last updated: 2026-12-02*
-*Document version: 1.8*
+*Last updated: 2026-12-13*
+*Document version: 1.9*
 
 ## Changelog
+
+### Version 1.9 (2026-12-13)
+
+- Replaced the invalid `:contains("In this section:")` selectors (which
+  browsers dropped, so the styling never applied) with a
+  `section-mini-toc` class that `parseMarkdown()` adds. The label and the
+  list after it now render as one shaded box with a blue left border, in both
+  English and Spanish, and the Lightning CSS warning is gone.
 
 ### Version 1.8 (2026-12-02)
 

@@ -146,12 +146,27 @@ export function parseMarkdown(markdown, directoryEntries) {
   // Convert markdown to HTML
   let html = marked.parse(markdown);
 
+  // Mark the "In this section:" lead-ins so CSS can style them
+  // (CSS cannot select an element by its text)
+  html = markMiniTocs(html);
+
   // Convert existing anchor links to directory modal links
   if (directoryEntries && directoryEntries.size > 0) {
     html = convertAnchorLinksToDirectoryLinks(html, directoryEntries);
   }
 
   return html;
+}
+
+/**
+ * Add the "section-mini-toc" class to paragraphs that hold only a bold
+ * "In this section:" (or Spanish "En esta sección:") label
+ */
+function markMiniTocs(html) {
+  return html.replace(
+    /<p>(\s*<strong>\s*(?:In this section|En esta sección):\s*<\/strong>\s*)<\/p>/g,
+    '<p class="section-mini-toc">$1</p>'
+  );
 }
 
 /**
