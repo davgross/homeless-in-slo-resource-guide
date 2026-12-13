@@ -319,6 +319,8 @@ web-app/
 ├── functions/              # Cloudflare Pages Functions (serverless)
 │   ├── api/
 │   │   └── feedback.js     # Feedback API endpoint
+│   ├── assets/
+│   │   └── [[path]].js     # 404 for missing /assets/* files
 │   └── _worker-email-sender/  # Email Worker
 │       ├── index.js        # Worker code
 │       ├── wrangler.toml   # Configuration

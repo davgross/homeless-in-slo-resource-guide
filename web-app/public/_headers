@@ -11,7 +11,10 @@
 # header values with a comma rather than picking one.
 
 # Vite content-hashes these filenames, so the name changes whenever the bytes
-# do. Safe to cache indefinitely.
+# do. Safe to cache indefinitely. A missing file here would otherwise get the
+# SPA fallback (index.html, 200) cached for a year under a script's URL;
+# functions/assets/[[path]].js turns that into an uncacheable 404, and
+# restates this header itself because _headers does not apply to Functions.
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 
