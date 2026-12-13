@@ -68,6 +68,8 @@ web-app/
 ├── functions/              # Cloudflare Pages Functions (serverless)
 │   ├── api/
 │   │   └── feedback.js     # Feedback API endpoint
+│   ├── assets/
+│   │   └── [[path]].js     # 404 (not SPA fallback) for missing /assets/*
 │   └── _worker-email-sender/  # Email sending Worker
 │       ├── index.js        # Worker code
 │       ├── wrangler.toml   # Worker configuration
@@ -494,6 +496,23 @@ Recipient Email
 - Validates and formats feedback data
 - Calls email-sender-worker via service binding
 - Returns success/error response
+
+#### functions/assets/[[path]].js (Pages Function)
+
+Not part of the feedback flow; documented here with the other Functions.
+
+- With no top-level `404.html`, Pages runs in SPA mode and answers *any*
+  missing path with `index.html` and a 200. Under `/assets/`, `_headers`
+  makes that response immutable for a year, so a missing script URL gets
+  HTML cached in its place (zone cache *and* browser cache).
+- The Function passes each `/assets/*` request to `context.next()`. If the
+  answer is HTML (Vite never emits HTML into `assets/`), it returns a
+  `404` with `Cache-Control: no-store` instead.
+- Otherwise it passes the asset through and restates the year-long
+  `immutable` header with `set()`, because Cloudflare documents that
+  `_headers` is not applied to Function responses.
+- Only requests that miss the zone cache reach it, so invocation volume is
+  small.
 
 #### _worker-email-sender (Cloudflare Worker)
 
@@ -1217,9 +1236,22 @@ For questions about this architecture:
 ---
 
 *Last updated: 2026-12-13*
-*Document version: 1.9*
+*Document version: 1.10*
 
 ## Changelog
+
+### Version 1.10 (2026-12-13)
+
+- Added `functions/assets/[[path]].js`. Two deploys three minutes apart let
+  a request for the new main script reach Pages before that script was
+  served; the SPA fallback answered with `index.html`, and the zone cached
+  it as the script for a year. The site hung on "Loading resources..." with a
+  "disallowed MIME type" error until the URL was purged by hand. Missing
+  `/assets/*` files now get an uncacheable `404`, so a deploy race costs one
+  failed load instead of a stuck site.
+- No forced rename of the main bundle was needed: `__BUILD_DATE__` is
+  stamped into it, so every build already gets a new filename, and browsers
+  that cached the bad copy recover on the next deploy.
 
 ### Version 1.9 (2026-12-13)
 
