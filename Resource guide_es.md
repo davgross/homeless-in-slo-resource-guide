@@ -554,7 +554,7 @@ Algunos son específicos para mujeres con niños. <!-- SOURCE NEEDED -->
 Junto con vivienda, los residentes obtienen ayuda con apoyo de empleo, alfabetización financiera, habilidades para la vida, recuperación de adicción y ayuda para encontrar vivienda permanente. <!-- SOURCE NEEDED -->
 Hay una lista de espera. <!-- SOURCE NEEDED -->
 
-[**Salvation Army**](Directory.md#Salvation-Army) tiene un “Programa de Reubicación Rápida” que ayuda a las personas a encontrar y calificar para vivienda a largo plazo. <!-- Source: https://caringmagazine.org/how-the-salvation-army-in-san-luis-obispo-is-reaching-unhoused-people-street-level-program/ -->
+[**Salvation Army**](Directory.md#Salvation-Army) tiene un “Rapid Rehousing Program” (programa de reubicación rápida) que ayuda a las personas a encontrar y calificar para vivienda a largo plazo. <!-- Source: https://caringmagazine.org/how-the-salvation-army-in-san-luis-obispo-is-reaching-unhoused-people-street-level-program/ -->
 Comuníquese con Hattie Davis ([hattie.davis@usw.salvationarmy.org](mailto:hattie.davis@usw.salvationarmy.org)) para detalles. <!-- SOURCE NEEDED (issue #60) -->
 
 El programa [**HouseKeys**](Directory.md#HouseKeys) es el programa de propiedad de vivienda asequible de la ciudad de SLO.
@@ -884,7 +884,7 @@ Algunas le dan una caja o bolsa de alimentos preparada, otras le permiten selecc
 <!-- Cerrando temporalmente en julio de 2026; no se sabe cuándo regresará
 | Paso Robles    | The Link, <a href="#" class="map-link" data-lat="35.641194" data-lon="-120.693955" data-zoom="17" data-label="The Link">665 26th St.</a>, [805-503-9638](tel:+1-805-503-9638) | L–J 9am–3pm; V 9am–1pm | -->
 
-[City Farm](https://www.cityfarmslo.org/) en la ciudad de SLO tiene un [puesto agrícola de pago a voluntad](https://www.cityfarmslo.org/farmstand) los miércoles 2:30–5:30pm y los sábados 10am–1pm en <a href="#" class="map-link" data-lat="35.251980" data-lon="-120.679901" data-zoom="17" data-label="City Farm">1221 Calle Joaquín</a>.
+[City Farm](https://www.cityfarmslo.org/) en la ciudad de SLO tiene un [puesto agrícola de pago a voluntad](https://www.cityfarmslo.org/farmstand) los miércoles 2:30–5:30pm y los sábados 10am–1pm en <a href="#" class="map-link" data-lat="35.251980" data-lon="-120.679901" data-zoom="17" data-label="City Farm">1221 Calle Joaquin</a>.
 Te ofrece $30 de descuento en la compra de frutas y verduras (tus primeros $30 en frutas y verduras son gratis).
 Para aprovechar esta oferta, solo pregúntales.
 (Esta oferta no aplica a otros productos como carnes, pan y flores cortadas).
@@ -3129,7 +3129,7 @@ Llame al [866-968-7842](tel:+1-866-968-7842) (TTY: [866-833-2967](tel:+1-866-833
 [**Transitions Mental Health Association (TMHA)**](Directory.md#TMHA) tiene [programas de trabajo](https://www.t-mha.org/work-programs.php) para ayudar a personas con enfermedades mentales a encontrar y mantener un empleo significativo.
 Operan la granja, vivero y tienda minorista del centro de SLO Growing Grounds, que emplean a clientes de TMHA y les dan capacitación vocacional. <!-- Source: https://www.t-mha.org/work-programs.php -->
 
-TMHA también opera un [“Programa de Empleo Apoyado”](https://www.t-mha.org/program-details.php?id=16) (Supported Employment Program) que ayuda a personas con enfermedades mentales a encontrar y mantener empleos. <!-- Source: https://www.t-mha.org/program-details.php?id=16 -->
+TMHA también opera un [“Supported Employment Program”](https://www.t-mha.org/program-details.php?id=16) (programa de empleo con apoyo) que ayuda a personas con enfermedades mentales a encontrar y mantener empleos. <!-- Source: https://www.t-mha.org/program-details.php?id=16 -->
 Para usar ese programa, necesita una referencia del [**Departamento de Rehabilitación (DOR) de California**](Directory.md#California-Department-of-Rehabilitation) o del [**La Agencia de Salud del Condado de San Luis Obispo (SLOHA)**](Directory.md#SLO-County-Behavioral-Health). <!-- Source: https://www.t-mha.org/program-details.php?id=16 -->
 
 El [**Departamento de Rehabilitación (DOR) de California**](Directory.md#California-Department-of-Rehabilitation) ofrece servicios de rehabilitación vocacional para personas con discapacidades, incluyendo capacitación laboral, asistencia de colocación, tecnología de asistencia y apoyo educativo. <!-- Source: https://www.dor.ca.gov/Home/EmploymentServices -->
@@ -4205,7 +4205,7 @@ Aquí hay algunas de estas guías locales:
 - [SLO County *Job Seeker Resource Guide*](https://www.slocounty.ca.gov/departments/social-services/workforce-development-board/forms-documents/job-seeker-resource-guide)
 - [*The Homeless Veteran’s Resource Guide*](https://www.statesidelegal.org/sites/default/files/Homeless%20Veteran%20Resource%20Guide_0.pdf)
 
-Si desea ayuda en persona, puede obtener asistencia sobre una variedad de problemas del Equipo de Alcance de la Biblioteca (Library Outreach Team) en las sucursales de las [**SLO County Public Libraries**](Directory.md#SLO-County-Public-Libraries):
+Si desea ayuda en persona, puede obtener asistencia sobre una variedad de problemas del “Library Outreach Team” (equipo de alcance en las bibliotecas) en las sucursales de las [**SLO County Public Libraries**](Directory.md#SLO-County-Public-Libraries):
 
 <!-- Hours & locations verified from a flyer posted at the SLO city library on 22 Nov. 2025 -->
 

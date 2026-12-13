@@ -312,7 +312,7 @@ export const locations = [
     "lat": 35.448532,
     "lon": -120.90174,
     "zoom": 17,
-    "label": "Cayucos, 151 VSt."
+    "label": "Cayucos, 151 F St."
   },
   {
     "lat": 35.448889,
@@ -876,7 +876,7 @@ export const locations = [
     "lat": 35.288367,
     "lon": -120.651308,
     "zoom": 17,
-    "label": "SLO, 1815 Monterey en Grand"
+    "label": "SLO, 1815 Monterey, esquina con Grand"
   },
   {
     "lat": 35.260767,
