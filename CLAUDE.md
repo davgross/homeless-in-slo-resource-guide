@@ -72,75 +72,7 @@ Use typical Latin American Spanish conventions for grammatical things like the O
 
 ## Current State
 
-### File Structure
-
-- **Data format**: Markdown with HTML anchors for major sections and some specialized markup (e.g. map links)
-- **Main data files**: `Resource guide.md`, `Directory.md`, `About.md` and their Spanish language `*_es.md` equivalents
-- **Implementation**: Progressive Web App in `web-app/` directory
-
-### Web App Documentation
-
-The `web-app/` directory contains comprehensive documentation that you should refer to and keep up-to-date:
-
-- **`web-app/README.md`**: User-facing documentation
-  - Quick start guide for development
-  - Build and deployment instructions
-  - Feature list and browser support
-  - Troubleshooting common issues
-  - Update this when adding new features or changing user-facing functionality
-
-- **`web-app/ARCHITECTURE.md`**: Technical architecture documentation
-  - Detailed explanation of all modules and components
-  - Data flow diagrams
-  - Build process and scripts
-  - State management and PWA features
-  - Code style guidelines
-  - **Important**: Update this document whenever you modify the codebase structure, add new modules, change the build process, or modify core functionality
-
-When making changes to the web app code:
-1. Update the relevant documentation files to reflect your changes
-2. Keep the documentation accurate and thorough
-3. Update version numbers and "last updated" dates in ARCHITECTURE.md
-4. Ensure examples in documentation match actual code
-
-### Major Resource Guide Sections (36 total)
-
-1. Introduction (not part of TOC)
-2. Hotlines and emergency contacts
-3. Tips on self-advocacy and for communicating with service providers
-4. Shelter / housing
-5. Property storage options (short-term & long-term)
-6. Food
-7. Where to refill a water bottle
-8. Transportation
-9. Clothing
-10. Laundry
-11. Showers and hygiene
-12. Health, medical care
-13. Recovery, harm reduction, and other substance-related issues
-14. Tattoo removal
-15. End-of-life care, advance directives, hospice
-16. Personal safety, deescalation, self-defense
-17. Legal help & mediation, crime victim protection
-18. IDs and other documents (how to obtain, replace, secure)
-19. Mail drops, post office boxes, etc.
-20. Banking and money management
-21. Tax preparation
-22. Acute financial needs
-23. Navigating Social Security / SSDI / SSI / Survivors Benefits
-24. Employment, job boards, etc.
-25. Education, job skills training, certification, tutoring, literacy
-26. Phones and phone service
-27. Internet access / email / digital access assistance
-28. Charging stations for devices
-29. Resources for children, youth, and people with children
-30. Peer support groups
-31. Recreation, fitness, socializing, connection, religion, community integration, volunteering
-32. Pet care and pet supplies
-33. Disaster planning/prep
-34. Advocacy & lobbying for homeless issues
-35. Miscellaneous free items
-36. Other guides, web pages, information sources
+The progressive web app lives in `web-app/`. Its documentation rules are in `web-app/CLAUDE.md`, which loads when you work on files there.
 
 ## Working Guidelines
 
