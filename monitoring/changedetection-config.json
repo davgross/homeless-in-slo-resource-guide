@@ -143,11 +143,14 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "#widget_4660_10478_6065"
+        "#ColumnUserControl2"
       ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".list-filter"
+      ],
       "url": "https://www.slocity.org/services/how-do-i/faqs"
     },
     "02d6d9a7-20cc-4f32-9adf-c07921c3de79": {
@@ -506,6 +509,10 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header",
+        "footer"
+      ],
       "url": "https://equipperscc.com/"
     },
     "07e2b547-aa96-4d96-85e2-212daecf6ae8": {
@@ -806,6 +813,13 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header",
+        "nav",
+        ".jcc-drawer",
+        ".jcc-switchboard__footer",
+        "footer"
+      ],
       "url": "https://selfhelp.courts.ca.gov/immigration"
     },
     "0a0bdcda-50dc-4ca6-b155-5fcfb3e770bf": {
@@ -933,6 +947,11 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header",
+        "nav",
+        ".copyright"
+      ],
       "url": "https://www.myccpa.org/support-groups"
     },
     "0b098217-fd19-4533-9afc-cd4f2b05fe0c": {
@@ -1136,32 +1155,6 @@
       "processor": "text_json_diff",
       "url": "https://accesssupportnetwork.org/programs/hiv/"
     },
-    "0f0fcb01-5e78-486f-a5de-9d78b1d8f56a": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "main"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.adventisthealth.org/central-coast/events/ahtc-newborn-and-parent-support-naps"
-    },
-    "0f2d1a44-edfb-4012-b95f-bcfaea6eef46": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "#comp-lpg3we8o",
-        "#comp-jopxgsf0",
-        "#comp-jopxopqw"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.lifelearnerscc.org/courses"
-    },
     "0f434ea3-4147-4d50-9999-64ff2a48f70f": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -1169,7 +1162,7 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://www.captivehearts.org/second-chances-store.html"
+      "url": "https://www.captivehearts.org/second-chances-store"
     },
     "0f6ed9f3-c3c4-42aa-82ef-8697fe458d19": {
       "filter_text_added": true,
@@ -1517,11 +1510,15 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "#solution-section"
+        "#page"
       ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "#menu-main-menu",
+        "nav"
+      ],
       "url": "https://joinbankon.org/about/"
     },
     "145b412a-cdba-4e5e-b46b-ce3cd67a0d3d": {
@@ -2083,18 +2080,6 @@
       "processor": "text_json_diff",
       "url": "https://www.slohealthaccess.org/special-needs.html"
     },
-    "1d64ada2-6f91-4f11-8f75-301932890f72": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        ".entry-content"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://centralcoastseniors.org/contact-us/"
-    },
     "1d748420-3977-4600-af4c-9f6ebd0a5ec2": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -2281,6 +2266,15 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://ae.slcusd.org/"
+    },
+    "203be963-3c63-46c0-b362-09003ab13f8d": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://aging.fsacares.org/programs/senior-connection/"
     },
     "203e7b90-6c78-4b61-9af7-53f6b0ad04aa": {
       "filter_text_added": true,
@@ -2581,19 +2575,6 @@
       ],
       "url": "https://www.communityhealthcenters.org/locations/slo-prado/"
     },
-    "22058b5c-9a90-418f-ae09-b423497568e5": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "main",
-        "#custom_post_widget-4"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://centralcoastseniors.org/hicap/"
-    },
     "2233e02e-5222-4120-a1ab-d6b5c63315de": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -2771,7 +2752,7 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://travel.state.gov/content/travel/en/passports/have-passport/lost-stolen.html"
+      "url": "https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html"
     },
     "24c14f2a-fdac-4773-8c59-ab2d94749013": {
       "filter_text_added": true,
@@ -3264,6 +3245,19 @@
       "processor": "text_json_diff",
       "url": "https://www.pasocares.org/contact"
     },
+    "291f1f80-a48f-4a0b-9acb-631f744daa68": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "form",
+        "footer"
+      ],
+      "url": "https://aging.fsacares.org/programs/medicare-counseling/request-an-appointment/"
+    },
     "2935f98a-c2a7-4ea5-961c-ad91807c5609": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -3684,7 +3678,7 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "div.row:nth-child(3)"
+        "details"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -4835,7 +4829,9 @@
         "No cookies to display.",
         "Reject All Save My Preferences Accept All",
         "Powered by",
-        "Please accept cookies to access this content"
+        "Please accept cookies to access this content",
+        "BESbswy",
+        "BESbswy"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -5017,15 +5013,6 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
-      "include_filters": [
-        "/html/body/div[6]/div/header/div/div[2]/div[1]/div[2]/div[3]/div/ul/li[1]/a",
-        "/html/body/div[6]/div/div/div/article/div/div/div/div[2]/div[2]/div[2]/div[1]/div/p[1]",
-        "/html/body/div[6]/div/div/div/article/div/div/div/div[2]/div[2]/div[2]/div[2]/div/div/div[1]/div[1]/div[2]/p",
-        "/html/body/div[6]/div/div/div/article/div/div/div/div[2]/div[2]/div[2]/div[2]/div/div/div[1]/div[2]/div[2]/p",
-        "/html/body/div[6]/div/div/div/article/div/div/div/div[2]/div[2]/div[2]/div[6]/div/div/p[1]",
-        "/html/body/div[6]/div/div/div/article/div/div/div/div[2]/div[2]/div[2]/div[6]/div/div/p[2]",
-        "/html/body/div[6]/div/div/div/article/div/div/div/div[2]/div[2]/div[2]/div[6]/div/div/p[3]"
-      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -5066,6 +5053,15 @@
         "header"
       ],
       "url": "https://centerforautism.com/services/parent-resources/insurance-accepted/"
+    },
+    "4549e0d6-9b9a-40cf-bfc7-12bc95d7fd3a": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://aging.fsacares.org/resources/aging-and-adult-faq/"
     },
     "45ff07bd-2db5-430d-be62-1a78407a9996": {
       "filter_text_added": true,
@@ -5365,6 +5361,15 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.nipomopresbyterian.org/calendar"
+    },
+    "4a4b0056-e002-4173-8cf3-a5629b51a5fb": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://aging.fsacares.org/programs/medicare-counseling/"
     },
     "4a909e0b-d174-419d-a53c-9197a67a2166": {
       "filter_text_added": true,
@@ -5999,18 +6004,6 @@
       "processor": "text_json_diff",
       "url": "https://luminaalliance.org/24-hour-crisis-and-information-line"
     },
-    "51166e11-b3fd-4eb1-a026-0bd78c9cd607": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        ".wp-block-heading"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://centralcoastseniors.org/ask-a-medicare-question/"
-    },
     "511fca57-d73a-44da-b8eb-adea321a5d7a": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -6184,7 +6177,7 @@
         ".fl-module-fl-the-events-calendar-export-links",
         ".fl-module-pp-social-share"
       ],
-      "url": "https://alsnetwork.org/event/san-luis-obispo-connect-support-chat2026-08-15/"
+      "url": "https://alsnetwork.org/event/san-luis-obispo-connect-support-chat2026-12-26/"
     },
     "53a33f3f-1d04-4a35-961e-4bcecd82bf91": {
       "filter_text_added": true,
@@ -6371,18 +6364,6 @@
       "processor": "text_json_diff",
       "url": "https://restorativepartners.org/housing/"
     },
-    "555824bf-1542-4ba9-a501-41107861ea50": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "main"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://centralcoastseniors.org/senior-connection/"
-    },
     "557f013f-40cb-46c9-8f4c-bb718f29a409": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -6515,18 +6496,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://uuslo.org/immigrant-advocacy#portal"
-    },
-    "56fa627c-1ed5-414e-9059-ebb368e69bb5": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "main"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://centralcoastseniors.org/senior-independent-housing-options/"
     },
     "571d3c33-a307-4ee9-84d9-55a93af4707e": {
       "filter_text_added": true,
@@ -6762,6 +6731,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "#innerContentWrapper"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -6877,7 +6849,7 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://slofoodbank.org/wp-content/uploads/2026/05/ENG_June26_Distribution-ResourceList.pdf"
+      "url": "https://www.slofoodbank.org/wp-content/uploads/2026/12/ENG_January27_Distribution-ResourceList.pdf"
     },
     "5de61e7c-a67b-40d2-bec4-1fc653528da0": {
       "filter_text_added": true,
@@ -7145,34 +7117,6 @@
       "processor": "text_json_diff",
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=LL"
     },
-    "615a3f1d-c3b8-494d-a045-4a81706dfec8": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[1]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/header/h1",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[2]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[3]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[4]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[5]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/h2",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[7]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[8]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[10]/a",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[10]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[11]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[12]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[13]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[14]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[15]",
-        "/html/body/div[3]/div[1]/div[2]/main/div[4]/div/div/article/div[1]/div/div/div/div[2]/div[1]/p[16]"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.yahoo.com/news/articles/another-caregiving-group-steps-help-130000077.html"
-    },
     "615b0841-04f7-4dd7-9f5e-6da5fa40873d": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -7207,18 +7151,6 @@
         ".elementor-widget-social-icons"
       ],
       "url": "https://www.ccgoodwill.org/locations/grover-beach-goodwill-thrift-store/"
-    },
-    "617153c5-3a9c-4c76-a82c-b8a19fb59418": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "shreddit-post-text-body"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.reddit.com/r/beermoney/comments/ab0dyv/most_common_beer_money_sites_do_not_create/"
     },
     "61adb461-48da-4adf-b130-594fe6d18ac5": {
       "filter_text_added": true,
@@ -7458,18 +7390,6 @@
       "processor": "text_json_diff",
       "url": "https://luminaalliance.org/transitional-housing/"
     },
-    "64da5a00-bf0d-4ee0-87e2-d24878ac2d4f": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "main"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.adventisthealth.org/central-coast/events/ahtc-navigating-motherhood"
-    },
     "64fc4983-d755-4f0e-b957-9099e1f2770d": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -7664,15 +7584,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://centralcoasthomehealth.com/index.php/about-us/"
-    },
-    "6822e360-0203-4e30-afd6-2d0a8a339f13": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.calflora.org/entry/observ.html#srch=t&taxon=Toxicodendron+diversilobum&lpcli=t&cch=t&inat=r&chk=t&cc=SLO"
     },
     "68479b14-f568-4aec-a359-5e75a2953fd4": {
       "filter_text_added": true,
@@ -8418,13 +8329,14 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "div.grid-col:nth-child(1)",
-        "div.column:nth-child(1)",
-        "div.card:nth-child(1)"
+        ".location-hero"
       ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".child\\:sm\\:col-start-2"
+      ],
       "url": "https://www.ciymca.org/locations/san-luis-obispo-county-ymca"
     },
     "701089a2-602f-42eb-81d3-8287ad00ad3f": {
@@ -8449,15 +8361,6 @@
       "processor": "text_json_diff",
       "url": "https://www.pge.com/en/account/billing-and-assistance/financial-assistance/relief-for-energy-assistance-through-community-help.html"
     },
-    "70649eef-3222-4572-a9d6-312530214a00": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://1af473-cd.myshopify.com/pages/tcc-transmasc-support-group"
-    },
     "70e9a453-da75-44a0-a936-01b493ee1162": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -8478,18 +8381,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.cdfa.ca.gov/SeniorFarmersMrktNutritionPrgm/"
-    },
-    "71438a44-f089-425e-828d-99cacf7f71a8": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "[data-container=\"details\"]"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://calendly.com/smallclaims-slolaf/small-claims-paso-robles"
     },
     "71471e12-549b-48b6-958d-d84709dbf750": {
       "filter_text_added": true,
@@ -9204,6 +9095,12 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header",
+        "button",
+        ".material-symbols-rounded",
+        "footer"
+      ],
       "url": "https://www.ciymca.org/childwatch-schedule#/results?locations=932&start_date=2025-12-10&page=1&sort=start_datetime:asc"
     },
     "7a976ca9-8f05-458b-82bf-71e0f1ab812f": {
@@ -9240,6 +9137,15 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.stpatsag.org/"
+    },
+    "7b0738f4-4970-4eb7-a612-ef0243d5cfb0": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://aging.fsacares.org/programs/"
     },
     "7b3685b1-0034-4fd0-a368-d084cd38af1a": {
       "filter_text_added": true,
@@ -9333,6 +9239,11 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "nav",
+        "footer",
+        ".section-disclaimer"
+      ],
       "url": "https://crla.org/es"
     },
     "7bfdf41b-49e5-4afc-ae52-ef593661d1a7": {
@@ -9911,21 +9822,6 @@
       "processor": "text_json_diff",
       "url": "https://centralcoasthomehealth.com/"
     },
-    "82ac34dc-9b87-428c-9834-8bc3e9c82cf9": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "ignore_text": [
-        "[iphorm id=\u201d3\u2033 name=\u201dMedicare Part D Drug Plan Finder Tool\u201d]"
-      ],
-      "include_filters": [
-        "article"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://centralcoastseniors.org/medicare-part-d-drug-plan-finder-tool/"
-    },
     "82c5cb62-7b53-4597-b476-fffa30f202f2": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -10032,18 +9928,6 @@
       "processor": "text_json_diff",
       "url": "https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/oral-health/medi-cal-dental-providers-in-san-luis-obispo-count"
     },
-    "8502f422-cb15-4cfd-a5e4-a595999ffc25": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "main"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.osi.ca.gov/eWIC.html"
-    },
     "8503c6e4-4f97-4584-ba1b-89549b757764": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -10067,15 +9951,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://luminaalliance.org/advocacy-legal-services"
-    },
-    "86284fc3-0f20-4386-a988-8511c0611666": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://centralcoastseniors.org/wp-content/uploads/CC-SRG-2023.pdf"
     },
     "8628dcfd-0b1e-48e9-b0ea-103bd3b08bb6": {
       "filter_text_added": true,
@@ -10344,6 +10219,19 @@
       "processor": "text_json_diff",
       "url": "https://www.lifestepsfoundation.org/what-we-do/adult/central-coast-adult-services.html"
     },
+    "8a04288e-cb50-42db-9725-5a048052dda4": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "form",
+        "footer"
+      ],
+      "url": "https://aging.fsacares.org/contact/"
+    },
     "8a0566dc-c8e9-4aa0-a9f5-ac07f0cc6497": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -10517,15 +10405,6 @@
       "processor": "text_json_diff",
       "url": "https://www.slorta.org/fares/discounts/"
     },
-    "8c132825-e9ee-4aa8-9ede-a40d92628959": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://healthconsumer.org/es"
-    },
     "8c149a92-e8c5-46a8-80ad-728e8d567854": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -10533,6 +10412,13 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header",
+        "#EmailSignUp",
+        "div.partners",
+        ".footer-nav",
+        ".footer-bottom"
+      ],
       "url": "https://www.slofoodbank.org/"
     },
     "8c1f04ee-1a30-4ede-982a-7dce1255d570": {
@@ -10709,18 +10595,6 @@
       "processor": "text_json_diff",
       "url": "https://www.morrobayca.gov/292/Recreation-Services"
     },
-    "8f03a363-1714-41c7-abc9-22dde4e50a02": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "#propertyTemplate-Option6"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.mbspminc.com/property/1606/Hacienda-Del-Norte/"
-    },
     "8f9fc3af-b29f-464b-99e2-c7a8214caa51": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -10788,6 +10662,10 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header",
+        "footer"
+      ],
       "url": "https://www.ciymca.org/open-doors-scholarship-application"
     },
     "90919073-e72c-4d08-84d2-22dc902de14a": {
@@ -11155,15 +11033,6 @@
       "processor": "text_json_diff",
       "url": "https://nationalunionofthehomeless.org/"
     },
-    "94cdb496-6f9e-4dcc-a8b4-de2605dd5b52": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://centralcoastseniors.org/senior-connection/resources/publications/"
-    },
     "94d41843-d9e6-4939-bb66-6f0a01f1dd15": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -11396,6 +11265,12 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".jcc-header-hat",
+        "header",
+        ".jcc-drawer",
+        "footer"
+      ],
       "url": "https://selfhelp.courts.ca.gov/es/inmigracion"
     },
     "99801ba8-0c81-4b0f-bd3b-684aaf15452d": {
@@ -11567,8 +11442,7 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "/html/body/div[1]/div/div/main/article/div/div/div/div[11]/div[2]/div/div/div[1]",
-        "/html/body/div[1]/div/div/main/article/div/div/div/div[11]/div[2]/div/div/div[2]"
+        ".footerContainer"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -11583,15 +11457,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.slohealthaccess.org/covered-ca.html"
-    },
-    "9c4177f0-942f-4792-a9b4-3428ce9c95b1": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.cencalhealth.org/wp-content/uploads/2025/01/Feb2025_SLO_PrintDirectory_tagged.pdf"
     },
     "9ccdeef8-2f42-472d-92d8-0eb9e8be916d": {
       "filter_text_added": true,
@@ -11643,7 +11508,9 @@
         "#other-languages-expand",
         ".col-6",
         ".py-4",
-        ".gtm-footer-get-a-call-back"
+        ".gtm-footer-get-a-call-back",
+        ".gap-12",
+        "[aria-labelledby=\"footer-newsletter-heading\"]"
       ],
       "url": "https://www.coveredca.com/"
     },
@@ -11693,6 +11560,9 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "nav"
+      ],
       "url": "https://www.prtoybank.org/copy-of-family-registration"
     },
     "9da8d8ce-ecc1-4b35-bfcb-31b1d4e4c76e": {
@@ -12086,6 +11956,7 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "ignore_text": [
+        "/\\d+\\ Resources/",
         "/\\d+\\ Resources/"
       ],
       "include_filters": [
@@ -12370,7 +12241,9 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "subtractive_selectors": [
-        "h4.wp-block-heading"
+        "h4.wp-block-heading",
+        ".form-group",
+        "#MainContent_lblCaptcha"
       ],
       "url": "https://atascadero-ca.toysfortots.org/local-coordinator-sites/lco-sites/local-toy-request-single-form.aspx"
     },
@@ -12503,13 +12376,10 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
-      "include_filters": [
-        "article"
-      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://friendsof40prado.org/about/"
+      "url": "https://friendsof40prado.org/"
     },
     "a9110473-ae14-4ea7-89da-f422b6f58c61": {
       "filter_text_added": true,
@@ -12638,13 +12508,10 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
-      "include_filters": [
-        "#widget_4657_10461_6062"
-      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://www.slocity.org/services/how-do-i/ask-slo-copy/report-request"
+      "url": "https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell"
     },
     "ab737465-3584-4e24-9f77-c976fe08779c": {
       "filter_text_added": true,
@@ -12757,10 +12624,7 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "#s-5363cd57-8c51-4612-a086-56985f284ab4",
-        "#s-8a57da3f-ba0d-4264-a403-7b93d2b4215e > div:nth-child(1) > div:nth-child(2) > div:nth-child(3)",
-        "#s-8a57da3f-ba0d-4264-a403-7b93d2b4215e > div:nth-child(1) > div:nth-child(2) > div:nth-child(4)",
-        "#s-8a57da3f-ba0d-4264-a403-7b93d2b4215e > div:nth-child(1) > div:nth-child(2) > div:nth-child(5)"
+        ".shg-box-content"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -12775,18 +12639,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://pasoroblesha.org/affordable-housing/oak-park-1-2/"
-    },
-    "accb7538-5186-4627-9c73-e5b5b6db447d": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "div.elementor-text-editor"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://friendsof40prado.org/safe-parking-program-expanded/"
     },
     "ad2840f9-ea55-4fbf-9584-829a361bd029": {
       "filter_text_added": true,
@@ -13013,6 +12865,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "ignore_text": [
+        "/M\u00e1s\\ de\\ \\d+\\ millones\\ de\\ estudiantes\\ eligieron/"
+      ],
       "include_filters": [
         "#homepage"
       ],
@@ -13059,18 +12914,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.slocounty.ca.gov/departments/social-services/projects/welcome-home-village"
-    },
-    "ae91484a-2c70-4a83-b19c-e8cbb5bf78ee": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "[data-container=\"details\"]"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://calendly.com/smallclaims-slolaf/30min"
     },
     "aef67f54-209a-4d26-a6cf-13db64199bc0": {
       "filter_text_added": true,
@@ -13195,15 +13038,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://slothrift.com/"
-    },
-    "b0e05b05-bf74-4a88-99c3-1b0246182d1b": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.lifelearnerscc.org/"
     },
     "b0e98ed0-3ee1-4a3f-98c1-dc517ee263cd": {
       "filter_text_added": true,
@@ -13474,16 +13308,17 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
-      "include_filters": [
-        "div.elementor-element-817068a:nth-child(1) > div:nth-child(1) > div:nth-child(1)",
-        ".page-content",
-        ".elementor-element-beeb4b9 > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > p:nth-child(2)",
-        ".elementor-element-8cd602b > div:nth-child(1)",
-        ".elementor-element-43f82e9 > div:nth-child(1)"
-      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".elementor-widget-nav-menu",
+        ".elementor-hidden-tablet",
+        ".elementor-hidden-mobile",
+        ".elementor-hidden-laptop",
+        ".elementor-widget-testimonial-carousel",
+        ".elementor-widget-form"
+      ],
       "url": "https://lifesignsinc.org/"
     },
     "b5794a95-3937-480f-8351-d7fa54d3b1b9": {
@@ -13520,18 +13355,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://report.citizenserviceportal.com/home/agency?agencycode=sloso"
-    },
-    "b5ffadef-a5b9-4e5e-8b3e-5d61884bf1d5": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        ".detail-content"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.slocity.org/Home/Components/News/News/11624/"
     },
     "b6072ff7-b85e-4e50-a82c-3c516979d63d": {
       "filter_text_added": true,
@@ -13647,7 +13470,7 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://www.captivehearts.org/our-program.html"
+      "url": "https://www.captivehearts.org/our-program"
     },
     "b7249c5e-f430-449e-a5b7-a135e859aa1f": {
       "filter_text_added": true,
@@ -14005,6 +13828,12 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header",
+        "button",
+        ".material-symbols-rounded",
+        "footer"
+      ],
       "url": "https://www.ciymca.org/active-older-adults"
     },
     "bbb2fcad-2a20-45a6-b18c-41bcedb4bc83": {
@@ -14239,7 +14068,8 @@
         ".experiencefragment",
         ".csh-aem-maincontent",
         ".jump-nav",
-        ".csh-aem-card-dropdown__toggle-button"
+        ".csh-aem-card-dropdown__toggle-button",
+        "#related-locations"
       ],
       "url": "https://www.commonspirit.org/find-a-location/hearst-cancer-resource-center-dignity-health-french-hospital-medical-center-1309"
     },
@@ -14269,9 +14099,20 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "ignore_text": [
+        "electr\u00f3nico) Message Name",
+        "Name (Comentario o",
+        "(Nombre) Message mensaje)",
+        "(Nombre) Email electr\u00f3nico)",
+        "(Nombre) Email electr\u00f3nico)",
+        "or electr\u00f3nico) Comment"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "#wpforms-64"
+      ],
       "url": "https://fivecitieschristianwomenfoodpantry.org/?page_id=14"
     },
     "c23bfa6e-5481-472a-8bf3-0005ec523a01": {
@@ -14666,6 +14507,12 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header",
+        "button",
+        ".material-symbols-rounded",
+        "footer"
+      ],
       "url": "https://www.ciymca.org/child-watch"
     },
     "c8846c8f-6a02-4f0b-b43c-34e673657197": {
@@ -14724,6 +14571,7 @@
       "processor": "text_json_diff",
       "subtractive_selectors": [
         "header",
+        ".swiper",
         ".hidden",
         ".mt-space-16",
         ".mt-8",
@@ -14907,15 +14755,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/maternal-child-health/navigateslo"
-    },
-    "cc48e41b-db02-4eeb-91e9-b6b985ade972": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://centralcoastseniors.org/wp-content/uploads/subsidized-housing-list-slo.pdf"
     },
     "cc5fb6fd-d224-4e12-80c3-420f8c3baf0c": {
       "filter_text_added": true,
@@ -15181,6 +15020,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -15314,6 +15156,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://apameds.org/contact-us/"
+    },
+    "d230a730-2873-41f7-9f80-df72e0361932": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "#main-content"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://capslo.org/40-prado-warming-center/"
     },
     "d250e1ba-e254-4f6c-9a43-586bc43d5f46": {
       "filter_text_added": true,
@@ -15546,15 +15400,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.haslo.org/housing-options-copy"
-    },
-    "d3d9ffa9-17cf-49f1-9c38-f99d700002a3": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://1af473-cd.myshopify.com/pages/tcc-tuesdays-adult-support-group"
     },
     "d3f074cc-33dc-4fe9-ba45-b442d428ef12": {
       "filter_text_added": true,
@@ -16375,6 +16220,13 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "nav",
+        ".sp-button-block",
+        ".sp-image-holder",
+        "form",
+        "#sp-footer-extra"
+      ],
       "url": "https://lifepointcentralcoast.com/"
     },
     "dabba136-7ff6-492f-b161-175eda499b9e": {
@@ -16497,6 +16349,12 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header",
+        "button",
+        ".material-symbols-rounded",
+        "footer"
+      ],
       "url": "https://www.ciymca.org/san-luis-obispo-group-exercise-schedule#/results"
     },
     "dcdacbbf-9189-4edd-9461-477315027302": {
@@ -16756,24 +16614,6 @@
       "processor": "text_json_diff",
       "url": "https://woodshumanesociety.org/pet-pantry/"
     },
-    "dfd01302-e984-49d9-a112-df895425be8d": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.tranzcentralcoast.org/"
-    },
-    "dff5a133-9eea-4aff-b85e-45a63f5814ad": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://1af473-cd.myshopify.com/pages/tcc-youth-support-group"
-    },
     "e02505b1-6930-4bbe-a81b-a616e757fd58": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -16893,6 +16733,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "ignore_text": [
+        "/Over\\ \\d+\\ million\\ learners\\ have\\ used\\ Alison\\ to\\ empower\\ themselves/"
+      ],
       "include_filters": [
         "#homepage"
       ],
@@ -17136,10 +16979,29 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://www.ssa.gov/locator/results?q=93401"
+      "subtractive_selectors": [
+        "#block-ssa-core-breadcrumbs"
+      ],
+      "url": "https://www.ssa.gov/locator/results?q=San%20Luis%20Obispo"
+    },
+    "e54d8301-d5d5-4eb6-9159-bdf8f04ebcec": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "form",
+        "footer"
+      ],
+      "url": "https://aging.fsacares.org/programs/senior-nutrition/"
     },
     "e54d83d6-5598-4c00-a092-3e72e8a069c6": {
       "filter_text_added": true,
@@ -17461,16 +17323,13 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
-      "include_filters": [
-        "#page"
-      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
       "subtractive_selectors": [
         "figcaption"
       ],
-      "url": "https://careforsenioranddisabledanimals.org/"
+      "url": "https://csada.net/"
     },
     "ea4f0093-97f5-4e34-94a3-d610e22ce360": {
       "filter_text_added": true,
@@ -17637,6 +17496,15 @@
       "processor": "text_json_diff",
       "url": "https://www.echoshelter.org/pasorobles"
     },
+    "ed83591f-4e78-49fc-b9f0-ce1da10572db": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://aging.fsacares.org/"
+    },
     "edb7fae6-3c68-4161-abe5-f38575b4bf33": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -17665,21 +17533,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://montereylaw.edu/clinics/indexslocl.html"
-    },
-    "ee21a3ba-2234-4c40-a734-008d713815dd": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "ignore_text": [
-        "[iphorm id=\u201d26\u2033 name=\u201dAsk a question\u201d]"
-      ],
-      "include_filters": [
-        ".entry-content"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://centralcoastseniors.org/senior-connection/ask-a-question/"
     },
     "ee6657e1-817e-4458-ade6-23f9161b2937": {
       "filter_text_added": true,
@@ -17744,22 +17597,18 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
-      "include_filters": [
-        "div.elementor"
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".elementor-widget-nav-menu",
+        ".elementor-hidden-tablet",
+        ".elementor-hidden-mobile",
+        ".elementor-hidden-laptop",
+        ".elementor-widget-testimonial-carousel",
+        ".elementor-widget-form"
       ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
       "url": "https://lifesignsinc.org/our-services/"
-    },
-    "eeedebb7-c987-4eb4-ade1-95a7fcfeae28": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://centralcoastseniors.org/aging-and-disability-resource-center/"
     },
     "ef3d56fe-c365-4c24-9170-7c00b29f5eb5": {
       "filter_text_added": true,
@@ -17785,6 +17634,9 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".jcarousel"
+      ],
       "url": "https://catalog.slolibrary.org/games-passes-tools-things"
     },
     "f0011032-e42a-4dc2-8008-1f09b5dbb72d": {
@@ -18170,15 +18022,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://buynothingproject.org/find-a-group"
-    },
-    "f41f8cb7-2727-4fff-8721-3c5385256799": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.slomakerspace.com/get-making"
     },
     "f4228118-1cca-4d80-8ff2-b65554b3ed1e": {
       "filter_text_added": true,
@@ -18952,18 +18795,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://cambriavineyardchurch.org/"
-    },
-    "fff49ce3-73f8-4856-9485-cffffd774c1a": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        ".club-home-content"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://slotoastmasters.toastmastersclubs.org/"
     }
   }
 }
