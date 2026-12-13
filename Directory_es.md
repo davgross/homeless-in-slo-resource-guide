@@ -6,8 +6,8 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.256218" data-lon="-120.672031" data-zoom="17" data-label="40 Prado Homeless Services Center">40 Prado Road, SLO</a>
 - **Teléfono:**
    - [805-503-5360](tel:+1-805-503-5360) <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-   - [805-544-4004 x2](tel:+1-805-544-4004;ext=2) (servicios generales) <!-- Source: https://capslo.org/40-prado-warming-center/ -->
-   - [805-544-4004 x100](tel:+1-805-544-4004;ext=100) (más información)
+   - [805-544-4004&#xA0;x2](tel:+1-805-544-4004;ext=2) (servicios generales) <!-- Source: https://capslo.org/40-prado-warming-center/ -->
+   - [805-544-4004&#xA0;x100](tel:+1-805-544-4004;ext=100) (más información)
    - [805-459-1073](tel:+1-805-459-1073) (preguntas sobre estacionamiento seguro en el sitio)
    - [805-549-6999](tel:+1-805-549-6999) (línea de quejas comunitarias, 24 horas)
 - **Horario:** todos los días, 8am–2:30pm y 4:30pm–7am (cerrado 2:30pm–4:30pm y 7–8am) <!-- Though https://capslo.org/40-prado/ says “This facility runs 24/7” -->
@@ -327,7 +327,7 @@
 
 | Ubicación | Teléfono | Horario |
 | --------- | -------- | ------- |
-| <a href="#" class="map-link" data-lat="35.113326" data-lon="-120.590433" data-zoom="17" data-label="Alianza para Acceso Farmacéutico">345 S. Halcyon Rd.</a> (Arroyo Grande) | [805-489-4261 x4267](tel:+1-805-489-4261;ext=4267) | L 1pm–7pm |
+| <a href="#" class="map-link" data-lat="35.113326" data-lon="-120.590433" data-zoom="17" data-label="Alianza para Acceso Farmacéutico">345 S. Halcyon Rd.</a> (Arroyo Grande) | [805-489-4261&#xA0;x4267](tel:+1-805-489-4261;ext=4267) | L 1pm–7pm |
 | <a href="#" class="map-link" data-lat="35.288103" data-lon="-120.657544" data-zoom="17" data-label="Alianza para Acceso Farmacéutico">1428 Phillips Lane #B4</a> (SLO, dentro de La Fundación SLO Noor) | [805-548-0894](tel:+1-805-548-0894) | Ma 1pm–5pm |
 
 - **Correo electrónico:** [Advocates@apameds.org](mailto:Advocates@apameds.org) <!-- Source: https://apameds.org/contact-us/ -->
@@ -1212,7 +1212,7 @@
 - Notas:
    - La contacta del Cal Poly DREAM Center: Vania Agama Ramirez
    - Cuesta Monarch DREAM Center: [805-546-3109](tel:+1-805-546-3109)
-   - Allan Hancock: [805-922-6966 x3178](tel:+1-805-922-6966;ext=3178)
+   - Allan Hancock: [805-922-6966&#xA0;x3178](tel:+1-805-922-6966;ext=3178)
 
 ## <a id="Coastal-Dunes">Coastal Dunes RV Park & Campground</a>
 
@@ -1595,7 +1595,7 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 
 - **Sitio web:** [slocountyparks.com/camp/el-chorro](https://slocountyparks.com/camp/el-chorro/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.338721" data-lon="-120.720193" data-zoom="13" data-label="El Chorro Regional Park Campground">State Hwy 1 @ Dairy Creek</a> (4 millas al noroeste de SLO)
-- **Teléfono:** [805-781-5930 x2](tel:+1-805-781-5930;ext=2) (L–V 8:30am–4:30pm)
+- **Teléfono:** [805-781-5930&#xA0;x2](tel:+1-805-781-5930;ext=2) (L–V 8:30am–4:30pm)
 - **Correo electrónico:** [sloparks@co.slo.ca.us](mailto:sloparks@co.slo.ca.us)
 
 <!-- Not clear that they offer anything in particular to our audience
@@ -1812,7 +1812,7 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 - **Ubicaciones:**
    - Santa Maria refugio de emergencia: <a href="#" class="map-link" data-lat="34.943820" data-lon="-120.441034" data-zoom="17" data-label="Good Samaritan Refugio">401 W. Morrison Ave., Santa Maria</a> <!-- Source: https://www.goodsamaritanshelter.org/emegency-shelter-crisis-response -->
    - Oficinas administrativas: <a href="#" class="map-link" data-lat="34.944295" data-lon="-120.440996" data-zoom="17" data-label="Good Samaritan Refugio">400 West Park, Santa Maria</a> <!-- Source: https://www.goodsamaritanshelter.org/ -->
-- **Teléfono:** Refugio de emergencia: [805-347-3338 x101](tel:+1-805-347-3338;ext=101) <!-- Source: https://www.goodsamaritanshelter.org/emegency-shelter-crisis-response -->
+- **Teléfono:** Refugio de emergencia: [805-347-3338&#xA0;x101](tel:+1-805-347-3338;ext=101) <!-- Source: https://www.goodsamaritanshelter.org/emegency-shelter-crisis-response -->
 - **Correo electrónico:** Layne Harlow ([lharlow@goodsamaritanshelter.org](mailto:lharlow@goodsamaritanshelter.org))
 - **Horario:**
    - Refugio de emergencia: 24/7 <!-- Source: https://www.goodsamaritanshelter.org/emegency-shelter-crisis-response -->
@@ -2195,7 +2195,7 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 ## <a id="Lifesigns">Lifesigns</a>
 
 - **Sitio web:** [lifesignsinc.org](https://lifesignsinc.org/)
-- **Teléfono:** [888-930-7776 x1](tel:+1-888-930-7776;ext=1) <!-- Source: https://lifesignsinc.org/ -->
+- **Teléfono:** [888-930-7776&#xA0;x1](tel:+1-888-930-7776;ext=1) <!-- Source: https://lifesignsinc.org/ -->
    - para interpretación de emergencia fuera de horario: [800-633-8883](tel:+1-800-633-8883) <!-- Source: https://lifesignsinc.org/our-services/ -->
 - **Correo electrónico:** [Lifesigns@lifesignsinc.org](mailto:Lifesigns@lifesignsinc.org) <!-- Source: https://lifesignsinc.org/ -->
 
@@ -2301,8 +2301,8 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 | Nombre | Ubicación | Teléfono |
 | ------ | --------- | -------- |
 | Oficina principal | <a href="#" class="map-link" data-lat="35.115292" data-lon="-120.576271" data-zoom="17" data-label="Lucia Mar Adult Education">602 Orchard St., Arroyo Grande</a> | [805-474-3222](tel:+1-805-474-3222) |
-| Nipomo Learning Center | <a href="#" class="map-link" data-lat="35.042848" data-lon="-120.471869" data-zoom="17" data-label="Lucia Mar Adult Education">190 E. Price St. (E & F), Nipomo</a> | [805-474-3000 x7602](tel:+1-805-474-3000;ext=7602) |
-| Oceano Community Center | <a href="#" class="map-link" data-lat="35.101995" data-lon="-120.612296" data-zoom="17" data-label="Lucia Mar Adult Education">1575 17th St. (30, 33, & 34), Oceano</a> | [805-474-3000 x7601](tel:+1-805-474-3000;ext=7601) |
+| Nipomo Learning Center | <a href="#" class="map-link" data-lat="35.042848" data-lon="-120.471869" data-zoom="17" data-label="Lucia Mar Adult Education">190 E. Price St. (E & F), Nipomo</a> | [805-474-3000&#xA0;x7602](tel:+1-805-474-3000;ext=7602) |
+| Oceano Community Center | <a href="#" class="map-link" data-lat="35.101995" data-lon="-120.612296" data-zoom="17" data-label="Lucia Mar Adult Education">1575 17th St. (30, 33, & 34), Oceano</a> | [805-474-3000&#xA0;x7601](tel:+1-805-474-3000;ext=7601) |
 
 - **Correo electrónico:** [brienne.phillips@lmusd.org](mailto:brienne.phillips@lmusd.org) <!-- Source: https://adulted.luciamarschools.org/contact -->
 - Nota: En asociación con [**Cuesta College**](#Cuesta-College) para clases de ESL
