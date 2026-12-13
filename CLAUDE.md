@@ -158,7 +158,7 @@ Santa Maria, Orcutt, Guadalupe, and Betteravia are just across the county's sout
 
 ### Formatting Quick Reference
 
-- Phone: `805-123-4567` (kebab format, no +1 or 1-); append e.g. `&nbsp;x5` to indicate "extension 5"
+- Phone: `805-123-4567` (kebab format, no +1 or 1-); append e.g. `&#xA0;x5` to indicate "extension 5"
 - Time ranges: `8am–5pm` (en-dash, not hyphen)
 - Price ranges: `$5–10` (en-dash)
 - Day ranges: `Monday–Friday` (en-dash)

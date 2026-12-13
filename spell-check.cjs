@@ -7,111 +7,107 @@ const { spawnSync } = require('child_process');
 // Custom whitelist for domain-specific terms
 const WHITELIST = new Set([
   // Organizations, agencies, programs, and services
-  'CAPSLO', 'ECHO', 'CHC', 'TMHA', 'HASLO', 'SLOLAF', 'CASA', 'GALA', 'NAMI', 'ACLU', 'IHSS', 'WIC',
-  'HiCAP', 'GLAD', 'UndocuSupport', 'CalWORKS', 'CalFresh', 'CalAIM', 'CenCal', 'Medi-Cal', 'Medi',
-  'FamilyPACT', 'PathPoint', 'SmartShare', 'Womenade', 'SESLOC', 'CoastHills', 'SLOCOG', 'RTA',
-  'YMCA', 'KOA', 'CCADRC', 'CCATC', 'CCDS', 'CHC', 'CES', 'BHBH', 'HCHP', 'HSP', 'MISP', 'MHET',
-  'UndocuSupport', 'NeighborAid', 'FamilyPACT', 'TranzCentralCoast', 'BlackHorse', 'MakerSpace',
-  'EmergencySlo', 'CloudLibrary', 'LearningExpress', 'Tri', 'Lifepoint', 'Universalists', 'Cuesta',
-  'MedStop', 'Eckerd', 'UnitedHealthcare', 'Lifesigns', 'LifeSteps', 'Freecycle', 'Kreuzberg',
-  'Mindbody', 'Caltrans', 'CalWORKs', 'Isabell', 'SLOCo', 'Nar', 'Homekey', 'Runabout',
-  'Paratransit', 'RecycleFest', 'NeedyMeds', 'EyeCare', 'HouseKeys', 'MyHouseKeys', 'BenefitsCal',
-  'CalConnect', 'AlertSLO', 'PrepareSLO', 'Foodshare', 'ReStore', 'HomeShare', 'Bangers', 'Kritter',
-  'StateSideLegal', 'HelpSLO', 'VivaSLO', 'NavSLO', 'CalFRESH', 'FlexJobs', 'CalRecycle', 'myEDD',
-  'WestLaw', 'OnLaw', 'InfantSEE', 'LifeLine', 'iRideshare', 'Calendly', 'Denti', 'VetWell',
-  'Vento', 'Safeline', 'Warmline', 'BikeLink', 'CalFresh', 'RiderPortal', 'moovit', 'Noor',
-  'Lumina', 'Aegis', 'Aevum', 'Genoa', 'Tikva', 'Agape', 'Alano', 'Arise', 'Vineyard', 'Loaves',
-  'Fishes', 'Terrace', 'Sunny', 'Acres', 'Rapha', 'LyonHeart', 'Parkwood', 'Vituity', 'Waterman',
-  'Middlehouse', 'Gryphon', 'Removery', 'nitiative', 'Orfalea', 'beermoney', 'EPaCE', 'HiSET',
-  'AirTalk', 'enTouch', 'Kanopy', 'Brainfuse', 'ParentConnectionSLO', 'LinkedIn', 'SkillsBuild',
-  'HelpNow', 'eLearning', 'EBSCOlearning', 'ProCitizen', 'Zumba', 'flexercise', 'BarreConnect',
-  'GriefShare', 'Alateen', 'Narateen', 'Overeaters', 'MaMa', 'Intergroup', 'Brookside',
-  'FindYourAlly', 'craigslist', 'Habilitation', 'Hab', 'YouthWorks', 'ReMaker',
+  'ACLU', 'Acres', 'Aegis', 'Aevum', 'Agape', 'AirTalk', 'Alano', 'Alateen', 'AlertSLO', 'Arise',
+  'Bangers', 'BarreConnect', 'beermoney', 'BenefitsCal', 'BHBH', 'BikeLink', 'BlackHorse',
+  'Brainfuse', 'Brookside', 'CalAIM', 'CalConnect', 'Calendly', 'CalFRESH', 'CalFresh',
+  'CalRecycle', 'Caltrans', 'CalWORKS', 'CalWORKs', 'CAPSLO', 'CASA', 'CCADRC', 'CCATC', 'CCDS',
+  'CenCal', 'CES', 'CHC', 'CloudLibrary', 'CoastHills', 'craigslist', 'Cuesta', 'Denti',
+  'EBSCOlearning', 'ECHO', 'Eckerd', 'eLearning', 'EmergencySlo', 'enTouch', 'EPaCE', 'EyeCare',
+  'FamilyPACT', 'FindYourAlly', 'Fishes', 'flexercise', 'FlexJobs', 'Foodshare', 'Freecycle',
+  'GALA', 'Genoa', 'GLAD', 'GriefShare', 'Gryphon', 'Hab', 'Habilitation', 'HASLO', 'HCHP',
+  'HelpNow', 'HelpSLO', 'HiCAP', 'HiSET', 'Homekey', 'HomeShare', 'HouseKeys', 'HSP', 'IHSS',
+  'InfantSEE', 'Intergroup', 'iRideshare', 'Isabell', 'Kanopy', 'KOA', 'Kreuzberg', 'Kritter',
+  'LearningExpress', 'LifeLine', 'Lifepoint', 'Lifesigns', 'LifeSteps', 'LinkedIn', 'Loaves',
+  'Lumina', 'LyonHeart', 'MakerSpace', 'MaMa', 'Medi', 'Medi-Cal', 'MedStop', 'MHET', 'Middlehouse',
+  'Mindbody', 'MISP', 'moovit', 'myEDD', 'MyHouseKeys', 'NAMI', 'Nar', 'Narateen', 'NavSLO',
+  'NeedyMeds', 'NeighborAid', 'nitiative', 'Noor', 'OnLaw', 'Orfalea', 'Overeaters', 'Paratransit',
+  'ParentConnectionSLO', 'Parkwood', 'PathPoint', 'PrepareSLO', 'ProCitizen', 'Rapha',
+  'RecycleFest', 'ReMaker', 'Removery', 'ReStore', 'RiderPortal', 'RTA', 'Runabout', 'Safeline',
+  'SESLOC', 'SkillsBuild', 'SLOCo', 'SLOCOG', 'SLOLAF', 'SmartShare', 'StateSideLegal', 'Sunny',
+  'Terrace', 'Tikva', 'TMHA', 'TranzCentralCoast', 'Tri', 'UndocuSupport', 'UnitedHealthcare',
+  'Universalists', 'Vento', 'VetWell', 'Vineyard', 'Vituity', 'VivaSLO', 'Warmline', 'Waterman',
+  'WestLaw', 'WIC', 'Womenade', 'YMCA', 'YouthWorks', 'Zumba',
 
   // Common abbreviations
-  'CalJOBS', 'DMV', 'SSI', 'SSDI', 'SSA', 'TTY', 'TDD', 'CRV', 'RV', 'RVs', 'LGBTQ', 'LGBTQIA',
-  'ESL', 'GED', 'PC290', 'PDF', 'URL', 'URLs', 'App', 'app', 'Ctrl', 'Alt', 'Cmd', 'LGBTQ+',
-  'STD', 'SoCal', 'Wi', 'Fi', 'MRI',
+  'Alt', 'App', 'app', 'CalJOBS', 'Cmd', 'CRV', 'Ctrl', 'DMV', 'ESL', 'Fi', 'GED', 'LGBTQ',
+  'LGBTQ+', 'LGBTQIA', 'MRI', 'PC290', 'PDF', 'RV', 'RVs', 'SoCal', 'SSA', 'SSDI', 'SSI', 'STD',
+  'TDD', 'TTY', 'URL', 'URLs', 'Wi',
 
   // Days and times
-  'M-F', 'M-Th', 'Tu-Sa', 'am', 'pm', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun', 'Mo', 'Tu',
-  'We', 'Th', 'Fr', 'Sa', 'Su',
+  'am', 'Fr', 'Fri', 'M-F', 'M-Th', 'Mo', 'Mon', 'pm', 'Sa', 'Sat', 'Su', 'Sun', 'Th', 'Thu', 'Tu',
+  'Tu-Sa', 'Tue', 'We', 'Wed',
 
   // Place names
-  'SLO', 'Obispo', 'Atascadero', 'Arroyo', 'Grande', 'Cayucos', 'Cambria', 'Nipomo', 'Oceano',
-  'Templeton', 'Morro', 'Grover', 'Pismo', 'Avila', 'Los', 'Osos', 'San', 'Luis', 'Miguel',
-  'Margarita', 'Shandon', 'Creston', 'Paso', 'Robles', 'Baywood', 'Simeon', 'Estero', 'Woodlands',
-  'Callender', 'Betteravia', 'Orcutt', 'Guadalupe', 'Santa', 'Maria', 'Halcyon', 'Leoni',
-  'Rockaway', 'Barka', 'Balay', 'Ko', 'Toscano', 'Moylan', 'El', 'Camino', 'Solana', 'Laguna',
-  'Ventura', 'Carmel', 'Tiburon', 'Goleta', 'Cuyama', 'Cotchett', 'Wye', 'Shamel', 'Ynez', 'Lompoc',
+  'Arroyo', 'Atascadero', 'Avila', 'Balay', 'Barka', 'Baywood', 'Betteravia', 'Callender',
+  'Cambria', 'Camino', 'Carmel', 'Cayucos', 'Cotchett', 'Creston', 'Cuyama', 'El', 'Estero',
+  'Goleta', 'Grande', 'Grover', 'Guadalupe', 'Halcyon', 'Ko', 'Laguna', 'Leoni', 'Lompoc', 'Los',
+  'Luis', 'Margarita', 'Maria', 'Miguel', 'Morro', 'Moylan', 'Nipomo', 'Obispo', 'Oceano', 'Orcutt',
+  'Osos', 'Paso', 'Pismo', 'Robles', 'Rockaway', 'San', 'Santa', 'Shamel', 'Shandon', 'Simeon',
+  'SLO', 'Solana', 'Templeton', 'Tiburon', 'Toscano', 'Ventura', 'Woodlands', 'Wye', 'Ynez',
 
   // Street types and names
-  'St', 'Ave', 'Rd', 'Dr', 'Blvd', 'Ln', 'Ct', 'Cir', 'Pkwy', 'Pl', 'Higuera', 'Monterey',
-  'Foothill', 'Crocker', 'Broad', 'Prado', 'Marsh', 'Johnson', 'Phillips', 'Kendall', 'Southwood', 'Oceano',
-  'Brizzolara', 'Chorro', 'Trouville', 'Oceanaire', 'Tefft', 'Zaca', 'Aerovista', 'Leff', 'Islay', 'Theatre',
-  'Quintana', 'Calle', 'Manzanita', 'Sunnyside', 'Madera', 'Tulare', 'Fredericks', 'Dalidio',
-  'Loomis', 'Tolosa', 'Curbaril', 'Paseo', 'Parkview', 'Lawton', 'Longbranch', 'Hollister', 'Napa',
-  'Ferrini', 'Woodbridge', 'Toro', 'Fernwood', 'Eto', 'Descanso', 'Campo', 'Cerro', 'Romauldo',
-  'Stoneridge', 'Rockview', 'Bannon', 'Empresa', 'Tamson', 'Trigo', 'Fiero', 'Farroll', 'Bello',
-  'Niblick', 'Ysabel', 'Ardilla', 'Clarkie', 'Viento', 'Esparto', 'Noveno', 'Pinecove', 'Pereira',
-  'Wavertree', 'Nickerson', 'Portola', 'Empleo', 'Posada', 'Bluerock', 'Earthwood', 'Fel',
-  'Kilbern', 'Entrada', 'Breck', 'Corrida', 'Carmelita', 'Ferrocarril', 'Junipero', 'Mariquita',
-  'Palma', 'Powerline', 'Viscano', 'Pineridge', 'Weymouth', 'Cass', 'Lucerne', 'Bayview', 'Loma',
-  'Olivos', 'Pecho', 'Tierra', 'Cabrillo', 'Jacinto', 'Sandydale', 'Ranchita', 'Wessels',
-  'Beurden',
+  'Aerovista', 'Ardilla', 'Ave', 'Bannon', 'Bayview', 'Bello', 'Beurden', 'Bluerock', 'Blvd',
+  'Breck', 'Brizzolara', 'Broad', 'Cabrillo', 'Calle', 'Campo', 'Carmelita', 'Cass', 'Cerro',
+  'Chorro', 'Cir', 'Clarkie', 'Corrida', 'Crocker', 'Ct', 'Curbaril', 'Dalidio', 'Descanso', 'Dr',
+  'Earthwood', 'Empleo', 'Empresa', 'Entrada', 'Esparto', 'Eto', 'Farroll', 'Fel', 'Fernwood',
+  'Ferrini', 'Ferrocarril', 'Fiero', 'Foothill', 'Fredericks', 'Higuera', 'Hollister', 'Islay',
+  'Jacinto', 'Johnson', 'Junipero', 'Kendall', 'Kilbern', 'Lawton', 'Leff', 'Ln', 'Loma',
+  'Longbranch', 'Loomis', 'Lucerne', 'Madera', 'Manzanita', 'Mariquita', 'Marsh', 'Monterey',
+  'Napa', 'Niblick', 'Nickerson', 'Noveno', 'Oceanaire', 'Oceano', 'Olivos', 'Palma', 'Parkview',
+  'Paseo', 'Pecho', 'Pereira', 'Phillips', 'Pinecove', 'Pineridge', 'Pkwy', 'Pl', 'Portola',
+  'Posada', 'Powerline', 'Prado', 'Quintana', 'Ranchita', 'Rd', 'Rockview', 'Romauldo', 'Sandydale',
+  'Southwood', 'St', 'Stoneridge', 'Sunnyside', 'Tamson', 'Tefft', 'Theatre', 'Tierra', 'Tolosa',
+  'Toro', 'Trigo', 'Trouville', 'Tulare', 'Viento', 'Viscano', 'Wavertree', 'Wessels', 'Weymouth',
+  'Woodbridge', 'Ysabel', 'Zaca',
 
   // Personal Names
-  'Anna', 'Judson', 'DeVaul', 'Spooner', 'Macadero', 'Cleaver', 'Clark', 'Halcyon', 'Willow', 'Madonna',
-  'Marvin', 'Lizzie', 'Woodson', 'Grayson', 'Ariana', 'Nielson', 'Lamore',
-  'Vania', 'Agama', 'Layne', 'Rupe', 'Jauregui', 'Bruse', 'Rossi', 'Villalobos', 'Dowler',
-  'Rocio', 'Anaya', 'Butz', 'Scurich', 'Beres', 'LeGrande', 'Ashlynn', 'Deanna', 'Esther',
-  'Pascual',
+  'Agama', 'Anaya', 'Anna', 'Ariana', 'Ashlynn', 'Beres', 'Bruse', 'Butz', 'Clark', 'Cleaver',
+  'Deanna', 'DeVaul', 'Dowler', 'Esther', 'Grayson', 'Jauregui', 'Judson', 'Lamore', 'Layne',
+  'LeGrande', 'Lizzie', 'Macadero', 'Madonna', 'Marvin', 'Nielson', 'Pascual', 'Rocio', 'Rossi',
+  'Rupe', 'Scurich', 'Spooner', 'Vania', 'Villalobos', 'Willow', 'Woodson',
 
-  // Misc
-  'website', 'email', 'voicemail', 'hotline', 'nonprofit', 'unhoused', 'rehousing', 'parolee',
-  'parolees', 'COVID', 'COVID-19', 'telehealth', 'telemedicine', 'rideshare', 'ridesharing',
-  'carpool', 'carpooling', 'copay', 'copays', 'deductible', 'coinsurance', 'waitlist', 'waitlisted',
-  'waitlisting', 'dropdown', 'checkbox', 'signup', 'login', 'apps', 'smartphone', 'smartphones',
-  'ok', 'OK', 'okay', 'Okay', 'psych', 'psychiatric', 'psychiatry', 'meds', 'rehab', 'detox',
-  'VitalChek', 'NaloxBoxes', 'DD214', 'Narcan', 'naloxone', 'Naloxone', 'suboxone', 'Suboxone',
-  'buprenorphine', 'fentanyl', 'benzodiazepines', 'iCloud', 'iPhones', 'Wi-Fi', 'hotspots', 'Uber',
-  'Lyft', 'vanpool', 'motorhome', 'jobseekers', 'résumé', 'bootcamp', 'bootcamps', 'prediabetes',
-  'microchipping', 'décor', 'Vite', 'DOMPurify', 'subreddit', 'pilates', 'tai', 'pwa', 'md', 'vite',
-  'hemoccult', 'hydrocortisone', 'Rummikub', 'breathwork', 'amyotrophic', 'Latinx', 'transmasculine',
-  'mimetext', 'OpenDyslexic', 'prosthetics', 'contactless',
-  'OpenStreetMap', 'Leaflet', 'ODbL',
+  // Misc, and valid words that might otherwise be flagged
+  'amyotrophic', 'analytics', 'apps', 'benzodiazepine', 'benzodiazepines', 'bocce', 'bootcamp',
+  'bootcamps', 'breathwork', 'buprenorphine', 'café', 'carpool', 'carpooling', 'checkbox',
+  'coinsurance', 'contactless', 'copay', 'copayment', 'copayments', 'copays', 'COVID', 'COVID-19',
+  'cybersecurity', 'DD214', 'décor', 'deductible', 'detox', 'dodgeball', 'DOMPurify', 'dropdown',
+  'eligibility', 'email', 'farmworker', 'farmworkers', 'fentanyl', 'hemoccult', 'homebound',
+  'homebuilding', 'homeless', 'homelessness', 'homeownership', 'hotline', 'hotspot', 'hotspots',
+  'houseless', 'hydrocortisone', 'iCloud', 'ineligible', 'inpatient', 'iPhones', 'jobseekers',
+  'Latinx', 'Leaflet', 'lengthy', 'login', 'Lyft', 'mahjong', 'md', 'meds', 'mentorship',
+  'microchipping', 'mimetext', 'motorhome', 'NaloxBoxes', 'Naloxone', 'naloxone', 'Narcan',
+  'nonprofit', 'ODbL', 'OK', 'ok', 'Okay', 'okay', 'onboarding', 'OpenDyslexic', 'OpenStreetMap',
+  'opioid', 'outpatient', 'pantries', 'parolee', 'parolees', 'pickleball', 'pilates', 'prediabetes',
+  'preparer', 'prosthetics', 'psych', 'psychiatric', 'psychiatry', 'psychology', 'pwa', 'qigong',
+  'rangeland', 'recuperative', 'recycler', 'recyclers', 'rehab', 'rehousing', 'respite',
+  'responders', 'résumé', 'rideshare', 'ridesharing', 'Rummikub', 'signup', 'smartphone',
+  'smartphones', 'sober', 'sobering', 'sobriety', 'strengths', 'Suboxone', 'suboxone', 'subreddit',
+  'subsidize', 'subsidized', 'symptom', 'symptoms', 'syndrome', 'syndromes', 'tai', 'telehealth',
+  'telemedicine', 'thrift', 'thrifting', 'transmasculine', 'Uber', 'unburned', 'uncategorized',
+  'underinsured', 'underserved', 'unenrolled', 'unhoused', 'uninsured', 'unpermitted',
+  'unsheltered', 'vanpool', 'vet', 'veteran', 'veterans', 'vets', 'victimizer', 'VitalChek', 'Vite',
+  'vite', 'voicemail', 'waitlist', 'waitlisted', 'waitlisting', 'website', 'Wi-Fi',
 
   // Hyphenated prefixes
   'pre', 'tri',
 
   // Common contractions and informal
-  "don't", "doesn't", "didn't", "won't", "can't", "isn't", "aren't", "weren't", "wasn't", "haven't",
-  "hasn't", "hadn't", "shouldn't", "wouldn't", "couldn't", "you're", "they're", "we're", "it's",
-  "that's", "there's", "here's", "what's", "who's", "where's", "you've",
+//  "aren't", "can't", "couldn't", "didn't", "doesn't", "don't", "hadn't", "hasn't", "haven't",
+//  "here's", "isn't", "it's", "shouldn't", "that's", "there's", "they're", "wasn't", "we're",
+//  "weren't", "what's", "where's", "who's", "won't", "wouldn't", "you're", "you've",
 
-  "don’t", "doesn’t", "didn’t", "won’t", "can’t", "isn’t", "aren’t", "weren’t", "wasn’t", "haven’t",
-  "hasn’t", "hadn’t", "shouldn’t", "wouldn’t", "couldn’t", "you’re", "they’re", "we’re", "it’s",
-  "that’s", "there’s", "here’s", "what’s", "who’s", "where’s", "you’ve",
+  "aren’t", "can’t", "couldn’t", "didn’t", "doesn’t", "don’t", "hadn’t", "hasn’t", "haven’t",
+  "here’s", "isn’t", "it’s", "shouldn’t", "that’s", "there’s", "they’re", "wasn’t", "we’re",
+  "weren’t", "what’s", "where’s", "who’s", "won’t", "wouldn’t", "you’re", "you’ve",
 
   // Possessives
-  "Foxy's", "Poly's", "else's",
-  "Foxy’s", "Poly’s", "else’s",
+//  "else's", "Foxy's", "Poly's",
+  "else’s", "Foxy’s", "Poly’s",
   
-  // Words that might be flagged but are valid
-  'pantries', 'thrift', 'thrifting', 'recycler', 'recyclers', 'respite', 'recuperative', 'sobering',
-  'detox', 'eligibility', 'ineligible', 'uninsured', 'underinsured', 'homeless', 'homelessness',
-  'houseless', 'unsheltered', 'subsidized', 'subsidize', 'copayment', 'copayments', 'symptom',
-  'symptoms', 'syndrome', 'syndromes', 'strengths', 'lengthy', 'vet', 'vets', 'veteran', 'veterans',
-  'sober', 'sobriety', 'outpatient', 'inpatient', 'psychology', 'opioid', 'benzodiazepine',
-  'victimizer', 'preparer', 'farmworker', 'unpermitted', 'unburned', 'analytics', 'cybersecurity',
-  'rangeland', 'hotspot', 'pickleball', 'dodgeball', 'mahjong', 'uncategorized', 'mentorship',
-  'onboarding', 'unenrolled', 'homeownership', 'homebuilding', 'homebound', 'farmworkers',
-  'responders', 'underserved', 'bocce', 'qigong', 'café',
-
   // Spanish and Latin
-  'familia', 'por', 'todo', 'nueva', 'generación', 'buena', 'de', 'capita', 'et', 'cetera',
-  'español', 'Español', 'Mixteco', 'cortina', 'del', 'brisas', 'norte', 'd’Arroyo', 'Indigena',
-  'corazón', 'listos',
+  'brisas', 'buena', 'capita', 'cetera', 'corazón', 'cortina', 'd’Arroyo', 'de', 'del', 'Español',
+  'español', 'et', 'familia', 'generación', 'Indigena', 'listos', 'Mixteco', 'norte', 'nueva',
+  'por', 'todo',
 ]);
 
 // Extra words accepted only on the Spanish pages (Spanish words the
@@ -119,16 +115,16 @@ const WHITELIST = new Set([
 // the English dictionary and WHITELIST)
 const SPANISH_WHITELIST = new Set([
   // Valid Spanish words missing from the aspell-es dictionary (last updated 2008)
-  'amiotrófica', 'anticoncepción', 'autoayuda', 'bungaló', 'buprenorfina', 'carritos',
-  'ciberseguridad', 'conductual', 'congelantes', 'contras', 'copago', 'currículums', 'cápita',
+  'amiotrófica', 'anticoncepción', 'autoayuda', 'bungaló', 'buprenorfina', 'cápita', 'carritos',
+  'ciberseguridad', 'conductual', 'congelantes', 'contras', 'copago', 'currículums',
   'desactualizada', 'desescalada', 'discontinuarlo', 'empoderamiento', 'enrutado', 'fentanilo',
-  'habitacionales', 'hidrocortisona', 'intoxicantes', 'kínder', 'lijadoras', 'mamografías',
-  'membresía', 'membresías', 'membretado', 'menopáusicos', 'mentoría', 'metadona', 'microcréditos',
-  'multipropósito', 'naloxona', 'opioides', 'optometría', 'papanicolaou', 'paramédicos', 'pimpón',
-  'postparto', 'postraumático', 'prepagada', 'póker', 'quiropráctico', 'reacondicionada',
-  'reacondicionadas', 'realojamiento', 'recortador', 'rehabilitativa', 'sanitizador', 'serle',
-  'softbol', 'subrepresentados', 'subsección', 'terminalmente', 'toallitas', 'tutoriales',
-  'íconos',
+  'habitacionales', 'hidrocortisona', 'íconos', 'intoxicantes', 'kínder', 'lijadoras',
+  'mamografías', 'membresía', 'membresías', 'membretado', 'menopáusicos', 'mentoría', 'metadona',
+  'microcréditos', 'multipropósito', 'naloxona', 'opioides', 'optometría', 'papanicolaou',
+  'paramédicos', 'pimpón', 'póker', 'postparto', 'postraumático', 'prepagada', 'quiropráctico',
+  'reacondicionada', 'reacondicionadas', 'realojamiento', 'recortador', 'rehabilitativa',
+  'sanitizador', 'serle', 'softbol', 'subrepresentados', 'subsección', 'terminalmente', 'toallitas',
+  'tutoriales',
 
   // Proper names in their Spanish form
   'Haití', 'Paúl',
@@ -170,7 +166,6 @@ const SKIP_PATTERNS = [
   /^[MTWFS][a-z]?\/[MTWFS]/, // Date ranges like Tu/W/Th
   /^[A-Z][a-z]+\'s$/,        // Possessives with capital letter
   /^[A-Z][a-z]+’$/,          // Possessives with capital letter
-  /^\d+x$/i,                 // Frequency indicators like 8x
   /\.(html|htm|php|asp|aspx|jsp|pdf|doc|docx|xls|xlsx|txt)$/i,  // File extensions
 ];
 
