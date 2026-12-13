@@ -2825,19 +2825,22 @@ textarea[aria-invalid="true"]:focus {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
 }
 
-/* Mini TOC styling (for section subsections) */
-.content-section p:has(> strong:first-child:contains("In this section:")) {
+/* Mini TOC styling (for section subsections):
+   the label paragraph and the list after it form one box */
+.content-section p.section-mini-toc {
   background-color: #f8f9fa;
-  padding: var(--spacing-md);
+  padding: var(--spacing-md) var(--spacing-md) var(--spacing-sm);
   border-left: 4px solid var(--primary-color);
-  border-radius: 4px;
-  margin: var(--spacing-lg) 0;
+  border-radius: 4px 4px 0 0;
+  margin: var(--spacing-lg) 0 0;
 }
 
-.content-section p:has(> strong:first-child:contains("In this section:")) + ul {
-  margin-top: calc(var(--spacing-md) * -1);
-  margin-bottom: var(--spacing-lg);
-  padding-left: var(--spacing-xl);
+.content-section p.section-mini-toc + ul {
+  background-color: #f8f9fa;
+  border-left: 4px solid var(--primary-color);
+  border-radius: 0 0 4px 4px;
+  margin: 0 0 var(--spacing-lg);
+  padding: var(--spacing-sm) var(--spacing-md) var(--spacing-md) calc(var(--spacing-md) + var(--spacing-lg));
 }
 
 /* ===================================
