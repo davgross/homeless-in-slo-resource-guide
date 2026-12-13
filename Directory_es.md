@@ -72,7 +72,7 @@
 - **Sitio web:** [805streetoutreach.org](https://805streetoutreach.org/)
 - **Ubicación:** (oficina) <a href="#" class="map-link" data-lat="35.399234" data-lon="-120.862056" data-zoom="17" data-label="805 Street Outreach">3118 Main St. #F, Morro Bay</a>
 - Programa de duchas/lavandería:
-   - **Ubicación:** <a href="#" class="map-link" data-lat="35.3671654" data-lon="-120.8462354" data-zoom="17" data-label="Morro Bay Public Library (805 Street Outreach)">Morro Bay Public Library estacionamiento, 625 Harbor St., Morro Bay</a> <!-- Source: https://805streetoutreach.org/about-us -->
+   - **Ubicación:** <a href="#" class="map-link" data-lat="35.3671654" data-lon="-120.8462354" data-zoom="17" data-label="Morro Bay Public Library (805 Street Outreach)">estacionamiento de la Morro Bay Public Library, 625 Harbor St., Morro Bay</a> <!-- Source: https://805streetoutreach.org/about-us -->
    - **Horario:** Todos los lunes, 12pm–3pm <!-- Source: https://805streetoutreach.org/about-us -->
 
 ## <a id="AARP-Tax-Aide">AARP Tax-Aide Program (Central Coast Tax-Aide)</a>
@@ -275,7 +275,7 @@
    - opera el “Sistema de Cuidado SAFE” (Services Affirming Family Empowerment) junto con las escuelas, CAPSLO y otras agencias; ayuda a las familias con niños a encontrar servicios. <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/behavioral-health/all-behavioral-health-services/mental-health-youth-services/services-affirming-family-empowerment-(safe) -->
       - Llame al equipo SAFE, o vaya a un Family Resource Center: [**The Link Family Resource Center**](#Link-Family-Resource-Center), [**Paso Robles Family Resource Center**](#North-County-Family-Resource-Center), [**San Luis Obispo Family Resource Center**](#SLO-Family-Resource-Center), o los [**SAFE Family Resource Centers**](#SAFE-Family-Resource-Centers) en South County <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/behavioral-health/all-behavioral-health-services/mental-health-youth-services/services-affirming-family-empowerment-(safe) -->
       - Correo electrónico: [BehavioralHealth.SAFE@co.slo.ca.us](mailto:BehavioralHealth.SAFE@co.slo.ca.us) <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/behavioral-health/all-behavioral-health-services/mental-health-youth-services/services-affirming-family-empowerment-(safe) -->
-   - puede referirlo al programa de “Empleo con Apoyo”
+   - puede referirlo al programa “Supported Employment” (empleo con apoyo)
 
 ## Aging & Disability Resource Center (ADRC)
 
@@ -685,7 +685,7 @@
       - United Church of Christ (<a href="#" class="map-link" data-lat="35.260531" data-lon="-120.695661" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">11245 Los Osos Valley Road</a>)
       - <a href="#" class="map-link" data-lat="35.259926" data-lon="-120.699974" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">1708 Lynn</a>
       - <a href="#" class="map-link" data-lat="35.285083" data-lon="-120.660090" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">Esquina de Mill & Toro</a>
-      - Monday Club, <a href="#" class="map-link" data-lat="35.288367" data-lon="-120.651308" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">1815 Monterey en Grand</a>
+      - Monday Club, <a href="#" class="map-link" data-lat="35.288367" data-lon="-120.651308" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">1815 Monterey, esquina con Grand</a>
       - <a href="#" class="map-link" data-lat="35.260767" data-lon="-120.636610" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">1430 Noveno Ave.</a>
       - <a href="#" class="map-link" data-lat="35.260794" data-lon="-120.684820" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">1552 Oceanaire Dr. (cerca de Atascadero St.)</a>
       - <a href="#" class="map-link" data-lat="35.255958" data-lon="-120.684262" data-zoom="17" data-label="Biblioteca Gratuita Pequeña">1906 Oceanaire Dr. (cerca de Pinecove Dr.)</a>
@@ -750,7 +750,7 @@
 
 ## <a id="Cabins-for-Change">Cabins for Change</a>
 
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.119777" data-lon="-120.612577" data-zoom="17" data-label="Cabins for Change">Rockaway Ave. a 16th St. en Grover Beach</a>
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.119777" data-lon="-120.612577" data-zoom="17" data-label="Cabins for Change">Rockaway Ave. y 16th St. en Grover Beach</a>
 - **Teléfono:** [805-305-3031](tel:+1-805-305-3031) <!-- Source: https://5chc.org/sites/default/files/2023-04/Cabins%20for%20Change%20FAQ%20v4%20041923_0.pdf -->
 - **Texto:** [805-634-9906](sms:+1-805-634-9906) <!-- Source: https://forms.office.com/r/AHP82dRR1x -->
 - **Correo electrónico:** [shelter@5chc.org](mailto:shelter@5chc.org) <!-- Source: https://forms.office.com/r/AHP82dRR1x -->
@@ -980,7 +980,7 @@
 - Notas:
    - el punto de entrada para “CalAIM”
    - un punto de entrada para [**Enhanced Care Management**](#Enhanced-Care-Management)
-   - para el Transporte de CenCal, *Vea [**Ride-On Transportation**](#Ride-On-Transportation)*
+   - para el “CenCal Shuttle” (transporte de CenCal), *Vea [**Ride-On Transportation**](#Ride-On-Transportation)*
 
 ## CenCal Health Transportation
 
@@ -1810,8 +1810,8 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 
 - **Sitio web:** [goodsamaritanshelter.org](https://goodsamaritanshelter.org/)
 - **Ubicaciones:**
-   - Santa Maria refugio de emergencia: <a href="#" class="map-link" data-lat="34.943820" data-lon="-120.441034" data-zoom="17" data-label="Good Samaritan Refugio">401 W. Morrison Ave., Santa Maria</a> <!-- Source: https://www.goodsamaritanshelter.org/emegency-shelter-crisis-response -->
-   - Oficinas administrativas: <a href="#" class="map-link" data-lat="34.944295" data-lon="-120.440996" data-zoom="17" data-label="Good Samaritan Refugio">400 West Park, Santa Maria</a> <!-- Source: https://www.goodsamaritanshelter.org/ -->
+   - Santa Maria refugio de emergencia: <a href="#" class="map-link" data-lat="34.943820" data-lon="-120.441034" data-zoom="17" data-label="Good Samaritan Shelter">401 W. Morrison Ave., Santa Maria</a> <!-- Source: https://www.goodsamaritanshelter.org/emegency-shelter-crisis-response -->
+   - Oficinas administrativas: <a href="#" class="map-link" data-lat="34.944295" data-lon="-120.440996" data-zoom="17" data-label="Good Samaritan Shelter">400 West Park, Santa Maria</a> <!-- Source: https://www.goodsamaritanshelter.org/ -->
 - **Teléfono:** Refugio de emergencia: [805-347-3338&#xA0;x101](tel:+1-805-347-3338;ext=101) <!-- Source: https://www.goodsamaritanshelter.org/emegency-shelter-crisis-response -->
 - **Correo electrónico:** Layne Harlow ([lharlow@goodsamaritanshelter.org](mailto:lharlow@goodsamaritanshelter.org))
 - **Horario:**
@@ -2633,7 +2633,7 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 
 <!-- Source: https://www.pasocares.org/services -->
 - **Sitio web:** [pasocares.org](https://www.pasocares.org/)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.636651" data-lon="-120.688752" data-zoom="16" data-label="Paso Cares">Riverside & 24th St. estacionamiento, Paso Robles</a> <!-- Source: https://www.pasocares.org/services -->
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.636651" data-lon="-120.688752" data-zoom="16" data-label="Paso Cares">estacionamiento de Riverside & 24th St., Paso Robles</a> <!-- Source: https://www.pasocares.org/services -->
 - **Horario:** L–V 5–6pm <!-- Source: https://www.pasocares.org/services -->
 - **Teléfono:** [805-591-0078](tel:+1-805-591-0078) <!-- Source: https://www.pasocares.org/ and other pages on that site --> <!-- [805-571-0078](tel:+1-805-571-0078) Source: https://www.pasocares.org/contact only (typo?) -->
    - Información del centro de acogida: [805-236-1007](tel:+1-805-236-1007) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/homeless-services-division -->
@@ -3089,7 +3089,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 -->
 
 - **Cómo acceder:** Para la despensa de alimentos, debe vivir en el área y debe registrarse con una identificación con foto en su primera visita.
-- Nota: en SLO opera un “Programa de Realojamiento Rápido”
+- Nota: en SLO opera un “Rapid Rehousing Program” (programa de reubicación rápida)
 
 ## <a id="San-Luis-Coastal-Adult-School">San Luis Coastal Adult School</a>
 
@@ -3491,7 +3491,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
    - <a href="#" class="map-link" data-lat="35.549504" data-lon="-120.707616" data-zoom="17" data-label="Branch Out Library Van">Templeton Park, 550 Crocker St., Templeton</a>, sábados, 9am–12:30pm <!-- Source: https://catalog.slolibrary.org/templeton-park-branch-out-van -->
    - **Sitio web:** [catalog.slolibrary.org/branch-out-library-van](https://catalog.slolibrary.org/branch-out-library-van)
 
-- Nota: [**Transitions Mental Health Association (TMHA)**](#TMHA) tiene un “Equipo de Alcance de Biblioteca” que conecta a los usuarios de la biblioteca que están experimentando la falta de vivienda con un trabajador social y administrador de casos para ayudarles a superar las barreras para acceder a servicios sociales cruciales. Puede reunirse con el Equipo de Alcance de Biblioteca en las siguientes sucursales de biblioteca (este horario está sujeto a cambios; contacte a [mvargas@t-mha.org](mailto:mvargas@t-mha.org) para el horario más actualizado):
+- Nota: [**Transitions Mental Health Association (TMHA)**](#TMHA) tiene un “Library Outreach Team” (equipo de alcance en las bibliotecas) que conecta a los usuarios de la biblioteca que están experimentando la falta de vivienda con un trabajador social y administrador de casos para ayudarles a superar las barreras para acceder a servicios sociales cruciales. Puede reunirse con el Equipo de Alcance de Biblioteca en las siguientes sucursales de biblioteca (este horario está sujeto a cambios; contacte a [mvargas@t-mha.org](mailto:mvargas@t-mha.org) para el horario más actualizado):
    - Atascadero: Mi 10:30am–mediodía
    - Arroyo Grande: J 9:30–11am
    - Los Osos: V 1–2:30pm
@@ -3601,7 +3601,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Cómo acceder:** llame primero, o consulte [esta página](https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/mental-health-adult-services-a9b0b9d7211256786d2fc94e1675d610) para conocer el horario de atención sin cita previa.
 - Notas:
    - Punto de acceso central para todos los servicios de salud mental de [**Medi-Cal**](#Medi-Cal)
-   - Puede referirlo al programa de “Empleo con Apoyo”
+   - Puede referirlo al programa “Supported Employment” (empleo con apoyo)
 
 ## <a id="SLO-Hub">SLO Hub</a>
 
@@ -3848,9 +3848,9 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
    - [800-783-0607](tel:+1-800-783-0607) (línea de crisis 24/7) <!-- Source: https://www.t-mha.org/ -->
    - [805-540-0057](tel:+1-805-540-0057) (equipo de extensión de la biblioteca)
    - [805-540-6576](tel:+1-805-540-6576) (ayuda para la navegación en el sistema de atención de salud conductual)
-   - [805-540-6551](tel:+1-805-540-6551) (programa de Empleo con Apoyo)
+   - [805-540-6551](tel:+1-805-540-6551) (programa “Supported Employment”)
 - **Correo electrónico:** [info@t-mha.org](mailto:info@t-mha.org) <!-- Source: https://www.t-mha.org/ -->
-   - [mmurchison@t-mha.org](mailto:mmurchison@t-mha.org) (programa de Empleo con Apoyo)
+   - [mmurchison@t-mha.org](mailto:mmurchison@t-mha.org) (programa “Supported Employment”)
 - **Horario:** L–V 8am–5pm
 - Notas:
    - también opera “Wellness Centers” con una variedad de programas <!-- Source: https://www.t-mha.org/san-luis-obispo-programs.php -->
@@ -3858,8 +3858,8 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
    - opera [**Salud Conductual Bridge Housing (BHBH) Program**](#BHBH)
    - opera “Bishop Street Studios” <!-- Source: https://www.t-mha.org/san-luis-obispo-programs.php -->
    - opera “Growing Grounds Downtown,” “Growing Grounds Farm,” y “Growing Grounds Nursery” <!-- Source: https://www.t-mha.org/san-luis-obispo-programs.php -->
-   - opera “Library Outreach Team” (vea [**SLO County Public Libraries**](#SLO-County-Public-Libraries))
-   - opera el “Supported Employment” program <!-- Source: https://www.t-mha.org/san-luis-obispo-programs.php -->
+   - opera el “Library Outreach Team” (equipo de alcance en las bibliotecas; vea [**SLO County Public Libraries**](#SLO-County-Public-Libraries))
+   - opera el programa “Supported Employment” (empleo con apoyo) <!-- Source: https://www.t-mha.org/san-luis-obispo-programs.php -->
    - opera “T-MHA Community Residential Housing” <!-- Source: https://www.t-mha.org/san-luis-obispo-programs.php -->
    - opera “VetWell”
    - punto de entrada para el [**Coordinated Entry System (CES)**](#CES)
