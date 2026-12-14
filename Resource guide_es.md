@@ -3055,7 +3055,6 @@ También pueden asignarle un “Defensor de Beneficios” (Benefits Arch Advocat
    - Provider: SAMHSA (Substance Abuse and Mental Health Services Administration)
    - Local SOAR contacts:
       - Contact [**CAPSLO**](Directory.md#CAPSLO) (40 Prado Homeless Services Center): [805-544-4004](tel:+1-805-544-4004) - may have SOAR-trained staff for SSI/SSDI application assistance
-      - Contact Daisy Wiberg, SLO City Homelessness Response Manager: [805-781-7025](tel:+1-805-781-7025) or [dwiberg@slocity.org](mailto:dwiberg@slocity.org) for referrals to SOAR services
       - **North County SOAR Services** (pending human review): [**TMHA (Transitions-Mental Health Association)**](Directory.md#TMHA) operates the Homeless Outreach Team (HOT) which works with homeless individuals struggling with mental health issues to link them to services including SSI/SSDI application assistance; TMHA has an Atascadero location (Life House) at 5850 West Mall, Atascadero; contact main office at [805-540-6500](tel:+1-805-540-6500). [**ECHO**](Directory.md#ECHO) shelters in Paso Robles and Atascadero offer comprehensive services including case management and connections to TMHA and other service providers who can assist with SSI/SSDI applications. Source: [t-mha.org](https://www.t-mha.org/) and [echoshelter.org](https://www.echoshelter.org/)
       - **211** can also provide referrals to local SOAR-trained providers
 -->
@@ -4052,7 +4051,7 @@ Su reporte es enrutado al departamento correcto donde las personas pueden aborda
 
 Algunas ciudades tienen contactos especiales específicamente para problemas relacionados con la falta de hogar.
 Para preguntas específicas sobre personas sin hogar en Paso Robles, contacte a [homelessinfo@prcity.com](mailto:homelessinfo@prcity.com).
-En la ciudad de SLO, contacte al Gerente de Respuesta a la Falta de Hogar en [dwiberg@slocity.org](mailto:dwiberg@slocity.org) o [805-781-7025](tel:+1-805-781-7025).
+En la ciudad de SLO, contacte al Gerente de Respuesta a la Falta de Hogar en [scooper@slocity.org](mailto:scooper@slocity.org) o [805-781-7025](tel:+1-805-781-7025).
 
 Si vive en un albergue para personas sin hogar organizado y ese albergue no es estructuralmente seguro o tiene saneamiento inadecuado, puede presentar una queja ante el oficial de Control de Obras (Code Enforcement) de la ciudad donde opera el albergue.
 Esa oficina está obligada por ley a dar seguimiento a su queja.

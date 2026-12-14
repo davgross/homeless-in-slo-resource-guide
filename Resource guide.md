@@ -3055,7 +3055,6 @@ They may also be able to assign you a “Benefits Arch Advocate” who can help 
    - Provider: SAMHSA (Substance Abuse and Mental Health Services Administration)
    - Local SOAR contacts:
       - Contact [**CAPSLO**](Directory.md#CAPSLO) (40 Prado Homeless Services Center): [805-544-4004](tel:+1-805-544-4004) - may have SOAR-trained staff for SSI/SSDI application assistance
-      - Contact Daisy Wiberg, SLO City Homelessness Response Manager: [805-781-7025](tel:+1-805-781-7025) or [dwiberg@slocity.org](mailto:dwiberg@slocity.org) for referrals to SOAR services
       - **North County SOAR Services** (pending human review): [**TMHA (Transitions-Mental Health Association)**](Directory.md#TMHA) operates the Homeless Outreach Team (HOT) which works with homeless individuals struggling with mental health issues to link them to services including SSI/SSDI application assistance; TMHA has an Atascadero location (Life House) at 5850 West Mall, Atascadero; contact main office at [805-540-6500](tel:+1-805-540-6500). [**ECHO**](Directory.md#ECHO) shelters in Paso Robles and Atascadero offer comprehensive services including case management and connections to TMHA and other service providers who can assist with SSI/SSDI applications. Source: [t-mha.org](https://www.t-mha.org/) and [echoshelter.org](https://www.echoshelter.org/)
       - **211** can also provide referrals to local SOAR-trained providers
 -->
@@ -4051,7 +4050,7 @@ Your report is routed to the correct department where people can address your co
 
 Some cities have special contacts specifically for issues concerning homelessness.
 For homeless-specific questions in Paso Robles, contact [homelessinfo@prcity.com](mailto:homelessinfo@prcity.com).
-In SLO city, contact the Homelessness Response Manager at [dwiberg@slocity.org](mailto:dwiberg@slocity.org) or [805-781-7025](tel:+1-805-781-7025).
+In SLO city, contact the Homelessness Response Manager at [scooper@slocity.org](mailto:scooper@slocity.org) or [805-781-7025](tel:+1-805-781-7025).
 
 If you stay in an organized homeless shelter and that shelter is structurally unsafe or has inadequate sanitation, you can complain to the Code Enforcement officer of the city in which the shelter operates.
 That office is required by law to follow-up on your complaint.
