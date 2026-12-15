@@ -35,6 +35,7 @@ CONFIG_FIELDS = [
     'ignore_text',
     'include_filters',
     'method',
+    'fetch_backend',
     'processor',
     'subtractive_selectors',
     'trigger_text',
@@ -47,13 +48,17 @@ CONFIG_FIELDS = [
 
 DEFAULT_VALUES = [None, '', [], {}, False]
 
+# Per-field defaults that also mean "not configured" (e.g. fetch_backend
+# 'system' = use the global default fetcher).
+FIELD_DEFAULTS = {'fetch_backend': 'system'}
+
 
 def extract_config(watch):
     result = {}
     for field in CONFIG_FIELDS:
         if field in watch:
             value = watch[field]
-            if value not in DEFAULT_VALUES:
+            if value not in DEFAULT_VALUES and value != FIELD_DEFAULTS.get(field):
                 result[field] = value
     return result
 
