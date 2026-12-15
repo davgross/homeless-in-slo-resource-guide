@@ -2921,14 +2921,14 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 
 ## <a id="Refuge-Church-Atascadero">Refuge Church</a>
 
-- **Sitio web:** [refugechurch.info/connect/open-arms-ministry](https://refugechurch.info/connect/open-arms-ministry)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.476475" data-lon="-120.679480" data-zoom="17" data-label="Refuge Church">6955 Portola Rd., Atascadero</a> <!-- Source: https://refugechurch.info/connect/open-arms-ministry -->
-- **Teléfono:** [805-466-3554](tel:+1-805-466-3554) <!-- Source: https://refugechurch.info/connect/open-arms-ministry -->
-- **Correo electrónico:** [office@refugechurch.info](mailto:office@refugechurch.info) <!-- Source: https://refugechurch.info/connect/open-arms-ministry -->
+- **Sitio web:** [refugechurch.info/open-arms-ministry](https://refugechurch.info/open-arms-ministry)
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.476475" data-lon="-120.679480" data-zoom="17" data-label="Refuge Church">6955 Portola Rd., Atascadero</a> <!-- Source: https://refugechurch.info/open-arms-ministry -->
+- **Teléfono:** [805-466-3554](tel:+1-805-466-3554) <!-- Source: https://refugechurch.info/open-arms-ministry -->
+- **Correo electrónico:** [office@refugechurch.info](mailto:office@refugechurch.info) <!-- Source: https://refugechurch.info/open-arms-ministry -->
 - **Horario:**
-   - Despensa de alimentos y ropa: Ma 5–6pm, Mi 6–6:30pm<!-- Source: https://refugechurch.info/connect/open-arms-ministry --> o con cita previa
-   - Refuge recovery (para cualquier persona que lucha con la adicción): Ma 6pm <!-- Source: https://refugechurch.info/connect/open-arms-ministry -->
+   - Despensa de alimentos y ropa: Ma 5pm, Mi 6pm<!-- Source: https://refugechurch.info/open-arms-ministry -->
    - Comidas gratis: Ma 5pm/Mi 6pm dinner
+   - Refuge recovery (para cualquier persona que lucha con la adicción): Ma 6pm <!-- Source: https://refugechurch.info/open-arms-ministry -->
    - Oficina: L–V 8am–5pm
 
 ## Refugee and Immigrant Services Education
