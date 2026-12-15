@@ -139,6 +139,7 @@
       "url": "https://ae.slcusd.org/parent-part"
     },
     "02b72bd0-df38-4dc7-bf4d-d11a91ed4db4": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -193,6 +194,7 @@
       "url": "https://ccatc.org/"
     },
     "03726893-861d-4139-ac97-7e7b732685fa": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -253,6 +255,7 @@
       "url": "https://cambriavineyardchurch.org/ministries/local-outreach/"
     },
     "043cba03-1aba-4e3e-9e5d-531070adaa8c": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -269,6 +272,7 @@
       "url": "https://www.slocll.org/library-resources/amenities/"
     },
     "0494586d-925a-4fa1-a3b7-8ebcc97217cb": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -339,15 +343,20 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=PH-6500"
     },
     "053f2e73-04a0-44b3-9071-1ced83a71b20": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.salvationarmyusa.org/location-finder/?services=7-c0a3f2d8bf-lz3kps"
     },
     "0549ad40-e7ed-417f-a4ac-34691af180c5": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -422,6 +431,7 @@
       "url": "https://www.nipomofoodbasket.com/visit-us"
     },
     "060ce9b9-2ff5-418f-997f-996e9f825fee": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -528,6 +538,7 @@
       "url": "https://crla.org/get-help/housing"
     },
     "07e65ecf-40f2-4e5b-b850-2fbcd221ba9c": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -736,6 +747,7 @@
       "url": "https://atascadero-ca.toysfortots.org/"
     },
     "087dc643-0d6c-4af5-82ae-719aef788925": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -778,6 +790,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php/component/cpx/?task=search.query&view=&page=2&search_history_id=262840649&unit_list=0&akaSort=0&query=%20&simple_query=&code=BH-1800&limit=&name="
     },
     "0958e221-8102-4f42-be99-04ed7c7deddb": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -877,6 +890,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=PD"
     },
     "0a5c6289-a833-4c56-9ec2-8b57b45b1819": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -895,6 +909,7 @@
       "url": "https://www.slocounty.ca.gov/departments/social-services/forms-documents/adult-services/apply-for-ihss/4-ways-to-apply"
     },
     "0a89a646-1dc6-44d6-a5ae-b67e3e9a449c": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -911,6 +926,7 @@
       "url": "https://www.cde.ca.gov/ta/tg/gd/index.asp"
     },
     "0a900447-aee3-49ab-9271-a4c31bc476dc": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -964,6 +980,7 @@
       "url": "https://www.readyslo.org/emergency"
     },
     "0b17e44a-cdd3-4255-83d4-93933fdf77b0": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1026,6 +1043,7 @@
       "url": "https://www.slolaf.org/"
     },
     "0ce157f8-9fdc-4237-8ea0-d39ca4d530d2": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1060,6 +1078,7 @@
       "url": "https://www.slorta.org/about-rta/contact/"
     },
     "0d5f283e-e525-4c62-891b-ca2d4aeb74de": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1081,6 +1100,7 @@
       "url": "https://www.commonspirit.org/patient-resources/dignity-health-central-coast-financial-assistance"
     },
     "0d96ff4d-3dc4-43b1-85e2-5dbfdb15ef2c": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1126,6 +1146,7 @@
       "url": "https://www.cdss.ca.gov/Portals/9/CalWORKS/CalWORKs-WtW-Participant-Handbook%20-%20Spanish.pdf"
     },
     "0e1e2561-5e9e-441c-bb05-5b5cc73f18bb": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1247,7 +1268,7 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://ca-arroyogrande.civicplus.com/464/Citizen-Complaint"
+      "url": "https://www.arroyogrande.org/464/Citizen-Complaint"
     },
     "109f0676-be1e-45f1-b784-4146277e7218": {
       "filter_text_added": true,
@@ -1276,6 +1297,7 @@
       "url": "https://capslo.org/safe-parking/"
     },
     "10c99944-5277-43b6-a435-981c80baed0b": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1301,6 +1323,7 @@
       "url": "https://www.cfsloco.org/"
     },
     "1101614c-b60e-48ad-a64f-d2bf38c5f932": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1361,6 +1384,7 @@
       "url": "https://www.pismobeach.org/411/Beach-Wheel-Chairs"
     },
     "11adf538-1b48-480c-b7d8-8e92cecd492b": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1418,6 +1442,7 @@
           "selector": "#onetrust-accept-btn-handler"
         }
       ],
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1439,6 +1464,7 @@
       "url": "https://www.805undocufund.org/alerts"
     },
     "130dc97e-58cf-4148-8b4e-624e4fa1a16d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1469,6 +1495,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=TJ-4500"
     },
     "13f0aafe-c6c2-46f4-8fe3-2e7ab10436ac": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1481,6 +1508,7 @@
       "url": "https://www.cencalhealth.org/members/transportation/"
     },
     "144cd664-d8fe-4e64-8a58-f1c5dbe6db75": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1582,6 +1610,7 @@
       "url": "https://www.ccc-uss.org/student-resources.html"
     },
     "154d5f15-9c25-4c8b-935e-096010719adf": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1594,6 +1623,7 @@
       "url": "https://www.pshhc.org/rental-faq/#1603302191846-0d88dd41-feca"
     },
     "15d8c73a-8fb3-4ea6-b2cc-a376cab0866f": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1609,6 +1639,7 @@
       "url": "https://www.instructables.com/Basic-Street-Safety-for-Women/"
     },
     "166358f3-3246-4c5d-83f4-e238ede64f5f": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1628,6 +1659,7 @@
       "url": "https://mealsthatconnect.org/en/how-meals-work/#eligibility"
     },
     "16b666ce-9687-4309-aa82-b74bbc5d88b6": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1644,6 +1676,7 @@
       "url": "https://www.achievementhouse.org/pages/thrift-stores"
     },
     "16dd5e5a-1d5b-46ed-85f0-33df13acc6c6": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1723,6 +1756,7 @@
       "url": "https://nipomoseniorcenter.org/welcome-to-http-nipomoseniorcenter-org/about-us"
     },
     "1872e9fc-2fb6-4871-b5f0-c12534b21c4f": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1791,6 +1825,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=BH-3000"
     },
     "19009563-56c2-43d7-b89c-e19f5e181a33": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1815,6 +1850,9 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".nav"
+      ],
       "url": "https://www.ccvhv.org/"
     },
     "195a6181-98dc-4e22-a36c-06ebe1a314ac": {
@@ -1860,6 +1898,7 @@
       "url": "https://www.slocounty.ca.gov/departments/clerk-recorder/forms-documents/fees/fee-schedule-effective-1-1-2024"
     },
     "19b7f227-f94c-4ef1-8459-1b61398944bd": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1872,6 +1911,7 @@
       "url": "https://airtalkwireless.com/es/lifeline-application"
     },
     "19e9463d-fdaf-48f5-802f-697e5b8a1cd5": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -1897,6 +1937,7 @@
       "url": "https://crla.org/locations"
     },
     "1a0ce240-9e35-4631-806e-04a00a2b32fd": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2051,6 +2092,7 @@
       "url": "https://locations.dignityhealth.org/dignity-health-french-hospital-medical-center"
     },
     "1cca614f-da9e-4b22-b40e-398e83228f53": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2060,6 +2102,7 @@
       "url": "https://www.refugechurch.info/open-arms-ministry"
     },
     "1d10268d-2c8c-41b9-93fe-62d212ba034a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2090,6 +2133,7 @@
       "url": "https://www.fs.usda.gov/database/feis/plants/vine/toxdiv/all.html"
     },
     "1da2aeca-f57f-451c-b3e1-2c1ae15dd763": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2099,6 +2143,7 @@
       "url": "https://prepareforyourcare.org/"
     },
     "1e06d739-3460-4fbe-aad5-6a817ce66f7e": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2120,6 +2165,7 @@
       "url": "https://findyourally.com/"
     },
     "1edd1783-de96-4493-bbd4-f3c17c3dc038": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2148,6 +2194,7 @@
       "url": "https://benefits.calitp.org/"
     },
     "1f0a1fdd-0597-458a-880e-c69fcbfc3dab": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2180,6 +2227,7 @@
       "url": "https://slobarlris.org/"
     },
     "1f6a5649-99ed-4650-ab2b-dc2a83a0fdec": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2302,6 +2350,7 @@
       "url": "https://lafla.org/"
     },
     "20974b50-b013-479f-aac3-1668e98813c8": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2337,6 +2386,7 @@
       "url": "https://pacificmidwiferycare.com/"
     },
     "210ac792-2219-4416-a6ea-9f5b982ef77c": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2352,7 +2402,7 @@
         ".btn-pill",
         ".search-hub"
       ],
-      "url": "https://cesanluisobispo.ucanr.edu/"
+      "url": "https://ucanr.edu/county/county-san-luis-obispo"
     },
     "21173c9e-2e3c-4141-8bb4-7051b0152c52": {
       "filter_text_added": true,
@@ -2381,6 +2431,7 @@
       "url": "https://www.portsanluis.com/"
     },
     "2168ef59-c6a4-449f-9aba-a4777aa03518": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2393,6 +2444,7 @@
       "url": "https://www.learningexpresshub.com/ProductEngine/LELIndex.html#/center/learningexpresslibrary/recursos-para-hispanohablantes/home/mejore-sus-habilidades-escritas-orales-y-gramaticales"
     },
     "2184ab9f-b0b3-4c9a-8e1a-2a345343b3df": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2416,6 +2468,7 @@
       "url": "https://www.slocounty.ca.gov/departments/social-services/adult-services/services/in-home-supportive-services-%28ihss%29-program"
     },
     "21ecee40-e431-42bb-9f19-49a84aa123b2": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2576,6 +2629,7 @@
       "url": "https://www.communityhealthcenters.org/locations/slo-prado/"
     },
     "2233e02e-5222-4120-a1ab-d6b5c63315de": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2600,6 +2654,7 @@
       "url": "https://woodshumanesociety.org/adoptions/surrender-a-pet/"
     },
     "22882992-56bf-4c4f-b54d-a7d12b17d17a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2694,6 +2749,7 @@
       "url": "https://www.hpcn.org/"
     },
     "2386efdf-a44f-4885-82b1-514032dac5e3": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2746,6 +2802,7 @@
       "url": "https://adulted.luciamarschools.org/info-registration"
     },
     "249c347c-710d-4177-b6fa-a4c240218ac8": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2816,6 +2873,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=DD-1800"
     },
     "2584d838-3af6-4fc3-b88a-a35583cf1b37": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2834,6 +2892,7 @@
       "url": "https://www.slocity.org/government/department-directory/police-department/citizen-complaints-commendations"
     },
     "25a7ad52-494b-43f8-a3d4-8f4399d68db0": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2930,6 +2989,7 @@
       "url": "https://apameds.org/for-clients/"
     },
     "276669fd-e657-487a-81dd-4c688a473313": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3042,9 +3102,10 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://ca-arroyogrande.civicplus.com/387/Report-a-Concern"
+      "url": "https://www.arroyogrande.org/387/Report-a-Concern"
     },
     "2884d7b9-eed9-4fba-a558-a091d5ef232b": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3219,6 +3280,7 @@
       "url": "http://www.scyouthcoalition.org/clases-en-espantildeol.html"
     },
     "28c53f1b-3e0a-406e-a275-6bbaaca8b4a8": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3345,6 +3407,7 @@
       "url": "https://slothrowers.com/slo-courses/"
     },
     "2b0304b6-f791-44f5-bad5-9fa5017ff11b": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3429,6 +3492,7 @@
       "url": "https://www.dca.ca.gov/"
     },
     "2c122a5d-ae74-4bb4-95e0-918fef45d4c0": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3570,6 +3634,7 @@
       "url": "https://orfalea.calpoly.edu/low-income-taxpayer-clinic/prospective-clients"
     },
     "2e60579f-d926-45f4-9cb5-7f35b6905cac": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3610,6 +3675,7 @@
       "url": "https://slocialism.org/housing-justice/"
     },
     "2ecef5a5-8ea2-4d4e-97b4-70b31b3446a6": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3633,6 +3699,7 @@
       "url": "https://www.slocounty.ca.gov/departments/district-attorney/adult-prosecutions/veterans-treatment-court"
     },
     "2fdd3986-cedb-4c19-b054-13ee814db0bb": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3658,6 +3725,7 @@
       "url": "https://www.centralcoastdentalsociety.org/"
     },
     "305dbf86-adba-4522-bf8f-48fa9bd2242e": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3716,6 +3784,7 @@
       "url": "https://southbaycommunitycenter.com/contact/"
     },
     "3101b9cf-7662-4424-ab32-8bdb65197711": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3886,6 +3955,7 @@
       "url": "https://www.flyingflagsavilabeach.com"
     },
     "337a7d50-6fc3-4f0c-ba3d-3d99b41ec5fe": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3973,6 +4043,7 @@
       "url": "https://rockharborcf.com/other-ministries"
     },
     "3448ec5f-7589-47c6-aacf-f394f70e106c": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3992,6 +4063,7 @@
       "url": "https://www.commonspirit.org/find-a-location/oncology-hematology-mission-hope-santa-maria-1914"
     },
     "34572746-cb73-450e-8d7b-9b104e5ad75c": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4014,6 +4086,7 @@
       "url": "https://accesssupportnetwork.org/programs/harm-reduction-programs/"
     },
     "345ce2e5-4ecb-4d17-88cd-364233d0d3b3": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4062,6 +4135,7 @@
       "url": "https://www.prtoybank.org/general-5"
     },
     "356ee23d-2f8d-4f01-8e81-341690ac1450": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4086,6 +4160,7 @@
       "url": "https://choosework.ssa.gov/about/how-it-works"
     },
     "361b17eb-8cbd-419c-bbb3-e923dbe5e201": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4095,6 +4170,7 @@
       "url": "https://www.identitytheft.gov/"
     },
     "3622c4c6-0d3c-45cd-8828-0c739e456c68": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4159,6 +4235,7 @@
       "url": "https://www.sloundocusupport.org/es"
     },
     "3749bde2-6242-4a57-b4d5-94582eb287c7": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4168,6 +4245,7 @@
       "url": "https://travel.state.gov/content/travel/en/passports/how-apply/photos.html"
     },
     "375fc722-d722-4cb0-a260-98814a17cf09": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4198,6 +4276,7 @@
       "url": "https://www.thebautistaprojectinc.org/post/personal-security-homeless-shelter"
     },
     "3880b7b2-b367-4371-b596-e8eb26a867d1": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4232,6 +4311,7 @@
       "url": "https://faq.usps.com/s/article/What-is-General-Delivery"
     },
     "392a7809-d0ea-497c-b34f-a852ad1a9956": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4303,6 +4383,7 @@
       "url": "https://edd.ca.gov/en/jobs_and_training/services_for_veterans/"
     },
     "3a8e9dcb-bd73-4497-8d15-e7e9be548b8c": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4330,6 +4411,7 @@
       "url": "https://humantraffickinghotline.org/en"
     },
     "3b11fec3-fc62-4624-9e7d-26bc45672c57": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4447,6 +4529,7 @@
       "url": "https://www.haslo.org/"
     },
     "3d5f1652-372c-4904-beba-66d2c14b1728": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4462,6 +4545,7 @@
       "url": "https://www.pasocares.org/services"
     },
     "3dde73ca-be4c-4c81-9485-66f5add7c8d3": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4588,6 +4672,7 @@
       "url": "https://docs.google.com/document/d/1iVGbPgBH0IzZWpfp2gkt-2gmF3_Q0zK0HPNgsZgM2TE/mobilebasic"
     },
     "40187dcb-fe16-45e1-a207-65de745dfffa": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4694,6 +4779,7 @@
       "url": "https://www.calfreshcalpoly.org/"
     },
     "41e95c59-b77d-4e89-b291-52b75e34c686": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -4992,6 +5078,7 @@
       "url": "https://www.5citiesmow.com/services.html"
     },
     "43bcef53-e2c3-4fa3-84ff-6bc741b79cc1": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5010,12 +5097,23 @@
       "url": "https://www.literacyforlifeslo.org/learning-centers.php"
     },
     "43f54e0b-f03b-4c7f-9f96-e06353796d3d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".cky-overlay",
+        ".cky-revisit-hde",
+        ".cky-consent-container",
+        ".cky-modal",
+        ".main_header_section",
+        ".lwp-breadcrumbs",
+        ".cencal-sidebar",
+        "footer"
+      ],
       "url": "https://www.cencalhealth.org/health-plans/careconnect/how-to-apply/"
     },
     "44b8f61f-279e-4393-934f-e5d99ffb222d": {
@@ -5028,6 +5126,7 @@
       "url": "https://accesscentralcoast.org/about-us/contact-information.php"
     },
     "44de6fbd-caa3-411b-b943-09a0869214a0": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5040,6 +5139,7 @@
       "url": "https://www.cottagehealth.org/services/rehabilitation/caregiver-services/"
     },
     "45318e60-fc28-48ef-b436-64eb1d9f2720": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5106,6 +5206,7 @@
       "url": "https://capslo.org/es/s-a-f-e-family-resource-centers/"
     },
     "4651bff6-73a5-4cb3-a077-65dff0df2830": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5120,6 +5221,7 @@
       "url": "https://csffoundation.org/csf-surgery/"
     },
     "4653cc2d-03ac-45fd-a74d-b0d4f0f55b0e": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5177,6 +5279,7 @@
       "url": "https://www.slo.courts.ca.gov/self-help/small-claims"
     },
     "46d329b5-afae-4bd2-b2cc-20da19998918": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5242,6 +5345,7 @@
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSd0dB-A6zwwnTexekCxR4uoPS_QrnglZJ4fS4YwCgmaUSMFzw/viewform"
     },
     "478d589e-5414-4c54-a93c-79c2daeda703": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5291,6 +5395,7 @@
       "url": "https://5chc.org/programs/temporary-emergency-housing-in-grover-beach"
     },
     "491ed82b-03cc-45bf-929f-408f08fdb4ec": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5321,6 +5426,7 @@
       "url": "https://capslo.org/assistance-with-child-care-payments/"
     },
     "49ca93e9-85c4-45ef-9140-8a935c6e0752": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5330,6 +5436,7 @@
       "url": "https://post66slo.org/"
     },
     "49ef074b-693e-4810-a141-e6ade10e1a8a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5339,6 +5446,7 @@
       "url": "https://travel.state.gov/content/travel/en/passports/have-passport/renew-online.html"
     },
     "4a0698db-73b4-4e10-9fc6-d35265683375": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5354,6 +5462,7 @@
       "url": "https://mealsthatconnect.org/en/"
     },
     "4a0fe95f-dacd-4831-8353-cdc1a0192bed": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5372,6 +5481,7 @@
       "url": "https://aging.fsacares.org/programs/medicare-counseling/"
     },
     "4a909e0b-d174-419d-a53c-9197a67a2166": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5397,6 +5507,7 @@
       "url": "https://www.veteranscrisisline.net/es/"
     },
     "4afa2ae3-9a70-4eae-bb98-eb792ef283a2": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5433,6 +5544,7 @@
       "url": "https://www.infantsee.org/about-us"
     },
     "4b4ccc96-6d04-4a35-9cfc-4932359eb766": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5442,6 +5554,7 @@
       "url": "https://travel.state.gov/content/travel/en/passports/have-passport/renew.html"
     },
     "4b8a80c6-57b3-470e-96dd-16ed0f6f597a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5469,6 +5582,7 @@
       "url": "https://www.computerswithcauses.org/application/"
     },
     "4c018a90-1d49-434c-8c58-da4c9b010773": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5490,6 +5604,7 @@
       "url": "https://www.childrensresource.org/therapy"
     },
     "4c3627f4-142e-47f0-9baa-5924357f7174": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5511,6 +5626,7 @@
       "url": "https://hopesvillageofslo.com/programs"
     },
     "4cbe0a82-f963-4e73-a4e5-0c4ef6242010": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5542,6 +5658,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=BH-8300"
     },
     "4d2b0e0f-4d57-4705-8cdd-53087aad9cd6": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5555,6 +5672,7 @@
       "url": "https://catalog.slolibrary.org/Record/143205?searchId=16314408&recordIndex=1&page=1&referred=resultIndex"
     },
     "4d3a5ef4-365d-41d6-8a4c-174417557f71": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5592,6 +5710,7 @@
       "url": "https://adulted.luciamarschools.org/esl"
     },
     "4dbd54b1-e01c-4d8c-8836-afa29d19881f": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5793,6 +5912,7 @@
       "url": "https://www.sesloc.org/why-sesloc/financial-education/greenpath-financial-counseling/"
     },
     "4e657b81-05c4-40f5-8054-5f7ae3e151a8": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5810,6 +5930,10 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main",
+        "#comp-kdaoh7j6"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -5834,6 +5958,7 @@
       "url": "https://www.slocounty.ca.gov/departments/district-attorney/special-prosecutions/consumer-protection"
     },
     "4f82657a-5989-4575-bc1d-f974249dae60": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5867,6 +5992,7 @@
       "url": "https://capslo.org/minor-home-repair/"
     },
     "4fa42342-cb80-4044-9556-dd24d4488b2a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5913,6 +6039,7 @@
           "selector": "/html/body/div[1]/div"
         }
       ],
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5931,6 +6058,7 @@
       "url": "https://www.slocounty.ca.gov/departments/social-services/forms-documents/department-wide-forms/informational-documents/slo-county-resources-and-information-(5-1-2024)"
     },
     "505fa7d6-c431-4437-822d-7017542ee77a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5950,6 +6078,7 @@
       "url": "https://mealsthatconnect.org/en/how-meals-work/"
     },
     "507f47e7-2fce-4f04-a387-9314b39a5f56": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5969,6 +6098,7 @@
       "url": "https://www.caljobs.ca.gov/"
     },
     "50f41c1f-34ff-4ceb-8a49-7c3a31a26871": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -5987,6 +6117,7 @@
       "url": "https://www.slocity.org/living/neighborhood/homelessness"
     },
     "50fc1cd6-ac9e-44eb-8c2f-28881326cce4": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6026,6 +6157,7 @@
       "url": "https://www.aclusocal.org/en/seeking-legal-help-aclu"
     },
     "51860c15-1727-4466-9531-2bd6b8da98d1": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6091,6 +6223,7 @@
       "url": "https://www.pismobeach.org/73/Recreation"
     },
     "527df1c4-cbb5-44c2-88f8-7a2ffe6cb5bb": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6105,6 +6238,7 @@
       "url": "https://www.pshhc.org/home-ownership/"
     },
     "52b1aa53-58a3-4f0f-aa61-545faae7956d": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6268,6 +6402,7 @@
       "url": "https://www.slocounty.ca.gov/departments/social-services/homeless-services-division/point-in-time-count"
     },
     "542cf0f9-4ad1-4c34-82a0-c6d07642eb90": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6322,6 +6457,7 @@
       "url": "https://fimcslo.com/"
     },
     "54b8e871-eb50-4c55-894e-01a7a28be083": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6334,6 +6470,7 @@
       "url": "https://www.sesloc.org/why-sesloc/financial-education/seminars-and-webinars/"
     },
     "54df3de5-8e5a-48e4-9bcf-318e2ffa4697": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6352,6 +6489,7 @@
       "url": "https://fcni.org/how-we-help/ensuring-stability/"
     },
     "5529e9e0-9c44-4d20-822b-a44aff1a6fd6": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6377,6 +6515,7 @@
       "url": "https://sunstreetcenters.org/counseling/hours-locations/"
     },
     "5587aa1e-066d-4aa2-b7b2-7ed392dc361b": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6449,6 +6588,7 @@
       "url": "https://calyouth.org/cycl/"
     },
     "563d015c-5730-4957-ad18-53f4102fd8de": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6465,6 +6605,7 @@
       "url": "https://ilshealth.com/calaim-resources/"
     },
     "5640605a-fa67-440f-a9cd-ee3107407613": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6486,6 +6627,7 @@
       "url": "https://www.slorta.org/schedules-fares/route-12-2/"
     },
     "56b8f7d0-cae4-4d66-a8e7-cd631b67db32": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6526,6 +6668,7 @@
       "url": "https://www.cuesta.edu/student-support/support-programs/eops/care.html"
     },
     "57b291ad-1253-4a1a-ac20-d1360e05568a": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6538,6 +6681,7 @@
       "url": "https://postpartum.net/get-help/psi-online-support-meetings/"
     },
     "57be26b0-7a49-41cf-8f9e-b930a5470b6b": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6551,6 +6695,7 @@
       "url": "https://restorativepartners.org/"
     },
     "5806087b-3df1-41ea-8a1a-f7e876fe0924": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6568,6 +6713,7 @@
       "url": "https://petsofthehomeless.org/get-help/how-we-help/"
     },
     "587fc788-8d36-4c01-9bb5-c2d36d1459c1": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6598,6 +6744,7 @@
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScDFqtdG77YXPshx4OSOw8GaYUSudizOLA1JeYVb7UCC9l-Ag/viewform"
     },
     "593256e0-b56b-4eaf-9526-0e4ffe266a6d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6650,6 +6797,7 @@
       "url": "https://www.disabilityrightsca.org/es/get-help"
     },
     "5a25fb93-3ea4-4481-b61b-5ebde87fac09": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6662,6 +6810,7 @@
       "url": "https://slodefend.com/contact-us/"
     },
     "5a434e1a-cdef-4a4b-a7cc-7615351cf71d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6715,6 +6864,7 @@
       "url": "https://sloiwma.recyclist.co/guide/soda-cans/?embeddedguide=true"
     },
     "5b11abbf-6ffb-4132-9593-6f071fa671c0": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6788,6 +6938,7 @@
       "url": "https://atascadero-ca.toysfortots.org/local-coordinator-sites/lco-sites/local-contact-us.aspx"
     },
     "5bc023c3-e616-4ec6-b654-9f28d0a56864": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6804,9 +6955,16 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "#main-content"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".lwp-breadcrumbs",
+        ".cencal-sidebar"
+      ],
       "url": "https://www.cencalhealth.org/es/members/transportation/"
     },
     "5c6292e7-5609-4f41-9769-325685cc16a3": {
@@ -6822,15 +6980,19 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php/component/cpx/?task=search.query&view=&page=3&search_history_id=262842419&unit_list=0&akaSort=0&query=%20&simple_query=&code=RP-1400&limit=&name="
     },
     "5d3ab542-aa6c-43d5-87ba-9c7856ca700d": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "div.et_pb_section:nth-child(3)"
+        ".entry-content"
       ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".cencal-sidebar"
+      ],
       "url": "https://www.cencalhealth.org/contact-us/"
     },
     "5d6fd8bf-da8d-4e14-91a6-d21843dac8b7": {
@@ -6861,6 +7023,7 @@
       "url": "https://www.pge.com/es/account/billing-and-assistance/financial-assistance/relief-for-energy-assistance-through-community-help.html"
     },
     "5e0179c4-7468-46bd-83bf-1328fb727663": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6883,6 +7046,7 @@
       "url": "https://www.ride-on.org/ride-on-veterans-express-shuttle.php"
     },
     "5e23416f-1227-40ad-992b-99eaec0cbc95": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6896,6 +7060,7 @@
       "url": "https://www.tri-counties.org/contact-us/office-locations/"
     },
     "5e2f946e-328e-42ef-87d0-8006ab25cbd5": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6922,6 +7087,7 @@
       "url": "https://channel.recliquecore.com/programs/1291/school-s-out-care/?locations=140"
     },
     "5f4f1d32-fef2-4e17-9a2e-48ad5921c53f": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6964,6 +7130,7 @@
       "url": "https://www.centralcoastseniors.org/"
     },
     "6053b1f4-6b39-4c0a-a3b3-846075ca6e55": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6992,6 +7159,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=LH-5000"
     },
     "60a8d879-bb9f-4bba-91af-b48df407b8d0": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7153,6 +7321,7 @@
       "url": "https://www.ccgoodwill.org/locations/grover-beach-goodwill-thrift-store/"
     },
     "61adb461-48da-4adf-b130-594fe6d18ac5": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7195,6 +7364,7 @@
       "url": "https://www.pge.com/en/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html"
     },
     "620c147b-6e87-4cf6-a080-ab9b7994fb17": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7204,6 +7374,7 @@
       "url": "https://storymaps.arcgis.com/stories/ac825840143c4d718e06397d5306fa89"
     },
     "621dcc24-c7eb-4ee8-8a02-b9e81666ffed": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7239,6 +7410,7 @@
       "url": "https://sanluisobispocounty.crimestoppersweb.com/"
     },
     "62b52c02-763d-4b4f-a5b9-70f53fa670c1": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7251,6 +7423,7 @@
       "url": "https://aspirecounselingservice.com/contact/"
     },
     "62ca5b21-0420-4db2-a2ff-b4ca2bc246e3": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7294,6 +7467,7 @@
       "url": "https://catholiccharitiesdom.org/"
     },
     "637cfe1c-668f-4ebe-b72d-ea0a4b815bf5": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7319,6 +7493,7 @@
       "url": "https://rideshare.org/"
     },
     "63af3254-59e8-4079-a8d1-245f62aec11d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7352,6 +7527,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=DM"
     },
     "64688a13-a33a-4d77-927e-17c6f2e6c10e": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7370,6 +7546,7 @@
       "url": "https://www.consumerfinance.gov/complaint/"
     },
     "6494336c-0f2a-4d22-a6dd-d3f91859b1cd": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7425,6 +7602,7 @@
       "url": "https://www.cuesta.edu/student-support/eops/care.html"
     },
     "6559d736-8c34-4e1a-acf2-975ce44af5f4": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7470,6 +7648,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=LN"
     },
     "65cfd7a2-ca7e-4cdf-b72d-3fb52425cd71": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7528,6 +7707,7 @@
       "url": "https://gracecentralcoast.org/gods-storehouse-care"
     },
     "66bdebe0-ad23-4979-a9a7-00632a9f8acc": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7540,6 +7720,7 @@
       "url": "https://www.cottagehealth.org/urgent-care/appointments/san-luis-obispo-marigold-center/"
     },
     "6720043f-a9a1-4bb5-bcee-2c5474c50647": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7554,6 +7735,7 @@
       "url": "https://www.slocity.org/government/department-directory/public-works/slo-transit-bus"
     },
     "67218743-1b03-4c31-8add-ef3ef1b0fc01": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7572,6 +7754,7 @@
       "url": "https://slocountyparks.com/camp/el-chorro/"
     },
     "67fd5752-56c5-417d-9db1-b1f3ba1ee1de": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7616,6 +7799,7 @@
       "url": "https://caringmagazine.org/how-the-salvation-army-in-san-luis-obispo-is-reaching-unhoused-people-street-level-program/"
     },
     "69db2538-dd3a-4bc3-aff2-312b6344ef64": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7641,6 +7825,7 @@
       "url": "https://www.slo.courts.ca.gov/general-information/location-contact-info"
     },
     "6a131102-601b-4f45-aace-f7c01b8f57c8": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7662,6 +7847,7 @@
       "url": "https://www.ride-on.org/ride-on-medi-cal-cen-cal-shuttle.php"
     },
     "6a535435-27e7-4965-890b-917b4bef50d7": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7820,6 +8006,7 @@
       "url": "https://www.communityhealthcenters.org/locations/arroyo-grande-fair-oaks/"
     },
     "6a7bd35b-a5c4-402c-8e98-10b88f5b9680": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7850,6 +8037,9 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header"
+      ],
       "url": "https://sloautism.org/"
     },
     "6ac46c71-e660-4606-b69e-e4e5ce011d03": {
@@ -7862,6 +8052,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php/component/cpx/?task=search.query&view=&page=2&search_history_id=262841087&unit_list=0&akaSort=0&query=%20&simple_query=&code=DD-1500.4150&limit=&name="
     },
     "6af78bcd-2666-4eef-9a96-de81447a04bf": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7871,6 +8062,7 @@
       "url": "https://www.prcity.com/RequestTracker.aspx"
     },
     "6b2d85fc-1b3f-4ee3-a6e9-363e27e2d79e": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7974,6 +8166,7 @@
       "url": "https://www.toastmasters.org/Find-a-Club/00005204-slo-noontime-toastmasters-club-5204"
     },
     "6c804b02-bfb5-4d4b-9145-6813ff5a4fbb": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -7995,6 +8188,7 @@
       "url": "https://805streetoutreach.org/"
     },
     "6d114c94-2398-4f5e-b0ba-d686ebf72cb4": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8049,6 +8243,7 @@
       "url": "https://www.dignityhealth.org/central-coast/locations/frenchhospital"
     },
     "6d81698e-fc9f-4a7f-b6e7-4aad6d28d79a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8102,6 +8297,7 @@
       "url": "https://translifeline.org/"
     },
     "6df23f97-4ff8-4d2f-bf5b-f4bdb91d9b35": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8222,6 +8418,7 @@
       "url": "https://www.alz.org/cacentralcoast/support/supportgroups"
     },
     "6f24696b-3163-48f5-a85d-a5e692755bb8": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8300,6 +8497,7 @@
       "url": "https://provdir.cencalhealth.org/"
     },
     "6fe6b119-78be-4398-a35d-7cc88d33c69c": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8313,6 +8511,7 @@
       "url": "https://ccatc.org/at-services/"
     },
     "6fee1013-4f43-4c86-b120-905ceb97ae8a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8446,6 +8645,7 @@
       "url": "https://www.uhccf.org/apply-for-a-grant/"
     },
     "721bd38b-56cd-4091-9aca-dab158d1b1a8": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8482,6 +8682,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php/component/cpx/?task=search.query&view=&page=3&search_history_id=262841874&unit_list=0&akaSort=0&query=%20&simple_query=&code=PL&limit=&name="
     },
     "72f425df-14b8-4e3b-a830-0cb9b1d581ab": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8518,6 +8719,7 @@
       "url": "https://capslo.org/es/north-county-family-resource-center/"
     },
     "7378bb90-840b-441e-a661-138b5f499b05": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8570,6 +8772,7 @@
       "url": "https://www.slohealthaccess.org/immigration.html"
     },
     "74077bc5-f730-4d19-8877-2121f0cb5eb1": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8628,6 +8831,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=PH-3300.2750"
     },
     "75b28096-3dca-41bf-bb09-e186e29ea458": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8689,6 +8893,7 @@
       "url": "https://www.mentalhealthsf.org/warm-line"
     },
     "76218aa0-a377-4c31-8204-cc8c27560203": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8746,6 +8951,7 @@
       "url": "https://capslo.org/migrant-and-seasonal-head-start/"
     },
     "7764641d-1ef2-409f-bfc7-fe59afb5da54": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8917,6 +9123,7 @@
       "url": "https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/vital-records-(births,-deaths,-marriages)/birth-certificates"
     },
     "787ae5dd-e38f-48a3-a314-b17666101dcb": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8947,6 +9154,7 @@
       "url": "https://www.echoshelter.org/contact"
     },
     "78d1c51c-e5a4-4a33-91e4-574ceb1c12e9": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -8976,6 +9184,7 @@
       "url": "https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/trafficking-crime-victims-assistance-program-%28cw%29"
     },
     "78ef320b-dd0f-428e-a31d-0f24beedc877": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9077,6 +9286,7 @@
       "url": "https://www.childrensresource.org/regristration"
     },
     "7a42e7fc-65d2-4789-a88a-48cc29f6f9b6": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9148,6 +9358,7 @@
       "url": "https://aging.fsacares.org/programs/"
     },
     "7b3685b1-0034-4fd0-a368-d084cd38af1a": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9196,6 +9407,7 @@
       "url": "https://capslo.org/contact/"
     },
     "7b8b4ae0-49f2-412b-b351-da985a8ed93e": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9256,6 +9468,7 @@
       "url": "https://selfhelp.courts.ca.gov/small-claims-california"
     },
     "7c1b1dbf-4454-44b0-9078-7920117330a9": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9280,6 +9493,7 @@
       "url": "https://www.pge.com/en/account/billing-and-assistance/financial-assistance/california-alternate-rates-for-energy-program.html"
     },
     "7c5b47d7-b0cd-4f90-b558-dd2fbe225744": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9304,6 +9518,7 @@
       "url": "https://victims.ca.gov/for-victims/frequently-asked-questions/"
     },
     "7c7ff3c0-7e35-4805-bd15-66680397f968": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9354,6 +9569,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php/component/cpx/?task=search.query&view=&page=2&search_history_id=262840599&unit_list=0&akaSort=0&query=%20&simple_query=&code=BD-5000.1500&limit=&name="
     },
     "7d7a21fc-b398-49bc-852c-2fda2ab0b05d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9411,6 +9627,7 @@
       "url": "https://basicneeds.calpoly.edu/foodpantry"
     },
     "7e144bf0-e778-4ac5-a03b-2337030d292b": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9429,6 +9646,7 @@
       "url": "https://www.goodsamaritanshelter.org/"
     },
     "7ed5ed11-553a-4e54-a988-7300c447f01f": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9618,6 +9836,7 @@
       "url": "https://members.slochamber.org/directory/Details/child-development-resource-center-of-the-central-coast-2095758"
     },
     "7f81e165-caf2-4c2d-82fc-d092aa67f990": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9642,6 +9861,7 @@
       "url": "https://redrover.org/relief/"
     },
     "80155ca5-704a-4ddf-aeac-cb99976a1552": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9766,6 +9986,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php/component/cpx/?task=search.query&view=&page=3&search_history_id=262840967&unit_list=0&akaSort=0&query=%20&simple_query=&code=BT&limit=&name="
     },
     "81bc145c-0f2f-4300-a5dc-a1f022221fa4": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9858,6 +10079,7 @@
       "url": "https://5chc.org/programs/homeless-youth-outreach"
     },
     "83a4b913-05e0-447a-87ad-ab01e4960b4a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9888,6 +10110,7 @@
       "url": "https://ombudsmanslo.org/faqs"
     },
     "84ae54fb-66b4-40fb-b35c-d4b3084ef423": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9905,6 +10128,7 @@
       "url": "https://www.yelp.com/biz/california-cool-thrift-store-grover-beach#location-and-hours"
     },
     "84c0aef3-91b6-4237-956d-59a65b3da0cd": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9923,12 +10147,16 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        ".dept-main-content"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/oral-health/medi-cal-dental-providers-in-san-luis-obispo-count"
     },
     "8503c6e4-4f97-4584-ba1b-89549b757764": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9962,6 +10190,7 @@
       "url": "https://captivehearts.org/"
     },
     "86655b8a-b845-4530-a145-3c9c68f25900": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -9975,6 +10204,7 @@
       "url": "https://joniandfriends.org/support/christian-fund-for-the-disabled/"
     },
     "8679a0f5-3f53-4db5-b98c-2c42f8b0b7a2": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10011,6 +10241,7 @@
       "url": "https://woodshumanesociety.org/spay-neuter/vaccines/"
     },
     "86a9cbb6-697f-46f2-959c-9a8fb141adb5": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10040,6 +10271,7 @@
       "url": "https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-promotion/quit-support"
     },
     "87040089-f775-4809-94a7-c901ea2a55ee": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10060,6 +10292,7 @@
           "selector": "#county-select"
         }
       ],
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10143,6 +10376,7 @@
       "url": "https://slo.rider.peaktransit.com/"
     },
     "8914c3ea-5bdf-40d2-a475-fb7a34084b3b": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10175,6 +10409,7 @@
       "url": "https://alchapters.org/san-luis-obispo-county/thrift-shop-v2/"
     },
     "8937c956-4c36-4a26-991c-a0d8c685c337": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10233,6 +10468,7 @@
       "url": "https://aging.fsacares.org/contact/"
     },
     "8a0566dc-c8e9-4aa0-a9f5-ac07f0cc6497": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10358,6 +10594,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=TD"
     },
     "8bf9f605-9bec-468b-a3d9-5fed41abb63b": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10370,6 +10607,7 @@
       "url": "https://habitatslo.org/about/hours/"
     },
     "8c0f8ec2-db42-43ae-8bd8-78d5400274c1": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10456,6 +10694,7 @@
       "url": "https://www2.calrecycle.ca.gov/BevContainer/InStoreRedemption"
     },
     "8d4f01e8-7680-441b-b3d4-1edb6b0cdc82": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10496,6 +10735,7 @@
       "url": "https://www.slocounty.ca.gov/departments/administrative-office/office-of-emergency-services/contact-us"
     },
     "8debf2bf-50c0-4572-857a-a4e720922d6b": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10619,6 +10859,7 @@
       "url": "https://www.ccgoodwill.org/locations/goodwill-san-luis-obispo-higuera/"
     },
     "900804a7-08e0-44d1-9ba3-e964393d592d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10817,6 +11058,7 @@
       "url": "https://pub-slocity.escribemeetings.com/filestream.ashx?DocumentId=24170"
     },
     "92b444d6-e0ee-4147-9c1c-2692940cb75e": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10852,6 +11094,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=DD-1500.4150"
     },
     "92bd5cf0-3558-4a33-849d-bed482905c81": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10867,6 +11110,7 @@
       "url": "https://www.sunshineretirementliving.com/las-brisas-independent-senior-living-san-luis-obispo-ca/"
     },
     "92d4f733-f4d4-4d62-81bb-2af64f755d81": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10918,12 +11162,20 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "#main-content"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".lwp-breadcrumbs",
+        ".cencal-sidebar"
+      ],
       "url": "https://www.cencalhealth.org/es/members/provider-directory-for-members/"
     },
     "937d1da7-06d7-4b4d-a2af-4746791b7fac": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -10939,6 +11191,7 @@
       "url": "https://pinnacletreatment.com/opioid-treatment-program-otp/"
     },
     "9380c101-702a-4da8-b46e-bd8239074c73": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11169,6 +11422,7 @@
       "url": "https://capslo.org/40pradodonations/"
     },
     "97206300-1d1c-45af-aadb-9993b7fbbb45": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11199,6 +11453,7 @@
       "url": "https://fpcslo.org/greenpastures"
     },
     "97f4e075-52f0-47bc-a456-1190069aa620": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11238,6 +11493,7 @@
       "url": "https://www.slocvsc.org/"
     },
     "98993b60-8d16-4518-b274-99fd1b38f21c": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11294,6 +11550,7 @@
       "url": "https://www.pathpoint.org/AssistiveTechnology/"
     },
     "998531e2-0662-4580-9cfa-339a9a3e261e": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11330,6 +11587,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=LH-0600"
     },
     "99e0a951-1497-43dd-abd7-9c875128a511": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11348,6 +11606,7 @@
       "url": "https://www.communityhealthcenters.org/patient-resources/"
     },
     "99e9f688-d29d-487b-abba-0469e4460007": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11403,6 +11662,7 @@
       "url": "https://cambriavineyardchurch.org/contact-us/"
     },
     "9b7484c5-919d-4aa7-a2af-a6d03582ad78": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11420,6 +11680,7 @@
       "url": "https://slofoodbank.org/en/contact/"
     },
     "9b792d99-cc51-406a-9c62-a1e53910b881": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11438,6 +11699,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php/component/cpx/?task=search.query&view=&page=2&search_history_id=262840995&unit_list=0&akaSort=0&query=%20&simple_query=&code=BV&limit=&name="
     },
     "9c079494-96f3-4e63-a4ce-27dd6b1dc03d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11524,6 +11786,7 @@
       "url": "https://thediscipleshiphome.com/"
     },
     "9d3a6e97-9534-45b9-901f-f6f54b7d0887": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11536,6 +11799,7 @@
       "url": "https://centralcoastkids.org/"
     },
     "9d447145-8e9c-4551-b97d-f0193ee5fdbf": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11582,6 +11846,7 @@
       "url": "https://accesscentralcoast.org/about-us/contact-us.php"
     },
     "9db392dc-02b7-49fb-86d3-006d504aaebf": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11594,6 +11859,7 @@
       "url": "https://www.thepetfund.com/for-pet-owners/the-pet-fund-application"
     },
     "9dc88bda-aeea-4c3f-b2a2-cc2be0786d6c": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11620,6 +11886,7 @@
       "url": "https://www.ccgoodwill.org/locations/san-luis-obispo-industrial-way-goodwill-thrift-store/"
     },
     "9e9a391c-32ba-436b-adf0-f37861d9eabf": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11645,6 +11912,7 @@
       "url": "https://www.sesloc.org/"
     },
     "9ec0b9c4-3658-4268-8d7a-3858bddc81d7": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11654,6 +11922,7 @@
       "url": "https://www.cityofsantamaria.org/home/showpublisheddocument/32758/639033871854700000"
     },
     "9ed77935-9cc9-4d46-8f5d-3f497064da5c": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11696,6 +11965,7 @@
       "url": "https://bar.ca.gov/"
     },
     "9f4eecbd-09ca-4d5a-9ef5-f2bea1167189": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11835,6 +12105,7 @@
       "url": "https://downtownslo.com/events/concerts"
     },
     "a12324ed-e207-4472-9c8c-a7c4249d504d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11872,6 +12143,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=FN-2100"
     },
     "a1d776dc-8b0f-4c9d-80a2-05aad88ade25": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11952,6 +12224,7 @@
       "url": "https://arroyogrande.salvationarmy.org/"
     },
     "a357f7ec-e3af-4f6d-ba8f-2d372f9d5e5a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -11983,6 +12256,7 @@
       "url": "https://www.lifestepsfoundation.org/"
     },
     "a3847d7e-8ff4-4093-a763-dc9b7df83c29": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12072,6 +12346,7 @@
       "url": "https://coalitionccc.org/common/Uploaded%20files/PDFs/2016POLST_ConsumerBrochure_English_Sample.pdf"
     },
     "a46b8335-5e7c-4338-9a3a-833a8aaa139e": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12084,6 +12359,7 @@
       "url": "https://www.aao.org/eyecare-america"
     },
     "a4aa9183-4665-4443-bdca-e841e8c9dbf3": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12099,6 +12375,23 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "nav",
+        ".nav-link",
+        "form",
+        "button",
+        "#header-search-container",
+        "#header-donate-drawer",
+        ".donation-iframe-container",
+        "#donateModal",
+        ".location-indicator",
+        ".material-symbols-outlined",
+        "#carousel",
+        "#stats",
+        "#community-leaders",
+        ".contact-us",
+        ".affiliate-links"
+      ],
       "url": "https://sanluisobispo.salvationarmy.org/"
     },
     "a529b03d-b5af-4e16-aa0e-21f23ecc06e8": {
@@ -12129,6 +12422,7 @@
       "url": "https://montereylaw.edu/clinics/indexslocl.html"
     },
     "a62676b3-fcb9-40e8-a503-bc7548e2dee5": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12169,6 +12463,7 @@
       "url": "https://partnersincaring.org/"
     },
     "a664d2d6-19d6-4fd4-a40b-ce96e1980481": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12291,7 +12586,11 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://www.slocog.org/contact/"
+      "subtractive_selectors": [
+        "#contact-form-18",
+        ".jetpack-contact-form-container "
+      ],
+      "url": "https://slocog.org/contact/"
     },
     "a81dde74-f452-46c7-aba9-f57b100681a5": {
       "filter_text_added": true,
@@ -12325,6 +12624,7 @@
       "url": "https://www.myfreetaxes.org/es/file-with-virtual-help/"
     },
     "a84a8831-f3c0-47aa-aa53-d12762d8175b": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12352,6 +12652,7 @@
       "url": "https://cambria-ca.toysfortots.org/local-coordinator-sites/lco-sites/local-contact-us.aspx"
     },
     "a884cfa2-dee1-4bfe-8cce-2a98ac741c27": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12472,6 +12773,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php/component/cpx/?task=search.query&view=&page=9&search_history_id=262842494&unit_list=0&akaSort=0&query=%20&simple_query=&code=TJ-3000&limit=&name="
     },
     "aac632f2-2dbd-4a91-b66b-66f33c13581d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12487,6 +12789,7 @@
       "url": "https://www.cde.ca.gov/ls/nu/sf/index.asp"
     },
     "aafa56d3-af2c-4839-ae71-e25d42c92f04": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12505,6 +12808,7 @@
       "url": "https://secure.rec1.com/CA/arroyo-grande-ca/catalog/index/bd509698909ad3af1fbf44b22ff80a27?filter=c2VhcmNoPQ=="
     },
     "ab22c3d6-8ba0-49f3-be6c-4c59790253a4": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12514,6 +12818,7 @@
       "url": "https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell"
     },
     "ab737465-3584-4e24-9f77-c976fe08779c": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12523,6 +12828,7 @@
       "url": "https://www4.courts.ca.gov/documents/California-Tenants-Guide.pdf"
     },
     "abb6fa63-286e-4f87-a510-5eb0fed1c248": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12546,6 +12852,7 @@
       "url": "https://www.ccgoodwill.org/locations/atascadero-goodwill-thrift-store/"
     },
     "abfa42c3-0096-4b32-89b3-82b02e43c097": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12608,6 +12915,7 @@
       "url": "https://joniandfriends.org/wp-content/uploads/2024/10/Statement-of-Faith.pdf"
     },
     "ac979e04-8d09-4ee8-bbe8-30821a238834": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12620,6 +12928,7 @@
       "url": "https://www.ssa.gov/es/prepare/check-eligibility-for-benefits"
     },
     "ac9b6db6-593d-4c55-ab04-9152a69f3ddc": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12667,6 +12976,7 @@
       "url": "https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/access-and-crisis-services/mental-health-evaluation-team-(mhet)"
     },
     "ad63338e-4aa9-4337-af25-dd65d646b377": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12850,6 +13160,7 @@
       "url": "https://www.bgcslo.org/"
     },
     "ad8d33b6-9a91-49b0-836c-f828acd8bb6e": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -12944,6 +13255,9 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header"
+      ],
       "url": "https://sloautism.org/about-us/"
     },
     "af4c87d2-b7c4-4dd0-bc61-0f82d992c28d": {
@@ -13004,6 +13318,7 @@
       "url": "https://www.slo.courts.ca.gov/self-help/family-law"
     },
     "b040acf7-5d8f-45bb-aefe-806905a9f744": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13091,6 +13406,7 @@
       "url": "https://www.cencalhealth.org/wp-content/uploads/2025/08/25-165_Universal-CS-Referral-Form_R4_Fillable_082025_tagged.pdf"
     },
     "b229a43a-0687-436a-b559-cf7251983d45": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13132,6 +13448,7 @@
       "url": "https://capslo.org/40-prado/"
     },
     "b268d3f1-871a-4325-9bea-358e222b29e5": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13159,6 +13476,7 @@
       "url": "https://www.losososcares.com/programs"
     },
     "b30feea2-4dc4-4d0b-a86a-5a0553b96f71": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13180,6 +13498,7 @@
       "url": "https://www.adventisthealth.org/patients-and-visitors/help-paying-your-bill/"
     },
     "b3c3c850-a1a2-4e82-9ce5-ecada63b636f": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13203,6 +13522,7 @@
       "url": "https://www.humangood.org/judson-terrace-homes/apply"
     },
     "b41b3550-ac62-4817-89eb-87cec3d00e85": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13220,6 +13540,7 @@
       "url": "https://www.commonspirit.org/patient-resources/dignity-health-central-coast-financial-assistance"
     },
     "b42ae299-66b7-4bdf-a3ef-8cdfb155a670": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13322,6 +13643,7 @@
       "url": "https://lifesignsinc.org/"
     },
     "b5794a95-3937-480f-8351-d7fa54d3b1b9": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13345,6 +13667,7 @@
       "url": "https://www.ca.gov/departments/147/services/1239/"
     },
     "b5effd91-c445-4f29-b6b4-890628856427": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13357,6 +13680,7 @@
       "url": "https://report.citizenserviceportal.com/home/agency?agencycode=sloso"
     },
     "b6072ff7-b85e-4e50-a82c-3c516979d63d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13401,6 +13725,7 @@
       "url": "https://www.slo.courts.ca.gov/self-help"
     },
     "b68f487a-d2c5-472b-80fd-813fc0c71a80": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13446,9 +13771,16 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "#main-content"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".lwp-breadcrumbs",
+        ".cencal-sidebar"
+      ],
       "url": "https://www.cencalhealth.org/providers/calaim/housing-homelessness-incentive-program/"
     },
     "b6d383e5-ee0b-4361-9dbf-9729d4b42718": {
@@ -13473,6 +13805,7 @@
       "url": "https://www.captivehearts.org/our-program"
     },
     "b7249c5e-f430-449e-a5b7-a135e859aa1f": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13526,6 +13859,7 @@
       "url": "https://crla.org/articles/san-luis-obispo-county-residents-clear-criminal-records-help-crla-and-local-partners"
     },
     "b7976f31-d78a-435f-9807-044fa3f59063": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13609,6 +13943,7 @@
       "url": "https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/refugee-cash-assistance-%28rca%29-entrant-cash-assista"
     },
     "b8776e4b-2302-45d9-a9f5-6438643b27db": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13793,6 +14128,7 @@
       "url": "https://www.cuesta.edu/student-support/basic-needs-center/index.html"
     },
     "bae57090-e36c-49cd-85d6-215dfbb0f5a2": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13808,6 +14144,7 @@
       "url": "https://alchapters.org/san-luis-obispo-county/"
     },
     "baf11af0-93e5-4c6d-9732-c175d1c7314f": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13846,6 +14183,7 @@
       "url": "https://assets.glasscow.tech/pasohouse/wp-content/uploads/2025/05/OP1-OP2-APP-INSTRUCTION-SHT.pdf"
     },
     "bbd9b267-47a4-4cca-8bfb-7c846a55460d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13887,6 +14225,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=BD-1800.1000"
     },
     "bc839bcf-f516-4cf8-9135-cef6087af30a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13942,6 +14281,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=BH-3900"
     },
     "bf032d3a-4689-4080-b395-d5f4dd7ceb84": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -13959,6 +14299,7 @@
       "url": "https://www.slocity.org/government/department-directory/utilities-department/utility-billing/customer-assistance-programs"
     },
     "bf218ccf-86d6-4a1b-a7dc-8ecf257b3a7d": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14026,6 +14367,7 @@
       "url": "https://www.bar.ca.gov/cap/repair#eligibility"
     },
     "c0c8ea93-f44c-44c2-b8ba-a6815fe77d36": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14054,6 +14396,7 @@
       "url": "https://www.slocounty.ca.gov/departments/health-agency/behavioral-health"
     },
     "c15d38e0-90a6-458b-85fb-6461f038a686": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14096,6 +14439,7 @@
       "url": "https://www.slohealthaccess.org/behavioral-health.html"
     },
     "c23ba2b8-cbb4-4d0a-a45e-cab2328d912b": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14144,6 +14488,7 @@
       "url": "https://www.smartsharehousingsolutions.org/co-living-collaborative"
     },
     "c280c4c5-6beb-4711-8b3b-e1e0d6166051": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14242,6 +14587,7 @@
       "url": "https://www.bgca.org/about-us/local-clubs/"
     },
     "c3e83726-0f25-49a8-bfe4-0c1c2f2bad4c": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14254,6 +14600,7 @@
       "url": "https://www.cdph.ca.gov/Programs/CHSI/Pages/Assembly-Bill-(AB)-1733.aspx"
     },
     "c457339a-bf75-49ab-b235-eeff4e97d16f": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14364,6 +14711,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=PL"
     },
     "c621d287-3d68-4d9a-8e2c-c10bda9ff498": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14373,6 +14721,7 @@
       "url": "https://post66slo.org/serving-veterans/"
     },
     "c64f3c7d-d5cd-4fbc-8ef1-fa41f50fe952": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14410,6 +14759,7 @@
       "url": "https://www.ppsslo.org/practical-assistance"
     },
     "c6ba192a-4bc5-4c7d-b092-0a03f279ac37": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14581,6 +14931,7 @@
       "url": "https://bounce.com/"
     },
     "c969a12d-33f3-46bb-bde1-819bded550da": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14618,6 +14969,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=BD-1800.2250"
     },
     "c9866e16-b5cd-41c0-9f43-33cbfae6af3c": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14694,6 +15046,7 @@
       "url": "https://helphopelive.org/"
     },
     "cbde57a7-4b5a-491e-bb43-7f0564f95f41": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14710,6 +15063,7 @@
       "url": "https://unitedwayslo.org/contact/"
     },
     "cbf80dda-b47a-4a83-a6af-fd71719fb756": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14796,6 +15150,7 @@
       "url": "https://www.slocounty.ca.gov/departments/district-attorney/victim-witness-assistance-center/restitution"
     },
     "cd3dda36-b600-43d6-b842-fcd214cade81": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14837,6 +15192,7 @@
           "selector": ""
         }
       ],
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14849,6 +15205,7 @@
       "url": "https://www.salvationarmyusa.org/location-finder/"
     },
     "ce036124-55fe-4df9-9e25-14534fe1f8ef": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14899,6 +15256,7 @@
       "url": "https://agapeslo.church/contact"
     },
     "cef5d57d-ed47-488e-9ce3-b6ef269e7cb5": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14908,6 +15266,7 @@
       "url": "https://prepareforyourcare.org/es/prepare/bienvenido"
     },
     "ceffc0de-213f-4a9b-9fcb-bc3cce427780": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -14975,6 +15334,7 @@
       "url": "https://www.ourlegacy.church/ministries"
     },
     "d00a7577-ce14-4ebe-af54-1f1332ae05ca": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -15056,6 +15416,7 @@
       "url": "https://www.slocounty.ca.gov/departments/social-services/homeless-services-division/homeless-management-information-system/forms-documents/2025/san-luis-obispo-coc-hmis-consent-for-release-of-information-2024-final-%28sp%29"
     },
     "d12e2cee-c4ef-49d5-be77-aee9bad4ce35": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -15182,6 +15543,7 @@
       "url": "https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/adult-outpatient-substance-use-disorder-treatment"
     },
     "d27b1417-df05-45ae-9943-6a651f9dd946": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -15359,9 +15721,16 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        ".entry-content"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".lwp_divi_breadcrumbs",
+        ".cencal-sidebar"
+      ],
       "url": "https://www.cencalhealth.org/members/provider-directory-for-members/"
     },
     "d39926d0-f1b4-40e2-8042-3bc2acdc7645": {
@@ -15402,6 +15771,7 @@
       "url": "https://www.haslo.org/housing-options-copy"
     },
     "d3f074cc-33dc-4fe9-ba45-b442d428ef12": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -15626,6 +15996,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=RP-6400"
     },
     "d4c11b6e-e7a9-45bf-a110-411fe313adb7": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -15841,6 +16212,7 @@
       "url": "https://slocog.org/"
     },
     "d7c386e2-199f-4301-bae8-346d652fa7f7": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16024,12 +16396,19 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "#map",
+        "#services",
+        "#stats",
+        "#news-cards"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.salvationarmyusa.org/usa-western-territory/"
     },
     "d8284b98-7aeb-4147-bdfe-30618b35b0cb": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16198,6 +16577,7 @@
       "url": "https://thecambriaconnection.org/meetings-and-events/"
     },
     "d9fb5ca3-6da3-492b-a91f-86847fccf5c8": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16244,6 +16624,7 @@
       "url": "https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/medically-indigent-services-program-%28misp%29"
     },
     "daf166e3-42a2-4234-9773-6c5264212515": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16258,6 +16639,7 @@
       "url": "https://www.slomakerspace.com/"
     },
     "daf77d9d-9d5e-435c-8516-48c061a2cf94": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16267,6 +16649,7 @@
       "url": "https://forms.office.com/r/AHP82dRR1x"
     },
     "db7f8dae-0bf7-48b3-a030-e08c3b21f596": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16319,6 +16702,7 @@
       "url": "https://www.jccslo.com/jewish-family-services.html"
     },
     "dbea70ed-cd29-47cf-aab8-20a50809057e": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16382,6 +16766,7 @@
       "url": "https://www.toastmasters.org/"
     },
     "dd63c507-5b69-4e0a-bc0b-c86ff43505e1": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16492,6 +16877,7 @@
       "url": "https://marijuana-anonymous.org/meetings/137502-200?region=united-states&view=map"
     },
     "de7ab4c5-bbd0-44b0-9b9f-1648c8b6d3ce": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16506,6 +16892,7 @@
       "url": "https://anc.apm.activecommunities.com/cityofatascadero/home?onlineSiteId=0&from_original_cui=true"
     },
     "de7e8ae2-a024-425a-9bd8-9606efdad706": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16549,6 +16936,7 @@
       "url": "https://rv.elks322.org"
     },
     "def397a8-86df-46ee-b959-89bb7679ecb2": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16647,6 +17035,7 @@
       "url": "https://pbac.com/membership/"
     },
     "e0c5b0c7-4ba8-4336-b82e-2ebd80fb211f": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16662,6 +17051,7 @@
       "url": "https://www.frontporchslo.org/events"
     },
     "e0c7b1c0-a6b4-4778-93fb-17c24d3d4a4e": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16674,6 +17064,7 @@
       "url": "https://www.prcity.com/671/File-a-Police-Report"
     },
     "e10b8ce2-6897-49c7-8db2-ae18ecd7acdb": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16749,6 +17140,7 @@
       "url": "https://alison.com"
     },
     "e28bbf99-e2ee-4617-8929-2896de7ffa3f": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16785,6 +17177,7 @@
       "url": "https://morrobayseniors.org/"
     },
     "e2f5889a-1ebf-47d9-8471-022f9de23ce5": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16809,6 +17202,7 @@
       "url": "https://www.slocounty.ca.gov/departments/social-services/homeless-services-division"
     },
     "e30f80ac-9f81-4bb8-a82e-d33ecd372ac5": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16822,6 +17216,7 @@
       "url": "https://mixteco.org/social-services/"
     },
     "e3eff3d0-a91e-4f02-8dd0-797331516115": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16831,6 +17226,13 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".full-rating",
+        "#moreLikeThisPanel",
+        "#subjectsPanel",
+        "#moreDetailsPanel",
+        "#staffPanel"
+      ],
       "title": "Library of Things: Pickleball game set",
       "url": "https://catalog.slolibrary.org/GroupedWork/e3d16ba9-5c54-db6e-c3c5-30cb0ceb24d8-eng/Home"
     },
@@ -16865,6 +17267,7 @@
       "url": "https://www.5citiesmow.com/"
     },
     "e49d970c-024c-46aa-8c92-f48584fef633": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -16976,6 +17379,7 @@
       "url": "https://www.ciymca.org/school-age-care"
     },
     "e52e82df-3046-4d97-8ae5-ca58c25eb504": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17004,6 +17408,7 @@
       "url": "https://aging.fsacares.org/programs/senior-nutrition/"
     },
     "e54d83d6-5598-4c00-a092-3e72e8a069c6": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17136,6 +17541,7 @@
       "url": "https://ccrs.calcivilrights.ca.gov/s/"
     },
     "e795964f-94e2-4004-b423-6176299ca2b1": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17238,6 +17644,7 @@
       "url": "https://www.ccgoodwill.org/services/resources/"
     },
     "e87368b1-514f-4cd9-96b4-e02d2be803a8": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17281,6 +17688,7 @@
       "url": "https://findfoodslo.org/"
     },
     "e90342ac-ac45-4278-b5dd-a821c6229f16": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17293,6 +17701,7 @@
       "url": "https://www.cencalhealth.org/members/enhanced-care-management/"
     },
     "e91641a1-5f6b-4214-be3b-1dac861a9e0f": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17406,6 +17815,7 @@
       "url": "https://ae.slcusd.org/culinary"
     },
     "ec101735-ac15-4347-899b-0d24ad2af22a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17433,6 +17843,7 @@
       "url": "https://www.jccslo.com/case-worker-request.html"
     },
     "ec6582f4-c6c6-48e5-a7da-88dc34fce125": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17471,6 +17882,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=PH-7000"
     },
     "ecf3e494-f2b1-4735-bcae-f3ddf9d9aabd": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17506,6 +17918,7 @@
       "url": "https://aging.fsacares.org/"
     },
     "edb7fae6-3c68-4161-abe5-f38575b4bf33": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17553,6 +17966,7 @@
       "url": "https://www.dignityhealth.org/central-coast/locations/frenchhospital/services/hearst-cancer-resource-center"
     },
     "ee6bb820-3231-41d8-991d-e847e21f79d2": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17568,6 +17982,7 @@
       "url": "https://www.myfreetaxes.org/file-with-virtual-help/"
     },
     "ee8226eb-aea8-4bf1-a1c4-aa1c1dddabc4": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17625,6 +18040,7 @@
       "url": "https://www.slocounty.ca.gov/departments/veterans-services/most-requested-information-resources"
     },
     "ef80607d-f475-4ef3-a067-c6f1d9c2ba5c": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17704,6 +18120,7 @@
       "url": "https://www.slocounty.ca.gov/departments/district-attorney/victim-witness-assistance-center/victim-services-information"
     },
     "f152c690-b3f1-4cba-89ba-b88c88957f29": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17716,6 +18133,7 @@
       "url": "https://www.slosheriff.org/community-resources/forms-and-applications/"
     },
     "f1a63c9c-222e-4e9d-a878-25676fa608d4": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17762,6 +18180,7 @@
       "url": "https://peoplesjusticeproject.org/contact-us"
     },
     "f1fdd869-65b2-4097-8790-a5aad7a06b58": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17781,6 +18200,7 @@
       "url": "https://codes.findlaw.com/ca/vehicle-code/veh-sect-22852/"
     },
     "f2315f3c-9ca5-49d2-826f-7107ef7bb152": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17793,6 +18213,7 @@
       "url": "https://uuslo.org/care-for-our-neighbors"
     },
     "f239fc25-4953-4803-85a8-0a9aa4923352": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17828,6 +18249,7 @@
       "url": "https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/housing-support-program-(hsp)"
     },
     "f2b1dcde-8158-4965-9b00-ecf95381ae94": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17906,6 +18328,7 @@
       "url": "https://www.va.gov/find-forms/about-form-28-1900/"
     },
     "f354f47e-73e1-4f04-bb14-c014a8b4688e": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18024,6 +18447,7 @@
       "url": "https://buynothingproject.org/find-a-group"
     },
     "f4228118-1cca-4d80-8ff2-b65554b3ed1e": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18063,6 +18487,7 @@
       "url": "https://www.va.gov/education/about-gi-bill-benefits/"
     },
     "f45a97b1-c640-4ae7-ab16-4fc1415fbeb1": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18072,6 +18497,7 @@
       "url": "https://travel.state.gov/content/travel/en/passports/need-passport/apply-in-person.html"
     },
     "f470bda9-a61c-4e6f-825b-d37e8c550529": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18127,6 +18553,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=RR"
     },
     "f5258fcd-ec4a-4be3-bcf0-d879072b0289": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18157,6 +18584,7 @@
       "url": "https://www.cdfa.ca.gov/SeniorFarmersMrktNutritionPrgm/docs/SFMNP_eligibility_requirements.pdf"
     },
     "f57b2287-6957-4f77-9740-872e49595ce2": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18205,6 +18633,7 @@
       "url": "https://gryphonsociety.weebly.com/"
     },
     "f691a892-7249-48f7-8fcb-bbb5c2a67182": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18214,6 +18643,7 @@
       "url": "https://pptform.state.gov/"
     },
     "f6e627e9-d5e7-461a-a0ab-b741b0e8ea2a": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18269,6 +18699,7 @@
       "url": "https://www.morrobayca.gov/983/Service-Request"
     },
     "f7672139-697d-449f-bde7-bc75d67ec189": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18309,6 +18740,7 @@
           "selector": ""
         }
       ],
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18351,6 +18783,7 @@
       "url": "https://www.readyslo.org/recover/"
     },
     "f8fd8a5d-8f51-41dd-9fbe-694531402e84": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18526,6 +18959,7 @@
       "url": "https://smokefree.gov/tools-tips-women/text-programs/faqs"
     },
     "fcccae74-381f-4dfc-b9da-fa996e764fd4": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18560,6 +18994,7 @@
       "url": "https://rideshare.org/bike-lockers/"
     },
     "fd32e3c4-d255-42c1-89db-1ff86b46e9dd": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18606,6 +19041,7 @@
       "url": "https://forms.office.com/Pages/ResponsePage.aspx?id=dMfDhN9_4kClkCey5w-BJlj1OgktxXpPh0AbBedZg-ZUQzRSQUVOWUZIT1ZZNkdMQjQyMUk5NDJDMi4u"
     },
     "fdfc9b04-2e97-405d-9126-c9134662df39": {
+      "fetch_backend": "html_requests",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18631,6 +19067,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=LH-4600"
     },
     "fe17f84a-c5b8-4410-bf07-fb254355f89c": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18658,6 +19095,7 @@
       "url": "https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records.aspx"
     },
     "fe3cb1ac-02e3-468e-add4-07fa8049745b": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18694,6 +19132,7 @@
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=BV"
     },
     "fe7c8c7a-abaa-46f8-91a5-d50093977bae": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -18736,6 +19175,7 @@
       "url": "https://slocu.com/"
     },
     "ff1b55a9-d156-4ce8-8ac0-77323bb5b22d": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,

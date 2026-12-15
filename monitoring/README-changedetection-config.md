@@ -42,7 +42,8 @@ A watch's `watch.json` mixes:
 Keep the config separately:
 
 1. **`changedetection-config.json`** — version controlled, configuration only:
-   URLs, filters and selectors, notification settings, browser steps.
+   URLs, filters and selectors, fetch backend (plain HTTP vs. browser),
+   notification settings, browser steps.
 2. **`changedetection-data/`** — not in git (see `.gitignore`); full runtime
    state, history, and page snapshots.
 
@@ -135,3 +136,32 @@ removed in `258d4b4`; they remain in the public history and had to be rotated.
 The settings are already covered by `backup-monitoring.sh`, and the app writes
 its own `changedetection-<version>.json` snapshot on each upgrade, so nothing
 is lost by keeping them out of git.
+
+### User-Agent settings (record of known-good values)
+
+Because the settings file stays out of git, the User-Agent values are recorded
+here. As of 2026-12-15, both fields under Settings → Fetching are set to:
+
+<!-- markdownlint-disable MD013 -->
+```text
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+```
+<!-- markdownlint-enable MD013 -->
+
+Lessons from changing them on 2026-12-14/15:
+
+- **Do not leave the browser (webdriver) User-Agent blank.** Blank does not
+  mean "neutral": the browser then sends its own default,
+  `HeadlessChrome/<version>`, which many firewalls (Cloudflare, Akamai) block
+  outright. Blanking it turned 65 browser-fetched watches from OK to 403.
+- **Blanking the plain HTTP (requests) User-Agent** resets it to the app's
+  built-in default (a Windows Chrome string), not to empty.
+- **Bumping the version to match the real browser (Chrome/157) made results
+  worse, not better.** Change these values only with a reason, and test on a
+  few watches first.
+- After any settings change, do not "recheck all": dozens of requests to the
+  same host within minutes (e.g. communityhealthcenters.org, slocity.org) can
+  trip rate-limit blocks. Let the normal schedule spread the checks out.
+- Some sites (travel.state.gov, courts.ca.gov, Yelp, the SLO library catalog,
+  and others) block automated access on purpose. Do not try to evade those
+  blocks; pause the watch and check the page by hand instead.
