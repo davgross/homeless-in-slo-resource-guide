@@ -2852,14 +2852,14 @@ If you see one listed here that is no longer in service, please use the feedback
 
 ## <a id="Refuge-Church-Atascadero">Refuge Church</a>
 
-- **Website:** [refugechurch.info/connect/open-arms-ministry](https://refugechurch.info/connect/open-arms-ministry)
-- **Location:** <a href="#" class="map-link" data-lat="35.476475" data-lon="-120.679480" data-zoom="17" data-label="Refuge Church">6955 Portola Rd., Atascadero</a> <!-- Source: https://refugechurch.info/connect/open-arms-ministry -->
-- **Phone:** [805-466-3554](tel:+1-805-466-3554) <!-- Source: https://refugechurch.info/connect/open-arms-ministry -->
-- **Email:** [office@refugechurch.info](mailto:office@refugechurch.info) <!-- Source: https://refugechurch.info/connect/open-arms-ministry -->
+- **Website:** [refugechurch.info/open-arms-ministry](https://refugechurch.info/open-arms-ministry)
+- **Location:** <a href="#" class="map-link" data-lat="35.476475" data-lon="-120.679480" data-zoom="17" data-label="Refuge Church">6955 Portola Rd., Atascadero</a> <!-- Source: https://refugechurch.info/open-arms-ministry -->
+- **Phone:** [805-466-3554](tel:+1-805-466-3554) <!-- Source: https://refugechurch.info/open-arms-ministry -->
+- **Email:** [office@refugechurch.info](mailto:office@refugechurch.info) <!-- Source: https://refugechurch.info/open-arms-ministry -->
 - **Hours:**
-   - Food and clothing pantry: Tu 5–6pm, W 6–6:30pm<!-- Source: https://refugechurch.info/connect/open-arms-ministry -->, or by appointment
-   - Refuge recovery (for anyone struggling with addiction): Tu 6pm <!-- Source: https://refugechurch.info/connect/open-arms-ministry -->
+   - Food and clothing pantry: Tu 5pm, W 6pm<!-- Source: https://refugechurch.info//open-arms-ministry -->
    - Free meals: Tu 5pm/W 6pm dinner
+   - Refuge recovery (for anyone struggling with addiction): Tu 6pm <!-- Source: https://refugechurch.info/open-arms-ministry -->
    - Office: M–F 8am–5pm
 
 ## Refugee and Immigrant Services Education
