@@ -1201,7 +1201,7 @@ Sale de SLO a las 6am, llega a WLA a las 11:15am, sale de WLA a las 3:25pm y reg
 
 El programa [“Camino a la Recuperación”](https://www.cancer.org/support-programs-and-services/road-to-recovery.html) de [**American Cancer Society**](Directory.md#American-Cancer-Society) ofrece viajes gratuitos hacia y desde citas médicas relacionadas con el cáncer.
 Llame varios días antes de su cita para reservar su viaje. <!-- Source: https://www.cancer.org/support-programs-and-services/road-to-recovery.html -->
-El [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) también puede ayudar a pacientes con cáncer del Condado de SLO con asistencia de transporte. <!-- Source: email from Shauna Soltero, May 2026 -->
+El [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) también puede ayudar a pacientes con cáncer del Condado de SLO con asistencia de transporte. <!-- Source: email from Shauna Soltero, May 2026; https://www.dignityhealth.org/central-coast/locations/frenchhospital/services/hearst-cancer-resource-center -->
 
 [**Cambria’s Anonymous Neighbors (CAN)**](Directory.md#Cambrias-Anonymous-Neighbors) organiza viajes a citas médicas dentro del Condado de SLO para residentes de Cambria o San Simeon.
 Llámeles al menos cuatro días antes de su cita para programar un viaje. <!-- Source: https://www.joslynrec.org/CAN/index.html -->
@@ -2077,9 +2077,11 @@ A veces hay algunas ampollas y costras.
 Necesitará tener cuidado de mantener el área del tatuaje limpia y aplicar algunos ungüentos que ayuden a la curación. <!-- Source: https://removery.com/tattoo-removal/aftercare/ -->
 
 El [**Liberty Tattoo Removal Program**](Directory.md#Liberty-Tattoo-Removal-Program) ofrece eliminación de tatuajes con láser de tatuajes relacionados con pandillas, antisociales o económicamente limitantes. <!-- Source: https://capslo.org/liberty-tattoo-removal/ -->
-Se le requiere hacer algunas horas de servicio comunitario (o una donación financiera equivalente) antes de cada tratamiento, pero por lo demás no hay costo. <!-- Source: https://capslo.org/liberty-tattoo-removal/ -->
+Debe hacer cuatro horas de servicio comunitario (o dar una donación financiera equivalente) antes de cada tratamiento, pero por lo demás no hay costo. <!-- Source: https://capslo.org/liberty-tattoo-removal/ -->
 Debe aceptar permanecer limpio y sobrio, y no hacerse más tatuajes, durante el tratamiento. <!-- Source: https://capslo.org/liberty-tattoo-removal/ -->
-Los tratamientos ocurren en Arroyo Grande. <!-- Source: https://capslo.org/liberty-tattoo-removal/ -->
+Los tratamientos ocurren en una clínica en Arroyo Grande un sábado cada mes. <!-- Source: https://www.newtimesslo.com/capslos-liberty-tattoo-removal-erases-scars-for-a-fresh-start/ -->
+Para empezar, llame o envíe un correo electrónico al coordinador del programa. <!-- Source: https://www.newtimesslo.com/capslos-liberty-tattoo-removal-erases-scars-for-a-fresh-start/ -->
+Muchas veces dan las citas con dos meses de anticipación, así que comuníquese con ellos pronto. <!-- Source: https://www.newtimesslo.com/capslos-liberty-tattoo-removal-erases-scars-for-a-fresh-start/ -->
 
 [**Catholic Charities**](Directory.md#Catholic-Charities) tiene un programa de eliminación de tatuajes de bajo costo ($20–90 por sesión, en una escala variable basada en la capacidad de pago). <!-- Source: https://catholiccharitiesdom.org/tattoo-removal-program/ -->
 También debe completar 20 horas de servicio comunitario antes de comenzar el tratamiento. <!-- Source: https://catholiccharitiesdom.org/tattoo-removal-program/ -->

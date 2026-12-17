@@ -169,7 +169,6 @@
 - **Location:** <a href="#" class="map-link" data-lat="35.2924045" data-lon="-120.6659071" data-zoom="17" data-label="Adventist Health Sierra Vista">1010 Murray Ave., SLO</a> <!-- Source: https://www.adventisthealth.org/central-coast/locations/sierra-vista-regional-medical-center -->
 - **Phone:** [805-546-7600](tel:+1-805-546-7600) <!-- Source: https://www.adventisthealth.org/central-coast/locations/sierra-vista-regional-medical-center -->
 - **Hours:** 24/7 <!-- Source: https://www.adventisthealth.org/central-coast/locations/sierra-vista-regional-medical-center -->
-- Note: hosts [**Liberty Tattoo Removal Program**](#Liberty-Tattoo-Removal-Program)
 
 ## <a id="Adventist-Health-Twin-Cities">Adventist Health Twin Cities</a>
 
@@ -1647,7 +1646,7 @@ It is a “Bank On” certified account. <!-- Source: https://www.myeecu.org/acc
 - **Phone:** [805-542-6234](tel:+1-805-542-6234)
 - **Email:** [hcrc@commonspirit.org](mailto:hcrc@commonspirit.org)
 - **Hours:** M–F 9am–4:30pm
-- **How to access:** Contact them directly to access services; a referral is not required. Programs are available to all cancer patients living in or receiving treatment in SLO County, regardless of who is your health care provider or what your insurance status is.
+- **How to access:** Contact them directly to access services; a referral is not required. Programs are free of cost and available to all cancer patients living in or receiving treatment in SLO County, regardless of who is your health care provider or what your insurance status is.
 
 ## <a id="Help-Hope-Live">Help Hope Live</a>
 
@@ -1899,13 +1898,13 @@ It is a “Bank On” certified account. <!-- Source: https://www.myeecu.org/acc
 ## <a id="Liberty-Tattoo-Removal-Program">Liberty Tattoo Removal Program</a>
 
 - **Website:** [capslo.org/liberty-tattoo-removal](https://capslo.org/liberty-tattoo-removal/)
+- **Location:** <a href="#" class="map-link" data-lat="35.120865" data-lon="-120.597299" data-zoom="17" data-label="Liberty Tattoo Removal Program">1152 E. Grand Ave., Arroyo Grande</a> (CAPSLO health and prevention clinic) <!-- Source: https://www.newtimesslo.com/capslos-liberty-tattoo-removal-erases-scars-for-a-fresh-start/ -->
+- **Hours:** Treatment clinic one Saturday each month; call or email to schedule <!-- Source: https://www.newtimesslo.com/capslos-liberty-tattoo-removal-erases-scars-for-a-fresh-start/ -->
 - **Phone:** [805-540-8353](tel:+1-805-540-8353) <!-- Source: https://capslo.org/liberty-tattoo-removal/ -->
 - **Email:**
    - [libertytattooremoval@capslo.org](mailto:libertytattooremoval@capslo.org) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/workforce-development-board/forms-documents/job-seeker-resource-guide -->
    - [floydbland@capslo.org](mailto:floydbland@capslo.org) <!-- Source: https://capslo.org/liberty-tattoo-removal/ -->
-- Notes:
-   - Operated by [**Community Action Partnership San Luis Obispo**](#CAPSLO)
-   - Hosted by [**Adventist Health Sierra Vista**](#Adventist-Health-Sierra-Vista)
+- Note: operated by [**Community Action Partnership San Luis Obispo**](#CAPSLO)
 
 ## <a id="Lifepoint-Church">Lifepoint Church</a>
 
