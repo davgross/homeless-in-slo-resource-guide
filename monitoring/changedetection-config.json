@@ -133,6 +133,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "#fsPageBody"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -204,7 +207,7 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://refugechurch.info/connect/open-arms-ministry"
+      "url": "https://www.refugechurch.info/open-arms-ministry"
     },
     "03787874-03d2-4f15-a899-e614a683d120": {
       "filter_text_added": true,
@@ -1351,6 +1354,7 @@
       "url": "https://www.cityfarmslo.org/"
     },
     "112f997c-cd48-44dd-a95d-2df9c5bf9786": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -2665,8 +2669,20 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "subtractive_selectors": [
+        "#site-modal",
+        "form",
+        "img",
+        "figcaption",
+        "#site-safety",
+        ".exit1",
         "nav",
-        ".socials1"
+        ".socials1",
+        ".testimonials",
+        ".statistics1",
+        ".thlWebCf_col",
+        ".footer1-fine",
+        "#sidenav",
+        ".modal1"
       ],
       "url": "https://www.thehotline.org/"
     },
@@ -3910,7 +3926,11 @@
         "**********************************************************************************",
         "************************************************************************************************",
         "&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&",
-        "* * * * * * * *"
+        "* * * * * * * *",
+        "*************************************************************************************************************",
+        "++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++",
+        "* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * ***** *",
+        "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -5411,6 +5431,7 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "title": "South Bay Seniors People Helping People",
       "url": "https://southbayseniorspeoplehelpingpeople.com/"
     },
     "49a49f2c-b35a-4eb9-bb8b-d8fad7369c9b": {
@@ -6095,7 +6116,7 @@
         "#browser-error",
         "#ctl00_ucBrowseAlert_updModalPopup"
       ],
-      "url": "https://www.caljobs.ca.gov/"
+      "url": "https://www.caljobs.ca.gov/vosnet/default.aspx"
     },
     "50f41c1f-34ff-4ceb-8a49-7c3a31a26871": {
       "fetch_backend": "html_webdriver",
@@ -6184,6 +6205,10 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "nav",
+        ".et_pb_widget_area"
+      ],
       "url": "https://capslo.org/head-start-and-early-head-start/"
     },
     "521d934a-6a42-4efb-80f0-3165dec230b8": {
@@ -6436,11 +6461,12 @@
       "url": "https://morrobayseniors.org/resources/"
     },
     "54a94480-359f-449f-aa93-ee9f6c24ad80": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        ".LeftDivider"
+        ".gj-layout-container"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -6531,9 +6557,16 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main",
+        ".widget_text"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "#heroCarouselCaptions"
+      ],
       "url": "https://smwisdomcenter.org/"
     },
     "56016309-49fe-4093-8810-17b8664df8bc": {
@@ -7983,7 +8016,8 @@
         "No cookies to display.",
         "Reject All Save My Preferences Accept All",
         "Powered by",
-        "Please accept cookies to access this content"
+        "Please accept cookies to access this content",
+        "BESbswy"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -8948,6 +8982,10 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".et_pb_section--with-menu",
+        ".widget_nav_menu"
+      ],
       "url": "https://capslo.org/migrant-and-seasonal-head-start/"
     },
     "7764641d-1ef2-409f-bfc7-fe59afb5da54": {
@@ -10029,6 +10067,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -10187,6 +10228,7 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "title": "Captive Hearts",
       "url": "https://captivehearts.org/"
     },
     "86655b8a-b845-4530-a145-3c9c68f25900": {
@@ -12786,7 +12828,7 @@
       "subtractive_selectors": [
         "#rightside-column"
       ],
-      "url": "https://www.cde.ca.gov/ls/nu/sf/index.asp"
+      "url": "https://www.cde.ca.gov/ds/sh/sn/ap/summersites.asp?year=2026&countyname=San_Luis_Obispo"
     },
     "aafa56d3-af2c-4839-ae71-e25d42c92f04": {
       "fetch_backend": "html_webdriver",
@@ -13885,6 +13927,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -14587,12 +14632,12 @@
       "url": "https://www.bgca.org/about-us/local-clubs/"
     },
     "c3e83726-0f25-49a8-bfe4-0c1c2f2bad4c": {
-      "fetch_backend": "html_requests",
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "#MainContent"
+        ".gj-layout-section"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -14683,19 +14728,16 @@
       "url": "https://alchapters.org/san-luis-obispo-county/operation-school-bell/"
     },
     "c5d585b8-b55e-415a-8f51-5431b58058ea": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "#MainContent"
+        ".gj-layout-container"
       ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "subtractive_selectors": [
-        ".divNewsFeed",
-        "#divPageLastUpdated"
-      ],
       "url": "https://www.cdph.ca.gov/Pages/Documentos.aspx"
     },
     "c5fb706c-0ff2-47e3-96d9-25652d34d6f6": {
@@ -17641,6 +17683,11 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header",
+        "nav",
+        "footer"
+      ],
       "url": "https://www.ccgoodwill.org/services/resources/"
     },
     "e87368b1-514f-4cd9-96b4-e02d2be803a8": {
@@ -17860,9 +17907,8 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "/html/body/div[5]/div[2]/div/div/div/div[1]/section[2]/div[2]/div[2]/div",
-        "/html/body/div[5]/div[2]/div/div/div/div[1]/section[3]/div[2]/div/div/div[2]/div/div/h2/span",
-        "/html/body/div[5]/div[2]/div/div/div/div[1]/section[7]/div[1]"
+        ".entry-content",
+        "#custom_html-2"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -18286,7 +18332,9 @@
       "processor": "text_json_diff",
       "subtractive_selectors": [
         ".et_pb_row_4",
-        ".et_pb_row_5"
+        ".et_pb_row_5",
+        "nav",
+        ".widget_nav_menu"
       ],
       "url": "https://capslo.org/eecc/"
     },
@@ -18421,11 +18469,15 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "#page"
+        "#page",
+        "#featureColumn"
       ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "#divSlideshow1579"
+      ],
       "url": "https://arroyogrande.org/168/Recreation-Services"
     },
     "f3e8a504-6e57-4905-ab98-3a579641db58": {
@@ -18756,6 +18808,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -19080,18 +19135,16 @@
       "url": "https://www.prcity.com/1177/Teen-Center"
     },
     "fe2fd1cd-84a2-4813-8673-dc3455c95871": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "#MainContent"
+        ".gj-layout-header-main"
       ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "subtractive_selectors": [
-        "#divPageLastUpdated"
-      ],
       "url": "https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records.aspx"
     },
     "fe3cb1ac-02e3-468e-add4-07fa8049745b": {
