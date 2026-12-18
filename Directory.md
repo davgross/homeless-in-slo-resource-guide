@@ -3047,6 +3047,7 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Website:** [montereylaw.edu/clinics/indexslocl.html](https://montereylaw.edu/clinics/indexslocl.html)
 - **Location:** <a href="#" class="map-link" data-lat="35.245787" data-lon="-120.642691" data-zoom="17" data-label="SLO College of Law Legal Clinic">4119 Broad St. #200, SLO</a>
 - **Phone:** [805-902-CRLA](tel:+1-805-902-2752) <!-- Source: https://montereylaw.edu/clinics/indexslocl.html -->
+   - Immigration Clinic: [805-582-3600](tel:+1-805-582-3600) <!-- Source: https://montereylaw.edu/_resources/images/SLOCL%20Clinics%20-%20Spanish.pdf -->
 - **Email:** [mclworkshops@montereylaw.edu](mailto:mclworkshops@montereylaw.edu)
 - **Hours:** M–Th 9am–3pm (scheduling); consultations Tu 4:30–6:30pm
 - **How to access:** Telephone or Zoom appointments only <!-- Source: https://montereylaw.edu/clinics/indexslocl.html -->

@@ -55,6 +55,21 @@ for (const { level, rule, file, line, message } of issues) {
 const errors = issues.filter(i => i.level === 'error').length;
 console.log(`${errors ? '✗' : '✓'} Content rules: ${errors} error(s), ${issues.length - errors} warning(s)`);
 
+// Show how to accept the issues that can be exceptions.
+const exceptions = new Map();
+for (const { allow: exception } of issues) {
+  if (!exception) continue;
+  const entry = JSON.stringify({ ...exception.entry, reason: 'WHY THIS IS CORRECT' });
+  exceptions.set(exception.list, (exceptions.get(exception.list) ?? new Set()).add(entry));
+}
+if (exceptions.size) {
+  console.log('\nIf any of these are correct as they are, add an exception to scripts/content-allowlist.json:');
+  for (const [list, entries] of exceptions) {
+    console.log(`  in "${list}":`);
+    for (const entry of entries) console.log(`    ${entry}`);
+  }
+}
+
 if (has('--orphans', '-o')) {
   console.log(`\n${orphans.length} anchor(s) that nothing links to:`);
   for (const { file, line, id } of orphans) console.log(`  ${file}:${line} #${id}`);

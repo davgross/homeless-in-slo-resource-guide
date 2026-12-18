@@ -5,7 +5,8 @@
  * validate-markdown.js, the pre-commit hook, and the tests can share them.
  * An issue is { level: 'error' | 'warning', rule, file, line, message }.
  *
- * Exceptions live in content-allowlist.json, each with a reason.
+ * Exceptions live in content-allowlist.json, each with a reason. An issue that
+ * can be excepted also has allow: { list, entry }, the entry to add there.
  */
 
 export const PAIRS = [
@@ -87,8 +88,8 @@ export function displayedDigits(label) {
 export function checkLinks(file, text, allow = {}) {
   const issues = [];
   const at = lineFinder(text);
-  const add = (index, rule, message, level = 'error') =>
-    issues.push({ level, rule, file, line: at(index), message });
+  const add = (index, rule, message, extra = {}) =>
+    issues.push({ level: 'error', rule, file, line: at(index), message, ...extra });
 
   for (const { label, url, index } of findLinks(text)) {
     const scheme = url.match(/^([a-z][a-z.+-]*):/i)?.[1];
@@ -126,7 +127,8 @@ export function checkLinks(file, text, allow = {}) {
       }
     }
     if (scheme === 'http' && !(allow.httpHosts ?? []).some(h => h.host === new URL(url).host)) {
-      add(index, 'https', `Use https, or add the site to httpHosts in content-allowlist.json if it has no https version: ${url}`);
+      add(index, 'https', `Use https, or add the site to httpHosts in content-allowlist.json if it has no https version: ${url}`,
+        { allow: { list: 'httpHosts', entry: { host: new URL(url).host } } });
     }
   }
   return issues;
@@ -180,7 +182,7 @@ export function checkMapLinks(file, text, allow = {}) {
     // About.md shows a sample map link that goes nowhere.
     if (/^About/.test(file) && /href=""/.test(m[0])) continue;
     const data = Object.fromEntries([...m[0].matchAll(/data-([a-z]+)="([^"]*)"/g)].map(a => [a[1], a[2]]));
-    const add = (message, level = 'error') => issues.push({ level, rule: 'map-link', file, line: at(m.index), message });
+    const add = (message, extra = {}) => issues.push({ level: 'error', rule: 'map-link', file, line: at(m.index), message, ...extra });
     const missing = ['lat', 'lon', 'zoom'].filter(k => !/^-?\d+(\.\d+)?$/.test(data[k] ?? ''));
     if (!data.label?.trim()) missing.push('label');
     if (missing.length) {
@@ -190,7 +192,8 @@ export function checkMapLinks(file, text, allow = {}) {
     const inside = (v, [min, max]) => v >= min && v <= max;
     if (!(inside(+data.lat, AREA.lat) && inside(+data.lon, AREA.lon)) &&
         !(allow.distantPlaces ?? []).some(p => p.label === data.label)) {
-      add(`"${data.label}" is far outside SLO County (${data.lat}, ${data.lon}). If that is right, add it to distantPlaces in content-allowlist.json`, 'warning');
+      add(`"${data.label}" is far outside SLO County (${data.lat}, ${data.lon}). If that is right, add it to distantPlaces in content-allowlist.json`,
+        { level: 'warning', allow: { list: 'distantPlaces', entry: { label: data.label } } });
     }
   }
   return issues;
@@ -258,6 +261,7 @@ export function checkParity([enFile, esFile], enText, esText, allow = {}) {
           issues.push({
             level: 'error', rule: `parity-${kind}`, file, line: section.line,
             message: `Section "${id}": ${kind} ${value} is not in the same section of ${other}. Fix it, or explain the difference under parity in content-allowlist.json`,
+            allow: { list: 'parity', entry: { file, section: id, kind, value } },
           });
         }
       }
