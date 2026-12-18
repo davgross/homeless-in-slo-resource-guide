@@ -63,6 +63,15 @@ prevent merging unless the check is marked as required in the repo's `main` rule
    - Checks for spelling errors
    - Fails the check if errors are found
 
+6. **Style and Documentation Suggestions** (Warning only)
+   - `scripts/check-style.js` looks only at lines the pull request adds or
+     edits. It suggests one sentence per line, `Source:` comments for new
+     facts, alphabetical order in the Directory, links to the Directory
+     instead of repeated phone numbers, "northern SLO County" instead of
+     "North County", and no unneeded state and zip code
+   - `scripts/check-docs-sync.js` gives a reminder when web app code changes but
+     `web-app/ARCHITECTURE.md` does not
+
 #### How to interpret results:
 
 - ✅ **Green checkmarks**: All good
@@ -78,6 +87,25 @@ You can see detailed results in:
 The workflow runs on every pull request, so that its checks can safely be made required.
 
 To adjust translation pairs, edit `PAIRS` in `scripts/content-rules.js`.
+
+### monthly-upkeep.yml
+
+On the first of each month, opens or updates the "Monthly Upkeep Report" issue
+(you can also run it from the Actions tab). `scripts/upkeep-report.js` lists:
+
+- On-hold issues whose `[YYYY-MM-DD]` title date has passed, or comes within 31 days
+- Source comments dated more than 12 months ago
+- Directory entries with no source comment
+- Source pages that changedetection does not watch (Facebook and Instagram are left out)
+- One-way Directory cross-references. To accept one, add
+  `{ "from": "ID", "to": "ID", "reason": "…" }` to `oneWayReferences` in
+  `scripts/content-allowlist.json`
+
+## Claude Code Hook
+
+`.claude/settings.json` runs `scripts/claude-hook.js` after Claude Code edits a
+content file. It reports broken content rules and style suggestions to Claude
+right away. It does not block anything.
 
 ## Optional Local Pre-Commit Hook
 
@@ -112,6 +140,10 @@ You can run the same checks locally before pushing:
 ```bash
 # Content rules, markdownlint, and spell check together
 npm run check:content
+
+# Style and documentation suggestions, compared with origin/main
+npm run check:style
+npm run check:docs
 
 # Translation sync, compared with origin/main
 npm run check:sync

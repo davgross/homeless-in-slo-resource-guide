@@ -130,6 +130,11 @@ if [ ${#REMARK_TARGETS[@]} -gt 0 ]; then
   fi
 fi
 
+# Style suggestions for the changed lines. These never stop the commit.
+if [ ${#REMARK_TARGETS[@]} -gt 0 ]; then
+  node scripts/check-style.js --staged 2>&1 | head -n 30 | sed 's/^/  /' || true
+fi
+
 # Check 4: Spell check on the same staged content files (English and
 # Spanish). Spanish files are skipped with a warning if the Spanish aspell
 # dictionary is not installed (sudo apt-get install aspell-es).

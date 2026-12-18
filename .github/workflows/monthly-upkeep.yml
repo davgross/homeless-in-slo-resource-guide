@@ -1,0 +1,44 @@
+name: Monthly Upkeep Report
+
+on:
+  schedule:
+    # First day of each month at 15:00 UTC (7:00 or 8:00 AM Pacific)
+    - cron: '0 15 1 * *'
+  workflow_dispatch: # Allow manual trigger
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TITLE: 🗓️ Monthly Upkeep Report
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Write the report
+        run: |
+          gh issue list --state open --label on-hold --limit 200 --json number,title > on-hold.json
+          node scripts/upkeep-report.js --issues=on-hold.json > report.md
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Create or update the issue
+        run: |
+          number=$(gh issue list --state open --label automated --limit 200 --json number,title \
+            --jq '[.[] | select(.title == env.TITLE)][0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file report.md
+            # Editing an issue notifies nobody, so add a comment too.
+            gh issue comment "$number" --body "Updated with this month's report."
+          else
+            gh issue create --title "$TITLE" --body-file report.md --label automated --label maintenance
+          fi

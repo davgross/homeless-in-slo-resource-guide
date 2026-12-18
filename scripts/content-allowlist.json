@@ -6,6 +6,7 @@
     { "label": "Tri Counties Regional Center", "reason": "Head office in Santa Barbara" },
     { "label": "Tri-County GLAD", "reason": "Office in Ventura" }
   ],
+  "oneWayReferences": [],
   "parity": [
     { "file": "About.md", "section": "(no anchor)", "kind": "email", "value": "contact@example.org", "reason": "Sample address" },
     { "file": "About_es.md", "section": "(no anchor)", "kind": "email", "value": "contact@ejemplo.org", "reason": "Sample address" },

@@ -7,8 +7,12 @@ Maintenance and validation scripts for the VivaSLO Resource Guide.
 - `content-rules.js`: the rules, as functions. Run them with `node validate-markdown.js` from the repo root.
 - `content-allowlist.json`: exceptions to the rules, each with a reason.
 - `check-translation-sync.js`: warns about sections that changed in only one language.
+- `check-style.js`: style suggestions for changed lines.
+- `check-docs-sync.js`: reminds you to update `ARCHITECTURE.md`.
+- `upkeep-report.js`: the monthly report of content to review.
+- `claude-hook.js`: runs the checks after Claude Code edits a content file.
 - `git-content.js`: loads the content files before and after a change.
-- `content-rules.test.js`: tests (`npm run test:rules`).
+- `content-rules.test.js`, `style-and-upkeep.test.js`: tests (`npm run test:rules`).
 
 See `.github/README.md` for what is checked and when.
 
