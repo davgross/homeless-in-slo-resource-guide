@@ -6,7 +6,37 @@
     { "label": "Tri Counties Regional Center", "reason": "Head office in Santa Barbara" },
     { "label": "Tri-County GLAD", "reason": "Office in Ventura" }
   ],
-  "oneWayReferences": [],
+  "oldSources": [
+    { "file": "Resource guide.md", "contains": "Streeter, Jialu L. (May 2022)", "reason": "Published source; cited as of its date" },
+    { "file": "Resource guide.md", "contains": "San Luis Obispo Countywide Plan to Address Homelessness 2022–2027", "reason": "Published source; cited as of its date" },
+    { "file": "Resource guide.md", "contains": "2024 AHAR: Part 1", "reason": "Published source; cited as of its date" },
+    { "file": "Resource guide.md", "contains": "Shibley, Emma K. (June 17, 2025)", "reason": "Published source; cited as of its date" }
+  ],
+  "oneWayReferences": [
+    { "from": "Urgent-Care", "to": "CHC", "reason": "Urgent Care is a list of clinics" },
+    { "from": "Urgent-Care", "to": "Carbon-Health-Urgent-Care-Atascadero", "reason": "Urgent Care is a list of clinics" },
+    { "from": "Urgent-Care", "to": "Dignity-Health-Urgent-Care", "reason": "Urgent Care is a list of clinics" },
+    { "from": "Urgent-Care", "to": "Urgent-Care-of-Atascadero", "reason": "Urgent Care is a list of clinics" },
+    { "from": "Urgent-Care", "to": "Urgent-Care-of-Morro-Bay", "reason": "Urgent Care is a list of clinics" },
+    { "from": "Urgent-Care", "to": "Carbon-Health-Urgent-Care-Paso-Robles", "reason": "Urgent Care is a list of clinics" },
+    { "from": "Urgent-Care", "to": "North-County-Care", "reason": "Urgent Care is a list of clinics" },
+    { "from": "Urgent-Care", "to": "Urgent-Care-Pismo-Beach", "reason": "Urgent Care is a list of clinics" },
+    { "from": "Urgent-Care", "to": "Cottage-Urgent-Care", "reason": "Urgent Care is a list of clinics" },
+    { "from": "Urgent-Care", "to": "Family-and-Industrial-Medical-Center", "reason": "Urgent Care is a list of clinics" },
+    { "from": "Urgent-Care", "to": "MedStop", "reason": "Urgent Care is a list of clinics" },
+    { "from": "Sunny-Acres", "to": "TMHA", "reason": "Historical note about a former site" },
+    { "from": "Sunny-Acres", "to": "Healing-and-Restoration-Campus", "reason": "Historical note about a former site" },
+    { "from": "Sunny-Acres", "to": "Restorative-Partners", "reason": "Historical note about a former site" },
+    { "from": "WIC", "to": "CalWORKs", "reason": "Only explains eligibility or how to apply" },
+    { "from": "WIC", "to": "SLO-Food-Bank", "reason": "Only explains eligibility or how to apply" },
+    { "from": "Medically-Fragile-Homeless-Program", "to": "CalWORKs", "reason": "Only explains eligibility or how to apply" },
+    { "from": "Family-Care-Network", "to": "SLO-County-Department-of-Social-Services", "reason": "Only explains eligibility or how to apply" },
+    { "from": "In-Home-Supportive-Services", "to": "SLO-County-Department-of-Social-Services", "reason": "Only explains eligibility or how to apply" },
+    { "from": "Medi-Cal", "to": "SLO-County-Department-of-Social-Services", "reason": "Only explains eligibility or how to apply" },
+    { "from": "CenCal", "to": "SLO-County-Department-of-Social-Services", "reason": "Only explains eligibility or how to apply" },
+    { "from": "Sun-Street-Centers", "to": "SLO-County-Behavioral-Health", "reason": "Only explains eligibility or how to apply" },
+    { "from": "SLO-County-Mental-Health-Services", "to": "Medi-Cal", "reason": "Only explains eligibility or how to apply" }
+  ],
   "parity": [
     { "file": "About.md", "section": "(no anchor)", "kind": "email", "value": "contact@example.org", "reason": "Sample address" },
     { "file": "About_es.md", "section": "(no anchor)", "kind": "email", "value": "contact@ejemplo.org", "reason": "Sample address" },

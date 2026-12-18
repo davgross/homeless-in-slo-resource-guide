@@ -94,7 +94,9 @@ On the first of each month, opens or updates the "Monthly Upkeep Report" issue
 (you can also run it from the Actions tab). `scripts/upkeep-report.js` lists:
 
 - On-hold issues whose `[YYYY-MM-DD]` title date has passed, or comes within 31 days
-- Source comments dated more than 12 months ago
+- Source comments dated more than 12 months ago. To accept one, add
+  `{ "file": "…", "contains": "part of the comment", "reason": "…" }` to
+  `oldSources` in `scripts/content-allowlist.json`
 - Directory entries with no source comment
 - Source pages that changedetection does not watch (Facebook and Instagram are left out)
 - One-way Directory cross-references. To accept one, add

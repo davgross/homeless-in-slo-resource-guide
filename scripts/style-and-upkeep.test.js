@@ -82,6 +82,10 @@ test('upkeep findings', () => {
   const today = Date.parse('2026-12-18');
   const old = upkeep.oldSources({ 'Directory.md': 'a <!-- Source: call, 1 Dec. 2025 -->\nb <!-- Source: call, 1 Dec. 2026 -->' }, today);
   assert.deepEqual(old.map(o => o.line), [1]);
+  const study = { 'Directory.md': '<!-- Source: A study (May 2022) -->\n<!--\n## Hidden\nverified 1 May 2022\n-->' };
+  assert.equal(upkeep.oldSources(study, today).length, 1);
+  assert.equal(upkeep.oldSources(study, today, [{ file: 'Directory.md', contains: 'A study' }]).length, 0);
+  assert.deepEqual(upkeep.entriesWithoutSource('<!--\n## <a id="h">H</a>\nx\n-->\n'), []);
   const dir = '## <a id="a">A</a>\n[B](#b)\n## <a id="b">B</a>\nx <!-- y -->\n## <a id="c">C</a>\n> *See [A](#a)*';
   assert.deepEqual(upkeep.entriesWithoutSource(dir).map(s => s.id), ['a']);
   assert.deepEqual(upkeep.oneWayReferences(dir), [{ from: 'a', to: 'b' }]);

@@ -25,19 +25,25 @@ export function latestDate(comment) {
   return dates.length ? Math.max(...dates) : null;
 }
 
-const comments = text => [...text.matchAll(/<!--([\s\S]*?)-->/g)].map(m => ({ body: m[1].trim(), line: text.slice(0, m.index).split('\n').length }));
+/** Comments that annotate the text. Leaves out whole sections that are commented out. */
+const comments = text => [...text.matchAll(/<!--([\s\S]*?)-->/g)]
+  .map(m => ({ body: m[1].trim(), line: text.slice(0, m.index).split('\n').length }))
+  .filter(c => !/^#{1,6} /m.test(c.body));
 
-export function oldSources(texts, today) {
+export function oldSources(texts, today, accepted = []) {
   return Object.entries(texts).flatMap(([file, text]) => comments(text)
     .map(c => ({ file, ...c, date: latestDate(c.body) }))
-    .filter(c => c.date !== null && today - c.date > 365 * DAY))
+    .filter(c => c.date !== null && today - c.date > 365 * DAY)
+    .filter(c => !accepted.some(a => a.file === file && c.body.includes(a.contains))))
     .sort((a, b) => a.date - b.date);
 }
 
 const isRealEntry = s => s.id && /^#{2} /.test(s.text) && !/^> \*See \[/m.test(s.text);
 
-export const entriesWithoutSource = directory =>
-  splitSections(directory).filter(s => isRealEntry(s) && !s.text.includes('<!--'));
+export function entriesWithoutSource(directory) {
+  const live = new Set(splitSections(stripComments(directory)).map(s => s.id)); // not commented out
+  return splitSections(directory).filter(s => isRealEntry(s) && live.has(s.id) && !s.text.includes('<!--'));
+}
 
 const decodeUrl = url => { try { return decodeURIComponent(url); } catch { return url; } };
 // changedetection cannot read these sites.
@@ -50,7 +56,8 @@ export function unmonitoredSources(texts, watched) {
   for (const [file, text] of Object.entries(texts)) {
     for (const { body, line } of comments(text)) {
       if (!/source/i.test(body)) continue;
-      for (const [url] of body.matchAll(/https?:\/\/[^\s>]+/g)) {
+      for (const [match] of body.matchAll(/https?:\/\/[^\s>]+/g)) {
+        const url = match.replace(/[.,;]+$/, '');
         if (SOCIAL.test(url)) continue;
         if (!known.has(normalize(url)) && !found.has(normalize(url))) found.set(normalize(url), { url, file, line });
       }
@@ -85,7 +92,7 @@ function section(title, intro, items, limit = 60) {
 
 const code = s => `\`${s.replace(/\s+/g, ' ').replace(/`/g, "'").slice(0, 160)}\``;
 
-export function buildReport({ texts, watched, issues, accepted, today }) {
+export function buildReport({ texts, watched, issues, allow, today }) {
   const due = dueIssues(issues, today);
   const directory = texts['Directory.md'];
   return [
@@ -93,14 +100,14 @@ export function buildReport({ texts, watched, issues, accepted, today }) {
     due.length
       ? `## On-hold issues that are due (${due.length})\n\n${due.map(i => `- #${i.number}: ${i.past ? '**date has passed**' : `due ${i.date}`}`).join('\n')}\n`
       : '## On-hold issues that are due\n\nNone. ✅\n',
-    section('Sources more than 12 months old', 'Check that this information is still correct, and then update the date. Oldest first.',
-      oldSources(texts, today).map(s => `${s.file}:${s.line} ${code(s.body)}`)),
+    section('Sources more than 12 months old', 'Check that this information is still correct, and then update the date. If a source cannot go out of date (a published study, for example), add it to `oldSources` in `scripts/content-allowlist.json`. Oldest first.',
+      oldSources(texts, today, allow.oldSources).map(s => `${s.file}:${s.line} ${code(s.body)}`)),
     section('Directory entries with no source comment', 'Verify these entries and add `<!-- Source: … -->` comments.',
       entriesWithoutSource(directory).map(s => `Directory.md:${s.line} ${s.heading}`)),
     section('Source pages that changedetection does not watch', 'Add these to changedetection, and then export its configuration again (see `monitoring/README-changedetection-config.md`).',
       unmonitoredSources(texts, watched).map(u => `${u.file}:${u.line} ${code(u.url)}`)),
     section('One-way Directory cross-references', 'The first entry links to the second, but not the reverse. Add a note to the second entry if that would help readers. Otherwise add the pair to `oneWayReferences` in `scripts/content-allowlist.json`.',
-      oneWayReferences(directory, accepted).map(r => `${code(r.from)} → ${code(r.to)}`), 100),
+      oneWayReferences(directory, allow.oneWayReferences).map(r => `${code(r.from)} → ${code(r.to)}`), 100),
   ].join('\n');
 }
 
@@ -112,7 +119,7 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
     texts: Object.fromEntries(['Directory.md', 'Resource guide.md'].map(f => [f, read(f)])),
     watched: Object.values(config.watching).map(w => w.url),
     issues: option('issues') ? JSON.parse(fs.readFileSync(option('issues'), 'utf8')) : [],
-    accepted: JSON.parse(read('scripts/content-allowlist.json')).oneWayReferences,
+    allow: JSON.parse(read('scripts/content-allowlist.json')),
     today: option('today') ? Date.parse(option('today')) : Date.now(),
   }));
 }
