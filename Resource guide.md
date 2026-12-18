@@ -1767,15 +1767,26 @@ The [**Healthcare for the Homeless Program**](Directory.md#HCHP) offers contrace
 
 ### <a id="pregnancy-childbirth-lactation">Pregnancy, Childbirth, Lactation</a>
 
+[**Adventist Health Twin Cities**](Directory.md#Adventist-Health-Twin-Cities) in Templeton has a phone line that answers questions about breastfeeding. <!-- Source: https://www.adventisthealth.org/central-coast/events/ahtc-lactation-clinic-private-consultation -->
+You can also make an appointment to see a lactation consultant (breastfeeding expert) in person. <!-- Source: https://www.adventisthealth.org/central-coast/events/ahtc-lactation-clinic-private-consultation -->
+They accept Medi-Cal for these appointments. <!-- Source: https://www.centralcoastbreastfeeding.com/lactation-consultants -->
+
 [**The Center for Health and Prevention**](Directory.md#The-Center) offers pregnancy testing and counseling. <!-- Source: https://capslo.org/the-center/ -->
 
 [**Community Health Centers of the Central Coast**](Directory.md#CHC)’s 1057 E. Grand Ave. (Arroyo Grande), 1551 Bishop St. (SLO), and 292 Posada Ln. (Templeton) locations offer the Wellness Pregnancy Program / Comprehensive Perinatal Services Program. <!-- Source: https://www.communityhealthcenters.org/locations/ and sub-pages -->
+
+[**French Hospital Medical Center**](Directory.md#French-Hospital-Medical-Center) in SLO has a free phone line that answers questions about breastfeeding. <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/maternal-child-health/navigateslo -->
+You can also make an appointment to see a lactation consultant (breastfeeding expert) in person. <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/maternal-child-health/navigateslo -->
+They accept Medi-Cal for these appointments. <!-- Source: https://www.centralcoastbreastfeeding.com/lactation-consultants -->
 
 [**Planned Parenthood**](Directory.md#Planned-Parenthood) offers pregnancy testing and planning, and prenatal and postpartum services. <!-- Source: https://www.plannedparenthood.org/get-care/our-services -->
 
 [**Pregnancy & Parenting Support**](Directory.md#Pregnancy-Parenting-Support) offers maternity clothes, nursing supplies, diapers, formula, and referrals. <!-- Source: https://www.ppsslo.org/practical-assistance -->
 
-The [**Women, Infants, and Children (WIC)**](Directory.md#WIC) program offers breastfeeding support. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29 -->
+The [**Women, Infants, and Children (WIC)**](Directory.md#WIC) program offers free breastfeeding support to people who qualify for WIC. <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/breastfeeding-support -->
+You can get advice from lactation consultants (breastfeeding experts) and from other mothers who breastfed their babies. <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/breastfeeding-support -->
+If work or school will separate you from your baby, WIC can lend you an electric breast pump for up to one year at no cost. <!-- Source: https://www.slohealthaccess.org/prenatal-and-postpartum-care.html -->
+WIC also has a free breastfeeding support phone line. <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/maternal-child-health/navigateslo -->
 
 ### <a id="chiropractic-treatment">Chiropractic Treatment</a>
 
