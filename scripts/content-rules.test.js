@@ -116,3 +116,17 @@ test('translation sync reports sections changed in one language only', () => {
   assert.deepEqual(issues.map(i => [i.file, i.line]), [['Directory.md', 3]]);
   assert.match(issues[0].message, /"b"/);
 });
+
+test('translation sync covers headings without anchors', () => {
+  const run = (file, before, after) => {
+    const versions = Object.fromEntries(rules.FILES.map(f => [f, { before: '', after: '' }]));
+    versions[file] = { before, after };
+    return findUnsynced(versions).map(i => [i.file, i.line]);
+  };
+  // About has no anchors: sections are matched by position.
+  assert.deepEqual(run('About.md', '# A\none\n## B\ntwo', '# A\none\n## B\nTWO'), [['About.md', 3]]);
+  // Directory cross-reference entries have none either.
+  const entry = '## <a id="x">X</a>\ntext\n';
+  assert.equal(run('Directory.md', entry, `${entry}## Y\n> *See X*`).length, 1);
+  assert.deepEqual(run('Directory.md', entry, entry), []);
+});
