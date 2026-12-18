@@ -106,8 +106,7 @@ The progressive web app lives in `web-app/`. Its documentation rules are in `web
 
 ### Current Date
 
-Claude is sometimes confused about the current date (basing this perhaps on its build date or training date).
-Claude can use the linux `date` command to determine the actual current date.
+Use the date given in the session context; run `date` if you need the exact current time.
 
 ### Alphabetical Insertion in Directory.md
 
@@ -125,7 +124,7 @@ When editing files with the Edit tool:
 
 - Em-dashes (—), en-dashes (–), and hyphens (-) are different characters and won't match each other
 - Curly quotes and apostrophes (“ ” ‘ ’) vs. straight quotes and apostrophes (" ') won't match
-- Try not to replace curly quotes and apostrophes with their straight quote/apostrophe equivalents when you manipulate text. By default you may do this even if you do not explicitly intend to, so you may have to be especially intentional about this.
+- Keep curly quotes and apostrophes as they are when you edit text; do not change them to straight quotes and apostrophes.
 - If you get "String to replace not found" errors, read the exact text with the Read tool and copy it character-for-character
 - When in doubt, use smaller, simpler replacement strings that avoid special characters, or use wildcards in place of apostrophes and quotation marks when doing searches
 - The `cat -A` command can reveal hidden unicode characters if troubleshooting is needed

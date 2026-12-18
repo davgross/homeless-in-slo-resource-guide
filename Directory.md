@@ -4124,8 +4124,6 @@ There are several urgent care options, including:
    - You are pregnant, breastfeeding, gave birth or had a pregnancy loss in the past six months, or you care for a child under the age of five
    - And you live in California and have income below a certain threshold, or receive Medi-Cal, [CalWORKs](#CalWORKs), or CalFresh benefits.
 - Note: limited hours on the last Wednesday of the month <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/slo-wic-locations -->
-- **Cost:** Free <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/slo-wic-locations -->
-- **Languages:** English, Spanish, Mixteco <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/slo-wic-locations -->
 
 <a id="Womenade"><!-- TBD: Womenade groups are distinct organizations, not branches of the same organization --></a>
 

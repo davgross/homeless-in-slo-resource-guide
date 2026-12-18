@@ -4131,8 +4131,6 @@ Hay varias opciones de atención de urgencias, incluyendo:
    - Está embarazada, amamantando, dio a luz o tuvo una pérdida de embarazo en los últimos seis meses, o cuida de un niño menor de cinco años
    - Y vive en California y tiene ingresos por debajo de cierto umbral, o recibe beneficios de Medi-Cal, [CalWORKs](#CalWORKs) o CalFresh.
 - Nota: horario limitado el último miércoles del mes <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/slo-wic-locations -->
-- **Costo:** Gratis <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/slo-wic-locations -->
-- **Idiomas:** inglés, español, mixteco <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/slo-wic-locations -->
 
 ## <a id="Woods-Humane-Society">Woods Humane Society</a>
 
