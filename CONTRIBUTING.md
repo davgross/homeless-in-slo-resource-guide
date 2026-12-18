@@ -108,7 +108,7 @@ Here are some guidelines to help you craft your content for VivaSLO:
    To generate this link, you can use [this tool](./web-app/map-data-helper.html).
    Don’t just double-click the file or open it with a `file://` URL — the map tiles won’t load, because OpenStreetMap blocks tile requests that have no `Referer` header, and browsers never send one for local files.
    Instead, from the `web-app` directory run `npm run dev` and open the tool at the printed `http://localhost:...` address.
-1. **Use `*italics*` tather than ALL-CAPS for emphasis.**
+1. **Use `*italics*` rather than ALL-CAPS for emphasis.**
 1. **“SLO” is usually an acceptable abbreviation for “the city of San Luis Obispo.”**
    If the context makes it ambiguous whether “SLO” refers to the city or county, you can use “SLO city” or “SLO County.”
 1. **Usually omit the state and zip code from the address.**
@@ -128,6 +128,13 @@ Here are some guidelines to help you craft your content for VivaSLO:
    It is acceptable to add some resources that are available state-wide or nation-wide.
    Santa Maria, Orcutt, and Guadalupe are just across the county’s southern border in Santa Barbara county, and there is often some overlap between services offered there and in SLO’s South County area.
    But only add such resources if they do in fact serve people from SLO County.
+
+## Checking Your Changes
+
+Automatic checks run on every pull request.
+To run them yourself, run `npm install` once in the top directory, and then `npm run check:content`.
+If a check is wrong about your change, add an exception (with the reason) to [`scripts/content-allowlist.json`](./scripts/content-allowlist.json).
+See [`.github/README.md`](./.github/README.md) for details.
 
 ## Contributing Code
 

@@ -6,14 +6,17 @@ This directory contains GitHub Actions workflows and optional Git hooks for the 
 
 ### pr-checks.yml
 
-Automated checks that run on all pull requests to the `main` branch. These checks help maintain quality without blocking merges.
+Automated checks that run on all pull requests to the `main` branch. A failed check shows a red X on the pull request. It does not
+prevent merging unless the check is marked as required in the repo's `main` ruleset.
 
 #### What it checks:
 
 1. **Translation Sync** (Warning only)
-   - Detects when English files (`About.md`, `Directory.md`, `Resource guide.md`) are modified without corresponding changes to Spanish versions (`*_es.md`)
-   - Provides a warning to remind you to update translations
-   - Does NOT block the merge
+   - Runs `scripts/check-translation-sync.js`
+   - Compares the English and Spanish pages section by section (matched by
+     heading anchor, or by position in About) and warns when a section changed in only one language
+   - Ignores HTML comments and spacing
+   - Does NOT fail, because some corrections apply to only one language
 
 2. **Broken Internal Links** (Warning only)
    - Detects removed or renamed `<a id="...">` anchors
@@ -21,10 +24,25 @@ Automated checks that run on all pull requests to the `main` branch. These check
    - Suggests keeping old anchors or documenting changes
    - Does NOT block the merge
 
-3. **Markdown Lint** (Fails on error)
+3. **Content Rules** (Fails on error)
+   - Runs `node validate-markdown.js --rules-only`. The rules are in
+     `scripts/content-rules.js` and their tests in `scripts/content-rules.test.js`
+   - Phone, text, and email links are well formed, and the number or address
+     shown is the one the link uses
+   - Phone numbers and email addresses are always linked
+   - Web links use https
+   - `<a>` tags are closed, anchors are unique, and internal links work
+   - Map links have coordinates and a label (places far from SLO County only warn)
+   - Day ranges use en-dashes
+   - Each section has the same phone numbers, email addresses, and map
+     coordinates in English and Spanish, and both pages have the same anchors
+   - Exceptions go in `scripts/content-allowlist.json`, each with a reason
+
+4. **Markdown Lint** (Fails on error)
    - Runs `npm run lint:sources` using remark, on the English and Spanish
      content files (About, Directory, Resource guide, and their `_es.md` versions)
    - Checks markdown formatting and style using the rules in `remark-style-guide.js`
+   - Also runs markdownlint (`npm run lint:markdownlint`)
    - English files get all rules; Spanish (`*_es.md`) files get only the
      typographic rules marked `allLanguages: true` (straight quotes, `--`,
      `...`, hyphens in number ranges, etc.) plus image alt-text checks
@@ -36,14 +54,14 @@ Automated checks that run on all pull requests to the `main` branch. These check
      forms, "a por", vocabulary mainly used in Spain ("ordenador", "coche",
      "coger", …), and the Oxford comma ("A, B, y C"). These rules skip
      matches that look like part of an English proper name.
-   - WILL block merge if errors are found (should be fixed)
+   - Fails the check if errors are found
 
-4. **Spell Check** (Fails on error)
+5. **Spell Check** (Fails on error)
    - Installs aspell with English and Spanish dictionaries, then runs
      `node spell-check.cjs --require-spanish` on the English and Spanish
      content files (see `SPELL-CHECK-README.md`)
    - Checks for spelling errors
-   - WILL block merge if errors are found (should be fixed)
+   - Fails the check if errors are found
 
 #### How to interpret results:
 
@@ -57,9 +75,9 @@ You can see detailed results in:
 
 #### Configuring the workflow:
 
-To modify which files trigger the workflow, edit the `paths:` section in `.github/workflows/pr-checks.yml`.
+The workflow runs on every pull request, so that its checks can safely be made required.
 
-To adjust translation pairs, edit the `check-translation-sync` job.
+To adjust translation pairs, edit `PAIRS` in `scripts/content-rules.js`.
 
 ## Optional Local Pre-Commit Hook
 
@@ -72,7 +90,8 @@ chmod +x .git/hooks/pre-commit
 ```
 
 This hook will:
-- Check translation sync
+- Check translation sync, section by section
+- Run the content rules and markdownlint on the staged content
 - Run remark lint on whichever public-facing content files are staged
   (About, Directory, Resource guide, and their `_es.md` versions), checking
   the staged version of each file
@@ -91,13 +110,16 @@ git commit --no-verify -m "your message"
 You can run the same checks locally before pushing:
 
 ```bash
-# Translation sync (manual check)
-git diff --name-only main...HEAD | grep -E "^(About|Directory|Resource guide)"
+# Content rules, markdownlint, and spell check together
+npm run check:content
+
+# Translation sync, compared with origin/main
+npm run check:sync
 
 # Markdown lint
 npm run lint:sources
 
-# Spell check
+# Spell check only
 node spell-check.cjs
 
 # Check for anchor changes (manual)
@@ -120,4 +142,4 @@ If you need to temporarily disable a check:
 
 **Anchor check gives false positives**: The check is case-sensitive and whitespace-sensitive. Ensure exact matches.
 
-**Translation warnings on non-content changes**: Adjust which types of changes trigger warnings by modifying the git diff parameters in the workflow.
+**A difference between English and Spanish is intentional**: Add it under `parity` in `scripts/content-allowlist.json`, with the reason.

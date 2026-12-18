@@ -1,0 +1,18 @@
+{
+  "httpHosts": [],
+  "distantPlaces": [
+    { "label": "California Civil Rights Department", "reason": "State office in Sacramento" },
+    { "label": "People’s Justice Project", "reason": "Office in Goleta" },
+    { "label": "Tri Counties Regional Center", "reason": "Head office in Santa Barbara" },
+    { "label": "Tri-County GLAD", "reason": "Office in Ventura" }
+  ],
+  "parity": [
+    { "file": "About.md", "section": "(no anchor)", "kind": "email", "value": "contact@example.org", "reason": "Sample address" },
+    { "file": "About_es.md", "section": "(no anchor)", "kind": "email", "value": "contact@ejemplo.org", "reason": "Sample address" },
+    { "file": "Resource guide.md", "section": "emergency-contacts", "kind": "phone", "value": "8003008086", "reason": "Kick It California, English line" },
+    { "file": "Resource guide_es.md", "section": "emergency-contacts", "kind": "phone", "value": "8006008191", "reason": "Kick It California, Spanish line" },
+    { "file": "Resource guide.md", "section": "tobacco-nicotine", "kind": "phone", "value": "8003008086", "reason": "Kick It California, English line" },
+    { "file": "Resource guide_es.md", "section": "tobacco-nicotine", "kind": "phone", "value": "8006008191", "reason": "Kick It California, Spanish line" },
+    { "file": "Resource guide.md", "section": "tax-disputes", "kind": "phone", "value": "8773186772", "reason": "English line; the Spanish page gives only the Spanish line" }
+  ]
+}

@@ -3047,6 +3047,7 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Website:** [montereylaw.edu/clinics/indexslocl.html](https://montereylaw.edu/clinics/indexslocl.html)
 - **Location:** <a href="#" class="map-link" data-lat="35.245787" data-lon="-120.642691" data-zoom="17" data-label="SLO College of Law Legal Clinic">4119 Broad St. #200, SLO</a>
 - **Phone:** [805-902-CRLA](tel:+1-805-902-2752) <!-- Source: https://montereylaw.edu/clinics/indexslocl.html -->
+   - Immigration Clinic: [805-582-3600](tel:+1-805-582-3600) <!-- Source: https://montereylaw.edu/_resources/images/SLOCL%20Clinics%20-%20Spanish.pdf -->
 - **Email:** [mclworkshops@montereylaw.edu](mailto:mclworkshops@montereylaw.edu)
 - **Hours:** M–Th 9am–3pm (scheduling); consultations Tu 4:30–6:30pm
 - **How to access:** Telephone or Zoom appointments only <!-- Source: https://montereylaw.edu/clinics/indexslocl.html -->
@@ -3746,9 +3747,9 @@ If you see one listed here that is no longer in service, please use the feedback
 
 ## <a id="South-County-Youth-Coalition">South County Youth Coalition</a>
 
-- **Website:** [scyouthcoalition.org](http://www.scyouthcoalition.org/) <!-- http-only as of Feb. 2026 -->
-- **Phone:** [805-474-2032](tel:+1-805-474-2032) <!-- Source: http://www.scyouthcoalition.org/contact.html -->
-- **Email:** [scyouthcoalition@gmail.com](mailto:scyouthcoalition@gmail.com) <!-- Source: http://www.scyouthcoalition.org/contact.html -->
+- **Website:** [scyouthcoalition.org](https://www.scyouthcoalition.org/) <!-- https works as of 18 Dec. 2026 -->
+- **Phone:** [805-474-2032](tel:+1-805-474-2032) <!-- Source: https://www.scyouthcoalition.org/contact.html -->
+- **Email:** [scyouthcoalition@gmail.com](mailto:scyouthcoalition@gmail.com) <!-- Source: https://www.scyouthcoalition.org/contact.html -->
 
 ## Stand Strong
 

@@ -2,6 +2,16 @@
 
 Maintenance and validation scripts for the VivaSLO Resource Guide.
 
+## Content Rules
+
+- `content-rules.js`: the rules, as functions. Run them with `node validate-markdown.js` from the repo root.
+- `content-allowlist.json`: exceptions to the rules, each with a reason.
+- `check-translation-sync.js`: warns about sections that changed in only one language.
+- `git-content.js`: loads the content files before and after a change.
+- `content-rules.test.js`: tests (`npm run test:rules`).
+
+See `.github/README.md` for what is checked and when.
+
 ## Link Checking
 
 ### extract-urls.js
