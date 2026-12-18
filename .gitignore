@@ -6,5 +6,6 @@ scripts/phones.json
 scripts/.phone-check-progress.json
 
 # Claude Code local settings
-.claude/
-**/.claude/
+.claude/*
+!.claude/settings.json
+*/**/.claude/

@@ -9,6 +9,9 @@
     "lint:sources": "remark 'About.md' 'About_es.md' 'Directory.md' 'Directory_es.md' 'Resource guide.md' 'Resource guide_es.md' --quiet --frail",
     "lint:markdownlint": "markdownlint 'About.md' 'About_es.md' 'Directory.md' 'Directory_es.md' 'Resource guide.md' 'Resource guide_es.md'",
     "check:content": "node validate-markdown.js",
+    "check:style": "node scripts/check-style.js",
+    "check:docs": "node scripts/check-docs-sync.js",
+    "report:upkeep": "node scripts/upkeep-report.js",
     "check:sync": "node scripts/check-translation-sync.js",
     "test:rules": "node --test scripts/*.test.js"
   },
