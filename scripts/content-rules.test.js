@@ -90,6 +90,17 @@ test('parity compares sections, whatever their order', () => {
   assert.deepEqual(names(rules.checkParity(pair, en, s('a', '805-555-0001'))), ['parity-anchor']);
 });
 
+test('a suggested exception silences its issue', () => {
+  const phone = n => `## <a id="a">A</a>\n[${n}](tel:+1-${n}) [x](http://example.org/)\n` +
+    '<a href="#" class="map-link" data-lat="38.6" data-lon="-121.5" data-zoom="17" data-label="Far">x</a>';
+  const texts = { 'Directory.md': phone('805-555-0001'), 'Directory_es.md': phone('805-555-0002') };
+  const { issues } = rules.checkAll(texts);
+  assert.deepEqual([...new Set(names(issues))].sort(), ['https', 'map-link', 'parity-phone']);
+  const allow = {};
+  for (const { allow: { list, entry } } of issues) (allow[list] ??= []).push(entry);
+  assert.deepEqual(rules.checkAll(texts, allow).issues, []);
+});
+
 test('comments are ignored, and line numbers stay right', () => {
   const texts = { 'Directory.md': '<!-- call 805-555-0123\n -->\n805-555-0123' };
   const { issues } = rules.checkAll(texts);

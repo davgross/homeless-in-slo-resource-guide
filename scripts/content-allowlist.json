@@ -10,7 +10,6 @@
   "parity": [
     { "file": "About.md", "section": "(no anchor)", "kind": "email", "value": "contact@example.org", "reason": "Sample address" },
     { "file": "About_es.md", "section": "(no anchor)", "kind": "email", "value": "contact@ejemplo.org", "reason": "Sample address" },
-    { "file": "Directory_es.md", "section": "SLO-College-of-Law-Legal-Clinic", "kind": "phone", "value": "8055823600", "reason": "Immigration clinic number, from the clinic's Spanish flyer" },
     { "file": "Resource guide.md", "section": "emergency-contacts", "kind": "phone", "value": "8003008086", "reason": "Kick It California, English line" },
     { "file": "Resource guide_es.md", "section": "emergency-contacts", "kind": "phone", "value": "8006008191", "reason": "Kick It California, Spanish line" },
     { "file": "Resource guide.md", "section": "tobacco-nicotine", "kind": "phone", "value": "8003008086", "reason": "Kick It California, English line" },
