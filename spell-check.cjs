@@ -120,7 +120,7 @@ const SPANISH_WHITELIST = new Set([
   'desactualizada', 'desescalada', 'discontinuarlo', 'empoderamiento', 'enrutado', 'fentanilo',
   'habitacionales', 'hidrocortisona', 'íconos', 'intoxicantes', 'kínder', 'lijadoras',
   'mamografías', 'membresía', 'membresías', 'membretado', 'menopáusicos', 'mentoría', 'metadona',
-  'microcréditos', 'multipropósito', 'naloxona', 'opioides', 'optometría', 'papanicolaou',
+  'microcréditos', 'mixteco', 'multipropósito', 'naloxona', 'opioides', 'optometría', 'papanicolaou',
   'paramédicos', 'pimpón', 'póker', 'postparto', 'postraumático', 'prepagada', 'quiropráctico',
   'reacondicionada', 'reacondicionadas', 'realojamiento', 'recortador', 'rehabilitativa',
   'sanitizador', 'serle', 'softbol', 'subrepresentados', 'subsección', 'terminalmente', 'toallitas',

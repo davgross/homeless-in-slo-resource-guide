@@ -174,7 +174,10 @@
 
 - **Website:** [adventisthealth.org/central-coast/locations/twin-cities-community-hospital](https://www.adventisthealth.org/central-coast/locations/twin-cities-community-hospital)
 - **Location:** <a href="#" class="map-link" data-lat="35.5551414" data-lon="-120.7200585" data-zoom="17" data-label="Adventist Health Twin Cities">1100 Las Tablas Rd., Templeton</a> <!-- Source: https://www.adventisthealth.org/central-coast/locations/twin-cities-community-hospital -->
-- **Phone:** [805-434-3500](tel:+1-805-434-3500) <!-- Source: https://www.adventisthealth.org/central-coast/locations/twin-cities-community-hospital -->
+- **Phone:**
+   - Main: [805-434-3500](tel:+1-805-434-3500) <!-- Source: https://www.adventisthealth.org/central-coast/locations/twin-cities-community-hospital -->
+   - Breastfeeding help line: [805-434-4644](tel:+1-805-434-4644) <!-- Source: https://www.adventisthealth.org/central-coast/events/ahtc-lactation-clinic-private-consultation -->
+   - Breastfeeding clinic appointments: [805-546-7777](tel:+1-805-546-7777) (press 3) <!-- Source: https://www.adventisthealth.org/central-coast/events/ahtc-lactation-clinic-private-consultation -->
 - **Hours:** 24/7 <!-- Source: https://www.adventisthealth.org/central-coast/locations/twin-cities-community-hospital -->
 
 ## <a id="Aegis-Treatment-Centers">Aegis Treatment Centers</a>
@@ -1447,6 +1450,7 @@ It is a “Bank On” certified account. <!-- Source: https://www.myeecu.org/acc
 - **Phone:**
    - ER: [805-542-6621](tel:+1-805-542-6621)
    - Front desk: [805-543-5353](tel:+1-805-543-5353) <!-- Source: https://locations.dignityhealth.org/dignity-health-french-hospital-medical-center -->
+   - Breastfeeding help line (free, daily 9am–4pm): [805-541-2229](tel:+1-805-541-2229) <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/maternal-child-health/navigateslo -->
 - **Hours:** 24/7
 
 ## <a id="Front-Porch">Front Porch</a>
@@ -4106,19 +4110,22 @@ There are several urgent care options, including:
 | Location | Phone | Hours |
 | -------- | ----- | ----- |
 | Atascadero: <a href="#" class="map-link" data-lat="35.492648" data-lon="-120.662938" data-zoom="17" data-label="Women, Infants, and Children (WIC)">5575 Hospital Dr.</a> | [805-237-3065](tel:+1-805-237-3065) or [805-781-5570](tel:+1-805-781-5570) | M–Th 8am–5:30pm; F 8am–4:30pm |
-| Grover Beach: <a href="#" class="map-link" data-lat="35.119277" data-lon="-120.611998" data-zoom="17" data-label="Women, Infants, and Children (WIC)">286 S. 16th St. #B</a> | [805-473-7130](tel:+1-805-473-7130) | M–Th 8am–6:30pm; F 8am–12:30pm, 1:00–4:30pm |
+| Grover Beach: <a href="#" class="map-link" data-lat="35.119277" data-lon="-120.611998" data-zoom="17" data-label="Women, Infants, and Children (WIC)">286 S. 16th St. #B</a> | [805-473-7130](tel:+1-805-473-7130) | M–W 8am–6:30pm; Th 8am–5:30pm; F 8am–12:30pm, 1:00–4:30pm |
 | Paso Robles: <a href="#" class="map-link" data-lat="35.618660" data-lon="-120.689219" data-zoom="17" data-label="Women, Infants, and Children (WIC)">805 4th St. #235</a> | [805-237-3065](tel:+1-805-237-3065) | M–Th 8am–5:30pm; F 8am–4:30pm |
 | SLO: <a href="#" class="map-link" data-lat="35.274391" data-lon="-120.646730" data-zoom="17" data-label="Women, Infants, and Children (WIC)">2191 Johnson Ave.</a> | [805-781-5570](tel:+1-805-781-5570) | M/Tu/Th 8am–5:30pm; W 8am–5pm; F 8am–4:30pm |
 
 - **Phone:**
    - [805-781-5570](tel:+1-805-781-5570) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29 -->
    - Text: [888-417-6180](sms:+1-888-417-6180) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29 -->
+   - Breastfeeding support line: [805-781-4344](tel:+1-805-781-4344) <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/breastfeeding-support -->
 - **How to access:** by appointment only (call or text to make an appointment) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29 -->
    - Or visit the [**SLO Food Bank**](#SLO-Food-Bank) main office on the third Friday of the month from 1–4pm
 - Eligibility: This program is restricted to people for whom both of the following requirements are true:
    - You are pregnant, breastfeeding, gave birth or had a pregnancy loss in the past six months, or you care for a child under the age of five
    - And you live in California and have income below a certain threshold, or receive Medi-Cal, [CalWORKs](#CalWORKs), or CalFresh benefits.
-- Note: limited hours on the last Wednesday of the month
+- Note: limited hours on the last Wednesday of the month <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/slo-wic-locations -->
+- **Cost:** Free <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/slo-wic-locations -->
+- **Languages:** English, Spanish, Mixteco <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/slo-wic-locations -->
 
 <a id="Womenade"><!-- TBD: Womenade groups are distinct organizations, not branches of the same organization --></a>
 
