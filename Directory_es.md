@@ -428,7 +428,6 @@
 
 ## <a id="Atascadero-Parks-and-Recreation">Atascadero Parks & Recreation</a>
 
-<!-- Source: https://www.atascadero.org/recreation verified October 2025 -->
 - **Sitio web:** [atascadero.org/recreation](https://www.atascadero.org/recreation)
 - **Ubicación:** Colony Park Community Center, <a href="#" class="map-link" data-lat="35.494778" data-lon="-120.666963" data-zoom="17" data-label="Atascadero Parks & Recreation">5599 Traffic Way, Atascadero</a> <!-- Source: https://anc.apm.activecommunities.com/cityofatascadero/home?onlineSiteId=0&from_original_cui=true -->
 - **Teléfono:** [805-470-3360](tel:+1-805-470-3360) <!-- Source: https://anc.apm.activecommunities.com/cityofatascadero/home?onlineSiteId=0&from_original_cui=true -->
@@ -437,13 +436,12 @@
 
 ## <a id="Atascadero-Senior-Center">Atascadero Senior Center</a>
 
-<!-- Source: https://atascaderoseniorcenter.org/ verified October 2025 -->
 - **Sitio web:** [atascaderoseniorcenter.org](https://atascaderoseniorcenter.org/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.488783" data-lon="-120.667081" data-zoom="17" data-label="Atascadero Senior Center">5905 East Mall, Atascadero</a> <!-- Source: https://atascaderoseniorcenter.org/ -->
-- **Teléfono:** [805-466-4674](tel:+1-805-466-4674) <!-- Source: https://atascaderoseniorcenter.org/faq --> <!-- Source: https://atascaderoseniorcenter.org/ -->
+- **Teléfono:** [805-466-4674](tel:+1-805-466-4674) <!-- Source: https://atascaderoseniorcenter.org/ -->
 - **Correo electrónico:** [seniorcenter93422@gmail.com](mailto:seniorcenter93422@gmail.com) <!-- Source: https://atascaderoseniorcenter.org/ -->
 - **Horario:** L–S 11am–3pm (algunas actividades en otros horarios) <!-- Source: https://atascaderoseniorcenter.org/faq -->
-- **Cómo acceder:** La mayoría de las actividades son gratuitas para los miembros ($2 para invitados)<!-- Source: https://atascaderoseniorcenter.org/activities --> ; afiliación ($20/año mínimo) abierto a personas mayores de 50 años.
+- **Cómo acceder:** La mayoría de las actividades son gratuitas para los miembros ($5 para invitados)<!-- Source: https://atascaderoseniorcenter.org/activities --> ; afiliación ($20/año mínimo) abierto a personas mayores de 50 años.
 - Nota: Un sitio de almuerzo para [**Meals that Connect**](#Meals-that-Connect)
 
 ## <a id="Auntie-Isabell-Foundation">Auntie Isabell Foundation</a>
@@ -875,9 +873,9 @@
 ## <a id="Captive-Hearts">Captive Hearts</a>
 
 - **Sitio web:** [captivehearts.org](https://captivehearts.org/)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.121358" data-lon="-120.620550" data-zoom="17" data-label="Captive Hearts">882 W. Grand Ave., Grover Beach</a> <!-- Source: https://www.captivehearts.org/our-program.html -->
-- **Teléfono:** [805-481-4500](tel:+1-805-481-4500) (antes de las 3pm) <!-- Source: https://www.captivehearts.org/our-program.html -->
-- **Correo electrónico:** [info@captivehearts.org](mailto:info@captivehearts.org) <!-- Source: https://www.captivehearts.org/our-program.html -->
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.121358" data-lon="-120.620550" data-zoom="17" data-label="Captive Hearts">882 W. Grand Ave., Grover Beach</a> <!-- Source: https://www.captivehearts.org/our-program -->
+- **Teléfono:** [805-481-4500](tel:+1-805-481-4500) (antes de las 3pm) <!-- Source: https://www.captivehearts.org/our-program -->
+- **Correo electrónico:** [info@captivehearts.org](mailto:info@captivehearts.org) <!-- Source: https://www.captivehearts.org/our-program -->
 - Nota: opera [Second Chances Thrift Store](#Second-Chances-Thrift-Store)
 
 ## <a id="Carbon-Health-Urgent-Care-Atascadero">Carbon Health Urgent Care (Atascadero)</a>
@@ -939,13 +937,12 @@
 ## <a id="Catholic-Charities">Catholic Charities (Diocese of Monterey)</a>
 
 <!-- To-do: verify which of these many addresses are correct (issue #24) -->
-<!-- Source: https://catholiccharitiesdom.org/contact-us/ verified October 2025, re-verified January 2025 -->
+<!-- Source: https://catholiccharitiesdom.org/contact-us/ verified October 2025, re-verified January 2026 -->
 - **Sitio web:** [catholiccharitiesdom.org](https://catholiccharitiesdom.org/)
    - [Programa de inmigración y ciudadanía](https://catholiccharitiesdom.org/immigration-citizenship/)
    - [Programa de eliminación de tatuajes](https://catholiccharitiesdom.org/tattoo-removal-program)
 - **Ubicaciones:**
    - Oficina principal: <a href="#" class="map-link" data-lat="35.255397" data-lon="-120.669515" data-zoom="17" data-label="Catholic Charities">3250 S. Higuera St. #D, SLO</a> <!-- Source: https://catholiccharitiesdom.org/contact-us/ -->
-   - Asistencia financiera <a href="#" class="map-link" data-lat="35.254868" data-lon="-120.645111" data-zoom="17" data-label="Catholic Charities">3592 Broad Street #104, SLO</a> <!-- SOURCE NEEDED (issue #24): the former source https://5chc.org/community-services/financial-assistance was removed in a 5chc.org site restructure (checked 28 Aug. 2026); this address is not listed on https://catholiccharitiesdom.org/contact-us/ -->
    - detrás de la Misión: <a href="#" class="map-link" data-lat="35.280845" data-lon="-120.665176" data-zoom="17" data-label="Catholic Charities">715 Palm St., SLO</a>
    - Paso Robles satélite: St. Rose of Lima Church, <a href="#" class="map-link" data-lat="35.622914" data-lon="-120.690742" data-zoom="17" data-label="Catholic Charities">642 Trigo Ln., Paso Robles</a> <!-- Source: https://catholiccharitiesdom.org/contact-us/ -->
 - **Teléfono:**
@@ -1025,7 +1022,7 @@
 
 - **Sitio web:** [www.accesscentralcoast.org/adrc](https://www.accesscentralcoast.org/adrc/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="34.953354" data-lon="-120.437487" data-zoom="17" data-label="CCADRC">105 N. Lincoln St., Santa Maria</a>
-- **Teléfono:** [805-842-5148](tel:+1-805-842-5148)
+- **Teléfono:** [805-925-0015](tel:+1-805-925-0015) <!-- Source: https://www.accesscentralcoast.org/adrc/ -->
 - **Horario:** L–V 8am–5pm (cerrado mediodía–1pm)
 - **Cómo acceder:** se aceptan visitas sin cita previa, pero es mejor llamar antes.
 - Notas:
@@ -1045,7 +1042,7 @@
 - **Dirección postal:** P.O. Box 3417, SLO, CA 93403 <!-- Source: https://sloautism.org/about-us/ -->
 - **Teléfono:** [805-763-1100](tel:+1-805-763-1100) <!-- Source: https://sloautism.org/about-us/ -->
 - **Correo electrónico:** [contact@sloautism.org](mailto:contact@sloautism.org) <!-- Source: https://sloautism.org/about-us/ -->
-<!-- Note: Organization uses P.O. Box; no physical street address found (as of October 2025). Hours of operation not publicly listed; contact directly for details -->
+<!-- Note: Organization uses P.O. Box; no physical street address found (as of December 2026). Hours of operation not publicly listed; contact directly for details -->
 
 ## <a id="CCDS">Central Coast Dental Society</a>
 
@@ -1163,7 +1160,7 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.275653" data-lon="-120.644484" data-zoom="17" data-label="Child Development Resource Center">1720 Bishop St., SLO</a> <!-- Source: https://www.childrensresource.org/ -->
 - **Teléfono:** [805-544-0801](tel:+1-805-544-0801) <!-- Source: https://www.childrensresource.org/ -->
 - **Cómo acceder:** Complete [una solicitud](https://www.childrensresource.org/regristration) u obtenga una referencia de servicios de bienestar infantil o de un proveedor legal, médico, de servicios sociales o de refugio de emergencia. La matrícula se basa en una escala móvil según los ingresos. Hay ayuda financiera disponible.
-<!-- Note: Hours of operation not publicly listed (as of October 2025); contact directly for hours -->
+<!-- Note: Hours of operation not publicly listed (as of December 2026); contact directly for hours -->
 
 ## <a id="Child-Support-Services">Child Support Services</a>
 
@@ -1176,7 +1173,7 @@
 ## <a id="Childrens-Resource-Network-of-the-Central-Coast">Children’s Resource Network of the Central Coast</a>
 
 - **Sitio web:** [clothingcloset.org](https://clothingcloset.org/) <!-- Formerly childrensresourcenetwork.org but that site stopped responding -->
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.111293" data-lon="-120.602116" data-zoom="17" data-label="Children’s Resource Network of the Central Coast">1212 Farroll Ave., Arroyo Grande</a> <!-- Source: https://www.newtimesslo.com/back-to-school-essentials-5904608/ (16 Aug. 2018); replaces https://5chc.org/community-services/clothing, removed in a 5chc.org site restructure -->
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.111293" data-lon="-120.602116" data-zoom="17" data-label="Children’s Resource Network of the Central Coast">1212 Farroll Ave., Arroyo Grande</a> <!-- Source: https://www.newtimesslo.com/back-to-school-essentials-5904608/ (16 Aug. 2018) -->
    - The Children’s Closet es un bungaló azul y verde detrás del Arroyo Grande Care Center. <!-- Source: https://www.newtimesslo.com/back-to-school-essentials-5904608/ -->
 - **Dirección postal:** P.O. Box 454, Pismo Beach, CA 93448-0454
 - **Teléfono:** [805-709-8673](tel:+1-805-709-8673) <!-- Source: https://www.volunteerslo.org/agency/detail/?agency_id=31613 -->
@@ -1297,7 +1294,7 @@
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.278881" data-lon="-120.667651" data-zoom="17" data-label="Community Foundation of SLO County">550 Dana St., SLO</a> <!-- Source: https://www.cfsloco.org/ -->
 - **Teléfono:** [805-543-2323](tel:+1-805-543-2323) <!-- Source: https://www.cfsloco.org/ -->
 - **Correo electrónico:** [info@cfsloco.org](mailto:info@cfsloco.org) <!-- Source: https://www.cfsloco.org/ -->
-<!-- Note: Hours of operation not publicly listed (as of October 2025); contact office directly for hours -->
+<!-- Note: Hours of operation not publicly listed (as of December 2026); contact office directly for hours -->
 - Nota: socia de [**UndocuSupport del Condado de SLO**](#SLO-County-UndocuSupport)
 
 ## <a id="CHC">Community Health Centers of the Central Coast</a>
@@ -1393,7 +1390,8 @@
 ## <a id="Center-for-Dispute-Resolution">Center for Dispute Resolution at San Luis Obispo College of Law</a>
 
 - **Sitio web:** [cdrslo.org](https://www.cdrslo.org/)
-- **Teléfono:** [805-439-4096](tel:+1-805-439-4096)
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.245787" data-lon="-120.642691" data-zoom="17" data-label="Center for Dispute Resolution">4119 Broad St. #200, SLO</a> <!-- Source: https://www.cdrslo.org/ -->
+- **Teléfono:** [805-439-4096](tel:+1-805-439-4096) <!-- Source: https://www.cdrslo.org/ -->
 - **Correo electrónico:** [cdrinfo@slolaw.org](mailto:cdrinfo@slolaw.org)
 
 ## <a id="Red-Cross">Cruz Roja</a>
@@ -1675,7 +1673,7 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 ## <a id="Family-Service-Agency">Family Service Agency</a>
 
 - **Sitio web:** [aging.fsacares.org](https://aging.fsacares.org/)
-- **Teléfono:** [805-842-5148](tel:+1-805-842-5148)
+- **Teléfono:** [805-842-5148](tel:+1-805-842-5148) <!-- Source: https://aging.fsacares.org/contact/ -->
 - Notas:
    - La “Area Agency on Aging”
    - Opera [**Central Coast Aging & Disability Resource Center**](#CCADRC)
@@ -1704,8 +1702,9 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 ## <a id="Flying-Flags-Avila-Beach">Flying Flags Avila Beach</a>
 
 - **Sitio web:** [flyingflagsavilabeach.com](https://www.flyingflagsavilabeach.com)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.176751" data-lon="-120.754479" data-zoom="15" data-label="Flying Flags">6450 Babe Lane, Avila Beach</a>
-- **Teléfono:** [805-888-0158](tel:+1-805-888-0158)
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.176751" data-lon="-120.754479" data-zoom="15" data-label="Flying Flags">6450 Babe Lane, Avila Beach</a> <!-- Source: https://www.flyingflagsavilabeach.com/ -->
+- **Teléfono:** [805-888-0158](tel:+1-805-888-0158) <!-- Source: https://www.flyingflagsavilabeach.com/ -->
+- **Correo electrónico:** [ffavila@highwaywest.com](mailto:ffavila@highwaywest.com) <!-- Source: https://www.flyingflagsavilabeach.com/ -->
 - **Horario:** Todos los días 8am–6pm
 
 ## Food Bank
@@ -1895,7 +1894,6 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 
 ## <a id="Habitat-for-Humanity">Habitat for Humanity SLO County</a>
 
-<!-- Source: https://habitatslo.org/ and https://habitatslo.org/restores/ verified January 2025 -->
 - **Sitio web:** [habitatslo.org](https://habitatslo.org/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.623410" data-lon="-120.688886" data-zoom="17" data-label="Habitat for Humanity">844 9th St., Paso Robles</a> <!-- Source: https://habitatslo.org/ -->
 - **Teléfono:** [805-782-0687](tel:+1-805-782-0687) <!-- Source: https://habitatslo.org/ -->
@@ -1923,7 +1921,7 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 <!-- Source: https://www.sloharc.org/ and https://www.newtimesslo.com/news/slos-sunny-acres-could-become-a-health-campus-by-restorative-partners-and-homekey-funds-16578959 -->
 - **Sitio web:** [sloharc.org](https://www.sloharc.org/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.273513" data-lon="-120.706208" data-zoom="16" data-label="Healing and Restoration Campus">Los Osos Valley Road cerca de Laguna Lake</a> (antiguamente DeVaul Ranch / Sunny Acres)
-<!-- Note: Precise address and contact info not publicly available (as of October 2025). Property transitioned from Dan DeVaul’s Sunny Acres to Restorative Partners in December 2024 for development as healing and restoration campus using Homekey+ funding -->
+<!-- Note: Precise address and contact info not publicly available (as of December 2026). Property transitioned from Dan DeVaul’s Sunny Acres to Restorative Partners in December 2024 for development as healing and restoration campus using Homekey+ funding -->
 - Nota: un proyecto de [**Restorative Partners**](#Restorative-Partners)
 
 ## <a id="HCHP">Healthcare for the Homeless Program</a>
@@ -1947,10 +1945,10 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 ## <a id="Hearst-Cancer-Resource-Center">Hearst Cancer Resource Center</a>
 
 - **Sitio web:** [dignityhealth.org/central-coast/locations/frenchhospital/services/hearst-cancer-resource-center](https://www.dignityhealth.org/central-coast/locations/frenchhospital/services/hearst-cancer-resource-center)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.277817" data-lon="-120.649555" data-zoom="17" data-label="Hearst Cancer Resource Center">1941 Johnson Ave., SLO</a>
-- **Teléfono:** [805-542-6234](tel:+1-805-542-6234)
-- **Correo electrónico:** [hcrc@commonspirit.org](mailto:hcrc@commonspirit.org)
-- **Horario:** L–V 9am–4:30pm
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.277817" data-lon="-120.649555" data-zoom="17" data-label="Hearst Cancer Resource Center">1941 Johnson Ave., SLO</a> <!-- Source: https://www.commonspirit.org/find-a-location/hearst-cancer-resource-center-dignity-health-french-hospital-medical-center-1309 -->
+- **Teléfono:** [805-542-6234](tel:+1-805-542-6234) <!-- Source: https://www.commonspirit.org/find-a-location/hearst-cancer-resource-center-dignity-health-french-hospital-medical-center-1309 -->
+- **Correo electrónico:** [hcrc@commonspirit.org](mailto:hcrc@commonspirit.org) <!-- Source: https://www.commonspirit.org/find-a-location/hearst-cancer-resource-center-dignity-health-french-hospital-medical-center-1309 -->
+- **Horario:** L–V 9am–4:30pm <!-- Source: https://www.commonspirit.org/find-a-location/hearst-cancer-resource-center-dignity-health-french-hospital-medical-center-1309 -->
 - **Cómo acceder:** Contáctelos directamente para acceder a los servicios; no se requiere derivación. Los programas son gratuitos y están disponibles para todos los pacientes con cáncer que viven en el Condado de SLO o reciben tratamiento allí, sin importar quién sea su proveedor de atención médica ni cuál sea su situación de seguro.
 
 ## <a id="Help-Hope-Live">Help Hope Live</a>
@@ -2188,10 +2186,10 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 
 - **Sitio web:** [lifepointcentralcoast.com](https://lifepointcentralcoast.com/)
 - **Ubicaciones:**
-   - Main: <a href="#" class="map-link" data-lat="35.115749" data-lon="-120.575423" data-zoom="17" data-label="Lifepoint Church">207 Pilgrim Way, Arroyo Grande</a>
+   - Main: <a href="#" class="map-link" data-lat="35.115749" data-lon="-120.575423" data-zoom="17" data-label="Lifepoint Church">207 Pilgrim Way, Arroyo Grande</a> <!-- Source: https://lifepointcentralcoast.com/ -->
    - Outreach location: <a href="#" class="map-link" data-lat="35.120091" data-lon="-120.619796" data-zoom="17" data-label="Lifepoint Church outreach location">946 Rockaway Ave., Grover Beach</a>
-- **Teléfono:** [805-489-3328](tel:+1-805-489-3328)
-- **Correo electrónico:** [church@lifepointcentralcoast.com](mailto:church@lifepointcentralcoast.com)
+- **Teléfono:** [805-270-4048](tel:+1-805-270-4048) <!-- Source: https://lifepointcentralcoast.com/ -->
+- **Correo electrónico:** [church@lifepointcentralcoast.com](mailto:church@lifepointcentralcoast.com) <!-- Source: https://lifepointcentralcoast.com/ -->
 - Notas:
    - alberga [**Five Cities Christian Women Food Pantry**](#Five-Cities-Christian-Women-Food-Pantry)
    - alberga [**People’s Kitchen (Grover Beach)**](#Peoples-Kitchen-GB)
@@ -2406,8 +2404,8 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 ## <a id="MICOP">MICOP (Proyecto de Organización Comunitaria Mixteco/Indígena)</a>
 
 - **Sitio web:** [mixteco.org](https://mixteco.org/)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.629921" data-lon="-120.691503" data-zoom="17" data-label="MICOP">1502 Spring St., Suite A, Paso Robles</a>
-- **Teléfono:** [805-296-3386](tel:+1-805-296-3386)
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.629921" data-lon="-120.691503" data-zoom="17" data-label="MICOP">1502 Spring St., Suite A, Paso Robles</a> <!-- Source: https://mixteco.org/contact/ -->
+- **Teléfono:** [805-296-3386](tel:+1-805-296-3386) <!-- Source: https://mixteco.org/contact/ -->
 - **Correo electrónico:** [liza.diniakos@mixteco.org](mailto:liza.diniakos@mixteco.org)
 
 ## <a id="Middlehouse">Middlehouse</a>
@@ -2598,12 +2596,11 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 > *Vea también [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO)*
 
 - **Sitio web:** [capslo.org/homeless-services-st-stephens](https://capslo.org/homeless-services-st-stephens/)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.276474" data-lon="-120.663915" data-zoom="17" data-label="Outreach and Engagement Services">1344 Nipomo St., SLO</a> <!-- Source: email from Cecil Hale 5 Jan 2026 -->
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.276474" data-lon="-120.663915" data-zoom="17" data-label="Outreach and Engagement Services">1344 Nipomo St., SLO</a> <!-- Source: https://capslo.org/homeless-services-st-stephens/ -->
 - **Teléfono:** [805-595-0963](tel:+1-805-595-0963) <!-- Source: https://capslo.org/homeless-services-st-stephens/ -->
-- **Horario:** L–V 10am–3pm <!-- Source: email from Cecil Hale 5 Jan 2026 -->
+- **Horario:** L–V 10am–3pm <!-- Source: https://capslo.org/homeless-services-st-stephens/ -->
 - **Cómo acceder:** Se aceptan visitas sin cita; los delincuentes sexuales registrados (290) no pueden ingresar al lugar.
 - Nota: operado por [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO)
-<!-- Note: No direct phone extension found (as of October 2025); program operated by CAPSLO -->
 
 ## Outreach Apparel
 
@@ -3066,7 +3063,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 
 ## <a id="St-Patricks-Shamrock-Thrift">St. Patrick’s Shamrock Thrift</a>
 
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.121190" data-lon="-120.619932" data-zoom="17" data-label="St. Patrick’s Shamrock Thrift">924 W. Grand Ave., Grover Beach</a> <!-- SOURCE NEEDED (issue #28): the former source https://5chc.org/community-services/clothing was removed in a 5chc.org site restructure (checked 28 Aug. 2026). Address appears only in third-party listings, e.g. https://www.yelp.com/biz/st-patricks-school-shamrock-thrift-shop-grover-beach -->
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.121190" data-lon="-120.619932" data-zoom="17" data-label="St. Patrick’s Shamrock Thrift">924 W. Grand Ave., Grover Beach</a> <!-- SOURCE NEEDED (issue #28): Address appears only in third-party listings, e.g. https://www.yelp.com/biz/st-patricks-school-shamrock-thrift-shop-grover-beach -->
 - **Teléfono:** [805-481-0612](tel:+1-805-481-0612) <!-- Source: verified by phone on 12 Jan. 2026 -->
 - **Horario:** Ma–S 10am–4pm <!-- Source: verified by recorded message on 12 Jan. 2026 -->
 
@@ -3649,7 +3646,6 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 
 ## <a id="SLO-Senior-Center">SLO Senior Center</a>
 
-<!-- Source: https://www.slocity.org/government/department-directory/parks-and-recreation/activity-guide/senior-programs verified October 2025 -->
 - **Sitio web:** [slocity.org/government/department-directory/parks-and-recreation/activity-guide/senior-programs](https://www.slocity.org/government/department-directory/parks-and-recreation/activity-guide/senior-programs)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.278951" data-lon="-120.657079" data-zoom="17" data-label="SLO Senior Center">1445 Santa Rosa St., SLO</a> <!-- Source: https://www.slocity.org/government/department-directory/parks-and-recreation/activity-guide/senior-programs -->
 - **Teléfono:** [805-781-7306](tel:+1-805-781-7306) <!-- Source: https://www.slocity.org/government/department-directory/parks-and-recreation/activity-guide/senior-programs -->
@@ -4078,7 +4074,6 @@ Hay varias opciones de atención de urgencias, incluyendo:
 
 ## <a id="Welcome-Home-Village">Welcome Home Village</a>
 
-<!-- Source: https://www.slocounty.ca.gov/departments/social-services/homeless-services-division,-draft/what-we-are-doing/projects/welcome-home-village verified October 2025 -->
 - **Sitio web:** [slocounty.ca.gov/welcomehomevillage](https://www.slocounty.ca.gov/welcomehomevillage.aspx)
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.274108" data-lon="-120.645697" data-zoom="17" data-label="Welcome Home Village">Health Agency Campus, intersection of Johnson Ave. & Bishop St., SLO</a> <!-- Source: https://www.slocounty.ca.gov/departments/social-services/projects/welcome-home-village -->
 - **Teléfono:** [805-591-4544](tel:+1-805-591-4544) (Margaret Shepard-Moore, gerente de programa) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/projects/welcome-home-village -->
@@ -4099,15 +4094,15 @@ Hay varias opciones de atención de urgencias, incluyendo:
 ## <a id="Womenade-SLO">Womenade SLO</a>
 
 - **Sitio web:** [womenadeslo.org](https://www.womenadeslo.org/)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.213169" data-lon="-120.622298" data-zoom="17" data-label="Womenade">6099 Marshall Way, SLO</a>
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.213169" data-lon="-120.622298" data-zoom="17" data-label="Womenade">6099 Marshall Way, SLO</a> <!-- Source: https://www.womenadeslo.org/support-us -->
 - **Teléfono:** [805-674-9450](tel:+1-805-674-9450)
 - **Correo electrónico:** [elaine@womenadeslo.org](mailto:elaine@womenadeslo.org)
 
 ## <a id="Womenade-SSC">Womenade South SLO County</a>
 
 - **Sitio web:** [sslocw.org](https://www.sslocw.org/)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.112441" data-lon="-120.609956" data-zoom="17" data-label="Womenade">1793 Farroll Road, Grover Beach</a>
-- **Correo electrónico:** [sslocwomenade@gmail.com](mailto:sslocwomenade@gmail.com)
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.112441" data-lon="-120.609956" data-zoom="17" data-label="Womenade">1793 Farroll Road, Grover Beach</a> <!-- Source: https://www.sslocw.org/contact -->
+- **Correo electrónico:** [sslocwomenade@gmail.com](mailto:sslocwomenade@gmail.com) <!-- Source: https://www.sslocw.org/contact -->
 
 ## <a id="WIC">Women, Infants, and Children (WIC)</a>
 

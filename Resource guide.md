@@ -4058,7 +4058,7 @@ Your report is routed to the correct department where people can address your co
 | Grover Beach  | [Report an Issue](https://www.grover.org/652/Report-an-Issue) |
 | Morro Bay     | [CitySourced](https://www.morrobayca.gov/983/Service-Request) |
 | Paso Robles   | [SeeClickFix](https://seeclickfix.com/web_portal/mWPmZTZqbheqdCAtKircrZNq/issues/map) |
-| Pismo Beach   | [Pismo Pulse](https://iframe.publicstuff.com/#?client_id=1428) <!-- Broken on 11 Dec 2025 --> |
+| Pismo Beach   | [Pismo Pulse](https://iframe.publicstuff.com/#?client_id=1428) |
 | SLO           | [GOGov](https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell) |
 
 Some cities have special contacts specifically for issues concerning homelessness.
