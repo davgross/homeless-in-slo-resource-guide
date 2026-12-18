@@ -14,7 +14,7 @@ prevent merging unless the check is marked as required in the repo's `main` rule
 1. **Translation Sync** (Warning only)
    - Runs `scripts/check-translation-sync.js`
    - Compares the English and Spanish pages section by section (matched by
-     heading anchor) and warns when a section changed in only one language
+     heading anchor, or by position in About) and warns when a section changed in only one language
    - Ignores HTML comments and spacing
    - Does NOT fail, because some corrections apply to only one language
 

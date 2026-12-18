@@ -2,7 +2,8 @@
 /**
  * Warn when a section changed in one language but not in the other.
  *
- * Sections are matched by heading anchor, which is the same in both languages.
+ * Sections are matched by heading anchor, which is the same in both languages
+ * (or by position, on pages without anchors).
  * HTML comments and spacing are ignored. A correction that applies to only one
  * language (a typo, say) also triggers this, so it only warns: it exits 0 even
  * when it finds something, unless --strict is given.
@@ -14,11 +15,27 @@ import { pathToFileURL } from 'node:url';
 import { PAIRS, FILES, splitSections, stripComments } from './content-rules.js';
 import { loadVersions, warn } from './git-content.js';
 
-const sectionsById = text => new Map(splitSections(stripComments(text))
-  .filter(s => s.id)
-  .map(s => [s.id, { ...s, text: s.text.replace(/-{3,}/g, '-').replace(/\s+/g, ' ').trim() }]));
+const plain = text => text.replace(/-{3,}/g, '-').replace(/\s+/g, ' ').trim();
 
-/** Anchors of sections that were added, removed, or edited, with a line number in the new text. */
+/**
+ * Sections by anchor. Headings without one have translated names, so they are
+ * matched by position if the page has no anchors at all (About), and otherwise
+ * compared as one group (the "See …" entries in the Directory, whose order
+ * differs between languages).
+ */
+function sectionsById(text) {
+  const sections = splitSections(stripComments(text));
+  const hasAnchors = sections.some(s => s.id);
+  const byKey = new Map();
+  sections.forEach((s, i) => {
+    const key = s.id ? `"${s.id}"` : hasAnchors ? '(headings with no anchor)' : `number ${i}`;
+    const prev = byKey.get(key);
+    byKey.set(key, prev ? { ...prev, text: `${prev.text} ${plain(s.text)}` } : { line: s.line, text: plain(s.text) });
+  });
+  return byKey;
+}
+
+/** Keys of sections that were added, removed, or edited, with a line number in the new text. */
 export function changedSections(before, after) {
   const a = sectionsById(before), b = sectionsById(after);
   const changed = new Map();
@@ -34,7 +51,7 @@ export function findUnsynced(versions) {
     const y = changedSections(versions[es].before, versions[es].after);
     for (const [file, other, mine, theirs] of [[en, es, x, y], [es, en, y, x]]) {
       for (const [id, line] of mine) {
-        if (!theirs.has(id)) issues.push({ file, line, rule: 'translation-sync', message: `Section "${id}" changed here but not in ${other}` });
+        if (!theirs.has(id)) issues.push({ file, line, rule: 'translation-sync', message: `Section ${id} changed here but not in ${other}` });
       }
     }
   }
