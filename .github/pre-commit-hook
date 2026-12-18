@@ -25,30 +25,17 @@ echo "→ Checking translation sync..."
 if [ -n "$NO_TRANSLATION_NEEDED" ]; then
   echo "  (Skipping: NO_TRANSLATION_NEEDED is set)"
 else
+  # Compares the staged sections, so a one-word edit to the other language's
+  # file does not hide a section that still needs translating.
   SYNC_WARNINGS=""
-
-  if echo "$STAGED_FILES" | grep -q "^About\.md$"; then
-    if ! echo "$STAGED_FILES" | grep -q "^About_es\.md$"; then
-      SYNC_WARNINGS="${SYNC_WARNINGS}\n  ⚠️  About.md staged but About_es.md not updated"
-    fi
-  fi
-
-  if echo "$STAGED_FILES" | grep -q "^Directory\.md$"; then
-    if ! echo "$STAGED_FILES" | grep -q "^Directory_es\.md$"; then
-      SYNC_WARNINGS="${SYNC_WARNINGS}\n  ⚠️  Directory.md staged but Directory_es.md not updated"
-    fi
-  fi
-
-  if echo "$STAGED_FILES" | grep -q "^Resource guide\.md$"; then
-    if ! echo "$STAGED_FILES" | grep -q "^Resource guide_es\.md$"; then
-      SYNC_WARNINGS="${SYNC_WARNINGS}\n  ⚠️  Resource guide.md staged but Resource guide_es.md not updated"
-    fi
+  if ! SYNC_OUTPUT=$(node scripts/check-translation-sync.js --staged --strict 2>&1); then
+    SYNC_WARNINGS=$(printf '%s\n' "$SYNC_OUTPUT" | sed 's/^/  /')
   fi
 
   if [ -n "$SYNC_WARNINGS" ]; then
-    echo -e "$SYNC_WARNINGS"
+    printf '%s\n' "$SYNC_WARNINGS"
     echo ""
-    echo "  Consider updating Spanish translations."
+    echo "  Consider making the same change in the other language."
     echo "  Continue anyway? (y/n)"
     read_response
     if [[ ! "$response" =~ ^[Yy]$ ]]; then
@@ -114,7 +101,36 @@ if [ ${#REMARK_TARGETS[@]} -gt 0 ]; then
   fi
 fi
 
-# Check 3: Spell check on the same staged content files (English and
+# Check 3: content rules and markdownlint, on the staged versions. The rules
+# compare pages with each other, so all six files are checked together.
+if [ ${#REMARK_TARGETS[@]} -gt 0 ]; then
+  echo "→ Checking links, phone numbers, and English/Spanish agreement..."
+  RULES_TMP=$(mktemp -d)
+  trap 'rm -rf "$RULES_TMP" "$SPELL_TMP"' EXIT
+  for f in "${PUBLIC_MD_FILES[@]}"; do
+    git show ":$f" > "$RULES_TMP/$f"
+  done
+  RULES_FAILED=0
+  node validate-markdown.js --rules-only "--dir=$RULES_TMP" > "$RULES_TMP/rules.txt" 2>&1 || RULES_FAILED=1
+  if [ -x node_modules/.bin/markdownlint ]; then
+    node_modules/.bin/markdownlint -c .markdownlint.json "${REMARK_TARGETS[@]/#/$RULES_TMP/}" >> "$RULES_TMP/rules.txt" 2>&1 || RULES_FAILED=1
+  else
+    echo "  (Skipping markdownlint: run 'npm install' in the repo root)"
+  fi
+  sed "s|$RULES_TMP/||" "$RULES_TMP/rules.txt" | head -n 60 | sed 's/^/  /'
+  if [ "$RULES_FAILED" -ne 0 ]; then
+    echo ""
+    echo "  ⚠️  Problems found. CI will fail on these."
+    echo "  Continue anyway? (y/n)"
+    read_response
+    if [[ ! "$response" =~ ^[Yy]$ ]]; then
+      echo "Commit aborted."
+      exit 1
+    fi
+  fi
+fi
+
+# Check 4: Spell check on the same staged content files (English and
 # Spanish). Spanish files are skipped with a warning if the Spanish aspell
 # dictionary is not installed (sudo apt-get install aspell-es).
 if [ ${#REMARK_TARGETS[@]} -gt 0 ] && [ -f "spell-check.cjs" ]; then
@@ -122,7 +138,6 @@ if [ ${#REMARK_TARGETS[@]} -gt 0 ] && [ -f "spell-check.cjs" ]; then
   # Check the staged versions: copy them to a temporary directory under
   # their own names (so _es.md files are still recognized as Spanish).
   SPELL_TMP=$(mktemp -d)
-  trap 'rm -rf "$SPELL_TMP"' EXIT
   SPELL_FILES=()
   for f in "${REMARK_TARGETS[@]}"; do
     git show ":$f" > "$SPELL_TMP/$f"

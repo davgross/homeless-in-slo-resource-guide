@@ -47,7 +47,7 @@ They are unlikely to have their own FAX machines, personal computers, scanners, 
 1. **Where source annotations are missing, provide authoritative sources**
 1. **Standardize formatting**: Use consistent markup for hyperlinks, phone numbers, date and time ranges, addresses, etc.
 1. **Add important details**: For example, if an entry does not indicate eligiblity requirements, hours of operation, or a phone contact number, try to find those and add them to the entry.
-1. **Maintain correct markdown**: You can use the `markdownlint` tool to verify this.
+1. **Maintain correct markdown**: Run `npm run check:content` to verify this, along with the link, phone number, and English/Spanish agreement rules.
 1. **Use simple English in draft text**: If you add text that is meant as to be inserted as-is into the guide (rather than as notes for the researchers and editors), take care to write that text in simple English that is easy to understand by the target audience — for example: use linear sentences without tangled clauses, simple verbs rather than progressive-tense verbs or compound verbs when possible, active voice, literal rather than idiomatic language, and basic vocabulary.
 1. **Create Spanish translations as needed**: When contributors add or modify information in the English-language pages, make corresponding edits to the Spanish translations.
 
@@ -148,7 +148,7 @@ The main regions to be covered by the guide this outline describes are the follo
 - **Five Cities**: Pismo Beach, Arroyo Grande, Oceano, Grover Beach, Shell Beach
 - **Avila Beach**: a town between SLO and Five Cities
 - **SLO County**: All of San Luis Obispo County, including rural unincorporated areas
-- **North County**: Atascadero, Paso Robles, Templeton, Santa Margarita, Shandon, Creston, San Miguel, etc. area
+- **northern SLO County** (known locally as “North County”, which is vernacular and not a proper name; do not use it in the guide except inside the name of an organization, program, or place): Atascadero, Paso Robles, Templeton, Santa Margarita, Shandon, Creston, San Miguel, etc. area
 - **North Coast**: Cambria, Cayucos, Harmony, San Simeon
 - **Estero Bay**: Morro Bay, Los Osos, Baywood Park
 - **South County**: Los Berros, Nipomo, Woodlands, Callender
@@ -163,7 +163,7 @@ Santa Maria, Orcutt, Guadalupe, and Betteravia are just across the county's sout
 - Day ranges: `Monday–Friday` (en-dash)
 - Emphasis: `*italicized*` not ALL CAPS
 - Source: `<!-- Source: https://domain.com/including/pagename.html -->`
-- You can use the `markdownlint` tool to check that the markdown is formatted correctly
+- Run `npm run check:content` after editing content files; exceptions go in `scripts/content-allowlist.json`
 
 ### Sections Often Needing Attention
 

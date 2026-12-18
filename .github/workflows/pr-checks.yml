@@ -3,13 +3,7 @@ name: Pull Request Checks
 on:
   pull_request:
     branches: [ main ]
-    paths:
-      - '**.md'
-      - '.github/workflows/pr-checks.yml'
-      - 'package.json'
-      - 'spell-check.cjs'
-      - 'validate-markdown.js'
-      - 'remark-style-guide.js'
+    # No paths filter: a required check that a PR skips would block it forever.
 
 jobs:
   check-translation-sync:
@@ -20,44 +14,41 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Check for translation sync issues
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Compare changed sections
         run: |
+          set -o pipefail
           echo "## Translation Sync Check" >> $GITHUB_STEP_SUMMARY
+          # Warns only; does not fail the job.
+          node scripts/check-translation-sync.js --base=origin/${{ github.base_ref }} | tee sync.txt
+          grep -v '^::' sync.txt >> $GITHUB_STEP_SUMMARY
 
-          # Get list of changed files
-          CHANGED_FILES=$(git diff --name-only origin/${{ github.base_ref }}...HEAD)
+  content-rules:
+    name: Content Rules
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
 
-          # Files that need translation sync
-          NEEDS_SYNC=""
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
 
-          # Check if English files changed without Spanish counterparts
-          if echo "$CHANGED_FILES" | grep -q "^About\.md$"; then
-            if ! echo "$CHANGED_FILES" | grep -q "^About_es\.md$"; then
-              NEEDS_SYNC="${NEEDS_SYNC}\n- About.md changed but About_es.md was not updated"
-            fi
-          fi
+      - name: Test the rules
+        run: npm run test:rules
 
-          if echo "$CHANGED_FILES" | grep -q "^Directory\.md$"; then
-            if ! echo "$CHANGED_FILES" | grep -q "^Directory_es\.md$"; then
-              NEEDS_SYNC="${NEEDS_SYNC}\n- Directory.md changed but Directory_es.md was not updated"
-            fi
-          fi
-
-          if echo "$CHANGED_FILES" | grep -q "^Resource guide\.md$"; then
-            if ! echo "$CHANGED_FILES" | grep -q "^Resource guide_es\.md$"; then
-              NEEDS_SYNC="${NEEDS_SYNC}\n- Resource guide.md changed but Resource guide_es.md was not updated"
-            fi
-          fi
-
-          if [ -n "$NEEDS_SYNC" ]; then
-            echo "⚠️ **Warning: Translation sync needed**" >> $GITHUB_STEP_SUMMARY
-            echo -e "$NEEDS_SYNC" >> $GITHUB_STEP_SUMMARY
-            echo ""
-            echo "Consider updating the Spanish translations to match changes in the English versions." >> $GITHUB_STEP_SUMMARY
-            exit 0  # Don't fail, just warn
-          else
-            echo "✅ Translation sync looks good" >> $GITHUB_STEP_SUMMARY
-          fi
+      - name: Check links, phone numbers, anchors, and English/Spanish agreement
+        run: |
+          set -o pipefail
+          echo "## Content Rules" >> $GITHUB_STEP_SUMMARY
+          status=0
+          node validate-markdown.js --rules-only | tee rules.txt || status=1
+          grep -v '^::' rules.txt >> $GITHUB_STEP_SUMMARY
+          exit $status
 
   check-broken-links:
     name: Check for Broken Internal Links
@@ -143,12 +134,7 @@ jobs:
 
       - name: Run markdownlint
         if: always()
-        run: |
-          if command -v markdownlint &> /dev/null; then
-            markdownlint "About.md" "Directory.md" "Resource guide.md" || echo "markdownlint found issues (non-blocking)"
-          else
-            echo "markdownlint not installed, skipping"
-          fi
+        run: npm run lint:markdownlint
 
   spell-check:
     name: Spell Check
@@ -188,7 +174,7 @@ jobs:
   summary:
     name: Check Summary
     runs-on: ubuntu-latest
-    needs: [check-translation-sync, check-broken-links, markdown-lint, spell-check]
+    needs: [check-translation-sync, content-rules, check-broken-links, markdown-lint, spell-check]
     if: always()
     steps:
       - name: Generate summary
@@ -202,6 +188,10 @@ jobs:
 
           if [ "${{ needs.check-broken-links.result }}" != "success" ]; then
             echo "- ⚠️ Broken link check had warnings" >> $GITHUB_STEP_SUMMARY
+          fi
+
+          if [ "${{ needs.content-rules.result }}" == "failure" ]; then
+            echo "- ❌ Content rules failed" >> $GITHUB_STEP_SUMMARY
           fi
 
           if [ "${{ needs.markdown-lint.result }}" == "failure" ]; then

@@ -6,7 +6,11 @@
   "scripts": {
     "lint:remark": "remark . --quiet --frail",
     "lint:remark:verbose": "remark .",
-    "lint:sources": "remark 'About.md' 'About_es.md' 'Directory.md' 'Directory_es.md' 'Resource guide.md' 'Resource guide_es.md' --quiet --frail"
+    "lint:sources": "remark 'About.md' 'About_es.md' 'Directory.md' 'Directory_es.md' 'Resource guide.md' 'Resource guide_es.md' --quiet --frail",
+    "lint:markdownlint": "markdownlint 'About.md' 'About_es.md' 'Directory.md' 'Directory_es.md' 'Resource guide.md' 'Resource guide_es.md'",
+    "check:content": "node validate-markdown.js",
+    "check:sync": "node scripts/check-translation-sync.js",
+    "test:rules": "node --test scripts/*.test.js"
   },
   "keywords": [
     "homeless",
@@ -17,6 +21,7 @@
   "author": "",
   "license": "UNLICENSED",
   "devDependencies": {
+    "markdownlint-cli": "^0.50.1",
     "remark-cli": "^12.0.0",
     "remark-frontmatter": "^5.0.0",
     "remark-gfm": "^4.0.0",
