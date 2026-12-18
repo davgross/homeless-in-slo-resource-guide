@@ -86,7 +86,7 @@ Si desea sugerir correcciones o mejoras, o unirse al equipo de desarrollo de Viv
    <tr><td><a href="tel:+1-805-545-8888">805-545-8888</a></td><td>Línea de crisis e información local para agresiones sexuales y violencia de pareja</td></tr><!-- Source: https://luminaalliance.org/24-hour-crisis-and-information-line -->
    <tr><td><a href="tel:+1-800-799-7233">800-799-SAFE</a> o envíe mensaje de texto “START” a <a href="sms:88788?&body=START">88788</a></td><td>La Línea Nacional sobre Violencia Doméstica</td></tr><!-- Source: https://www.thehotline.org/ -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom: 0;">⇨ Para Padres:</th></tr>
-   <tr><td><a href="tel:+1-833-852-6262">833-TLC-MAMA</a> / <a href="sms:1-833-852-6262">833-TLC-MAMA</a></td><td>Línea Nacional de Asistencia a la Salud Mental Materna (llame o envíe mensaje de texto)</td></tr><!-- Source: https://mchb.hrsa.gov/programs-impact/national-maternal-mental-health-hotline -->
+   <tr><td><a href="tel:+1-833-852-6262">833-TLC-MAMA</a> / <a href="sms:+1-833-852-6262">833-TLC-MAMA</a></td><td>Línea Nacional de Asistencia a la Salud Mental Materna (llame o envíe mensaje de texto)</td></tr><!-- Source: https://mchb.hrsa.gov/programs-impact/national-maternal-mental-health-hotline -->
    <tr><td><a href="tel:+1-888-431-2229">888-431-2229</a></td><td>Línea de Ayuda de la Red del Bebé Inquieto</td></tr><!-- Source: https://www.erikson.edu/fussy-baby-network/ -->
    <tr><td><a href="tel:+1-877-222-9723">877-222-9723</a></td><td>Para encontrar el sitio más cercano para entregar al bebé sin ningún peligro</td></tr><!-- Source: https://cdss.ca.gov/inforesources/safely-surrendered-baby/surrender-sites -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom: 0;">⇨ Otras Líneas de Crisis Especializadas:</th></tr>
@@ -99,9 +99,9 @@ Si desea sugerir correcciones o mejoras, o unirse al equipo de desarrollo de Viv
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom: 0;">⇨ Información de Salud y Salud del Comportamiento:</th></tr>
    <tr><td><a href="tel:+1-800-222-1222">800-222-1222</a></td><td>Línea de ayuda para casos de intoxicación o envenenamiento</td></tr><!-- Source: https://calpoison.org/es -->
    <tr><td><a href="tel:+1-800-838-1381">800-838-1381</a></td><td>Línea de Acceso de Salud y Bienestar del Condado de SLO: número principal para programar citas y obtener información sobre todos los servicios de salud del comportamiento, incluyendo navegación y apoyo entre pares</td></tr><!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health -->
-   <tr><td><a href="tel:+1-805-540-6576">800-540-6576</a></td><td>Navegación de Salud Mental: obtenga ayuda con recursos y sistemas de salud mental del condado</td></tr><!-- Source: https://www.t-mha.org/program-details.php?id=20 -->
+   <tr><td><a href="tel:+1-805-540-6576">805-540-6576</a></td><td>Navegación de Salud Mental: obtenga ayuda con recursos y sistemas de salud mental del condado</td></tr><!-- Source: https://www.t-mha.org/program-details.php?id=20 -->
    <tr><td><a href="tel:+1-833-317-4673">833-317-4673</a></td><td>The Warm Line: apoyo emocional gratuito y confidencial (o en línea en <a href="https://www.mentalhealthsf.org/warm-line">mentalhealthsf.org/warm-line</a>) L/Ma/Mi/V 7am–11pm; J 8am–10pm</td></tr><!-- Source: https://www.calhope.org/ -->
-   <tr><td><a href="tel:+1-800-600-8191">800-600-8191</a> o envíe mensaje de texto “Dejar de Fumar” a <a href="sms:66819?&body=Dejar+de+Fumar">66819</td><td>Kick It California, ayuda para dejar de fumar</td></tr><!-- Source: https://www.kickitca.org/ -->
+   <tr><td><a href="tel:+1-800-600-8191">800-600-8191</a> o envíe mensaje de texto “Dejar de Fumar” a <a href="sms:66819?&body=Dejar+de+Fumar">66819</a></td><td>Kick It California, ayuda para dejar de fumar</td></tr><!-- Source: https://www.kickitca.org/ -->
    <tr><td><a href="tel:+1-800-662-4357">800-662-4357</a></td><td>Línea Nacional de Ayuda de SAMHSA (gratuita, confidencial, 24/7 para referidos e información sobre tratamiento de abuso de sustancias)</td></tr><!-- Source: https://www.samhsa.gov/find-help/helplines/national-helpline -->
    <tr><td><a href="tel:+1-800-541-3211">800-541-3211</a></td><td>Línea de ayuda 24/7 de Alcohólicos Anónimos de la Costa Central</td></tr><!-- Source: https://www.sloaa.org/ -->
    <tr><td><a href="tel:+1-800-549-7730">800-549-7730</a></td><td>Línea de ayuda 24/7 de Narcóticos Anónimos de la Costa Central</td></tr><!-- Source: https://www.centralcoastna.org/ -->
@@ -1696,7 +1696,7 @@ Los estudiantes de [**Cuesta College**](Directory.md#Cuesta-College) pueden obte
 
 El Programa de Salud Bucal del Condado de SLO ofrece una subvención para servicios dentales infantiles. <!-- Source: https://www.slohealthaccess.org/dental.html -->
 Esta subvención ayuda a cubrir los gastos de tratamiento dental urgente para niños. <!-- Source: https://www.slohealthaccess.org/dental.html -->
-Para más información, comuníquese al [805-781-5503](tel.:+1-805-781-5503) o a [bmorrow@co.slo.ca.us](mailto:bmorrow@co.slo.ca.us). <!-- Source: https://www.slohealthaccess.org/dental.html -->
+Para más información, comuníquese al [805-781-5503](tel:+1-805-781-5503) o a [bmorrow@co.slo.ca.us](mailto:bmorrow@co.slo.ca.us). <!-- Source: https://www.slohealthaccess.org/dental.html -->
 
 ### <a id="vision-care">Cuidado de la Vista</a>
 
@@ -3526,7 +3526,7 @@ La [Clase Triple P Fear Less](https://www.t-mha.org/workshop-details.php?id=80) 
 [**Pregnancy & Parenting Support**](Directory.md#Pregnancy-Parenting-Support) tiene un “banco de bebés” (baby bank) del cual puede obtener suministros gratuitos de maternidad y lactancia, pañales, toallitas húmedas para bebés, fórmula, equipo de sueño seguro, asientos de auto para niños, libros y juguetes. <!-- Source: https://www.ppsslo.org/practical-assistance -->
 (Instalación de asientos de auto solo con cita previa.) <!-- Source: https://www.ppsslo.org/practical-assistance -->
 
-[**South County Youth Coalition**](Directory.md#South-County-Youth-Coalition) ofrece [clases para padres](http://www.scyouthcoalition.org/clases-en-espantildeol.html).
+[**South County Youth Coalition**](Directory.md#South-County-Youth-Coalition) ofrece [clases para padres](https://www.scyouthcoalition.org/clases-en-espantildeol.html).
 
 > Vea la sección [Grupos de Apoyo entre Pares: Embarazo y Paternidad/Maternidad](#parenthood-peer-support) para información sobre una variedad de grupos de apoyo para nuevos padres y personas embarazadas.
 

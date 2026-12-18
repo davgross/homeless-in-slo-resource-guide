@@ -86,7 +86,7 @@ If you want to suggest corrections or improvements, or to join the VivaSLO devel
    <tr><td><a href="tel:+1-805-545-8888">805-545-8888</a></td><td>Local sexual assault, sexual abuse, and intimate partner violence crisis line</td></tr><!-- Source: https://luminaalliance.org/24-hour-crisis-and-information-line -->
    <tr><td><a href="tel:+1-800-799-7233">800-799-SAFE</a> or text “START” to <a href="sms:88788?&body=START">88788</a></td><td>National Domestic Violence Hotline</td></tr><!-- Source: https://www.thehotline.org/ -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom:0;">⇨ For Parents:</th></tr>
-   <tr><td><a href="tel:+1-833-852-6262">833-TLC-MAMA</a> / <a href="sms:1-833-852-6262">833-TLC-MAMA</a></td><td>National Maternal Mental Health Hotline (call or text)</td></tr><!-- Source: https://mchb.hrsa.gov/programs-impact/national-maternal-mental-health-hotline -->
+   <tr><td><a href="tel:+1-833-852-6262">833-TLC-MAMA</a> / <a href="sms:+1-833-852-6262">833-TLC-MAMA</a></td><td>National Maternal Mental Health Hotline (call or text)</td></tr><!-- Source: https://mchb.hrsa.gov/programs-impact/national-maternal-mental-health-hotline -->
    <tr><td><a href="tel:+1-888-431-2229">888-431-2229</a></td><td>Fussy Baby Network Warmline</td></tr><!-- Source: https://www.erikson.edu/fussy-baby-network/ -->
    <tr><td><a href="tel:+1-877-222-9723">877-BABYSAF</a></td><td>Safe Surrender Site locations in California (where to confidentially give up a newborn you cannot take care of)</td></tr><!-- Source: https://cdss.ca.gov/inforesources/safely-surrendered-baby/surrender-sites -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom:0;">⇨ Other Specialized Crisis Lines:</th></tr>
@@ -99,7 +99,7 @@ If you want to suggest corrections or improvements, or to join the VivaSLO devel
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom:0;">⇨ Health and Behavioral Health Information:</th></tr>
    <tr><td><a href="tel:+1-800-222-1222">800-222-1222</a></td><td>Poison Hotline: Treatment advice from experts in poisoning care</td></tr><!-- Source: https://calpoison.org/ -->
    <tr><td><a href="tel:+1-800-838-1381">800-838-1381</a></td><td>SLO County Behavioral Health Access Line: Main number for scheduling appointments and getting information about all behavioral health services including navigation and peer support</td></tr><!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health -->
-   <tr><td><a href="tel:+1-805-540-6576">800-540-6576</a></td><td>Behavioral Health Navigator: Get help finding the help you need and understanding the local behavioral health system</td></tr><!-- Source: https://www.t-mha.org/program-details.php?id=20 -->
+   <tr><td><a href="tel:+1-805-540-6576">805-540-6576</a></td><td>Behavioral Health Navigator: Get help finding the help you need and understanding the local behavioral health system</td></tr><!-- Source: https://www.t-mha.org/program-details.php?id=20 -->
    <tr><td><a href="tel:+1-833-317-4673">833-317-HOPE</a></td><td>The Warm Line: free, confidential emotional support (also online at <a href="https://www.mentalhealthsf.org/warm-line">mentalhealthsf.org/warm-line</a>) M/Tu/W/F 7am–11pm; Th 8am–10pm</td></tr><!-- Source: https://www.calhope.org/ -->
    <tr><td><a href="tel:+1-800-300-8086">800-300-8086</a> or text “Quit Smoking” to <a href="sms:66819?&body=Quit+Smoking">66819</a></td><td>Kick It California, help quitting smoking</td></tr><!-- Source: https://www.kickitca.org/ -->
    <tr><td><a href="tel:+1-800-662-4357">800-662-HELP</a></td><td>Substance Abuse and Mental Health Service Administration (SAMHSA) national helpline (free, confidential, 24/7 substance abuse treatment referral and info)</td></tr><!-- Source: https://www.samhsa.gov/find-help/helplines/national-helpline -->
@@ -3525,7 +3525,7 @@ The free [Triple P Fear Less Class](https://www.t-mha.org/workshop-details.php?i
 [**Pregnancy & Parenting Support**](Directory.md#Pregnancy-Parenting-Support) has a “baby bank” from which you can get free maternity and breastfeeding supplies, diapers, baby wipes, formula, safe sleep equipment, child car seats, books, and toys. <!-- Source: https://www.ppsslo.org/practical-assistance -->
 (Car seat installation by appointment only.) <!-- Source: https://www.ppsslo.org/practical-assistance -->
 
-[**South County Youth Coalition**](Directory.md#South-County-Youth-Coalition) offers [parenting classes](http://www.scyouthcoalition.org/classes--events.html).
+[**South County Youth Coalition**](Directory.md#South-County-Youth-Coalition) offers [parenting classes](https://www.scyouthcoalition.org/classes--events.html).
 
 > See the [Peer Support Groups: Pregnancy and Parenthood](#parenthood-peer-support) section for information about a variety of support groups for new parents and pregnant people.
 
