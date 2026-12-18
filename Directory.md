@@ -3746,7 +3746,7 @@ If you see one listed here that is no longer in service, please use the feedback
 
 ## <a id="South-County-Youth-Coalition">South County Youth Coalition</a>
 
-- **Website:** [scyouthcoalition.org](https://www.scyouthcoalition.org/) <!-- http-only as of Feb. 2026 -->
+- **Website:** [scyouthcoalition.org](https://www.scyouthcoalition.org/) <!-- https works as of 18 Dec. 2026 -->
 - **Phone:** [805-474-2032](tel:+1-805-474-2032) <!-- Source: https://www.scyouthcoalition.org/contact.html -->
 - **Email:** [scyouthcoalition@gmail.com](mailto:scyouthcoalition@gmail.com) <!-- Source: https://www.scyouthcoalition.org/contact.html -->
 
