@@ -4058,9 +4058,12 @@ Su reporte es enrutado al departamento correcto donde las personas pueden aborda
 | Atascadero    | [Seguridad Pública e Informes](https://www.atascadero.org/public-safety-reporting) |
 | Grover Beach  | [Report an Issue](https://www.grover.org/652/Report-an-Issue) (Reportar un Problema) |
 | Morro Bay     | [CitySourced](https://www.morrobayca.gov/983/Service-Request) |
-| Paso Robles   | [SeeClickFix](https://seeclickfix.com/web_portal/mWPmZTZqbheqdCAtKircrZNq/issues/map) |
+| Paso Robles   | [MyPaso311](https://www.prcity.com/1053/Report-a-Concern-MyPaso311) <!-- Source: https://www.prcity.com/1053/Report-a-Concern-MyPaso311 --> |
 | Pismo Beach   | [Pismo Pulse](https://iframe.publicstuff.com/#?client_id=1428) |
 | SLO           | [GOGov](https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell) |
+
+Puede usar MyPaso311 sin crear una cuenta. <!-- Source: https://www.prcity.com/1053/Report-a-Concern-MyPaso311 -->
+No ponga información personal en su reporte de MyPaso311, porque es posible que el público pueda verla. <!-- Source: https://www.prcity.com/1053/Report-a-Concern-MyPaso311 -->
 
 Algunas ciudades tienen contactos especiales específicamente para problemas relacionados con la falta de hogar.
 Para preguntas específicas sobre personas sin hogar en Paso Robles, contacte a [homelessinfo@prcity.com](mailto:homelessinfo@prcity.com).
@@ -4074,8 +4077,8 @@ La siguiente tabla muestra cómo puede enviar dichas quejas en línea:
 | ---------------------- | --------------------- |
 | 40 Prado               | Envíe una solicitud de “Code Enforcement” a través de [GOGov](https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell) |
 | 5Cities Warming Center | Envíe una solicitud a través del [Portal CitizenServe de Arroyo Grande](https://www.citizenserve.com/arroyogrande) |
-| ECHO                   | Envíe una solicitud a través del [MyPaso Request Tracker](https://www.prcity.com/RequestTracker.aspx) |
-| Paso Cares             | Envíe una solicitud a través del [MyPaso Request Tracker](https://www.prcity.com/RequestTracker.aspx) |
+| ECHO                   | Envíe una solicitud de “[Property or Neighborhood Concern](https://www.prcity.com/1340/Property-or-Neighborhood-Concern)” (problema de propiedad o vecindario) a través de MyPaso311, o llame a Control de Obras (Code Enforcement) al [805-227-7540](tel:+1-805-227-7540) <!-- Source: https://www.prcity.com/1340/Property-or-Neighborhood-Concern --> |
+| Paso Cares             | Envíe una solicitud de “[Property or Neighborhood Concern](https://www.prcity.com/1340/Property-or-Neighborhood-Concern)” (problema de propiedad o vecindario) a través de MyPaso311, o llame a Control de Obras (Code Enforcement) al [805-227-7540](tel:+1-805-227-7540) <!-- Source: https://www.prcity.com/1340/Property-or-Neighborhood-Concern --> |
 
 ### <a id="reporting-crimes">Reportar Crímenes</a>
 

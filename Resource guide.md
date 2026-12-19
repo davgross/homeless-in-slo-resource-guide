@@ -4057,9 +4057,12 @@ Your report is routed to the correct department where people can address your co
 | Atascadero    | [Public Safety & Reporting](https://www.atascadero.org/public-safety-reporting) |
 | Grover Beach  | [Report an Issue](https://www.grover.org/652/Report-an-Issue) |
 | Morro Bay     | [CitySourced](https://www.morrobayca.gov/983/Service-Request) |
-| Paso Robles   | [SeeClickFix](https://seeclickfix.com/web_portal/mWPmZTZqbheqdCAtKircrZNq/issues/map) |
+| Paso Robles   | [MyPaso311](https://www.prcity.com/1053/Report-a-Concern-MyPaso311) <!-- Source: https://www.prcity.com/1053/Report-a-Concern-MyPaso311 --> |
 | Pismo Beach   | [Pismo Pulse](https://iframe.publicstuff.com/#?client_id=1428) |
 | SLO           | [GOGov](https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell) |
+
+You can use MyPaso311 without an account. <!-- Source: https://www.prcity.com/1053/Report-a-Concern-MyPaso311 -->
+Do not put personal information in your MyPaso311 report, because the public may be able to see it. <!-- Source: https://www.prcity.com/1053/Report-a-Concern-MyPaso311 -->
 
 Some cities have special contacts specifically for issues concerning homelessness.
 For homeless-specific questions in Paso Robles, contact [homelessinfo@prcity.com](mailto:homelessinfo@prcity.com).
@@ -4073,8 +4076,8 @@ The following table shows how you can submit such complaints online:
 | ---------------------- | ------------------------- |
 | 40 Prado               | Submit a “Code Enforcement” request via [GOGov](https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell) |
 | 5Cities Warming Center | Submit a request via [Arroyo Grande’s CitizenServe Portal](https://www.citizenserve.com/arroyogrande) |
-| ECHO                   | Submit a request via [MyPaso Request Tracker](https://www.prcity.com/RequestTracker.aspx) |
-| Paso Cares             | Submit a request via [MyPaso Request Tracker](https://www.prcity.com/RequestTracker.aspx) |
+| ECHO                   | Submit a “[Property or Neighborhood Concern](https://www.prcity.com/1340/Property-or-Neighborhood-Concern)” request via MyPaso311, or call Code Enforcement at [805-227-7540](tel:+1-805-227-7540) <!-- Source: https://www.prcity.com/1340/Property-or-Neighborhood-Concern --> |
+| Paso Cares             | Submit a “[Property or Neighborhood Concern](https://www.prcity.com/1340/Property-or-Neighborhood-Concern)” request via MyPaso311, or call Code Enforcement at [805-227-7540](tel:+1-805-227-7540) <!-- Source: https://www.prcity.com/1340/Property-or-Neighborhood-Concern --> |
 
 ### <a id="reporting-crimes">Reporting Crimes</a>
 
