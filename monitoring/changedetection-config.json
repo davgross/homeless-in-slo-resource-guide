@@ -2052,6 +2052,7 @@
       "url": "https://www.sesloc.org/es/why-sesloc/financial-education/greenpath-financial-counseling/"
     },
     "1c098f95-3716-4471-b03d-2889e21de6e5": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -3690,6 +3691,15 @@
       "processor": "text_json_diff",
       "url": "https://slocialism.org/housing-justice/"
     },
+    "2e912359-8af6-47ee-be22-ff387c2c7e0f": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://clothingcloset.org/contact/"
+    },
     "2ecef5a5-8ea2-4d4e-97b4-70b31b3446a6": {
       "fetch_backend": "html_webdriver",
       "filter_text_added": true,
@@ -4042,6 +4052,7 @@
       "url": "https://www.plannedparenthood.org/planned-parenthood-california-central-coast"
     },
     "340f3dbc-47df-4b2b-9eb6-16f5d6d4399b": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -6247,6 +6258,15 @@
       "processor": "text_json_diff",
       "url": "https://www.pismobeach.org/73/Recreation"
     },
+    "52739fed-413d-44de-a901-55c7d0b22335": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.myeecu.org/about/contact-us/branch-locations-atms"
+    },
     "527df1c4-cbb5-44c2-88f8-7a2ffe6cb5bb": {
       "fetch_backend": "html_requests",
       "filter_text_added": true,
@@ -6646,6 +6666,15 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.vetride.va.gov/app/contact-us"
+    },
+    "565026a6-8abb-4e3e-a0eb-81a18fb9aa73": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://alchapters.org/san-luis-obispo-county/access-to-career-education/"
     },
     "565319b8-94a0-4d28-8876-6d889b90e341": {
       "filter_text_added": true,
@@ -10228,6 +10257,11 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "nav",
+        ".dmOnlyButton",
+        "form"
+      ],
       "title": "Captive Hearts",
       "url": "https://captivehearts.org/"
     },
@@ -10712,6 +10746,15 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://cfsslo.org/#mfh"
+    },
+    "8c5d3915-ada2-4422-9e7e-c7aae5c796d8": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.findhelp.org/provider/children's-resource-network-of-the-central-coast--arroyo-grande-ca/5071021801996288"
     },
     "8cc42efc-d249-4bdc-99e0-bc09b15fde16": {
       "filter_text_added": true,
@@ -14116,7 +14159,7 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://www.slocounty.ca.gov/getmedia/3eb220e5-a230-4c31-9a87-e2bc24e648be/2024_pitcount_communityreport"
+      "url": "https://www.slocounty.ca.gov/departments/social-services/forms-documents/homeless-services/point-in-time-count/2026/slo-2026-pithic-community-report"
     },
     "ba1bda07-ffb3-4b15-8e96-5bd2c41735c2": {
       "filter_text_added": true,
@@ -15463,17 +15506,15 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "/html/body/div[9]/section[1]/div[2]/div/div/div/div[2]",
-        "/html/body/div[9]/section[4]/div/div/div/div/p[1]/span[1]",
-        "/html/body/div[9]/section[4]/div/div/div/div/ul/li[1]",
-        "/html/body/div[9]/section[4]/div/div/div/div/ul/li[2]",
-        "/html/body/div[9]/section[4]/div/div/div/div/ul/li[3]",
-        "/html/body/div[9]/section[4]/div/div/div/div/ul/li[4]",
-        "/html/body/div[9]/section[4]/div/div/div/div/p[5]/span[1]"
+        "#content"
       ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".faq-search",
+        ".form"
+      ],
       "url": "https://removery.com/tattoo-removal/"
     },
     "d13967e1-5898-4c92-9f72-31ba1e2c6f4a": {
