@@ -4062,9 +4062,6 @@ Su reporte es enrutado al departamento correcto donde las personas pueden aborda
 | Pismo Beach   | [Pismo Pulse](https://iframe.publicstuff.com/#?client_id=1428) |
 | SLO           | [GOGov](https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell) |
 
-Puede usar MyPaso311 sin crear una cuenta. <!-- Source: https://www.prcity.com/1053/Report-a-Concern-MyPaso311 -->
-No ponga información personal en su reporte de MyPaso311, porque es posible que el público pueda verla. <!-- Source: https://www.prcity.com/1053/Report-a-Concern-MyPaso311 -->
-
 Algunas ciudades tienen contactos especiales específicamente para problemas relacionados con la falta de hogar.
 Para preguntas específicas sobre personas sin hogar en Paso Robles, contacte a [homelessinfo@prcity.com](mailto:homelessinfo@prcity.com).
 En la ciudad de SLO, contacte al Gerente de Respuesta a la Falta de Hogar en [scooper@slocity.org](mailto:scooper@slocity.org) o [805-781-7025](tel:+1-805-781-7025).

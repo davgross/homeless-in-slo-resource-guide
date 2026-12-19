@@ -4061,9 +4061,6 @@ Your report is routed to the correct department where people can address your co
 | Pismo Beach   | [Pismo Pulse](https://iframe.publicstuff.com/#?client_id=1428) |
 | SLO           | [GOGov](https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell) |
 
-You can use MyPaso311 without an account. <!-- Source: https://www.prcity.com/1053/Report-a-Concern-MyPaso311 -->
-Do not put personal information in your MyPaso311 report, because the public may be able to see it. <!-- Source: https://www.prcity.com/1053/Report-a-Concern-MyPaso311 -->
-
 Some cities have special contacts specifically for issues concerning homelessness.
 For homeless-specific questions in Paso Robles, contact [homelessinfo@prcity.com](mailto:homelessinfo@prcity.com).
 In SLO city, contact the Homelessness Response Manager at [scooper@slocity.org](mailto:scooper@slocity.org) or [805-781-7025](tel:+1-805-781-7025).
