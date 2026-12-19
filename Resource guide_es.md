@@ -4034,7 +4034,7 @@ Cada dos años, típicamente en enero, se intenta realizar un censo de personas 
 Esto se llama el [“Point-in-Time Count”](https://www.slocounty.ca.gov/departments/social-services/homeless-services-division/point-in-time-count).
 Esto ayuda al gobierno a estimar cuántas personas están sin hogar, dónde están las personas sin hogar y cuáles son sus características.
 Esto a su vez ayuda al gobierno a decidir qué respuestas de política priorizar.
-Puede leer [el informe oficial sobre el Conteo en un Momento Determinado 2024 del Condado de SLO](https://www.slocounty.ca.gov/getmedia/3eb220e5-a230-4c31-9a87-e2bc24e648be/2024_pitcount_communityreport).
+Puede leer [el informe oficial sobre el Conteo en un Momento Determinado 2026 del Condado de SLO](https://www.slocounty.ca.gov/departments/social-services/forms-documents/homeless-services/point-in-time-count/2026/slo-2026-pithic-community-report).
 El Conteo en un Momento Determinado se lleva a cabo en parte por voluntarios. <!-- Source: https://www.slocounty.ca.gov/departments/social-services/homeless-services-division/point-in-time-count -->
 Si desea ayudar con el Conteo de 2028, envíe un correo electrónico a [HSD_PITCount@co.slo.ca.us](mailto:HSD_PITCount@co.slo.ca.us).
 
