@@ -4033,7 +4033,7 @@ Every two years, typically in January, a census of homeless people in the United
 This is called the [“Point-in-Time Count”](https://www.slocounty.ca.gov/departments/social-services/homeless-services-division/point-in-time-count).
 This helps the government estimate how many people are homeless, where homeless people are, and what their characteristics are.
 This in turn helps the government decide which policy responses to prioritize.
-You can read [the official report on SLO County’s 2024 Point-in-Time Count](https://www.slocounty.ca.gov/getmedia/3eb220e5-a230-4c31-9a87-e2bc24e648be/2024_pitcount_communityreport).
+You can read [the official report on SLO County’s 2026 Point-in-Time Count](https://www.slocounty.ca.gov/departments/social-services/forms-documents/homeless-services/point-in-time-count/2026/slo-2026-pithic-community-report).
 The Point-in-Time Count is conducted in part by volunteers. <!-- Source: https://www.slocounty.ca.gov/departments/social-services/homeless-services-division/point-in-time-count -->
 If you would like to help with the 2028 Count, email [HSD_PITCount@co.slo.ca.us](mailto:HSD_PITCount@co.slo.ca.us).
 
