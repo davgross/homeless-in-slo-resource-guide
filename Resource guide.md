@@ -672,8 +672,8 @@ Here are some residential treatment options in SLO County:
 
 If you need to securely store a small amount of property for a few hours or overnight, you have a few options:
 
-The [**40 Prado Homeless Services Center**](Directory.md#40-Prado) has storage lockers available <!-- SOURCE NEEDED (https://friendsof40prado.org/about/ was the source, but that page no longer exists) --> for people who complete intake for day services there. <!-- Source: https://capslo.org/safe-parking/ -->
-You must provide your own padlock. <!-- SOURCE NEEDED (issue #40) -->
+The [**40 Prado Homeless Services Center**](Directory.md#40-Prado) has storage lockers available <!-- Source: visited in person and saw them, Sept. 2026 (see issue #40) -DG --> for people who complete intake for day services there. <!-- Source: https://capslo.org/safe-parking/ -->
+You must provide your own padlock. <!-- Source: visited in person and saw that the lockers have no built-in locks, Sept. 2026 -DG ; SOURCE NEEDED for whether 40 Prado can lend you a padlock (issue #40) -->
 
 The commercial service [Bounce](https://bounce.com/) partners with multiple locations (in SLO County, these are typically UPS Stores) to offer short-term luggage storage that typically runs about $7 per day or $20–80 per month (depending on weight and size).
 You can find the specific locations, terms and conditions, and costs at their website. <!-- SOURCE NEEDED -->
