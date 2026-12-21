@@ -336,7 +336,7 @@ It can be difficult to know on any particular day whether or not these centers a
 
 The SLO city warming/cooling center is at the [**40 Prado Homeless Services Center**](Directory.md#40-Prado).
 When it operates as a warming center, check in is between 7pm and 9pm, and you must leave by 8am. <!-- Source: https://capslo.org/40-prado-warming-center/ -->
-People with P.C. 290 convictions are not allowed in the center. <!-- SOURCE NEEDED (issue #51) -->
+People with P.C. 290 convictions are not allowed in the center. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 When it operates as a cooling center, you must leave by 6pm. <!-- Source: https://capslo.org/40-prado-warming-center/ -->
 Cooling center guests can get breakfast, lunch, and dinner. <!-- Source: https://capslo.org/40-prado-warming-center/ -->
 Pets with rabies vaccinations are allowed in their kennel. <!-- Source: https://capslo.org/40-prado-warming-center/ -->
@@ -379,13 +379,20 @@ You do not have to be a senior center member to shelter there when the cooling c
 If you are unsheltered and need a place to sleep tonight, these are some options:
 
 The [**40 Prado Homeless Services Center**](Directory.md#40-Prado) has a hundred overnight shelter beds. <!-- Source: https://capslo.org/wp-content/uploads/2023/05/CAPSLO-40-Prado-Goes-Green-May-2023.pdf -->
-Many are reserved for people who have previously registered with 40 Prado, but a limited number are available on a walk-in basis. <!-- SOURCE NEEDED (issue #51) -->
-To get a bed, first come on-site and complete the intake process. <!-- Source: https://capslo.org/40-prado-warming-center/ -->
-Thereafter, on any day when you need an overnight shelter bed, check in to secure a bed or to be placed on the waiting list. <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-Priority is given to SLO county residents. <!-- SOURCE NEEDED (issue #51) -->
+Many beds are for people in a 90-day program. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+To get one of these beds, you must be on the SLO County [**Coordinated Entry System**](Directory.md#CES) list. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+An outreach worker or an access center can help you get on this list. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Each night, 40 Prado uses a random lottery to give the empty beds (about 20 on an average night) to other people. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+To get a bed in the lottery, first come to an orientation at 40 Prado, Monday–Friday at 9am or 1pm. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+You complete the intake process right after the orientation. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+After that, on any day when you need a bed, register for the bed list before 3pm. <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
 They offer meals (breakfast, lunch, and dinner), showers, laundry, mail/phone services, an integrated medical clinic (primary and urgent care five days a week with an on-site pharmacy), recuperative care beds, and animal kennels. <!-- Source: https://capslo.org/40-prado/ -->
-To stay at the shelter, you must have a valid photo ID, and you must not be a P.C. 290 registered sex offender. <!-- Source for the ID requirement: https://capslo.org/40-prado-warming-center/ ; SOURCE NEEDED for the P.C. 290 rule (issue #51) -->
-You must also be able to care for yourself independently (bathing, feeding, dressing, etc.). <!-- SOURCE NEEDED (issue #51) -->
+You must have a California ID. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+If you do not have one, you can start with another ID, such as an ID from another state or a jail ID. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+40 Prado gives you a free voucher for a California ID, and you have up to three weeks to get the ID. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+People with P.C. 290 status cannot use any services at 40 Prado, but its outreach team works with them in the community. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+You must also be able to care for yourself independently (bathing, feeding, dressing, etc.). <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+A staff member works with each person who stays at the shelter. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 
 The 40 Prado center is the only walk-in, overnight homeless shelter in SLO County.
 The [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) used to operate a shelter in the north county, but now only offers 90-day transitional housing there ([see below](#transitional-and-long-term-housing)) and an occasional warming shelter.
@@ -430,21 +437,23 @@ To register for one of these spots, first complete the referral form at the [CAP
 You will also have access to the various other services offered at 40 Prado (such as meals, showers, laundry, mail/phone services, an integrated medical clinic, and an animal kennel). <!-- Source: https://capslo.org/safe-parking/ -->
 Your vehicle must be registered and you must have proof of insurance. <!-- Source: https://capslo.org/safe-parking/ -->
 You must participate in case management. <!-- Source: https://capslo.org/safe-parking/ -->
-You must not be a P.C. 290 registered sex offender to use this service. <!-- SOURCE NEEDED (issue #51) -->
+You must not be a P.C. 290 registered sex offender to use this service. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 You must have a vehicle to sleep in that is not a trailer. <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-SLO county residents get priority. <!-- SOURCE NEEDED (https://friendsof40prado.org/safe-parking-program-expanded/ was the source, but that page no longer exists) -->
+This program is for SLO County residents. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+You can stay in the program for 90 days, with a possible 30-day extension. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 Contact Sam Neal ([sneal@capslo.org](mailto:sneal@capslo.org), [805-459-1073](tel:+1-805-459-1073)) with questions. <!-- Source: https://capslo.org/safe-parking/ -->
 
 Some free, legal “safe parking” spots are available in the SLO city area through the [**Rotating Overnight Safe Parking Program**](Directory.md#Rotating-Overnight-Safe-Parking-Program).
-To register for one of these spots, first complete the intake process at the 40 Prado offices any day from 8am to 2pm.
-You get a place to park overnight for 90 days, with a possible 30 day extension.
-You must move your vehicle away from the site during the day.
-You have access to water, trash, and restrooms, and there will be occasional security checks.
-No illegal drugs, alcohol, weapons, or fires are allowed.
-Your vehicle must fit into a standard parking space.
-You must not be a P.C. 290 registered sex offender to participate.
-SLO county residents get priority.
-You must participate in case management.
+To register, complete the referral form at the [CAPSLO website](https://capslo.org/40-prado/), or call or visit the [**40 Prado Homeless Services Center**](Directory.md#40-Prado). <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+You can park from 7pm to 7am. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+You get a place to park overnight for 90 days, with a possible 30 day extension. <!-- SOURCE NEEDED (issue #51) -->
+You must move your vehicle away from the site during the day. <!-- SOURCE NEEDED (issue #51) -->
+You have access to water, trash, and restrooms, and there will be occasional security checks. <!-- SOURCE NEEDED (issue #51) -->
+No illegal drugs, alcohol, weapons, or fires are allowed. <!-- SOURCE NEEDED (issue #51) -->
+Your vehicle must fit into a standard parking space. <!-- SOURCE NEEDED (issue #51) -->
+You must not be a P.C. 290 registered sex offender to participate. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+SLO county residents get priority. <!-- SOURCE NEEDED (issue #51) -->
+You must participate in case management. <!-- SOURCE NEEDED (issue #51) -->
 
 You can camp overnight legally at various [**SLO County Parks**](Directory.md#SLO-County-Parks), but for a fee (roughly $25–100 per night, plus a $10–15 reservation fee and sometimes also a per-vehicle fee). <!-- Source: https://www.slocounty.ca.gov/departments/administrative-office/forms-documents/county-fees-and-fee-schedules/county-schedule-a-fees-(effective-1-1-2026-to-12-31-2026)/parks-recreation-regional-parks -->
 Some parks have both tent camping and RV hook-up sites. <!-- Source: https://slocountyparks.com/camp/ -->
@@ -673,7 +682,8 @@ Here are some residential treatment options in SLO County:
 If you need to securely store a small amount of property for a few hours or overnight, you have a few options:
 
 The [**40 Prado Homeless Services Center**](Directory.md#40-Prado) has storage lockers available <!-- Source: visited in person and saw them, Sept. 2026 (see issue #40) -DG --> for people who complete intake for day services there. <!-- Source: https://capslo.org/safe-parking/ -->
-You must provide your own padlock. <!-- Source: visited in person and saw that the lockers have no built-in locks, Sept. 2026 -DG ; SOURCE NEEDED for whether 40 Prado can lend you a padlock (issue #40) -->
+You must provide your own padlock. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+There is no time limit, but to keep your locker you must register for it again by the fifth day of each month. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 
 The commercial service [Bounce](https://bounce.com/) partners with multiple locations (in SLO County, these are typically UPS Stores) to offer short-term luggage storage that typically runs about $7 per day or $20–80 per month (depending on weight and size).
 You can find the specific locations, terms and conditions, and costs at their website. <!-- SOURCE NEEDED -->
@@ -1343,8 +1353,8 @@ Thrift stores sell second-hand (used) clothing at low prices.
 
 ## <a id="laundry">Laundry</a>
 
-The [**40 Prado Homeless Services Center**](Directory.md#40-Prado) offers free laundry facilities every day from 8am to 4pm. <!-- SOURCE NEEDED (issue #64) for hours -->
-You do not have to be staying overnight there to use the laundry facilities. <!-- SOURCE NEEDED (issue #64) -->
+The [**40 Prado Homeless Services Center**](Directory.md#40-Prado) offers free laundry facilities every day from 8am to 4pm. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+You do not have to be staying overnight there to use the laundry facilities. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 
 The [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) opens the laundry facility at its Paso Robles location every Wednesday from 10am–6pm, at which outreach clients can do a single load of laundry for free (they provide detergent). <!-- Source: https://www.echoshelter.org/pasorobles -->
 The [**ECHO**](Directory.md#ECHO) campus in Atascadero also has laundry facilities available to the public at its [Balay Ko Family Resource Center](https://www.echoshelter.org/buildinghopeandhome). <!-- Source: https://www.sanluisobispo.com/news/local/article316873008.html -->
@@ -2517,7 +2527,7 @@ There are also fees you typically must pay to obtain either a Real ID or a drive
 However, if you are homeless, you may be able to get a waiver for fees (a “no-fee ID card”), and you may be able to use the address of a homeless shelter or other homeless services agency as your California residency address. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/identification-id-cards/ -->
 This is true even if you are only temporarily homeless because you are fleeing domestic violence or a similar dangerous situation. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/identification-id-cards/ -->
 You can only get a simple Real ID (“California Identification Card”) with the no-fee method, not a driver’s license. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/reduced-no-fee-id-card-program-information-for-organizations/ -->
-Homeless services providers like [**40 Prado Homeless Services Center**](Directory.md#40-Prado), the [**5Cities Homeless Coalition (5CHC)**](Directory.md#5CHC), or the [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) can help you with this process. <!-- SOURCE NEEDED -->
+Homeless services providers like [**40 Prado Homeless Services Center**](Directory.md#40-Prado), the [**5Cities Homeless Coalition (5CHC)**](Directory.md#5CHC), or the [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) can help you with this process. <!-- Source for 40 Prado: email from Cecil Hale, 21 Dec. 2026 ; SOURCE NEEDED for 5CHC and ECHO -->
 
 If you have previously received a Real ID or California driver’s license, but you have lost the card and need to replace it, you can begin this process by visiting [dmv.ca.gov: “Driver’s License or ID Card Replacement”](https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/replace-your-driver-license-or-identification-dl-id-card/) or the California DMV office.
 

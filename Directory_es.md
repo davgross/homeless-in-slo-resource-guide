@@ -12,21 +12,27 @@
    - [805-549-6999](tel:+1-805-549-6999) (línea de quejas comunitarias, 24 horas)
 - **Horario:** todos los días, 8am–2:30pm y 4:30pm–7am (cerrado 2:30pm–4:30pm y 7–8am) <!-- Though https://capslo.org/40-prado/ says “This facility runs 24/7” -->
    - Refugio nocturno:
-      - Orientación: L–V 9am y 1pm <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-      - Admisión: L–J 9am a 2pm, viernes solo con cita previa <!-- Source: https://capslo.org/40-prado-warming-center/ --> (La admisión es un proceso de registro único en el que proporciona información personal, completa la documentación y se le agrega al sistema de refugios)
+      - Orientación: L–V 9am y 1pm <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+      - Admisión: L–V, justo después de la orientación <!-- Source: email from Cecil Hale, 21 Dec. 2026 --> (La admisión es un proceso de registro único en el que proporciona información personal, completa la documentación y se le agrega al sistema de refugios)
+      - Sorteo: cada noche, 40 Prado asigna las camas vacías por sorteo al azar <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
       - Lista de camas: regístrese para una cama antes de las 3pm todos los días en persona en 40 Prado o llamando al [805-503-5360](tel:+1-805-503-5360) <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
       - Registro: todos los días antes de las 6pm si se ha registrado para una cama (debe llegar durante el horario de registro para asegurar un lugar para esa noche, o su cama puede ser cedida a otra persona) <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
       - Refugio: 4pm–8am <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
    - Desayuno: 8–9am  <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-   - Servicios de lavandería: 8am–2:30pm
+   - Servicios de lavandería: 8am–4pm para personas que no tienen una cama en el refugio <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
    - Centro de Acceso / Servicios diurnos: 8am–4pm <!-- Source: https://capslo.org/safe-parking/ confirmed by email from Cecil Hale, 5 Jan. 2026 -->
    - Almuerzo: Mediodía; Almuerzo comunitario al aire libre (abierto a todos): 1pm <!-- https://www.slopeopleskitchen.org/serving-info, email from Cecil Hale, 5 Jan. 2026 -->
    - Cena: 5pm (solo residentes del refugio nocturno y centro de enfriamiento); Cena comunitaria (al aire libre): 5pm <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
    - Centro de Calefacción: 7pm–8am (sólo en los días en que esté en funcionamiento el centro de calentamiento) <!-- Source: https://capslo.org/40-prado-warming-center/ -->
    - Centro de Enfriamiento: 8am–6pm (sólo en los días en que esté en funcionamiento el centro de enfriamiento) <!-- Source: https://capslo.org/40-prado-warming-center/ -->
    - Estacionamiento Seguro: 6pm–7pm <!-- Source: https://capslo.org/safe-parking/ -->
-- **Cómo acceder:** venga al refugio durante las horas de inscripción
-   - Para usar el refugio, debe estar sin hogar, debe tener una identificación con foto válida y no debe tener un registro criminal de delincuente sexual P.C. 290. Debe poder cuidarse de sí mismo independientemente (bañarse, alimentarse, vestirse, etc.). Hay un número limitado de camas; se da prioridad a los residentes del condado de SLO.
+- **Cómo acceder:** venga a una orientación en el refugio
+   - Para usar el refugio, debe estar sin hogar y debe poder cuidarse de sí mismo independientemente (bañarse, alimentarse, vestirse, etc.). <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+   - Debe tener una identificación de California <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+      - Si no tiene una, puede empezar con otra identificación (como una de otro estado o una identificación de la cárcel) <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+      - 40 Prado le da un vale gratis para una identificación de California, y usted tiene hasta tres semanas para obtenerla <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+   - Las camas del programa de 90 días son para personas en la lista del [**Coordinated Entry System**](#CES). <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+   - Las personas con estatus P.C. 290 no pueden usar ningún servicio en 40 Prado. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
    - No es necesario estar sin hogar para utilizar el Centro de Acceso / servicios diurnos.
 - Notas:
    - operado por [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO)
@@ -2879,8 +2885,9 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Teléfono:**
    - [805-544-4004](tel:+1-805-544-4004) (principal 40 Prado)
    - [805-459-1073](tel:+1-805-459-1073) (Sam Neal, Outreach & Engagement Supervisor) <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-- **Cómo acceder:** Debe primero completar la admisión en [**40 Prado Homeless Services Center**](#40-Prado), luego será referido al programa rotativo caso por caso
-- **Horario:** 7pm–7am solo durante la noche
+   - [805-503-5360](tel:+1-805-503-5360) (para inscribirse) <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+- **Cómo acceder:** Complete el formulario de referencia en [capslo.org/40-prado](https://capslo.org/40-prado/), visite [**40 Prado Homeless Services Center**](#40-Prado) o llame <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+- **Horario:** 7pm–7am solo durante la noche <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 
 ## Public Health Department
 

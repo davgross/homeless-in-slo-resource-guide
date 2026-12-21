@@ -12,21 +12,27 @@
    - [805-549-6999](tel:+1-805-549-6999) (24-hour community concerns hotline)
 - **Hours:** every day, 8am–2:30pm and 4:30pm–7am (closed 2:30pm–4:30pm and 7–8am) <!-- Though https://capslo.org/40-prado/ says "This facility runs 24/7" -->
    - Overnight Shelter:
-      - Orientation: M–F 9am & 1pm <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-      - Intake: M–Th 9am–2pm, Fridays by appointment only <!-- Source: https://capslo.org/40-prado-warming-center/ --> (Intake is a one-time registration process where you provide personal information, complete paperwork, and get added to the shelter system)
+      - Orientation: M–F 9am & 1pm <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+      - Intake: M–F, right after orientation <!-- Source: email from Cecil Hale, 21 Dec. 2026 --> (Intake is a one-time registration process where you provide personal information, complete paperwork, and get added to the shelter system)
+      - Lottery: each night, 40 Prado assigns the empty beds by random lottery <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
       - Bed List: register for a bed before 3pm each day in person at 40 Prado or by calling [805-503-5360](tel:+1-805-503-5360) <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
       - Check-In: daily before 6pm if you registered for a bed (you must arrive during check-in hours to secure a spot for that night, or your bed may be given to someone else) <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
       - Shelter: 4pm–8am <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
    - Breakfast: 8–9am <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-   - Laundry services: 8am–2:30pm
+   - Laundry services: 8am–4pm for people who do not have a bed at the shelter <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
    - Access Center / Day services: 8am–4pm <!-- Source: https://capslo.org/safe-parking/ confirmed by email from Cecil Hale, 5 Jan. 2026 -->
    - Lunch: Noon; Community lunch outside (open to all): 1pm <!-- https://www.slopeopleskitchen.org/serving-info; email from Cecil Hale, 5 Jan. 2026 -->
    - Dinner: 5pm (overnight shelter and cooling center residents only); Community dinner (outside): 5pm <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
    - Warming Center: 7pm–8am (only on days when the warming center is operating) <!-- Source: https://capslo.org/40-prado-warming-center/ -->
    - Cooling Center: 8am–6pm (only on days when the cooling center is operating) <!-- Source: https://capslo.org/40-prado-warming-center/ -->
    - On-Site Safe Parking: 6pm–7pm <!-- Source: https://capslo.org/safe-parking/ -->
-- **How to access:** come to the shelter during intake hours
-   - To use the shelter, you must be homeless, you must have a valid photo ID, and you must not have a P.C. 290 sex offender criminal record. You must be able to care for yourself independently (bathing, feeding, dressing, etc.). There are a limited number of beds; priority is given to SLO county residents.
+- **How to access:** come to an orientation at the shelter
+   - To use the shelter, you must be homeless, and you must be able to care for yourself independently (bathing, feeding, dressing, etc.). <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+   - You must have a California ID <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+      - If you do not have one, you can start with another ID (such as an ID from another state or a jail ID) <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+      - 40 Prado gives you a free voucher for a California ID, and you have up to three weeks to get the ID <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+   - Beds in the 90-day program are for people on the [**Coordinated Entry System**](#CES) list. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+   - People with P.C. 290 status cannot use any services at 40 Prado. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
    - You do not have to be homeless to use the Access Center / day services.
 - Notes:
    - operated by [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO)
@@ -2934,8 +2940,9 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Phone:**
    - [805-544-4004](tel:+1-805-544-4004) (main 40 Prado)
    - [805-459-1073](tel:+1-805-459-1073) (Sam Neal, Outreach & Engagement Supervisor) <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-- **How to access:** Must first complete intake at [**40 Prado Homeless Services Center**](#40-Prado), then you are referred to the rotating program on a case-by-case basis
-- **Hours:** 7pm–7am overnight only
+   - [805-503-5360](tel:+1-805-503-5360) (to register) <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+- **How to access:** Complete the referral form at [capslo.org/40-prado](https://capslo.org/40-prado/), visit [**40 Prado Homeless Services Center**](#40-Prado), or call <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+- **Hours:** 7pm–7am overnight only <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 
 ## RTA (Regional Transit Authority)
 

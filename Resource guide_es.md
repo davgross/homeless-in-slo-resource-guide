@@ -336,7 +336,7 @@ Puede ser difícil saber en un día particular si estos centros están abiertos 
 
 El centro de calefacción/enfriamiento de la ciudad de SLO está en el [**40 Prado Homeless Services Center**](Directory.md#40-Prado).
 Cuando opera como centro de calefacción, el registro es entre las 7pm y 9pm, y debe irse antes de las 8am. <!-- Source: https://capslo.org/40-prado-warming-center/ -->
-Las personas con condenas P.C. 290 no pueden ingresar al centro. <!-- SOURCE NEEDED (issue #51) -->
+Las personas con condenas P.C. 290 no pueden ingresar al centro. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 Cuando opera como centro de enfriamiento, debe irse antes de las 6pm. <!-- Source: https://capslo.org/40-prado-warming-center/ -->
 Los huéspedes del centro de enfriamiento pueden obtener desayuno, almuerzo y cena. <!-- Source: https://capslo.org/40-prado-warming-center/ -->
 Se permiten mascotas con vacunas contra la rabia en su perrera. <!-- Source: https://capslo.org/40-prado-warming-center/ -->
@@ -379,13 +379,20 @@ No tiene que ser miembro del centro para personas mayores para refugiarse allí 
 Si está sin refugio y necesita un lugar para dormir esta noche, estas son algunas opciones:
 
 El [**40 Prado Homeless Services Center**](Directory.md#40-Prado) tiene cien camas de refugio nocturno. <!-- Source: https://capslo.org/wp-content/uploads/2023/05/CAPSLO-40-Prado-Goes-Green-May-2023.pdf -->
-Muchas están reservadas para personas que se han registrado previamente con 40 Prado, pero un número limitado está disponible sin cita previa. <!-- SOURCE NEEDED (issue #51) -->
-Para obtener una cama, primero venga al sitio y complete el proceso de admisión. <!-- Source: https://capslo.org/40-prado-warming-center/ -->
-Después, cualquier día que necesite una cama de refugio nocturno, regístrese para asegurar una cama o para ser colocado en la lista de espera. <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-Se da prioridad a los residentes del condado de SLO. <!-- SOURCE NEEDED (issue #51) -->
+Muchas camas son para personas en un programa de 90 días. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Para obtener una de estas camas, debe estar en la lista del [**Coordinated Entry System**](Directory.md#CES) del condado de SLO. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Un trabajador de alcance o un centro de acceso puede ayudarle a entrar en esta lista. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Cada noche, 40 Prado hace un sorteo al azar para dar las camas vacías (unas 20 en una noche promedio) a otras personas. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Para obtener una cama en el sorteo, primero venga a una orientación en 40 Prado, de lunes a viernes a las 9am o a la 1pm. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+El proceso de admisión se hace justo después de la orientación. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Después, cualquier día que necesite una cama, regístrese en la lista de camas antes de las 3pm. <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
 Ofrecen comidas (desayuno, almuerzo y cena), duchas, lavandería, servicios de correo/teléfono, una clínica médica integrada (atención primaria y urgente cinco días a la semana con una farmacia en el lugar), camas de cuidado recuperativo y perreras para animales. <!-- Source: https://capslo.org/40-prado/ -->
-Para quedarse en el refugio, debe tener una identificación con foto válida y no debe ser un delincuente sexual registrado P.C. 290. <!-- Source for the ID requirement: https://capslo.org/40-prado-warming-center/ ; SOURCE NEEDED for the P.C. 290 rule (issue #51) -->
-También debe poder cuidarse independientemente (bañarse, alimentarse, vestirse, etc.). <!-- SOURCE NEEDED (issue #51) -->
+Debe tener una identificación de California. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Si no tiene una, puede empezar con otra identificación, como una de otro estado o una identificación de la cárcel. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+40 Prado le da un vale gratis para una identificación de California, y usted tiene hasta tres semanas para obtenerla. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Las personas con estatus P.C. 290 no pueden usar ningún servicio en 40 Prado, pero su equipo de alcance trabaja con ellas en la comunidad. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+También debe poder cuidarse independientemente (bañarse, alimentarse, vestirse, etc.). <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Un miembro del personal trabaja con cada persona que se queda en el refugio. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 
 El centro 40 Prado es el único refugio nocturno para personas sin hogar sin cita previa en el condado de SLO.
 [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) solía operar un refugio en el norte del condado, pero ahora solo ofrece vivienda de transición de 90 días allí ([vea abajo](#transitional-and-long-term-housing)) y un centro de calefacción ocasional.
@@ -430,21 +437,23 @@ Para registrarse en uno de estos lugares, primero complete el formulario de refe
 También tendrá acceso a los diversos otros servicios ofrecidos en 40 Prado (como comidas, duchas, lavandería, servicios de correo/teléfono, una clínica médica integrada y una perrera para animales). <!-- Source: https://capslo.org/safe-parking/ -->
 Su vehículo debe estar registrado y debe tener prueba de seguro. <!-- Source: https://capslo.org/safe-parking/ -->
 Debe participar en administración de casos. <!-- Source: https://capslo.org/safe-parking/ -->
-No debe ser un delincuente sexual registrado P.C. 290 para usar este servicio. <!-- SOURCE NEEDED (issue #51) -->
+No debe ser un delincuente sexual registrado P.C. 290 para usar este servicio. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 Debes tener un vehículo para dormir que no sea un remolque. <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-Los residentes del condado de SLO tienen prioridad. <!-- SOURCE NEEDED (https://friendsof40prado.org/safe-parking-program-expanded/ was the source, but that page no longer exists) -->
+Este programa es para residentes del condado de SLO. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Puede quedarse en el programa por 90 días, con una posible extensión de 30 días. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 Comuníquese con Sam Neal ([sneal@capslo.org](mailto:sneal@capslo.org), [805-459-1073](tel:+1-805-459-1073)) si tiene preguntas. <!-- Source: https://capslo.org/safe-parking/ -->
 
 Hay algunos lugares gratuitos y legales de “estacionamiento seguro” disponibles en el área de la ciudad de SLO a través del [**Programa Rotativo de Estacionamiento Seguro Nocturno**](Directory.md#Rotating-Overnight-Safe-Parking-Program).
-Para registrarse en uno de estos lugares, primero complete el proceso de admisión en las oficinas de 40 Prado cualquier día de 8am a 2pm.
-Obtiene un lugar para estacionar de noche durante 90 días, con una posible extensión de 30 días.
-Debe mover su vehículo lejos del sitio durante el día.
-Tiene acceso a agua, basura y baños, y habrá controles de seguridad ocasionales.
-No se permiten drogas ilegales, alcohol, armas o fogatas.
-Su vehículo debe caber en un espacio de estacionamiento estándar.
-No debe ser un delincuente sexual registrado P.C. 290 para participar.
-Los residentes del condado de SLO tienen prioridad.
-Debe participar en administración de casos.
+Para inscribirse, complete el formulario de referencia en el [sitio web de CAPSLO](https://capslo.org/40-prado/), o llame o visite el [**40 Prado Homeless Services Center**](Directory.md#40-Prado). <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Puede estacionar de 7pm a 7am. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Obtiene un lugar para estacionar de noche durante 90 días, con una posible extensión de 30 días. <!-- SOURCE NEEDED (issue #51) -->
+Debe mover su vehículo lejos del sitio durante el día. <!-- SOURCE NEEDED (issue #51) -->
+Tiene acceso a agua, basura y baños, y habrá controles de seguridad ocasionales. <!-- SOURCE NEEDED (issue #51) -->
+No se permiten drogas ilegales, alcohol, armas o fogatas. <!-- SOURCE NEEDED (issue #51) -->
+Su vehículo debe caber en un espacio de estacionamiento estándar. <!-- SOURCE NEEDED (issue #51) -->
+No debe ser un delincuente sexual registrado P.C. 290 para participar. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+Los residentes del condado de SLO tienen prioridad. <!-- SOURCE NEEDED (issue #51) -->
+Debe participar en administración de casos. <!-- SOURCE NEEDED (issue #51) -->
 
 Puede acampar de noche legalmente en varios [**SLO County Parks**](Directory.md#SLO-County-Parks), pero por una tarifa (aproximadamente $25–100 por noche, más una tarifa de reserva de $10–15 y a veces también una tarifa por vehículo). <!-- Source: https://www.slocounty.ca.gov/departments/administrative-office/forms-documents/county-fees-and-fee-schedules/county-schedule-a-fees-(effective-1-1-2026-to-12-31-2026)/parks-recreation-regional-parks -->
 Algunos parques tienen sitios de campamento en tienda y sitios de conexión para RV. <!-- Source: https://slocountyparks.com/camp/ -->
@@ -674,7 +683,8 @@ Aquí hay algunas opciones de tratamiento residencial en el condado de SLO:
 Si necesita guardar de forma segura una pequeña cantidad de pertenencias por unas horas o durante la noche, tiene algunas opciones:
 
 El [**40 Prado Homeless Services Center**](Directory.md#40-Prado) tiene casilleros de almacenamiento disponibles <!-- Source: visited in person and saw them, Sept. 2026 (see issue #40) -DG --> para personas que completan la admisión para servicios diurnos allí. <!-- Source: https://capslo.org/safe-parking/ -->
-Debe proporcionar su propio candado. <!-- Source: visited in person and saw that the lockers have no built-in locks, Sept. 2026 -DG ; SOURCE NEEDED for whether 40 Prado can lend you a padlock (issue #40) -->
+Debe proporcionar su propio candado. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+No hay límite de tiempo, pero para conservar su casillero debe registrarlo de nuevo a más tardar el día 5 de cada mes. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 
 El servicio comercial [Bounce](https://bounce.com/) se asocia con múltiples ubicaciones (en el condado de SLO, generalmente son tiendas UPS) para ofrecer almacenamiento de equipaje a corto plazo que generalmente cuesta alrededor de $7 por día o $20–80 por mes (dependiendo del peso y tamaño).
 Puede encontrar las ubicaciones específicas, términos y condiciones, y costos en su sitio web. <!-- SOURCE NEEDED -->
@@ -1343,8 +1353,8 @@ Las tiendas de segunda mano venden ropa usada a precios bajos.
 
 ## <a id="laundry">Lavandería</a>
 
-El [**40 Prado Homeless Services Center**](Directory.md#40-Prado) ofrece instalaciones de lavandería gratis todos los días de 8am a 4pm. <!-- SOURCE NEEDED (issue #64) for hours -->
-No tiene que estar hospedándose allí para usar las instalaciones de lavandería. <!-- SOURCE NEEDED (issue #64) -->
+El [**40 Prado Homeless Services Center**](Directory.md#40-Prado) ofrece instalaciones de lavandería gratis todos los días de 8am a 4pm. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
+No tiene que estar hospedándose allí para usar las instalaciones de lavandería. <!-- Source: email from Cecil Hale, 21 Dec. 2026 -->
 
 La [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) abre la instalación de lavandería en su ubicación de Paso Robles todos los miércoles de 10am–6pm, donde los clientes de extensión pueden lavar una carga de ropa gratis (ellos proporcionan el detergente). <!-- Source: https://www.echoshelter.org/pasorobles -->
 El campus de [**ECHO**](Directory.md#ECHO) en Atascadero también tiene instalaciones de lavandería disponibles al público en su [Balay Ko Family Resource Center](https://www.echoshelter.org/buildinghopeandhome). <!-- Source: https://www.sanluisobispo.com/news/local/article316873008.html -->
@@ -2517,7 +2527,7 @@ También hay tarifas que típicamente debe pagar para obtener ya sea una Real ID
 Sin embargo, si está sin hogar, puede obtener una exención de tarifas (una “tarjeta de identificación sin costo”), y puede usar la dirección de un refugio para personas sin hogar u otra agencia de servicios para personas sin hogar como su dirección de residencia de California. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/identification-id-cards/ -->
 Esto es cierto incluso si solo está temporalmente sin hogar porque está huyendo de violencia doméstica o una situación peligrosa similar. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/identification-id-cards/ -->
 Solo puede obtener una Real ID simple (“Tarjeta de Identificación de California”) con el método sin costo, no una licencia de conducir. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/reduced-no-fee-id-card-program-information-for-organizations/ -->
-Proveedores de servicios para personas sin hogar como [**40 Prado Homeless Services Center**](Directory.md#40-Prado), la [**5Cities Homeless Coalition (5CHC)**](Directory.md#5CHC) o la [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) pueden ayudarle con este proceso. <!-- SOURCE NEEDED -->
+Proveedores de servicios para personas sin hogar como [**40 Prado Homeless Services Center**](Directory.md#40-Prado), la [**5Cities Homeless Coalition (5CHC)**](Directory.md#5CHC) o la [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) pueden ayudarle con este proceso. <!-- Source for 40 Prado: email from Cecil Hale, 21 Dec. 2026 ; SOURCE NEEDED for 5CHC and ECHO -->
 
 Si ha recibido previamente una Real ID o licencia de conducir de California, pero ha perdido la tarjeta y necesita reemplazarla, puede comenzar este proceso visitando [dmv.ca.gov: “Driver’s License or ID Card Replacement”](https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/replace-your-driver-license-or-identification-dl-id-card/) o la oficina del DMV de California.
 
