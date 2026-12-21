@@ -1148,7 +1148,6 @@
    - opera [**Programa para Personas sin Hogar con Fragilidad Médica**](#Medically-Fragile-Homeless-Program)
    - opera [**Parent Connection of SLO County**](#Parent-Connection-of-SLO-County)
    - opera [**The Link Family Resource Center**](#Link-Family-Resource-Center) (ubicaciones de Atascadero y Paso Robles)
-   - un socio con [**UndocuSupport del Condado de SLO**](#SLO-County-UndocuSupport)
 
 ## CHC
 
@@ -1278,7 +1277,6 @@
    - opera [**Supportive Services for Veteran Families**](#Supportive-Services-for-Veteran-Families)
    - opera “Teen Wellness”
    - socia de [**SLO Hub**](#SLO-Hub)
-   - socia de [**UndocuSupport del Condado de SLO**](#SLO-County-UndocuSupport)
    - punto de entrada para el [**Coordinated Entry System (CES)**](#CES)
    - punto de entrada para el [**Administración de la Atención Mejorada**](#Enhanced-Care-Management)
    - en la junta directiva de “Emergency Food and Shelter Program”
@@ -1295,7 +1293,6 @@
 - **Teléfono:** [805-543-2323](tel:+1-805-543-2323) <!-- Source: https://www.cfsloco.org/ -->
 - **Correo electrónico:** [info@cfsloco.org](mailto:info@cfsloco.org) <!-- Source: https://www.cfsloco.org/ -->
 <!-- Note: Hours of operation not publicly listed (as of December 2026); contact office directly for hours -->
-- Nota: socia de [**UndocuSupport del Condado de SLO**](#SLO-County-UndocuSupport)
 
 ## <a id="CHC">Community Health Centers of the Central Coast</a>
 
@@ -3897,16 +3894,6 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Teléfono:** [805-528-1649](tel:+1-805-528-1649) <!-- Source: https://trinitylososos.org/ -->
 - **Correo electrónico:** [church@trinitylososos.org](mailto:church@trinitylososos.org) <!-- Source: https://trinitylososos.org/ -->
 - **Horario** (despensa de alimentos): Ma/V 10am–mediodía <!-- Source: https://trinitylososos.org/whats-happening/tumc-food-pantry -->
-
-## <a id="SLO-County-UndocuSupport">UndocuSupport del Condado de SLO</a>
-
-- **Sitio web:** [sloundocusupport.org](https://www.sloundocusupport.org/es)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.279892" data-lon="-120.660341" data-zoom="17" data-label="UndocuSupport del Condado de SLO">981 Marsh St., SLO</a>
-- **Teléfono:**
-   - [805-543-5451](tel:+1-805-543-5451)
-   - [805-549-8989](tel:+1-805-549-8989) (hotline)
-- **Correo electrónico:** [UndocuSupport@cfsloco.org](mailto:UndocuSupport@cfsloco.org)
-- **Horario:** Mi 1–4:15pm
 
 ## <a id="UCC-Pop-Up-Shop">UCC Pop-Up Shop</a>
 

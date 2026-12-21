@@ -106,7 +106,7 @@ If you want to suggest corrections or improvements, or to join the VivaSLO devel
    <tr><td><a href="tel:+1-800-541-3211">800-541-3211</a></td><td>Central Coast Alcoholics Anonymous 24/7 helpline</td></tr><!-- Source: https://www.sloaa.org/ -->
    <tr><td><a href="tel:+1-800-549-7730">800-549-7730</a></td><td>Central Coast Narcotics Anonymous 24/7 helpline</td></tr><!-- Source: https://www.centralcoastna.org/ -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom:0;">⇨ Finding Help:</th></tr>
-   <tr><td><a href="tel:+1-211">211</a></td><td>Connects you to expert, caring, confidential help of all sorts</td></tr><!-- Source: https://211slo.org/ -->
+   <tr><td><a href="tel:+1-211">211</a> or <a href="tel:+1-800-549-8989">800-549-8989</a></td><td>Connects you to expert, caring, confidential help of all sorts; you can also text your zip code to <a href="sms:898211">898-211</a></td></tr><!-- Source: https://211slo.org/ --> <!-- Source: https://211ca.org/find-your-local-211/ --> <!-- Source: https://unitedwayslo.org/community-strengthening/211-helpline/ -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom:0;">⇨ Legal Aid and Consumer Protection:</th></tr>
    <tr><td><a href="tel:+1-714-571-5200">714-571-5200</a></td><td>Community Legal Aid SoCal Hotline for housing discrimination, tenant rights, and consumer protection</td></tr><!-- Source: https://www.communitylegalsocal.org/contact-us/ -->
    <tr><td><a href="tel:+1-800-399-4529">800-399-4529</a></td><td>Legal Aid Foundation of Los Angeles (LAFLA) for legal assistance</td></tr><!-- Source: https://lafla.org/ -->
@@ -2420,7 +2420,8 @@ The [**SLO Legal Assistance Foundation (SLOLAF)**](Directory.md#SLO-Legal-Assist
 
 <!-- MICOP's "Immigration Legal Assistance" (MILA) program seems to no longer be functioning? -->
 
-[**SLO County UndocuSupport**](Directory.md#SLO-County-UndocuSupport) has [a list of legal assistance services](https://www.sloundocusupport.org/immigrantservicesguide) that includes [a chart of which local legal aid groups provide which specific immigration-related legal services](https://docs.google.com/spreadsheets/d/1FRaVSHBETqYvk1-aDJ-ULYsHvpfXaLFuAhS7tjwPBKA/edit?usp=sharing).
+The [Immigrant Services Guide](https://www.sloundocusupport.org/immigrantservicesguide) lists local groups that can give you legal help. <!-- Source: https://www.sloundocusupport.org/immigrantservicesguide -->
+It includes [a chart (Excel file)](https://www.sloundocusupport.org/_files/ugd/e786aa_682906821f8b4cb097e5ad9611921e6d.xlsx) that shows which groups help with which types of immigration cases. <!-- Source: https://www.sloundocusupport.org/immigrantservicesguide -->
 
 [**Catholic Charities**](Directory.md#Catholic-Charities) has an [Immigration and Citizenship Program](https://catholiccharitiesdom.org/immigration-citizenship/) to help people with issues such as U.S citizenship applications, immigration status changes, DACA, U-Visas, VAWA-Visas, and consular visa processes. <!-- Source: https://catholiccharitiesdom.org/immigration-citizenship/ -->
 

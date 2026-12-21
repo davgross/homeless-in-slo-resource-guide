@@ -106,7 +106,7 @@ Si desea sugerir correcciones o mejoras, o unirse al equipo de desarrollo de Viv
    <tr><td><a href="tel:+1-800-541-3211">800-541-3211</a></td><td>Línea de ayuda 24/7 de Alcohólicos Anónimos de la Costa Central</td></tr><!-- Source: https://www.sloaa.org/ -->
    <tr><td><a href="tel:+1-800-549-7730">800-549-7730</a></td><td>Línea de ayuda 24/7 de Narcóticos Anónimos de la Costa Central</td></tr><!-- Source: https://www.centralcoastna.org/ -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom: 0;">⇨ Cómo Encontrar Ayuda:</th></tr>
-   <tr><td><a href="tel:+1-211">211</a></td><td>Lo conecta con ayuda experta, compasiva y confidencial de todo tipo</td></tr><!-- Source: https://211slo.org/ -->
+   <tr><td><a href="tel:+1-211">211</a> o <a href="tel:+1-800-549-8989">800-549-8989</a></td><td>Lo conecta con ayuda experta, compasiva y confidencial de todo tipo; también puede enviar su código postal por mensaje de texto al <a href="sms:898211">898-211</a></td></tr><!-- Source: https://211slo.org/ --> <!-- Source: https://211ca.org/find-your-local-211/ --> <!-- Source: https://unitedwayslo.org/community-strengthening/211-helpline/ -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom: 0;">⇨ Asistencia Legal y Protección al Consumidor:</th></tr>
    <tr><td><a href="tel:+1-714-571-5200">714-571-5200</a></td><td>Línea de Ayuda de Asistencia Legal Comunitaria del Sur de California para discriminación de vivienda, derechos de inquilinos y protección del consumidor</td></tr><!-- Source: https://www.communitylegalsocal.org/contact-us/ -->
    <tr><td><a href="tel:+1-800-399-4529">800-399-4529</a></td><td>Legal Aid Foundation de Los Angeles (LAFLA) para asistencia legal</td></tr><!-- Source: https://lafla.org/ -->
@@ -2420,7 +2420,8 @@ La [**SLO Legal Assistance Foundation (SLOLAF)**](Directory.md#SLO-Legal-Assista
 
 <!-- MICOP’s “Immigration Legal Assistance” (MILA) program seems to no longer be functioning? -->
 
-[**UndocuSupport del Condado de SLO**](Directory.md#SLO-County-UndocuSupport) (Apoyo para Indocumentados del Condado de SLO) tiene [una lista de servicios de asistencia legal](https://www.sloundocusupport.org/es/immigrantservicesguide) que incluye [un cuadro de qué grupos locales de ayuda legal proporcionan qué servicios legales específicos relacionados con inmigración](https://docs.google.com/spreadsheets/d/1cJFBbDUZQF6fGYOzpi790Tkb0Orlb-b5GFHmpFDm61c/edit?gid=374953232#gid=374953232).
+La [Guía de Servicios para Inmigrantes](https://www.sloundocusupport.org/es/immigrantservicesguide) tiene una lista de grupos locales que pueden darle ayuda legal. <!-- Source: https://www.sloundocusupport.org/es/immigrantservicesguide -->
+Incluye [un cuadro (archivo de Excel)](https://www.sloundocusupport.org/es/_files/ugd/e786aa_e5c83b130c1d4fc6b793b453bb1983ec.xlsx) que muestra qué grupos ayudan con qué tipos de casos de inmigración. <!-- Source: https://www.sloundocusupport.org/es/immigrantservicesguide -->
 
 [**Catholic Charities**](Directory.md#Catholic-Charities) tiene un [Programa de Inmigración y Ciudadanía](https://catholiccharitiesdom.org/immigration-citizenship/) para ayudar a personas con temas como solicitudes de ciudadanía estadounidense, cambios de estatus migratorio, DACA, Visas U, Visas VAWA y procesos de visa consular. <!-- Source: https://catholiccharitiesdom.org/immigration-citizenship/ -->
 
@@ -4213,7 +4214,7 @@ Aquí hay algunas de estas guías locales:
 - [Centro de Recursos de La Agencia de Salud del Condado de San Luis Obispo (SLOHA)](https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/resource-center)
 - [Resource Guide Estero Bay](https://www.losososcares.com/_files/ugd/49eed7_be57bde969e54688ab18bdc4ba28c2f3.pdf): enfocándose en Los Osos y comunidades cercanas
 - [Sharing SLO wiki](https://localwiki.org/slo/Sharing_SLO): “una descripción general de parte de la economía colaborativa de San Luis Obispo”
-- [La Guía de Servicios para Inmigrantes](https://www.sloundocusupport.org/immigrantservicesguide): recursos para inmigrantes indocumentados en el Condado de SLO
+- [La Guía de Servicios para Inmigrantes](https://www.sloundocusupport.org/es/immigrantservicesguide): recursos para inmigrantes indocumentados en el Condado de SLO
 - [SLO County *Job Seeker Resource Guide*](https://www.slocounty.ca.gov/departments/social-services/workforce-development-board/forms-documents/job-seeker-resource-guide)
 - [*The Homeless Veteran’s Resource Guide*](https://www.statesidelegal.org/sites/default/files/Homeless%20Veteran%20Resource%20Guide_0.pdf)
 
