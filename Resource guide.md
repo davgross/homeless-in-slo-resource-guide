@@ -106,7 +106,7 @@ If you want to suggest corrections or improvements, or to join the VivaSLO devel
    <tr><td><a href="tel:+1-800-541-3211">800-541-3211</a></td><td>Central Coast Alcoholics Anonymous 24/7 helpline</td></tr><!-- Source: https://www.sloaa.org/ -->
    <tr><td><a href="tel:+1-800-549-7730">800-549-7730</a></td><td>Central Coast Narcotics Anonymous 24/7 helpline</td></tr><!-- Source: https://www.centralcoastna.org/ -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom:0;">⇨ Finding Help:</th></tr>
-   <tr><td><a href="tel:+1-211">211</a> or <a href="tel:+1-800-549-8989">800-549-8989</a></td><td>Connects you to expert, caring, confidential help of all sorts; you can also text your zip code to <a href="sms:898211">898-211</a></td></tr><!-- Source: https://211slo.org/ --> <!-- Source: https://211ca.org/find-your-local-211/ --> <!-- Source: https://unitedwayslo.org/community-strengthening/211-helpline/ -->
+   <tr><td><a href="tel:+1-211">211</a> or <a href="tel:+1-800-549-8989">800-549-8989</a></td><td>Connects you to expert, caring, confidential help of all sorts; you can also text your zip code to <a href="sms:898211">898-211</a></td></tr><!-- Sources: https://211slo.org/ and https://211ca.org/find-your-local-211/ and https://unitedwayslo.org/community-strengthening/211-helpline/ -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom:0;">⇨ Legal Aid and Consumer Protection:</th></tr>
    <tr><td><a href="tel:+1-714-571-5200">714-571-5200</a></td><td>Community Legal Aid SoCal Hotline for housing discrimination, tenant rights, and consumer protection</td></tr><!-- Source: https://www.communitylegalsocal.org/contact-us/ -->
    <tr><td><a href="tel:+1-800-399-4529">800-399-4529</a></td><td>Legal Aid Foundation of Los Angeles (LAFLA) for legal assistance</td></tr><!-- Source: https://lafla.org/ -->
@@ -363,7 +363,7 @@ Text “Add Me” to [805-295-1501](sms:+1-805-295-1501?&body=Add%20Me) to recei
 Scheduled transportation is available between the warming center and Oceano, Grover Beach, and Pismo Beach. <!-- Source: https://www.slocounty.ca.gov/departments/social-services/homeless-services-division -->
 <!-- True? You must have a valid ID. -->
 
-The [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) runs a ten-bed warming center at its Paso Robles shelter location. <!-- SOURCE NEEDED -->
+The [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) runs a ten-bed warming center at its Paso Robles shelter location. <!-- Source: https://www.echoshelter.org/pasorobles ; SOURCE NEEDED for the number of beds -->
 It operates between 6:00pm and 7:00am. Check in between 4:30pm and 5:30pm. <!-- Source: https://www.instagram.com/countyofslo/p/DRDll_MD2FV/ -->
 They will also serve you a meal. <!-- Source: https://www.echoshelter.org/pasorobles -->
 No dogs except for service dogs are allowed in the warming center. <!-- Source: https://www.instagram.com/countyofslo/p/DRDll_MD2FV/ -->
@@ -380,11 +380,11 @@ If you are unsheltered and need a place to sleep tonight, these are some options
 
 The [**40 Prado Homeless Services Center**](Directory.md#40-Prado) has a hundred overnight shelter beds. <!-- Source: https://capslo.org/wp-content/uploads/2023/05/CAPSLO-40-Prado-Goes-Green-May-2023.pdf -->
 Many are reserved for people who have previously registered with 40 Prado, but a limited number are available on a walk-in basis. <!-- SOURCE NEEDED (issue #51) -->
-To get a bed, first come on-site and complete the intake process. <!-- SOURCE NEEDED (issue #51) -->
-Thereafter, on any day when you need an overnight shelter bed, check in to secure a bed or to be placed on the waiting list. <!-- SOURCE NEEDED (issue #51) -->
+To get a bed, first come on-site and complete the intake process. <!-- Source: https://capslo.org/40-prado-warming-center/ -->
+Thereafter, on any day when you need an overnight shelter bed, check in to secure a bed or to be placed on the waiting list. <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
 Priority is given to SLO county residents. <!-- SOURCE NEEDED (issue #51) -->
 They offer meals (breakfast, lunch, and dinner), showers, laundry, mail/phone services, an integrated medical clinic (primary and urgent care five days a week with an on-site pharmacy), recuperative care beds, and animal kennels. <!-- Source: https://capslo.org/40-prado/ -->
-To stay at the shelter, you must have a valid photo ID, and you must not be a P.C. 290 registered sex offender. <!-- SOURCE NEEDED (issue #51) -->
+To stay at the shelter, you must have a valid photo ID, and you must not be a P.C. 290 registered sex offender. <!-- Source for the ID requirement: https://capslo.org/40-prado-warming-center/ ; SOURCE NEEDED for the P.C. 290 rule (issue #51) -->
 You must also be able to care for yourself independently (bathing, feeding, dressing, etc.). <!-- SOURCE NEEDED (issue #51) -->
 
 The 40 Prado center is the only walk-in, overnight homeless shelter in SLO County.
@@ -432,7 +432,7 @@ Your vehicle must be registered and you must have proof of insurance. <!-- Sourc
 You must participate in case management. <!-- Source: https://capslo.org/safe-parking/ -->
 You must not be a P.C. 290 registered sex offender to use this service. <!-- SOURCE NEEDED (issue #51) -->
 You must have a vehicle to sleep in that is not a trailer. <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-SLO county residents get priority. <!-- Source: https://friendsof40prado.org/safe-parking-program-expanded/ -->
+SLO county residents get priority. <!-- SOURCE NEEDED (https://friendsof40prado.org/safe-parking-program-expanded/ was the source, but that page no longer exists) -->
 Contact Sam Neal ([sneal@capslo.org](mailto:sneal@capslo.org), [805-459-1073](tel:+1-805-459-1073)) with questions. <!-- Source: https://capslo.org/safe-parking/ -->
 
 Some free, legal “safe parking” spots are available in the SLO city area through the [**Rotating Overnight Safe Parking Program**](Directory.md#Rotating-Overnight-Safe-Parking-Program).
@@ -446,10 +446,10 @@ You must not be a P.C. 290 registered sex offender to participate.
 SLO county residents get priority.
 You must participate in case management.
 
-You can camp overnight legally at various [**SLO County Parks**](Directory.md#SLO-County-Parks), but for a fee (roughly $25–50 per night, plus a $10 reservation fee and sometimes also a per-vehicle fee). <!-- SOURCE NEEDED -->
-Some parks have both tent camping and RV hook-up sites. <!-- SOURCE NEEDED -->
+You can camp overnight legally at various [**SLO County Parks**](Directory.md#SLO-County-Parks), but for a fee (roughly $25–100 per night, plus a $10–15 reservation fee and sometimes also a per-vehicle fee). <!-- Source: https://www.slocounty.ca.gov/departments/administrative-office/forms-documents/county-fees-and-fee-schedules/county-schedule-a-fees-(effective-1-1-2026-to-12-31-2026)/parks-recreation-regional-parks -->
+Some parks have both tent camping and RV hook-up sites. <!-- Source: https://slocountyparks.com/camp/ -->
 None have dump stations. <!-- SOURCE NEEDED -->
-All have restrooms, some also have coin-operated showers. <!-- SOURCE NEEDED -->
+All have restrooms, some also have coin-operated showers. <!-- Source for the showers: https://slocountyparks.com/camp/ ; SOURCE NEEDED for the restrooms -->
 Stays are limited to 15 consecutive days in any 30-day period during the summer, or a maximum of 30 days in any 60-day period during the winter, and to a maximum of 60 days in any 12-month period. <!-- Source: https://library.municode.com/ca/san_luis_obispo_county/codes/county_code?nodeId=TIT11PARE_CH11.04ALCOPAFAEXNALA_11.04.090CA -->
 
 There are several RV parks in SLO County, including short-term campsites (ranging from $52 to $104 per night plus reservation fee) and longer-term RV parks ($600–$750/month).
@@ -504,7 +504,7 @@ If you are accepted into this shelter, you may stay for up to 90 days while you 
 The [**CalWORKs Homeless Assistance Program**](Directory.md#CalWORKs) can pay a one-time security deposit and/or last month’s rent and/or utility deposit for families who are homeless or who received a “Pay Rent or Quit” notice on their current rental home. <!-- Source: https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/homeless-assistance -->
 To qualify you must meet CalWORKs eligibility requirements and have less than $100 in liquid assets. <!-- Source: https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/homeless-assistance -->
 
-If you are a Medi-Cal ([**CenCal Health**](Directory.md#CenCal)) member, you are experiencing or at risk of homelessness, and you need stable housing for health reasons, you may qualify for Medi-Cal’s CalAIM benefits which include housing services: [**Enhanced Care Management**](Directory.md#Enhanced-Care-Management) and “Community Supports.” <!-- Source: https://www.cencalhealth.org/members/enhanced-care-management/ --> <!-- Source: https://www.cencalhealth.org/members/community-supports/ -->
+If you are a Medi-Cal ([**CenCal Health**](Directory.md#CenCal)) member, you are experiencing or at risk of homelessness, and you need stable housing for health reasons, you may qualify for Medi-Cal’s CalAIM benefits which include housing services: [**Enhanced Care Management**](Directory.md#Enhanced-Care-Management) and “Community Supports.” <!-- Sources: https://www.cencalhealth.org/members/enhanced-care-management/ and https://www.cencalhealth.org/members/community-supports/ -->
 To see if you qualify for these services and to apply for them, call CenCal’s member services number, or ask your primary doctor or another social services provider to refer you to CenCal’s Enhanced Care Management program. <!-- Source: https://cdss.ca.gov/inforesources/cdss-programs/enhanced-care-management-and-community-supports-referral-pathways -->
 If you qualify, CenCal will assign a case manager to you who will help you get the housing services you need. <!-- Source: https://www.cencalhealth.org/members/enhanced-care-management/ -->
 These services may include one-time financial help to pay security deposits, utilities, rent, and essential household items; help in finding housing and negotiating with landlords; and help paying rent. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2025/08/25-165_Universal-CS-Referral-Form_R4_Fillable_082025_tagged.pdf -->
@@ -519,14 +519,15 @@ They have on-site showers. <!-- Source: https://5chc.org/programs/temporary-emer
 They accept vaccinated, well-behaved dogs. <!-- Source: https://5chc.org/sites/default/files/2023-04/Cabins%20for%20Change%20FAQ%20v4%20041923_0.pdf -->
 They will not admit P.C. 290 registered sex offenders. <!-- Source: https://5chc.org/sites/default/files/2023-04/Cabins%20for%20Change%20FAQ%20v4%20041923_0.pdf -->
 They typically have a long waiting list. <!-- SOURCE NEEDED -->
-Apply through [**5Cities Homeless Coalition**](Directory.md#5CHC) to get on the waiting list. <!-- SOURCE NEEDED -->
+Apply through [**5Cities Homeless Coalition**](Directory.md#5CHC) to get on the waiting list. <!-- Source: https://5chc.org/programs/temporary-emergency-housing-in-grover-beach -->
 
 [**Housing Authority of SLO (HASLO)**](Directory.md#HASLO) operates several affordable housing properties in SLO county.
 Typically in these projects, residents pay part of the rent, while the rest of the rent is paid for them by subsidies or vouchers. <!-- Source: https://www.haslo.org/housing-options-copy -->
-To qualify to rent one of these housing units, you must have enough income to pay your part of the rent, but you must not have so much income that you could afford non-subsidized housing. <!-- SOURCE NEEDED -->
-Typically this means households that earn less than 30% of the area median income. <!-- SOURCE NEEDED -->
+To qualify to rent one of these housing units, you must have enough income to pay your part of the rent, but you must not have so much income that you could afford non-subsidized housing. <!-- Source: https://www.haslo.org/housing-options-copy -->
+The income limit is different for each property. <!-- Source: https://www.haslo.org/ -->
+For example, at one property your household income must not be more than 50% or 60% of the area median income. <!-- Source: https://www.haslo.org/ -->
 Preference is given to SLO County residents and to veterans. <!-- SOURCE NEEDED -->
-Some housing is restricted to seniors (age 62 and above). <!-- SOURCE NEEDED -->
+Some housing is restricted to seniors (for example, age 55 and above). <!-- Source: https://www.haslo.org/ -->
 You need to provide proof of income and your prior rental history. <!-- SOURCE NEEDED -->
 Most of these housing units have wait lists, and only some of them accept new applications at any time. <!-- Source: https://www.haslo.org/housing-options-copy -->
 
@@ -549,10 +550,10 @@ The [**HomeShare SLO**](Directory.md#HomeShare-SLO) program matches property own
 -->
 
 [**Restorative Partners**](Directory.md#Restorative-Partners) runs a [housing program](https://restorativepartners.org/housing/) with multiple transitional housing programs for men, women, and families in various SLO County locations. <!-- Source: https://restorativepartners.org/housing/ -->
-These programs are for people in recovery from addiction and people transitioning from incarceration. <!-- SOURCE NEEDED -->
-Some are specific to women with children. <!-- SOURCE NEEDED -->
-Along with housing, residents get help with employment support, financial literacy, life skills, addiction recovery, and help finding permanent housing. <!-- SOURCE NEEDED -->
-There is a wait list. <!-- SOURCE NEEDED -->
+These programs are for people in recovery from addiction and people transitioning from incarceration. <!-- Source: https://restorativepartners.org/housing/ -->
+Some are specific to women with children. <!-- Source: https://restorativepartners.org/housing/ -->
+Along with housing, residents get help with employment support, financial literacy, life skills, addiction recovery, and help finding permanent housing. <!-- Source: https://restorativepartners.org/housing/ -->
+There is a wait list. <!-- Source: https://restorativepartners.org/housing/ -->
 
 [**Salvation Army**](Directory.md#Salvation-Army) has a “Rapid Rehousing Program” that helps people find and qualify for long-term housing. <!-- Source: https://caringmagazine.org/how-the-salvation-army-in-san-luis-obispo-is-reaching-unhoused-people-street-level-program/ -->
 Contact Hattie Davis ([hattie.davis@usw.salvationarmy.org](mailto:hattie.davis@usw.salvationarmy.org)) for details. <!-- SOURCE NEEDED (issue #60) -->
@@ -649,18 +650,18 @@ or ask for help from [**SLO County Veterans Services**](Directory.md#Veterans-Se
 
 [**SLO County Behavioral Health Department**](Directory.md#SLO-County-Behavioral-Health) contracts with sober living environments throughout SLO County (from Oceano to Paso Robles) at rates of $35–55 per day. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/drug-alcohol-services-residential-programs -->
 These facilities accept Medi-Cal and offer sliding scale fees based on ability to pay. <!-- SOURCE NEEDED -->
-Visit [**SLO County Behavioral Health Drug and Alcohol Services**](Directory.md#SLO-County-Drug-and-Alcohol-Services) or contact the Behavioral Health access line at [800-838-1381](tel:+1-800-838-1381) for referrals. <!-- SOURCE NEEDED -->
+Visit [**SLO County Behavioral Health Drug and Alcohol Services**](Directory.md#SLO-County-Drug-and-Alcohol-Services) or contact the Behavioral Health access line at [800-838-1381](tel:+1-800-838-1381) for referrals. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/drug-alcohol-services-residential-programs -->
 
 Here are some residential treatment options in SLO County:
 <!-- Note: “Sober Living West” is sometimes advertised as a SLO option, but it’s in Playa Del Rey, and besides does not accept insurance apparently -->
 <!-- Note: Restorative Partners runs some sober living homes in the area, but these are specifically designed for people reentering society from jail/prison custody -->
 
-- [**Captive Hearts**](Directory.md#Captive-Hearts) (Grover Beach) for women only <!-- SOURCE NEEDED -->
-- [**Casa Solana**](Directory.md#Casa-Solana) (Grover Beach) for women only. Also known as “Sunshine House.” <!-- SOURCE NEEDED -->
+- [**Captive Hearts**](Directory.md#Captive-Hearts) (Grover Beach) for women only <!-- Source: https://www.captivehearts.org/our-program -->
+- [**Casa Solana**](Directory.md#Casa-Solana) (Grover Beach) for women only. Also known as “Sunshine House.” <!-- Source: https://www.casasolanainc.org/ ; SOURCE NEEDED for the name “Sunshine House” -->
 - [**Gryphon Society**](Directory.md#Gryphon-Society) (Grover Beach) for men only <!-- SOURCE NEEDED -->
 - [**Discipleship Home**](Directory.md#Discipleship-Home) (Oceano) for men only <!-- SOURCE NEEDED -->
 - [**Gryphon Society**](Directory.md#Gryphon-Society) (SLO) for women only <!-- SOURCE NEEDED -->
-- [**Middlehouse**](Directory.md#Middlehouse) (SLO) for men only <!-- SOURCE NEEDED -->
+- [**Middlehouse**](Directory.md#Middlehouse) (SLO) for men only <!-- Source: https://www.middlehouse.org/eligibility.php -->
 - [**Sun Street Centers**](Directory.md#Sun-Street-Centers) (SLO) for men only <!-- SOURCE NEEDED -->
 
 -----
@@ -671,8 +672,8 @@ Here are some residential treatment options in SLO County:
 
 If you need to securely store a small amount of property for a few hours or overnight, you have a few options:
 
-The [**40 Prado Homeless Services Center**](Directory.md#40-Prado) has storage lockers available <!-- Source: https://friendsof40prado.org/about/ --> for people who complete intake for day services there. <!-- SOURCE NEEDED (issue #40) -->
-You must provide your own padlock. <!-- SOURCE NEEDED (issue #40) -->
+The [**40 Prado Homeless Services Center**](Directory.md#40-Prado) has storage lockers available <!-- Source: visited in person and saw them, Sept. 2026 (see issue #40) -DG --> for people who complete intake for day services there. <!-- Source: https://capslo.org/safe-parking/ -->
+You must provide your own padlock. <!-- Source: visited in person and saw that the lockers have no built-in locks, Sept. 2026 -DG ; SOURCE NEEDED for whether 40 Prado can lend you a padlock (issue #40) -->
 
 The commercial service [Bounce](https://bounce.com/) partners with multiple locations (in SLO County, these are typically UPS Stores) to offer short-term luggage storage that typically runs about $7 per day or $20–80 per month (depending on weight and size).
 You can find the specific locations, terms and conditions, and costs at their website. <!-- SOURCE NEEDED -->
@@ -1370,7 +1371,7 @@ They operate rain-or-shine all year long including holidays. <!-- Source: person
 They also have clothing, laundry services, and food for guests. <!-- Source: https://805streetoutreach.org/about-us -->
 
 The [**40 Prado Homeless Services Center**](Directory.md#40-Prado) in SLO city has shower facilities that it makes available to both its overnight and its day guests. <!-- e.g. https://capslo.org/40-prado-warming-center/ -->
-You do not have to be a resident there to use the showers. <!-- SOURCE NEEDED (issue #64) -->
+You do not have to be a resident there to use the showers. <!-- Source: https://capslo.org/safe-parking/ -->
 
 The [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) offers hot showers five evenings a week (M–F 4–5:30pm) to anyone in need at both their Atascadero and their Paso Robles locations. <!-- Sources: https://www.echoshelter.org/atascadero and https://www.echoshelter.org/pasorobles -->
 They give you toiletries, and they also have clothing, shoes, blankets, and sleeping bags. <!-- Sources: https://www.echoshelter.org/atascadero and https://www.echoshelter.org/pasorobles -->
@@ -1732,7 +1733,7 @@ and its [**Homeless Outreach Full Service Partnership**](Directory.md#Homeless-O
 offer mental health evaluation & treatment, including programs specifically for homeless people.
 
 The [**Healthcare for the Homeless Program**](Directory.md#HCHP) at [**CAPSLO**](Directory.md#CAPSLO)’s [**40 Prado Homeless Services Center**](Directory.md#40-Prado) includes mental health counseling and treatment. <!-- Source: https://nhchc.org/grantee-directory/community-health-centers-of-the-central-coast/ -->
-[**SLO Hub**](Directory.md#SLO-Hub) offers weekly mental health therapy sessions to its clients. <!-- SOURCE NEEDED (https://capslo.org/slo-hub/ mentions therapists, but nothing about weekly sessions) -->
+[**SLO Hub**](Directory.md#SLO-Hub) offers mental health therapy sessions to its clients. <!-- Source: https://capslo.org/slo-hub/ -->
 
 People aged 60 and older who are experiencing sadness, frustration, lack of motivation, anxiety, or loneliness can participate in a free coaching program called “PEARLS” that teaches skills to improve life quality. <!-- Source: flyer posted at SLO Library -->
 This program is offered through the Coast Caregiver Resource Center: [ccrc@sbch.org](mailto:ccrc@sbch.org) or [805-569-8950](tel:+1-805-569-8950). <!-- Source: flyer posted at SLO Library -->
@@ -2342,7 +2343,7 @@ If you are the victim of a violent crime, the [California Victim Compensation Bo
 If you are the victim of sexual assault or intimate partner violence, [**Lumina Alliance**](Directory.md#Lumina-Alliance) can help you advocate for your rights and can accompany you through the legal process. <!-- Sources: https://luminaalliance.org/advocacy-legal-services and https://luminaalliance.org/accompaniment -->
 
 [**CASA (Court Appointed Special Advocates)**](Directory.md#CASA) helps to advocate on behalf of abused or neglected children in the court system. <!-- Source: https://slocasa.org/ -->
-CASA advocates are court-appointed; you cannot request their services directly. <!-- SOURCE NEEDED -->
+CASA advocates are court-appointed; you cannot request their services directly. <!-- Source for “court-appointed”: https://slocasa.org/ ; SOURCE NEEDED for “cannot request” -->
 
 ### <a id="mediation">Mediation</a>
 
@@ -2515,7 +2516,7 @@ You can complete an application online, but you must then visit the California D
 There are also fees you typically must pay to obtain either a Real ID or a driver’s license that operates as a Real ID. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/identification-id-cards/ -->
 However, if you are homeless, you may be able to get a waiver for fees (a “no-fee ID card”), and you may be able to use the address of a homeless shelter or other homeless services agency as your California residency address. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/identification-id-cards/ -->
 This is true even if you are only temporarily homeless because you are fleeing domestic violence or a similar dangerous situation. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/identification-id-cards/ -->
-You can only get a simple Real ID (“California Identification Card”) with the no-fee method, not a driver’s license. <!-- SOURCE NEEDED -->
+You can only get a simple Real ID (“California Identification Card”) with the no-fee method, not a driver’s license. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/reduced-no-fee-id-card-program-information-for-organizations/ -->
 Homeless services providers like [**40 Prado Homeless Services Center**](Directory.md#40-Prado), the [**5Cities Homeless Coalition (5CHC)**](Directory.md#5CHC), or the [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) can help you with this process. <!-- SOURCE NEEDED -->
 
 If you have previously received a Real ID or California driver’s license, but you have lost the card and need to replace it, you can begin this process by visiting [dmv.ca.gov: “Driver’s License or ID Card Replacement”](https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/replace-your-driver-license-or-identification-dl-id-card/) or the California DMV office.
@@ -2529,12 +2530,12 @@ You will need to show valid identification (typically, a government-issued photo
 
 There is also a $34 fee. <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/forms-documents/fees/fee-schedule-effective-1-1-2024 -->
 However, if you are homeless, you can request an “Affidavit of Homeless Status for Fee Exempt Certified Copy of Birth Certificate.” <!-- Source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Assembly-Bill-(AB)-1733.aspx -->
-You need to sign this and you also need to get a signature from a “homeless services provider.” <!-- SOURCE NEEDED -->
+You need to sign this and you also need to get a signature from a “homeless services provider.” <!-- Source: https://www.cdph.ca.gov/documents/chsi/affidavit%20for%20free%20certified%20copy%20of%20birth%20certificate%20-%208-15.pdf -->
 This exempts you from having to pay the $34 fee. <!-- Source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Assembly-Bill-(AB)-1733.aspx -->
 Homeless services providers like [**40 Prado Homeless Services Center**](Directory.md#40-Prado), the [**5Cities Homeless Coalition (5CHC)**](Directory.md#5CHC), or the [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) can help you with this process. <!-- SOURCE NEEDED -->
 
 You can obtain a “certified copy” of a birth certificate for yourself or your child or other close relative. <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/vital-records-(births,-deaths,-marriages)/birth-certificates -->
-A certified copy allows you to establish your identity. <!-- SOURCE NEEDED -->
+A certified copy allows you to establish your identity. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/real-id/real-id-checklist/ -->
 Otherwise you can obtain an “informational” copy, which is not valid for establishing identity. <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/vital-records-(births,-deaths,-marriages)/birth-certificates -->
 Try to learn ahead of time whether you need a certified copy, and, if so, ask for one specifically when you order your copy.
 
@@ -2643,7 +2644,7 @@ If your passport is lost or stolen, follow these steps to get a new one:
 1. **Report it immediately:**
   Report your passport lost or stolen as soon as possible. <!-- Source: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html -->
   This protects you from identity theft. <!-- Source: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html -->
-  You can report [online using Form DS-64](https://pptform.state.gov/), by calling [877-487-2778](tel:+1-877-487-2778) (TTY [888-874-7793](tel:+1-888-874-7793)), or in person when you apply for a replacement. <!-- SOURCE NEEDED (https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html does not include phone as option here) -->
+  You can report [online using Form DS-64](https://pptform.state.gov/), by calling [877-487-2778](tel:+1-877-487-2778) (TTY [888-874-7793](tel:+1-888-874-7793)), or in person when you apply for a replacement. <!-- Source: https://eforms.state.gov/Forms/ds64_pdf.pdf -->
   Note that if you report your passport lost or stolen, you can no longer use it for travel even if you find it later. <!-- Source: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html -->
 
 1. **Apply for a replacement:**
@@ -2748,12 +2749,13 @@ Here are some General Delivery zip codes for SLO County:
 For example, San Luis Obispo has two post offices, but General Delivery is handled at the main location on Dalidio Dr. <!-- SOURCE NEEDED -->
 To confirm which location handles General Delivery in your area, call [800-275-8777](tel:+1-800-275-8777) and request “Customer Service,” or use the [USPS ZIP Code lookup tool](https://tools.usps.com/zip-code-lookup.htm) by entering “General Delivery” as the address line.
 
-You should speak beforehand with the postmaster at the post office where you want to receive general delivery mail. <!-- SOURCE NEEDED -->
+You should speak beforehand with the postmaster at the post office where you want to receive general delivery mail. <!-- Source: https://pe.usps.com/text/dmm300/508.htm -->
 The post office will hold general delivery mail for you for at least ten days. <!-- Source: https://faq.usps.com/s/article/What-is-General-Delivery -->
-You must have a valid photo ID to collect your mail at the post office. <!-- SOURCE NEEDED -->
+Bring a valid photo ID when you collect your mail. <!-- Source: https://pe.usps.com/text/dmm300/508.htm -->
+The post office can refuse to give you your mail if you do not have suitable ID. <!-- Source: https://pe.usps.com/text/dmm300/508.htm -->
 This service is free. <!-- Source: https://faq.usps.com/s/article/What-is-General-Delivery -->
-However, this is not a long-term solution; it is meant for temporary use (for instance by travelers passing through town). <!-- SOURCE NEEDED -->
-The post office may stop accepting general delivery mail for you if you try to use this method for a long time or if you get too much mail. <!-- SOurce: https://faq.usps.com/s/article/What-is-General-Delivery -->
+However, this is not a long-term solution; it is meant for temporary use (for instance by travelers passing through town). <!-- Source: https://pe.usps.com/text/dmm300/508.htm -->
+The post office may stop accepting general delivery mail for you if you try to use this method for a long time or if you get too much mail. <!-- Source: https://faq.usps.com/s/article/What-is-General-Delivery -->
 
 <!-- Other options to investigate:
    1. **Faith-Based and Community Mail Services**
@@ -2892,13 +2894,13 @@ Grants can be for needs like education, housing, transportation, job preparation
 You must be aged 18–30 to qualify for a grant. <!-- Source: https://www.auntieisabellfoundation.org/grant -->
 You can apply for grants or loans by completing a form on their website. <!-- Source: https://www.auntieisabellfoundation.org/grant -->
 
-The [**Society of St. Vincent de Paul**](Directory.md#Society-of-St-Vincent-de-Paul) can help with an emergency such as a threatened utility cut-off or a housing eviction notice, or a job-threatening transportation issue. <!-- SOURCE NEEDED -->
-They may also be able to help you with a rental deposit. <!-- SOURCE NEEDED -->
+The [**Society of St. Vincent de Paul**](Directory.md#Society-of-St-Vincent-de-Paul) can help with an emergency such as a threatened utility cut-off or a housing eviction notice, or a job-threatening transportation issue. <!-- Source: https://fpcslo.org/assistance -->
+They may also be able to help you with a rental deposit. <!-- Source: https://fpcslo.org/assistance -->
 
 [**Salvation Army**](Directory.md#Salvation-Army) provides some rent and utility assistance, when funds are available, from its Arroyo Grande service center. <!-- https://www.salvationarmyusa.org/location-finder/?services=7-c0a3f2d8bf-lz3kps and https://arroyogrande.salvationarmy.org/ -->
 Call to make an appointment.
 
-[**Loaves & Fishes (Paso Robles)**](Directory.md#Loaves-and-Fishes-Paso-Robles) can help people of limited means with groceries and other services. <!-- SOURCE NEEDED -->
+[**Loaves & Fishes (Paso Robles)**](Directory.md#Loaves-and-Fishes-Paso-Robles) gives groceries and other help to low-income people who live in housing. <!-- Source: https://loavesandfishespaso.org/ -->
 Use the [contact form](https://loavesandfishespaso.org/contact/) on their website to request an appointment.
 
 The [**Los Osos Cares**](Directory.md#Los-Osos-Cares) Resource Center can give immediate needs assistance to people in Los Osos, Morro Bay, and Cayucos. <!-- Source: https://www.losososcares.com/ however SOURCE NEEDED in the sense that "immediate needs assistance" is vague and it's unclear if it really applies to this section; "Los Osos, Morro Bay, and Cayucos" confirmed by "Barbara" via feedback form on 10 Jan 2026 -->
@@ -2941,7 +2943,7 @@ You typically cannot apply directly to this program but must be referred to it b
 
 Womenade groups buy goods for and pay bills for people in need.
 [**Womenade SLO**](Directory.md#Womenade-SLO) helps people in the city of SLO; [**Womenade South County**](Directory.md#Womenade-SSC) helps people in the Five Cities area and nearby; [Womenade Estero Bay](https://www.losososcares.com/programs#comp-kadleziz) helps people in the Los Osos area.
-You cannot apply directly for help from Womenade, but you must apply through another service provider (a “referring agent”). <!-- SOURCE NEEDED for WEB & WSC; for WSLO, https://www.womenadeslo.org/contact alludes to this -->
+You cannot apply directly for help from Womenade, but you must apply through another service provider (a “referring agent”). <!-- Sources: https://www.womenadeslo.org/referring-agents (WSLO) and https://www.losososcares.com/programs (WEB) ; SOURCE NEEDED for WSC -->
 
 [**Jewish Family Services**](Directory.md#Jewish-Family-Services) has a micro-grant program for people who need one-time emergency financial assistance of $200 or less for needs like rent assistance, vehicle needs, transportation, or food. <!-- Source: https://www.jccslo.com/case-worker-request.html -->
 You cannot apply for this yourself, but must have a case worker apply on your behalf. <!-- Source: https://www.jccslo.com/case-worker-request.html -->
@@ -3036,8 +3038,8 @@ The Social Security Administration operates several programs, including:
 - **Social Security Disability Insurance** (SSDI) — monthly payments from the government to people who cannot work because they are disabled, and who paid into the social security system while they were working
 - **Supplemental Security Income** (SSI) — monthly payments from the government to disabled people and to seniors with limited means
 
-Homeless people have the same rights as anyone else to apply for these payments. <!-- SOURCE NEEDED -->
-You do not have to have a permanent address to receive benefits. <!-- SOURCE NEEDED -->
+Homeless people have the same rights as anyone else to apply for these payments. <!-- Source for SSI: https://www.ssa.gov/pubs/EN-05-11015.pdf ; SOURCE NEEDED for Social Security and SSDI -->
+You do not have to have a permanent address to receive benefits. <!-- Source for SSI: https://www.ssa.gov/pubs/EN-05-11015.pdf ; SOURCE NEEDED for Social Security and SSDI -->
 
 You may be entitled to certain benefits even if you did not pay into the social security system, if your spouse or ex-spouse did.
 You may need to appear at the Social Security Administration office in person to apply for such spousal or survivors benefits. <!-- SOURCE NEEDED -->
@@ -4187,11 +4189,11 @@ The SLO craigslist website has [a “free stuff” section](https://slo.craigsli
 Their SLO city store also has a [ReMaker Space](https://habitatslo.org/remaker-space/) where you can build and repair things (if you want to use their power tools, you must take a five-hour safety class first). <!-- Source: https://habitatslo.org/remaker-space/ -->
 
 [SLO MakerSpace](https://www.slomakerspace.com/) can give you access to a variety of tools–everything from basic hand tools to laser cutters and 3D printers.
-You can get a free “partner pass” membership to SLO MakerSpace through [**SLO County Public Libraries**](Directory.md#SLO-County-Public-Libraries). <!-- Source: https://www.slomakerspace.com/get-making -->
-This allows you to access some tools during some operating hours. <!-- Source: https://www.slomakerspace.com/get-making -->
-To access their full set of tools always, you may need to pay for a full membership. <!-- Source: https://www.slomakerspace.com/get-making -->
-You will also need to attend a general orientation. <!-- Source: https://www.slomakerspace.com/get-making -->
-Some advanced tools also require that you take tool-specific orientation classes before you can use them, and some of those cost money. <!-- Source: https://www.slomakerspace.com/get-making -->
+You can get a free “partner pass” membership to SLO MakerSpace through [**SLO County Public Libraries**](Directory.md#SLO-County-Public-Libraries). <!-- Sources: https://catalog.slolibrary.org/Union/Search?view=list&lookfor=makerspace&searchIndex=Keyword&searchSource=local (free access for library card holders) and https://www.slomakerspace.com/ (“Partner Pass”) -->
+This allows you to access some tools during some operating hours. <!-- SOURCE NEEDED (https://www.slomakerspace.com/get-making was the source, but that page no longer exists) -->
+To access their full set of tools always, you may need to pay for a full membership. <!-- Source: https://www.slomakerspace.com/ -->
+You will also need to attend a general orientation. <!-- Source: https://www.slomakerspace.com/ -->
+Some advanced tools also require that you take tool-specific orientation classes before you can use them, and some of those cost money. <!-- Source: https://www.slomakerspace.com/ ; SOURCE NEEDED for the cost -->
 
 -----
 
