@@ -769,7 +769,6 @@
    - operates [**Medically Fragile Homeless Program**](#Medically-Fragile-Homeless-Program)
    - operates [**Parent Connection of SLO County**](#Parent-Connection-of-SLO-County)
    - operates [**The Link Family Resource Center**](#Link-Family-Resource-Center) (Atascadero and Paso Robles locations)
-   - partner in [**SLO County UndocuSupport**](#SLO-County-UndocuSupport)
 
 ## <a id="The-Center">The Center for Health & Prevention</a>
 
@@ -1016,7 +1015,6 @@
    - operates [**Supportive Services for Veteran Families**](#Supportive-Services-for-Veteran-Families)
    - operates “Teen Wellness”
    - partner in [**SLO Hub**](#SLO-Hub)
-   - partner in [**SLO County UndocuSupport**](#SLO-County-UndocuSupport)
    - entry-point for the [**Coordinated Entry System (CES)**](#CES)
    - entry-point for [**Enhanced Care Management**](#Enhanced-Care-Management)
    - on board of “Emergency Food and Shelter Program”
@@ -1045,7 +1043,6 @@
 - **Phone:** [805-543-2323](tel:+1-805-543-2323) <!-- Source: https://www.cfsloco.org/ -->
 - **Email:** [info@cfsloco.org](mailto:info@cfsloco.org) <!-- Source: https://www.cfsloco.org/ -->
 <!-- Note: Hours of operation not publicly listed (as of December 2026); contact office directly for hours -->
-- Note: partner in [**SLO County UndocuSupport**](#SLO-County-UndocuSupport)
 
 ## <a id="CHC">Community Health Centers of the Central Coast</a>
 
@@ -3494,16 +3491,6 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Email:** [smallclaims@slolaf.org](mailto:smallclaims@slolaf.org)
 - **How to access:** make an appointment by following the instructions on [this page](https://www.slolaf.org/smallclaims)
 
-## <a id="SLO-County-UndocuSupport">SLO County UndocuSupport</a>
-
-- **Website:** [sloundocusupport.org](https://www.sloundocusupport.org/)
-- **Location:** <a href="#" class="map-link" data-lat="35.279892" data-lon="-120.660341" data-zoom="17" data-label="SLO County Undocusupport">981 Marsh St., SLO</a>
-- **Phone:**
-   - [805-543-5451](tel:+1-805-543-5451)
-   - [805-549-8989](tel:+1-805-549-8989) (hotline)
-- **Email:** [UndocuSupport@cfsloco.org](mailto:UndocuSupport@cfsloco.org)
-- **Hours:** W 1–4:15pm
-
 ## <a id="SLO-County-YMCA">SLO County YMCA</a>
 
 - **Website:** [ciymca.org/locations/san-luis-obispo-county-ymca](https://www.ciymca.org/locations/san-luis-obispo-county-ymca)
@@ -3904,10 +3891,6 @@ If you see one listed here that is no longer in service, please use the feedback
 - **Location:** <a href="#" class="map-link" data-lat="35.274187" data-lon="-120.647553" data-zoom="17" data-label="U.C. Cooperative Extension">2156 Sierra Way #C, SLO</a> <!-- Source: https://ucanr.edu/county/county-san-luis-obispo -->
 - **Phone:** [805-781-5940](tel:+1-805-781-5940) <!-- Source: https://ucanr.edu/county/county-san-luis-obispo -->
 - Note: Research-based educational programs including Master Gardener Program, Master Food Preserver Program, Forest Stewardship Workshops, agriculture, and horticulture; cost varies by program
-
-## UndocuSupport
-
-> *See [**SLO County UndocuSupport**](#SLO-County-UndocuSupport)*
 
 ## <a id="UCC-Pop-Up-Shop">UCC Pop-Up Shop</a>
 
