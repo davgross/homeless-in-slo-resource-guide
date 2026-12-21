@@ -106,7 +106,7 @@ Si desea sugerir correcciones o mejoras, o unirse al equipo de desarrollo de Viv
    <tr><td><a href="tel:+1-800-541-3211">800-541-3211</a></td><td>Línea de ayuda 24/7 de Alcohólicos Anónimos de la Costa Central</td></tr><!-- Source: https://www.sloaa.org/ -->
    <tr><td><a href="tel:+1-800-549-7730">800-549-7730</a></td><td>Línea de ayuda 24/7 de Narcóticos Anónimos de la Costa Central</td></tr><!-- Source: https://www.centralcoastna.org/ -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom: 0;">⇨ Cómo Encontrar Ayuda:</th></tr>
-   <tr><td><a href="tel:+1-211">211</a> o <a href="tel:+1-800-549-8989">800-549-8989</a></td><td>Lo conecta con ayuda experta, compasiva y confidencial de todo tipo; también puede enviar su código postal por mensaje de texto al <a href="sms:898211">898-211</a></td></tr><!-- Source: https://211slo.org/ --> <!-- Source: https://211ca.org/find-your-local-211/ --> <!-- Source: https://unitedwayslo.org/community-strengthening/211-helpline/ -->
+   <tr><td><a href="tel:+1-211">211</a> o <a href="tel:+1-800-549-8989">800-549-8989</a></td><td>Lo conecta con ayuda experta, compasiva y confidencial de todo tipo; también puede enviar su código postal por mensaje de texto al <a href="sms:898211">898-211</a></td></tr><!-- Sources: https://211slo.org/ and https://211ca.org/find-your-local-211/ and https://unitedwayslo.org/community-strengthening/211-helpline/ -->
   <tr><th colspan="2" style="text-align:left; padding-left:0; padding-bottom: 0;">⇨ Asistencia Legal y Protección al Consumidor:</th></tr>
    <tr><td><a href="tel:+1-714-571-5200">714-571-5200</a></td><td>Línea de Ayuda de Asistencia Legal Comunitaria del Sur de California para discriminación de vivienda, derechos de inquilinos y protección del consumidor</td></tr><!-- Source: https://www.communitylegalsocal.org/contact-us/ -->
    <tr><td><a href="tel:+1-800-399-4529">800-399-4529</a></td><td>Legal Aid Foundation de Los Angeles (LAFLA) para asistencia legal</td></tr><!-- Source: https://lafla.org/ -->
@@ -363,7 +363,7 @@ Envíe mensaje de texto “Add Me” al [805-295-1501](sms:+1-805-295-1501?&body
 Hay transporte programado disponible entre el centro de calefacción y Oceano, Grover Beach y Pismo Beach. <!-- Source: https://www.slocounty.ca.gov/departments/social-services/homeless-services-division -->
 <!-- True? You must have a valid ID. -->
 
-[**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) opera un centro de calefacción de diez camas en su ubicación de refugio de Paso Robles. <!-- SOURCE NEEDED -->
+[**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) opera un centro de calefacción de diez camas en su ubicación de refugio de Paso Robles. <!-- Source: https://www.echoshelter.org/pasorobles ; SOURCE NEEDED for the number of beds -->
 Opera entre las 6:00pm y 7:00am. Regístrese entre las 4:30pm y 5:30pm. <!-- Source: https://www.instagram.com/countyofslo/p/DRDll_MD2FV/ -->
 También le servirán una comida. <!-- Source: https://www.echoshelter.org/pasorobles -->
 No se permiten perros excepto perros de servicio en el centro de calefacción. <!-- Source: https://www.instagram.com/countyofslo/p/DRDll_MD2FV/ -->
@@ -380,11 +380,11 @@ Si está sin refugio y necesita un lugar para dormir esta noche, estas son algun
 
 El [**40 Prado Homeless Services Center**](Directory.md#40-Prado) tiene cien camas de refugio nocturno. <!-- Source: https://capslo.org/wp-content/uploads/2023/05/CAPSLO-40-Prado-Goes-Green-May-2023.pdf -->
 Muchas están reservadas para personas que se han registrado previamente con 40 Prado, pero un número limitado está disponible sin cita previa. <!-- SOURCE NEEDED (issue #51) -->
-Para obtener una cama, primero venga al sitio y complete el proceso de admisión. <!-- SOURCE NEEDED (issue #51) -->
-Después, cualquier día que necesite una cama de refugio nocturno, regístrese para asegurar una cama o para ser colocado en la lista de espera. <!-- SOURCE NEEDED (issue #51) -->
+Para obtener una cama, primero venga al sitio y complete el proceso de admisión. <!-- Source: https://capslo.org/40-prado-warming-center/ -->
+Después, cualquier día que necesite una cama de refugio nocturno, regístrese para asegurar una cama o para ser colocado en la lista de espera. <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
 Se da prioridad a los residentes del condado de SLO. <!-- SOURCE NEEDED (issue #51) -->
 Ofrecen comidas (desayuno, almuerzo y cena), duchas, lavandería, servicios de correo/teléfono, una clínica médica integrada (atención primaria y urgente cinco días a la semana con una farmacia en el lugar), camas de cuidado recuperativo y perreras para animales. <!-- Source: https://capslo.org/40-prado/ -->
-Para quedarse en el refugio, debe tener una identificación con foto válida y no debe ser un delincuente sexual registrado P.C. 290. <!-- SOURCE NEEDED (issue #51) -->
+Para quedarse en el refugio, debe tener una identificación con foto válida y no debe ser un delincuente sexual registrado P.C. 290. <!-- Source for the ID requirement: https://capslo.org/40-prado-warming-center/ ; SOURCE NEEDED for the P.C. 290 rule (issue #51) -->
 También debe poder cuidarse independientemente (bañarse, alimentarse, vestirse, etc.). <!-- SOURCE NEEDED (issue #51) -->
 
 El centro 40 Prado es el único refugio nocturno para personas sin hogar sin cita previa en el condado de SLO.
@@ -432,7 +432,7 @@ Su vehículo debe estar registrado y debe tener prueba de seguro. <!-- Source: h
 Debe participar en administración de casos. <!-- Source: https://capslo.org/safe-parking/ -->
 No debe ser un delincuente sexual registrado P.C. 290 para usar este servicio. <!-- SOURCE NEEDED (issue #51) -->
 Debes tener un vehículo para dormir que no sea un remolque. <!-- Source: email from Cecil Hale, 5 Jan. 2026 -->
-Los residentes del condado de SLO tienen prioridad. <!-- Source: https://friendsof40prado.org/safe-parking-program-expanded/ -->
+Los residentes del condado de SLO tienen prioridad. <!-- SOURCE NEEDED (https://friendsof40prado.org/safe-parking-program-expanded/ was the source, but that page no longer exists) -->
 Comuníquese con Sam Neal ([sneal@capslo.org](mailto:sneal@capslo.org), [805-459-1073](tel:+1-805-459-1073)) si tiene preguntas. <!-- Source: https://capslo.org/safe-parking/ -->
 
 Hay algunos lugares gratuitos y legales de “estacionamiento seguro” disponibles en el área de la ciudad de SLO a través del [**Programa Rotativo de Estacionamiento Seguro Nocturno**](Directory.md#Rotating-Overnight-Safe-Parking-Program).
@@ -446,10 +446,10 @@ No debe ser un delincuente sexual registrado P.C. 290 para participar.
 Los residentes del condado de SLO tienen prioridad.
 Debe participar en administración de casos.
 
-Puede acampar de noche legalmente en varios [**SLO County Parks**](Directory.md#SLO-County-Parks), pero por una tarifa (aproximadamente $25–50 por noche, más una tarifa de reserva de $10 y a veces también una tarifa por vehículo). <!-- SOURCE NEEDED -->
-Algunos parques tienen sitios de campamento en tienda y sitios de conexión para RV. <!-- SOURCE NEEDED -->
+Puede acampar de noche legalmente en varios [**SLO County Parks**](Directory.md#SLO-County-Parks), pero por una tarifa (aproximadamente $25–100 por noche, más una tarifa de reserva de $10–15 y a veces también una tarifa por vehículo). <!-- Source: https://www.slocounty.ca.gov/departments/administrative-office/forms-documents/county-fees-and-fee-schedules/county-schedule-a-fees-(effective-1-1-2026-to-12-31-2026)/parks-recreation-regional-parks -->
+Algunos parques tienen sitios de campamento en tienda y sitios de conexión para RV. <!-- Source: https://slocountyparks.com/camp/ -->
 Ninguno tiene estaciones de descarga. <!-- SOURCE NEEDED -->
-Todos tienen baños, algunos también tienen duchas que funcionan con monedas. <!-- SOURCE NEEDED -->
+Todos tienen baños, algunos también tienen duchas que funcionan con monedas. <!-- Source for the showers: https://slocountyparks.com/camp/ ; SOURCE NEEDED for the restrooms -->
 Las estadías están limitadas a 15 días consecutivos en cualquier período de 30 días durante el verano, o un máximo de 30 días en cualquier período de 60 días durante el invierno, y a un máximo de 60 días en cualquier período de 12 meses. <!-- Source: https://library.municode.com/ca/san_luis_obispo_county/codes/county_code?nodeId=TIT11PARE_CH11.04ALCOPAFAEXNALA_11.04.090CA -->
 
 Hay varios parques de RV en el condado de SLO, incluyendo sitios de campamento a corto plazo (que van de $52 a $104 por noche más tarifa de reserva) y parques de RV a largo plazo ($600–$750/mes).
@@ -504,7 +504,7 @@ Si lo aceptan en este refugio, puede quedarse hasta 90 días mientras busca vivi
 El [**CalWORKs Homeless Assistance Program**](Directory.md#CalWORKs) puede pagar un depósito de seguridad único y/o el último mes de renta y/o depósito de servicios públicos para familias sin hogar o que recibieron un aviso para pagar la renta o desocupar en su hogar de alquiler actual. <!-- Source: https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/homeless-assistance -->
 Para calificar debe cumplir con los requisitos de elegibilidad de CalWORKs y tener menos de $100 en activos líquidos. <!-- Source: https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/homeless-assistance -->
 
-Si es miembro de Medi-Cal ([**CenCal Health**](Directory.md#CenCal)), se encuentra sin hogar o en riesgo de quedarse sin hogar y necesita una vivienda estable por motivos de salud, podría calificar para los beneficios de CalAIM de Medi-Cal, que incluyen servicios de vivienda: [**Administración de la Atención Mejorada**](Directory.md#Enhanced-Care-Management) y “Apoyos Comunitarios.” <!-- Source: https://www.cencalhealth.org/members/enhanced-care-management/ --> <!-- Source: https://www.cencalhealth.org/members/community-supports/ -->
+Si es miembro de Medi-Cal ([**CenCal Health**](Directory.md#CenCal)), se encuentra sin hogar o en riesgo de quedarse sin hogar y necesita una vivienda estable por motivos de salud, podría calificar para los beneficios de CalAIM de Medi-Cal, que incluyen servicios de vivienda: [**Administración de la Atención Mejorada**](Directory.md#Enhanced-Care-Management) y “Apoyos Comunitarios.” <!-- Sources: https://www.cencalhealth.org/members/enhanced-care-management/ and https://www.cencalhealth.org/members/community-supports/ -->
 Para saber si califica para estos servicios y solicitarlos, llame al número de servicios para miembros de CenCal o pídale a su médico de cabecera u otro proveedor de servicios sociales que lo remita al programa Administración de la Atención Mejorada de CenCal. <!-- Source: https://cdss.ca.gov/inforesources/cdss-programs/enhanced-care-management-and-community-supports-referral-pathways -->
 Si califica, CenCal le asignará un administrador de casos que le ayudará a obtener los servicios de vivienda que necesita. <!-- Source: https://www.cencalhealth.org/members/enhanced-care-management/ -->
 Estos servicios pueden incluir ayuda financiera única para pagar depósitos de garantía, servicios públicos, alquiler y artículos esenciales para el hogar; ayuda para encontrar vivienda y negociar con los propietarios; y ayuda para pagar el alquiler. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2025/08/25-165_Universal-CS-Referral-Form_R4_Fillable_082025_tagged.pdf -->
@@ -519,14 +519,15 @@ Tienen duchas en el lugar. <!-- Source: https://5chc.org/programs/temporary-emer
 Aceptan perros vacunados y bien portados. <!-- Source: https://5chc.org/sites/default/files/2023-04/Cabins%20for%20Change%20FAQ%20v4%20041923_0.pdf -->
 No admitirán a delincuentes sexuales registrados P.C. 290. <!-- Source: https://5chc.org/sites/default/files/2023-04/Cabins%20for%20Change%20FAQ%20v4%20041923_0.pdf -->
 Generalmente tienen una larga lista de espera. <!-- SOURCE NEEDED -->
-Solicite a través de [**5Cities Homeless Coalition**](Directory.md#5CHC) para entrar en la lista de espera. <!-- SOURCE NEEDED -->
+Solicite a través de [**5Cities Homeless Coalition**](Directory.md#5CHC) para entrar en la lista de espera. <!-- Source: https://5chc.org/programs/temporary-emergency-housing-in-grover-beach -->
 
 [**Housing Authority of SLO (HASLO)**](Directory.md#HASLO) opera varias propiedades de vivienda asequible en el condado de SLO.
 Típicamente en estos proyectos, los residentes pagan parte de la renta, mientras que el resto de la renta se paga por ellos mediante subsidios o vales. <!-- Source: https://www.haslo.org/housing-options-copy -->
-Para calificar para rentar una de estas unidades de vivienda, debe tener ingresos suficientes para pagar su parte de la renta, pero no debe tener tantos ingresos como para poder pagar vivienda no subsidiada. <!-- SOURCE NEEDED -->
-Típicamente esto significa hogares que ganan menos del 30% del ingreso medio del área. <!-- SOURCE NEEDED -->
+Para calificar para rentar una de estas unidades de vivienda, debe tener ingresos suficientes para pagar su parte de la renta, pero no debe tener tantos ingresos como para poder pagar vivienda no subsidiada. <!-- Source: https://www.haslo.org/housing-options-copy -->
+El límite de ingresos es diferente en cada propiedad. <!-- Source: https://www.haslo.org/ -->
+Por ejemplo, en una propiedad los ingresos de su hogar no deben ser más del 50% o 60% del ingreso medio del área. <!-- Source: https://www.haslo.org/ -->
 Se da preferencia a residentes del condado de SLO y a veteranos. <!-- SOURCE NEEDED -->
-Algunas viviendas están restringidas a personas mayores (edad 62 y mayor). <!-- SOURCE NEEDED -->
+Algunas viviendas están restringidas a personas mayores (por ejemplo, de 55 años o más). <!-- Source: https://www.haslo.org/ -->
 Necesita proporcionar prueba de ingresos y su historial de alquiler previo. <!-- SOURCE NEEDED -->
 La mayoría de estas unidades de vivienda tienen listas de espera, y solo algunas de ellas aceptan nuevas solicitudes en cualquier momento. <!-- Source: https://www.haslo.org/housing-options-copy -->
 
@@ -549,10 +550,10 @@ El programa [**HomeShare SLO**](Directory.md#HomeShare-SLO) conecta a propietari
 -->
 
 [**Restorative Partners**](Directory.md#Restorative-Partners) opera un [programa de vivienda](https://restorativepartners.org/housing/) con múltiples programas de vivienda de transición para hombres, mujeres y familias en varias ubicaciones del condado de SLO. <!-- Source: https://restorativepartners.org/housing/ -->
-Estos programas son para personas en recuperación de adicción y personas en transición de encarcelamiento. <!-- SOURCE NEEDED -->
-Algunos son específicos para mujeres con niños. <!-- SOURCE NEEDED -->
-Junto con vivienda, los residentes obtienen ayuda con apoyo de empleo, alfabetización financiera, habilidades para la vida, recuperación de adicción y ayuda para encontrar vivienda permanente. <!-- SOURCE NEEDED -->
-Hay una lista de espera. <!-- SOURCE NEEDED -->
+Estos programas son para personas en recuperación de adicción y personas en transición de encarcelamiento. <!-- Source: https://restorativepartners.org/housing/ -->
+Algunos son específicos para mujeres con niños. <!-- Source: https://restorativepartners.org/housing/ -->
+Junto con vivienda, los residentes obtienen ayuda con apoyo de empleo, alfabetización financiera, habilidades para la vida, recuperación de adicción y ayuda para encontrar vivienda permanente. <!-- Source: https://restorativepartners.org/housing/ -->
+Hay una lista de espera. <!-- Source: https://restorativepartners.org/housing/ -->
 
 [**Salvation Army**](Directory.md#Salvation-Army) tiene un “Rapid Rehousing Program” (programa de reubicación rápida) que ayuda a las personas a encontrar y calificar para vivienda a largo plazo. <!-- Source: https://caringmagazine.org/how-the-salvation-army-in-san-luis-obispo-is-reaching-unhoused-people-street-level-program/ -->
 Comuníquese con Hattie Davis ([hattie.davis@usw.salvationarmy.org](mailto:hattie.davis@usw.salvationarmy.org)) para detalles. <!-- SOURCE NEEDED (issue #60) -->
@@ -650,18 +651,18 @@ o solicite ayuda de [**SLO County Veterans Services**](Directory.md#Veterans-Ser
 
 [**La Agencia de Salud del Condado de San Luis Obispo (SLOHA)**](Directory.md#SLO-County-Behavioral-Health) tiene contratos con entornos de vida sobria en todo el condado de SLO (desde Oceano hasta Paso Robles) a tarifas de $35–55 por día. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/drug-alcohol-services-residential-programs -->
 Estas instalaciones aceptan Medi-Cal y ofrecen tarifas de escala móvil según la capacidad de pago. <!-- SOURCE NEEDED -->
-Visite [**SLOHA — Servicios de Drogas y Alcohol**](Directory.md#SLO-County-Drug-and-Alcohol-Services) o comuníquese con la línea de acceso de Salud & Bienestar al [800-838-1381](tel:+1-800-838-1381) para referencias. <!-- SOURCE NEEDED -->
+Visite [**SLOHA — Servicios de Drogas y Alcohol**](Directory.md#SLO-County-Drug-and-Alcohol-Services) o comuníquese con la línea de acceso de Salud & Bienestar al [800-838-1381](tel:+1-800-838-1381) para referencias. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/drug-alcohol-services-residential-programs -->
 
 Aquí hay algunas opciones de tratamiento residencial en el condado de SLO:
 <!-- Note: “Sober Living West” is sometimes advertised as a SLO option, but it’s in Playa Del Rey, and besides does not accept insurance apparently -->
 <!-- Note: Restorative Partners runs some sober living homes in the area, but these are specifically designed for people reentering society from jail/prison custody -->
 
-- [**Captive Hearts**](Directory.md#Captive-Hearts) (Grover Beach) solo para mujeres <!-- SOURCE NEEDED -->
-- [**Casa Solana**](Directory.md#Casa-Solana) (Grover Beach) solo para mujeres. También conocida como “Sunshine House.” <!-- SOURCE NEEDED -->
+- [**Captive Hearts**](Directory.md#Captive-Hearts) (Grover Beach) solo para mujeres <!-- Source: https://www.captivehearts.org/our-program -->
+- [**Casa Solana**](Directory.md#Casa-Solana) (Grover Beach) solo para mujeres. También conocida como “Sunshine House.” <!-- Source: https://www.casasolanainc.org/ ; SOURCE NEEDED for the name “Sunshine House” -->
 - [**Gryphon Society**](Directory.md#Gryphon-Society) (Grover Beach) solo para hombres <!-- SOURCE NEEDED -->
 - [**Discipleship Home**](Directory.md#Discipleship-Home) (Oceano) solo para hombres <!-- SOURCE NEEDED -->
 - [**Gryphon Society**](Directory.md#Gryphon-Society) (SLO) solo para mujeres <!-- SOURCE NEEDED -->
-- [**Middlehouse**](Directory.md#Middlehouse) (SLO) solo para hombres <!-- SOURCE NEEDED -->
+- [**Middlehouse**](Directory.md#Middlehouse) (SLO) solo para hombres <!-- Source: https://www.middlehouse.org/eligibility.php -->
 - [**Sun Street Centers**](Directory.md#Sun-Street-Centers) (SLO) solo para hombres <!-- SOURCE NEEDED -->
 
 -----
@@ -672,7 +673,7 @@ Aquí hay algunas opciones de tratamiento residencial en el condado de SLO:
 
 Si necesita guardar de forma segura una pequeña cantidad de pertenencias por unas horas o durante la noche, tiene algunas opciones:
 
-El [**40 Prado Homeless Services Center**](Directory.md#40-Prado) tiene casilleros de almacenamiento disponibles <!-- Source: https://friendsof40prado.org/about/ --> para personas que completan la admisión para servicios diurnos allí. <!-- SOURCE NEEDED (issue #40) -->
+El [**40 Prado Homeless Services Center**](Directory.md#40-Prado) tiene casilleros de almacenamiento disponibles <!-- SOURCE NEEDED (https://friendsof40prado.org/about/ was the source, but that page no longer exists) --> para personas que completan la admisión para servicios diurnos allí. <!-- Source: https://capslo.org/safe-parking/ -->
 Debe proporcionar su propio candado. <!-- SOURCE NEEDED (issue #40) -->
 
 El servicio comercial [Bounce](https://bounce.com/) se asocia con múltiples ubicaciones (en el condado de SLO, generalmente son tiendas UPS) para ofrecer almacenamiento de equipaje a corto plazo que generalmente cuesta alrededor de $7 por día o $20–80 por mes (dependiendo del peso y tamaño).
@@ -1370,7 +1371,7 @@ Operan llueva o haga sol todo el año incluyendo días festivos. <!-- Source: pe
 También tienen ropa, servicios de lavandería y comida para los huéspedes. <!-- Source: https://805streetoutreach.org/about-us -->
 
 El [**40 Prado Homeless Services Center**](Directory.md#40-Prado) en la ciudad de SLO tiene instalaciones de duchas que pone a disposición tanto de sus huéspedes que se quedan por la noche como de sus huéspedes de día. <!-- e.g. https://capslo.org/40-prado-warming-center/ -->
-No tiene que ser residente allí para usar las duchas. <!-- SOURCE NEEDED (issue #64) -->
+No tiene que ser residente allí para usar las duchas. <!-- Source: https://capslo.org/safe-parking/ -->
 
 La [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) ofrece duchas calientes cinco tardes por semana (L–V 4–5:30pm) a cualquier persona que lo necesite en sus ubicaciones de Atascadero y Paso Robles. <!-- Sources: https://www.echoshelter.org/atascadero and https://www.echoshelter.org/pasorobles -->
 Le dan artículos de tocador, y también tienen ropa, zapatos, cobijas y sacos de dormir. <!-- Sources: https://www.echoshelter.org/atascadero and https://www.echoshelter.org/pasorobles -->
@@ -1732,7 +1733,7 @@ y su [**Homeless Outreach Full Service Partnership**](Directory.md#Homeless-Outr
 ofrecen evaluación y tratamiento de salud mental, incluyendo programas específicamente para personas sin hogar.
 
 El [**Healthcare for the Homeless Program**](Directory.md#HCHP) en el [**40 Prado Homeless Services Center**](Directory.md#40-Prado) de [**CAPSLO**](Directory.md#CAPSLO) incluye asesoramiento y tratamiento de salud mental. <!-- Source: https://nhchc.org/grantee-directory/community-health-centers-of-the-central-coast/ -->
-[**SLO Hub**](Directory.md#SLO-Hub) ofrece sesiones semanales de terapia de salud mental a sus clientes. <!-- SOURCE NEEDED (https://capslo.org/slo-hub/ mentions therapists, but nothing about weekly sessions) -->
+[**SLO Hub**](Directory.md#SLO-Hub) ofrece sesiones de terapia de salud mental a sus clientes. <!-- Source: https://capslo.org/slo-hub/ -->
 
 Las personas de 60 años o más que experimentan tristeza, frustración, falta de motivación, ansiedad o soledad pueden participar en un programa gratuito de coaching llamado “PEARLS,” que enseña habilidades para mejorar su calidad de vida. <!-- Source: flyer posted at SLO Library -->
 Este programa se ofrece a través del Centro de Recursos para Cuidadores de la Costa: [ccrc@sbch.org](mailto:ccrc@sbch.org) o [805-569-8950](tel:+1-805-569-8950). <!-- Source: flyer posted at SLO Library -->
@@ -2342,7 +2343,7 @@ Si es víctima de un crimen violento, la [California Victim Compensation Board](
 Si es víctima de asalto sexual o violencia de pareja íntima, [**Lumina Alliance**](Directory.md#Lumina-Alliance) puede ayudarle a abogar por sus derechos y puede acompañarle a través del proceso legal. <!-- Sources: https://luminaalliance.org/advocacy-legal-services and https://luminaalliance.org/accompaniment -->
 
 [**CASA (Court Appointed Special Advocates)**](Directory.md#CASA) ayuda a abogar en nombre de niños abusados o descuidados en el sistema judicial. <!-- Source: https://slocasa.org/ -->
-Los defensores de CASA son designados por la corte; no puede solicitar sus servicios directamente. <!-- SOURCE NEEDED -->
+Los defensores de CASA son designados por la corte; no puede solicitar sus servicios directamente. <!-- Source for “court-appointed”: https://slocasa.org/ ; SOURCE NEEDED for “cannot request” -->
 
 ### <a id="mediation">Mediación</a>
 
@@ -2515,7 +2516,7 @@ Puede completar una solicitud en línea, pero luego debe visitar la oficina del 
 También hay tarifas que típicamente debe pagar para obtener ya sea una Real ID o una licencia de conducir que opera como una Real ID. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/identification-id-cards/ -->
 Sin embargo, si está sin hogar, puede obtener una exención de tarifas (una “tarjeta de identificación sin costo”), y puede usar la dirección de un refugio para personas sin hogar u otra agencia de servicios para personas sin hogar como su dirección de residencia de California. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/identification-id-cards/ -->
 Esto es cierto incluso si solo está temporalmente sin hogar porque está huyendo de violencia doméstica o una situación peligrosa similar. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/identification-id-cards/ -->
-Solo puede obtener una Real ID simple (“Tarjeta de Identificación de California”) con el método sin costo, no una licencia de conducir. <!-- SOURCE NEEDED -->
+Solo puede obtener una Real ID simple (“Tarjeta de Identificación de California”) con el método sin costo, no una licencia de conducir. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/reduced-no-fee-id-card-program-information-for-organizations/ -->
 Proveedores de servicios para personas sin hogar como [**40 Prado Homeless Services Center**](Directory.md#40-Prado), la [**5Cities Homeless Coalition (5CHC)**](Directory.md#5CHC) o la [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) pueden ayudarle con este proceso. <!-- SOURCE NEEDED -->
 
 Si ha recibido previamente una Real ID o licencia de conducir de California, pero ha perdido la tarjeta y necesita reemplazarla, puede comenzar este proceso visitando [dmv.ca.gov: “Driver’s License or ID Card Replacement”](https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/replace-your-driver-license-or-identification-dl-id-card/) o la oficina del DMV de California.
@@ -2529,12 +2530,12 @@ Necesitará mostrar identificación válida (típicamente, una identificación c
 
 También hay una tarifa de $34. <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/forms-documents/fees/fee-schedule-effective-1-1-2024 -->
 Sin embargo, si está sin hogar, puede solicitar una “Declaración Jurada de Estado de Persona Sin Hogar para Copia Certificada de Certificado de Nacimiento Exenta de Tarifa”. <!-- Source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Assembly-Bill-(AB)-1733.aspx -->
-Necesita firmar esto y también necesita obtener una firma de un “proveedor de servicios para personas sin hogar”. <!-- SOURCE NEEDED -->
+Necesita firmar esto y también necesita obtener una firma de un “proveedor de servicios para personas sin hogar”. <!-- Source: https://www.cdph.ca.gov/documents/chsi/affidavit%20for%20free%20certified%20copy%20of%20birth%20certificate%20-%208-15.pdf -->
 Esto lo exime de tener que pagar la tarifa de $34. <!-- Source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Assembly-Bill-(AB)-1733.aspx -->
 Proveedores de servicios para personas sin hogar como [**40 Prado Homeless Services Center**](Directory.md#40-Prado), la [**5Cities Homeless Coalition (5CHC)**](Directory.md#5CHC) o la [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) pueden ayudarle con este proceso. <!-- SOURCE NEEDED -->
 
 Puede obtener una “copia certificada” de un certificado de nacimiento para usted mismo o su hijo u otro pariente cercano. <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/vital-records-(births,-deaths,-marriages)/birth-certificates -->
-Una copia certificada le permite establecer su identidad. <!-- SOURCE NEEDED -->
+Una copia certificada le permite establecer su identidad. <!-- Source: https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/real-id/real-id-checklist/ -->
 De lo contrario, puede obtener una copia “informativa”, que no es válida para establecer identidad. <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/vital-records-(births,-deaths,-marriages)/birth-certificates -->
 Trate de averiguar con anticipación si necesita una copia certificada, y, de ser así, pida una específicamente cuando ordene su copia.
 
@@ -2643,7 +2644,7 @@ Si su pasaporte está perdido o robado, siga estos pasos para obtener uno nuevo:
 1. **Repórtelo inmediatamente:**
   Reporte su pasaporte como perdido o robado tan pronto como sea posible. <!-- Source: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html -->
   Esto lo protege del robo de identidad. <!-- Source: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html -->
-  Puede reportarlo [en línea usando el Formulario DS-64](https://pptform.state.gov/), llamando al [877-487-2778](tel:+1-877-487-2778) (TTY [888-874-7793](tel:+1-888-874-7793)) o en persona cuando solicite un reemplazo. <!-- SOURCE NEEDED (https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html does not include phone as option here) -->
+  Puede reportarlo [en línea usando el Formulario DS-64](https://pptform.state.gov/), llamando al [877-487-2778](tel:+1-877-487-2778) (TTY [888-874-7793](tel:+1-888-874-7793)) o en persona cuando solicite un reemplazo. <!-- Source: https://eforms.state.gov/Forms/ds64_pdf.pdf -->
   Tenga en cuenta que si reporta su pasaporte como perdido o robado, ya no puede usarlo para viajar incluso si lo encuentra más tarde. <!-- Source: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html -->
 
 1. **Solicite un reemplazo:**
@@ -2748,11 +2749,12 @@ Aquí hay algunos códigos postales de Entrega General para el Condado de SLO:
 Por ejemplo, San Luis Obispo tiene dos oficinas de correos, pero la Entrega General se maneja en la ubicación principal en Dalidio Dr. <!-- SOURCE NEEDED -->
 Para confirmar qué ubicación maneja la Entrega General en su área, llame al [800-275-8777](tel:+1-800-275-8777) y solicite “Servicio al Cliente”, o use la [herramienta de búsqueda de códigos postales de USPS](https://tools.usps.com/zip-code-lookup.htm) ingresando “General Delivery” como la línea de dirección.
 
-Debe hablar con el administrador de correos en la oficina de correos donde quiere recibir correo de entrega general de antemano. <!-- SOURCE NEEDED -->
+Debe hablar con el administrador de correos en la oficina de correos donde quiere recibir correo de entrega general de antemano. <!-- Source: https://pe.usps.com/text/dmm300/508.htm -->
 La oficina de correos guardará correo de entrega general para usted por al menos diez días. <!-- Source: https://faq.usps.com/s/article/What-is-General-Delivery -->
-Debe tener una identificación con foto válida para recoger su correo en la oficina de correos. <!-- SOURCE NEEDED -->
+Lleve una identificación con foto válida cuando recoja su correo. <!-- Source: https://pe.usps.com/text/dmm300/508.htm -->
+La oficina de correos puede negarse a darle su correo si no tiene una identificación adecuada. <!-- Source: https://pe.usps.com/text/dmm300/508.htm -->
 Este servicio es gratuito. <!-- Source: https://faq.usps.com/s/article/What-is-General-Delivery -->
-Sin embargo, esto no es una solución a largo plazo; está destinado para uso temporal (por ejemplo por viajeros que pasan por la ciudad). <!-- SOURCE NEEDED -->
+Sin embargo, esto no es una solución a largo plazo; está destinado para uso temporal (por ejemplo por viajeros que pasan por la ciudad). <!-- Source: https://pe.usps.com/text/dmm300/508.htm -->
 La oficina de correos puede dejar de aceptar correo de entrega general para usted si intenta usar este método por mucho tiempo o si recibe demasiado correo. <!-- Source: https://faq.usps.com/s/article/What-is-General-Delivery -->
 
 <!-- Other options to investigate:
@@ -2892,13 +2894,13 @@ Las subvenciones pueden ser para necesidades como educación, vivienda, transpor
 Debe tener entre 18 y 30 años para calificar para una subvención. <!-- Source: https://www.auntieisabellfoundation.org/grant -->
 Puede solicitar subvenciones o préstamos completando un formulario en su sitio web. <!-- Source: https://www.auntieisabellfoundation.org/grant -->
 
-La [**Sociedad de San Vicente de Paúl**](Directory.md#Society-of-St-Vincent-de-Paul) puede ayudar con una emergencia como una amenaza de corte de servicios públicos o un aviso de desalojo de vivienda, o un problema de transporte que amenaza el empleo. <!-- SOURCE NEEDED -->
-También pueden ayudarle con un depósito de alquiler. <!-- SOURCE NEEDED -->
+La [**Sociedad de San Vicente de Paúl**](Directory.md#Society-of-St-Vincent-de-Paul) puede ayudar con una emergencia como una amenaza de corte de servicios públicos o un aviso de desalojo de vivienda, o un problema de transporte que amenaza el empleo. <!-- Source: https://fpcslo.org/assistance -->
+También pueden ayudarle con un depósito de alquiler. <!-- Source: https://fpcslo.org/assistance -->
 
 [**Salvation Army**](Directory.md#Salvation-Army) proporciona alguna asistencia con renta y servicios públicos, cuando los fondos están disponibles, desde su centro de servicios de Arroyo Grande. <!-- https://www.salvationarmyusa.org/location-finder/?services=7-c0a3f2d8bf-lz3kps and https://arroyogrande.salvationarmy.org/ -->
 Llame para hacer una cita.
 
-[**Loaves & Fishes (Paso Robles)**](Directory.md#Loaves-and-Fishes-Paso-Robles) puede ayudar a personas de medios limitados con alimentos y otros servicios. <!-- SOURCE NEEDED -->
+[**Loaves & Fishes (Paso Robles)**](Directory.md#Loaves-and-Fishes-Paso-Robles) da alimentos y otra ayuda a personas de bajos ingresos que tienen vivienda. <!-- Source: https://loavesandfishespaso.org/ -->
 Use el [formulario de contacto](https://loavesandfishespaso.org/contact/) en su sitio web para solicitar una cita.
 
 El Centro de Recursos [**Los Osos Cares**](Directory.md#Los-Osos-Cares) puede dar asistencia de necesidades inmediatas a personas en Los Osos, Morro Bay y Cayucos. <!-- Source: https://www.losososcares.com/ however SOURCE NEEDED in the sense that “immediate needs assistance” is vague and it’s unclear if it really applies to this section -->
@@ -2941,7 +2943,7 @@ Típicamente no puede solicitar directamente a este programa sino que debe ser r
 
 Los grupos Womenade compran bienes y pagan facturas para personas en necesidad.
 [**Womenade SLO**](Directory.md#Womenade-SLO) ayuda a personas en la ciudad de SLO; [**Womenade South County**](Directory.md#Womenade-SSC) ayuda a personas en el área de Five Cities y cercana; [Womenade Estero Bay](https://www.losososcares.com/programs#comp-kadleziz) ayuda a personas en el área de Los Osos.
-No puede solicitar ayuda directamente de Womenade, sino que debe solicitar a través de otro proveedor de servicios (un “agente de referencia”). <!-- SOURCE NEEDED for WEB & WSC; for WSLO, https://www.womenadeslo.org/contact alludes to this -->
+No puede solicitar ayuda directamente de Womenade, sino que debe solicitar a través de otro proveedor de servicios (un “agente de referencia”). <!-- Sources: https://www.womenadeslo.org/referring-agents (WSLO) and https://www.losososcares.com/programs (WEB) ; SOURCE NEEDED for WSC -->
 
 [**Jewish Family Services**](Directory.md#Jewish-Family-Services) tiene un programa de micro-subvenciones para personas que necesitan asistencia financiera de emergencia única de $200 o menos para necesidades como asistencia de alquiler, necesidades de vehículo, transporte o alimentos. <!-- Source: https://www.jccslo.com/case-worker-request.html -->
 No puede solicitar esto usted mismo, sino que debe hacer que un trabajador de casos solicite en su nombre. <!-- Source: https://www.jccslo.com/case-worker-request.html -->
@@ -3036,8 +3038,8 @@ Hay varios programas operados por la Administración del Seguro Social, incluyen
 - **Seguro de Incapacidad del Seguro Social** (Social Security Disability Insurance, SSDI) — pagos mensuales del gobierno a personas que no pueden trabajar porque están discapacitadas, y que pagaron al sistema del seguro social mientras trabajaban
 - **Ingreso de Seguridad Suplementario** (Supplemental Security Income, SSI) — pagos mensuales del gobierno a personas discapacitadas y a personas mayores con recursos limitados
 
-Las personas sin hogar tienen los mismos derechos que cualquier otra persona para solicitar estos pagos. <!-- SOURCE NEEDED -->
-No es necesario tener una dirección permanente para recibir beneficios. <!-- SOURCE NEEDED -->
+Las personas sin hogar tienen los mismos derechos que cualquier otra persona para solicitar estos pagos. <!-- Source for SSI: https://www.ssa.gov/pubs/EN-05-11015.pdf ; SOURCE NEEDED for Social Security and SSDI -->
+No es necesario tener una dirección permanente para recibir beneficios. <!-- Source for SSI: https://www.ssa.gov/pubs/EN-05-11015.pdf ; SOURCE NEEDED for Social Security and SSDI -->
 
 Usted puede tener derecho a ciertos beneficios incluso si no pagó al sistema del seguro social, si su cónyuge o ex-cónyuge lo hizo.
 Es posible que necesite presentarse en persona en la oficina de la Administración del Seguro Social para solicitar tales beneficios conyugales o de sobreviviente. <!-- SOURCE NEEDED -->
@@ -4188,11 +4190,11 @@ El sitio web de craigslist de SLO tiene [una sección de “cosas gratis”](htt
 Su tienda en la ciudad de SLO también tiene un [ReMaker Space](https://habitatslo.org/remaker-space/) donde puede construir y reparar cosas (si quiere usar sus herramientas eléctricas, debe tomar primero una clase de seguridad de cinco horas). <!-- Source: https://habitatslo.org/remaker-space/ -->
 
 [SLO MakerSpace](https://www.slomakerspace.com/) puede darle acceso a una variedad de herramientas–todo desde herramientas manuales básicas hasta cortadoras láser e impresoras 3D.
-Puede obtener una membresía gratuita de “pase de socio” (partner pass) a SLO MakerSpace a través de las [**SLO County Public Libraries**](Directory.md#SLO-County-Public-Libraries). <!-- Source: https://www.slomakerspace.com/get-making -->
-Esto le permite acceder a algunas herramientas durante algunas horas de operación. <!-- Source: https://www.slomakerspace.com/get-making -->
-Para acceder a su conjunto completo de herramientas siempre, puede necesitar pagar por una membresía completa. <!-- Source: https://www.slomakerspace.com/get-making -->
-También necesitará asistir a una orientación general. <!-- Source: https://www.slomakerspace.com/get-making -->
-Algunas herramientas avanzadas también requieren que tome clases de orientación específicas de herramientas antes de poder usarlas, y algunas de esas cuestan dinero. <!-- Source: https://www.slomakerspace.com/get-making -->
+Puede obtener una membresía gratuita de “pase de socio” (partner pass) a SLO MakerSpace a través de las [**SLO County Public Libraries**](Directory.md#SLO-County-Public-Libraries). <!-- Sources: https://catalog.slolibrary.org/Union/Search?view=list&lookfor=makerspace&searchIndex=Keyword&searchSource=local (free access for library card holders) and https://www.slomakerspace.com/ (“Partner Pass”) -->
+Esto le permite acceder a algunas herramientas durante algunas horas de operación. <!-- SOURCE NEEDED (https://www.slomakerspace.com/get-making was the source, but that page no longer exists) -->
+Para acceder a su conjunto completo de herramientas siempre, puede necesitar pagar por una membresía completa. <!-- Source: https://www.slomakerspace.com/ -->
+También necesitará asistir a una orientación general. <!-- Source: https://www.slomakerspace.com/ -->
+Algunas herramientas avanzadas también requieren que tome clases de orientación específicas de herramientas antes de poder usarlas, y algunas de esas cuestan dinero. <!-- Source: https://www.slomakerspace.com/ ; SOURCE NEEDED for the cost -->
 
 -----
 
