@@ -790,6 +790,7 @@ If you find that property is missing from your vehicle, you might ask for this r
 **In this section:**
 
 - [Free Meals](#free-meals)
+- [Holiday Meals](#holiday-meals)
 - [Free Food Pantries](#free-food-pantries)
 - [Little Free Pantries](#little-free-pantries)
 - [Food Box Distributions](#food-box-distributions)
@@ -833,6 +834,15 @@ Note: Investigated “Westside Neighborhood Center” (805-897-2560) (October 20
 | SLO          | [**Food Not Bombs**](Directory.md#Food-Not-Bombs)                          | 1pm Sundays                   |
 | SLO          | [**People’s Kitchen (SLO)**](Directory.md#Peoples-Kitchen-SLO)             | noon lunch daily              |
 | SLO          | [**40 Prado Homeless Services Center**](Directory.md#40-Prado)             | 5pm daily                     |
+
+### <a id="holiday-meals">Holiday Meals</a>
+
+[**SLO Community Cares**](Directory.md#SLO-Community-Cares) hosts the “SLO Community Holiday Feast” in SLO city every Christmas Day (December 25). <!-- Source: https://slocommunitycares.org/what-we-do -->
+This is a free, home-cooked dinner with live music. <!-- Source: https://slocommunitycares.org/what-we-do -->
+It is for people who are homeless and for anyone in need. <!-- Source: https://slocommunitycares.org/what-we-do -->
+They also give winter care packages to people who are homeless. <!-- Source: https://slocommunitycares.org/what-we-do -->
+A care package usually has things like a new sleeping bag, a jacket, a sweatshirt, socks, gloves, underwear, a bag, toiletries, and a grocery gift card. <!-- Source: https://slocommunitycares.org/what-we-do -->
+Check the time and place each year before you go.
 
 ### <a id="free-food-pantries">Free Food Pantries</a>
 
@@ -1289,6 +1299,10 @@ At its Saturday location in SLO, they are also sometimes joined by the [**UCC Po
 You have to make an appointment with them to view their inventory. <!-- Source: https://slograssroots.org/ -->
 
 [The Basic Needs Office](https://www.cuesta.edu/student-support/basic-needs-center/food-resources/index.html) at [**Cuesta College**](Directory.md#Cuesta-College) has free, gently-used clothing for currently-enrolled Cuesta College students.
+
+[**SLO Community Cares**](Directory.md#SLO-Community-Cares) gives new winter clothes and sleeping bags to people who are homeless, once a year on Christmas Day. <!-- Source: https://slocommunitycares.org/what-we-do -->
+
+> See [Holiday Meals](#holiday-meals) to learn more about this event.
 
 #### <a id="free-clothes-for-kids">Free Clothes for Kids</a>
 

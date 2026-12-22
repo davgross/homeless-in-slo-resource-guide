@@ -790,6 +790,7 @@ Si descubre que falta algún objeto en su vehículo, puede solicitar este inform
 **En esta sección:**
 
 - [Comidas Gratis](#free-meals)
+- [Comidas de Días Festivos](#holiday-meals)
 - [Despensas de Alimentos Gratis](#free-food-pantries)
 - [Pequeñas Despensas Libres](#little-free-pantries)
 - [Distribuciones de Cajas de Alimentos](#food-box-distributions)
@@ -833,6 +834,15 @@ Note: Investigated “Westside Neighborhood Center” (805-897-2560) (October 20
 | SLO          | [**Food Not Bombs**](Directory.md#Food-Not-Bombs)                         | 1pm domingos                  |
 | SLO          | [**People’s Kitchen (SLO)**](Directory.md#Peoples-Kitchen-SLO)            | almuerzo mediodía diario      |
 | SLO          | [**40 Prado Homeless Services Center**](Directory.md#40-Prado)            | 5pm diario                    |
+
+### <a id="holiday-meals">Comidas de Días Festivos</a>
+
+[**SLO Community Cares**](Directory.md#SLO-Community-Cares) ofrece el “SLO Community Holiday Feast” (cena navideña comunitaria) en la ciudad de SLO cada día de Navidad (25 de diciembre). <!-- Source: https://slocommunitycares.org/what-we-do -->
+Es una cena casera y gratuita con música en vivo. <!-- Source: https://slocommunitycares.org/what-we-do -->
+Es para personas sin hogar y para cualquier persona necesitada. <!-- Source: https://slocommunitycares.org/what-we-do -->
+También regalan paquetes de ropa de invierno a las personas sin hogar. <!-- Source: https://slocommunitycares.org/what-we-do -->
+Un paquete normalmente incluye cosas como un saco de dormir nuevo, una chaqueta, una sudadera, calcetines, guantes, ropa interior, una bolsa de lona, artículos de higiene personal y una tarjeta de regalo para comprar alimentos. <!-- Source: https://slocommunitycares.org/what-we-do -->
+Confirme la hora y el lugar cada año antes de ir.
 
 ### <a id="free-food-pantries">Despensas de Alimentos Gratis</a>
 
@@ -1289,6 +1299,10 @@ En su ubicación de los sábados en SLO, a veces también se les une el [**UCC P
 Tiene que hacer una cita con ellos para ver su inventario. <!-- Source: https://slograssroots.org/ -->
 
 La [Oficina de Necesidades Básicas](https://www.cuesta.edu/student-support/basic-needs-center/food-resources/index.html) de [**Cuesta College**](Directory.md#Cuesta-College) tiene ropa gratis, usada y en buen estado, para estudiantes actualmente inscritos en Cuesta College.
+
+[**SLO Community Cares**](Directory.md#SLO-Community-Cares) regala ropa de invierno y sacos de dormir nuevos a personas sin hogar, una vez al año, el día de Navidad. <!-- Source: https://slocommunitycares.org/what-we-do -->
+
+> Vea [Comidas de Días Festivos](#holiday-meals) para obtener más información sobre este evento.
 
 #### <a id="free-clothes-for-kids">Ropa Gratis para Niños</a>
 
