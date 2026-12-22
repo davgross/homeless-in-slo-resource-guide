@@ -2003,7 +2003,14 @@ They operate the [**SLO Sobering Center**](Directory.md#SLO-Sobering-Center) for
 Some of their services are available on a walk-in basis. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/drug-alcohol-services-walk-in-clinics -->
 They charge a sliding fee depending on ability to pay (“no clients are denied access to services due to inability to pay”). <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/drug-and-alcohol-services -->
 
-[**French Hospital Medical Center**](Directory.md#French-Hospital-Medical-Center) and [**Arroyo Grande Community Hospital**](Directory.md#Arroyo-Grande-Community-Hospital) offer walk-in suboxone treatment at their emergency rooms. <!-- SOURCE NEEDED (issue #77) -->
+The emergency rooms at [**French Hospital Medical Center**](Directory.md#French-Hospital-Medical-Center) and [**Arroyo Grande Community Hospital**](Directory.md#Arroyo-Grande-Community-Hospital) have a program to help people with opioid addiction. <!-- Source: https://www.santamariasun.com/news-2/dignitys-substance-use-navigator-program-helps-patients-struggling-with-opioid-addiction-16219067/ -->
+You can go to the emergency room and ask for help. <!-- Source: https://www.santamariasun.com/news-2/dignitys-substance-use-navigator-program-helps-patients-struggling-with-opioid-addiction-16219067/ -->
+Staff can help you find treatment. <!-- Source: https://www.santamariasun.com/news-2/dignitys-substance-use-navigator-program-helps-patients-struggling-with-opioid-addiction-16219067/ -->
+They also give people free Narcan (naloxone). <!-- Source: https://www.santamariasun.com/news-2/dignitys-substance-use-navigator-program-helps-patients-struggling-with-opioid-addiction-16219067/ -->
+
+Paramedics in SLO County can give you buprenorphine (the main medicine in Suboxone) if you are in opioid withdrawal. <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/emergency-medical-services/emergency-medical-services-agency/forms-documents/bulletins/2026/2026-5-buprenorphine-update -->
+You must be at least 16 years old, and you must agree to get treatment or to go to the hospital. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/emergency-medical-services/emergency-medical-services-agency/forms-documents/policies,-procedures,-and-protocols-(includes-form/600-720-bls-and-als-treatment-guidelines/622-opioid-withdrawal-1-1-2026 -->
+They cannot give it to you if you used methadone in the last 10 days. <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/emergency-medical-services/emergency-medical-services-agency/forms-documents/policies,-procedures,-and-protocols-(includes-form/formulary/buprenorphine-1-1-2026 -->
 
 [**Transitions Mental Health Association**](Directory.md#TMHA) has substance use support groups for people who also have other mental health needs. <!-- Source: https://www.t-mha.org/wellness-calendars.php -->
 
@@ -2020,8 +2027,8 @@ Naloxone is an easy-to-administer medication that can save the life of someone w
 You can get naloxone from [**Access Support Network**](Directory.md#ASN), <!-- Source: https://accesssupportnetwork.org/programs/harm-reduction-programs/ -->
 [**SLO Bangers**](Directory.md#SLO-Bangers), <!-- Source: https://slobangers.com/services.html -->
 all [**SLO County Behavioral Health**](Directory.md#SLO-County-Behavioral-Health) clinics in the county, <!-- Source: email from Caroline Schmidt, 6 January 2026 -->
-and [**French Hospital Medical Center**](Directory.md#French-Hospital-Medical-Center) <!-- SOURCE NEEDED -->
-and [**Arroyo Grande Community Hospital**](Directory.md#Arroyo-Grande-Community-Hospital) emergency rooms. <!-- SOURCE NEEDED -->
+and [**French Hospital Medical Center**](Directory.md#French-Hospital-Medical-Center) <!-- Source: https://www.santamariasun.com/news-2/dignitys-substance-use-navigator-program-helps-patients-struggling-with-opioid-addiction-16219067/ -->
+and [**Arroyo Grande Community Hospital**](Directory.md#Arroyo-Grande-Community-Hospital) emergency rooms. <!-- Source: https://www.santamariasun.com/news-2/dignitys-substance-use-navigator-program-helps-patients-struggling-with-opioid-addiction-16219067/ -->
 You can also get free naloxone any time from these “NaloxBoxes”:
 <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/prevention-and-outreach-services/opioid-safety-coalition-(1)/naloxbox-slo-county -->
 

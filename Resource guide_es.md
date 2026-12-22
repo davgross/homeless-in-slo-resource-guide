@@ -2003,7 +2003,14 @@ Opera el [**Centro de Sobriedad SLO**](Directory.md#SLO-Sobering-Center) para so
 Algunos de sus servicios están disponibles sin cita previa. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/drug-alcohol-services-walk-in-clinics -->
 Cobran una tarifa variable dependiendo de la capacidad de pago (“ningún cliente es rechazado del acceso a servicios debido a la incapacidad de pagar”). <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/drug-and-alcohol-services -->
 
-[**French Hospital Medical Center**](Directory.md#French-Hospital-Medical-Center) y [**Arroyo Grande Community Hospital**](Directory.md#Arroyo-Grande-Community-Hospital) ofrecen tratamiento con suboxone sin cita en sus salas de emergencia. <!-- SOURCE NEEDED (issue #77) -->
+Las salas de emergencias de [**French Hospital Medical Center**](Directory.md#French-Hospital-Medical-Center) y [**Arroyo Grande Community Hospital**](Directory.md#Arroyo-Grande-Community-Hospital) tienen un programa para ayudar a personas con adicción a los opioides. <!-- Source: https://www.santamariasun.com/news-2/dignitys-substance-use-navigator-program-helps-patients-struggling-with-opioid-addiction-16219067/ -->
+Puede ir a la sala de emergencias y pedir ayuda. <!-- Source: https://www.santamariasun.com/news-2/dignitys-substance-use-navigator-program-helps-patients-struggling-with-opioid-addiction-16219067/ -->
+El personal puede ayudarle a encontrar tratamiento. <!-- Source: https://www.santamariasun.com/news-2/dignitys-substance-use-navigator-program-helps-patients-struggling-with-opioid-addiction-16219067/ -->
+También dan Narcan (naloxona) gratis. <!-- Source: https://www.santamariasun.com/news-2/dignitys-substance-use-navigator-program-helps-patients-struggling-with-opioid-addiction-16219067/ -->
+
+Los paramédicos del condado de SLO pueden darle buprenorfina (el medicamento principal en Suboxone) si usted tiene síntomas de abstinencia de opioides. <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/emergency-medical-services/emergency-medical-services-agency/forms-documents/bulletins/2026/2026-5-buprenorphine-update -->
+Debe tener al menos 16 años y debe aceptar recibir tratamiento o ir al hospital. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/emergency-medical-services/emergency-medical-services-agency/forms-documents/policies,-procedures,-and-protocols-(includes-form/600-720-bls-and-als-treatment-guidelines/622-opioid-withdrawal-1-1-2026 -->
+No pueden dársela si usted tomó metadona en los últimos 10 días. <!-- Source: https://www.slocounty.ca.gov/departments/slo-health/public-health/emergency-medical-services/emergency-medical-services-agency/forms-documents/policies,-procedures,-and-protocols-(includes-form/formulary/buprenorphine-1-1-2026 -->
 
 [**Transitions Mental Health Association**](Directory.md#TMHA) tiene grupos de apoyo para el uso de sustancias para personas que también tienen otras necesidades de salud mental. <!-- Source: https://www.t-mha.org/wellness-calendars.php -->
 
@@ -2020,8 +2027,8 @@ La naloxona es un medicamento fácil de administrar que puede salvar la vida de 
 Puede obtener naloxona de [**Access Support Network**](Directory.md#ASN), <!-- Source: https://accesssupportnetwork.org/programs/harm-reduction-programs/ -->
 [**SLO Bangers**](Directory.md#SLO-Bangers), <!-- Source: https://slobangers.com/services.html -->
 todas las clínicas de [**La Agencia de Salud del Condado de San Luis Obispo (SLOHA)**](Directory.md#SLO-County-Behavioral-Health) en el condado,
-y las salas de emergencia de [**French Hospital Medical Center**](Directory.md#French-Hospital-Medical-Center) <!-- SOURCE NEEDED -->
-y [**Arroyo Grande Community Hospital**](Directory.md#Arroyo-Grande-Community-Hospital). <!-- SOURCE NEEDED -->
+y las salas de emergencia de [**French Hospital Medical Center**](Directory.md#French-Hospital-Medical-Center) <!-- Source: https://www.santamariasun.com/news-2/dignitys-substance-use-navigator-program-helps-patients-struggling-with-opioid-addiction-16219067/ -->
+y [**Arroyo Grande Community Hospital**](Directory.md#Arroyo-Grande-Community-Hospital). <!-- Source: https://www.santamariasun.com/news-2/dignitys-substance-use-navigator-program-helps-patients-struggling-with-opioid-addiction-16219067/ -->
 También puede obtener naloxona gratis en cualquier momento de estas “NaloxBoxes” (Cajas de Naloxona):
 <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/prevention-and-outreach-services/opioid-safety-coalition-(1)/naloxbox-slo-county -->
 
