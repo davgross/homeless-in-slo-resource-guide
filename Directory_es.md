@@ -3350,6 +3350,19 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
    - también conocido como “America’s Job Center of California”
    - anteriormente “Business and Career One Stop”
 
+## <a id="SLO-Community-Cares">SLO Community Cares</a>
+
+- **Sitio web:** [slocommunitycares.org](https://slocommunitycares.org/)
+- **Ubicación:** SLO Veterans Hall, <a href="#" class="map-link" data-lat="35.289321" data-lon="-120.652800" data-zoom="17" data-label="Veterans Memorial Building">801 Grand Ave., SLO</a> (cena navideña de 2026) <!-- Source: https://github.com/davgross/homeless-in-slo-resource-guide/issues/512 -->
+- **Dirección postal:** P.O. Box 13736, SLO, CA 93406 <!-- Source: https://slocommunitycares.org/contact -->
+- **Correo electrónico:** [slocommunitycares@cafive.com](mailto:slocommunitycares@cafive.com) <!-- Source: https://slocommunitycares.org/contact -->
+- **Horario:** una vez al año, el día de Navidad (25 de diciembre); en 2026: 2:45–5:45pm <!-- Source: https://github.com/davgross/homeless-in-slo-resource-guide/issues/512 -->
+- **Notas:**
+   - organiza “SLO Community Holiday Feast” (cena navideña comunitaria) y “Care Packages for Christmas” (paquetes de ropa de invierno) <!-- Source: https://slocommunitycares.org/what-we-do -->
+   - confirme la hora y el lugar cada año antes de ir
+
+<!-- Note: No public phone number found (as of December 2026) -->
+
 <!-- Not referenced anywhere else
 ## <a id="SLOCOG">SLO Council of Governments (SLOCOG)</a>
 

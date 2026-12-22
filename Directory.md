@@ -3245,6 +3245,19 @@ If you see one listed here that is no longer in service, please use the feedback
    - a.k.a. “America’s Job Center of California”
    - formerly “Business and Career One Stop”
 
+## <a id="SLO-Community-Cares">SLO Community Cares</a>
+
+- **Website:** [slocommunitycares.org](https://slocommunitycares.org/)
+- **Location:** SLO Veterans Hall, <a href="#" class="map-link" data-lat="35.289321" data-lon="-120.652800" data-zoom="17" data-label="Veterans Memorial Building">801 Grand Ave., SLO</a> (2026 holiday feast) <!-- Source: https://github.com/davgross/homeless-in-slo-resource-guide/issues/512 -->
+- **Mailing address:** P.O. Box 13736, SLO, CA 93406 <!-- Source: https://slocommunitycares.org/contact -->
+- **Email:** [slocommunitycares@cafive.com](mailto:slocommunitycares@cafive.com) <!-- Source: https://slocommunitycares.org/contact -->
+- **Hours:** once a year, on Christmas Day (December 25); in 2026: 2:45–5:45pm <!-- Source: https://github.com/davgross/homeless-in-slo-resource-guide/issues/512 -->
+- **Notes:**
+   - runs the “SLO Community Holiday Feast” and “Care Packages for Christmas” <!-- Source: https://slocommunitycares.org/what-we-do -->
+   - check the time and place each year before you go
+
+<!-- Note: No public phone number found (as of December 2026) -->
+
 <!-- Not referenced anywhere else
 ## <a id="SLOCOG">SLO Council of Governments (SLOCOG)</a>
 
