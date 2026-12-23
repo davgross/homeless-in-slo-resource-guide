@@ -120,7 +120,7 @@
       - un jueves al mes, 10am–1pm en [**Shower the People**](#Shower-the-People) en SLO (<a href="#" class="map-link" data-lat="35.269229" data-lon="-120.657617" data-zoom="17" data-label="Shower the People">2201 Lawton Ave., SLO</a>)
       - segundo domingo del mes, 10am–1pm en la <a href="#" class="map-link" data-lat="35.282806" data-lon="-120.661426" data-zoom="17" data-label="Access Support Network">SLO library en Palm St.</a> <!-- Source: part of the Vituity Cares pop-up health clinic at Shower the People -->
 - **Teléfono:** [805-781-3660](tel:+1-805-781-3660) <!-- Source: https://accesssupportnetwork.org/san-luis-obispo/ -->
-- **Correo electrónico:** [theasnsupp@gmail.com](mailto:theasnsupp@gmail.com) <!-- Source: https://accesssupportnetwork.org/san-luis-obispo/ -->
+- **Correo electrónico:** [info@asn.org](mailto:info@asn.org) <!-- Source: https://accesssupportnetwork.org/programs/hep-c/ -->
 - **Horario:** L–V 9am–5pm <!-- Source: https://accesssupportnetwork.org/san-luis-obispo/ -->
 
 ## <a id="Achievement-House-Thrift-Store">Achievement House Thrift Stores</a>
@@ -982,7 +982,7 @@
 - **Teléfono:**
    - Oficina comercial: [800-421-2560](tel:+1-800-421-2560) o [805-685-9525](tel:+1-805-685-9525) <!-- Source: https://www.cencalhealth.org/contact-us/ -->
    - Inscripción: [877-227-3051](tel:+1-877-227-3051) <!-- Source: https://www.cencalhealth.org/health-plans/careconnect/how-to-apply/ -->
-   - Servicios para miembros: [805-562-1698&#xA0;x1](tel:+1-805-562-1698;ext=1) o [877-814-1861](tel:+1-877-814-1861) (L–V, 8am–5pm) (TTY: [833-556-2560](tel:+1-833-556-2560)) <!-- Sources: https://www.cencalhealth.org/providers/calaim/housing-homelessness-incentive-program/ and https://www.cencalhealth.org/health-plans/careconnect/how-to-apply/ -->
+   - Servicios para miembros: [805-562-1698&#xA0;x1](tel:+1-805-562-1698;ext=1) o [877-814-1861](tel:+1-877-814-1861) (L–V, 8am–5pm) (TTY: [833-556-2560](tel:+1-833-556-2560)) <!-- Sources: https://www.cencalhealth.org/providers/housing-homelessness-incentive-program/ and https://www.cencalhealth.org/health-plans/careconnect/how-to-apply/ -->
 - **Cómo acceder:** Puede enviar una solicitud en línea a través de [Covered California](https://www.coveredca.com/) o puede obtener ayuda para solicitarla del [**Departamento de Servicios Sociales del Condado de SLO**](#SLO-County-Department-of-Social-Services) <!-- Source: https://www.cencalhealth.org/contact-us/ -->
 - Notas:
    - el punto de entrada para “CalAIM”
