@@ -2467,7 +2467,7 @@ Incluye [un cuadro (archivo de Excel)](https://www.sloundocusupport.org/es/_file
 Estos centros ayudan a estudiantes con (entre otras cosas) asistencia con solicitudes de DACA y otra ayuda legal:
 
 - [**Cuesta College**](Directory.md#Cuesta-College) proporciona servicios legales de inmigración gratuitos a estudiantes, profesores y personal.
-  Haga una cita para hablar con un asesor [en FindYourAlly](https://findyourally.com/) o llame al [805-246-3867](tel:+1-805-246-3867) o [805-546-3109](tel:+1-805-546-3109)
+  Haga una cita para hablar con un asesor [en FindYourAlly](https://findyourally.com/es/) o llame al [805-246-3867](tel:+1-805-246-3867) o [805-546-3109](tel:+1-805-546-3109)
 - El Dream Center de Cal Poly proporciona [**Defensa Legal de Inmigrantes**](Directory.md#Immigrant-Legal-Defense) gratuita y confidencial <!-- Source: https://dreamcenter.calpoly.edu/LegalServices -->
 a estudiantes, graduados recientes, empleados y miembros de familia inmediata de Cal Poly. <!-- SOURCE NEEDED -->
   Esto incluye defensa de deportación (detenidos y no detenidos), solicitudes y renovaciones de DACA, peticiones de inmigración basadas en familia, solicitudes de visas U y T, casos VAWA, reclamos de asilo, estatus de residente permanente legal y solicitudes de ciudadanía. <!-- Source: https://dreamcenter.calpoly.edu/LegalServices -->
