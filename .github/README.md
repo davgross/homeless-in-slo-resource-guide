@@ -78,6 +78,13 @@ prevent merging unless the check is marked as required in the repo's `main` rule
 - ⚠️ **Warnings**: Review but won't block merge
 - ❌ **Red X**: Failures that should be fixed before merging
 
+A check that only warns still gets a green checkmark. To make its warnings
+visible, the "Post Warnings on PR" job lists them in one comment on the pull
+request (`scripts/pr-warning-comment.js`). Later pushes update that comment, and
+it says so when no warnings are left. A pull request that never had warnings gets
+no comment. Neither do pull requests from forks or Dependabot, because GitHub
+gives them a read-only token; check the workflow run's summary for those.
+
 You can see detailed results in:
 - The "Checks" tab on your pull request
 - The "Summary" section of each workflow run

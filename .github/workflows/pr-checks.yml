@@ -9,6 +9,8 @@ jobs:
   check-translation-sync:
     name: Check English/Spanish Sync
     runs-on: ubuntu-latest
+    outputs:
+      warnings: ${{ steps.check.outputs.warnings }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -20,16 +22,25 @@ jobs:
           node-version: '22'
 
       - name: Compare changed sections
+        id: check
         run: |
           set -o pipefail
           echo "## Translation Sync Check" >> $GITHUB_STEP_SUMMARY
           # Warns only; does not fail the job.
           node scripts/check-translation-sync.js --base=origin/${{ github.base_ref }} | tee sync.txt
           grep -v '^::' sync.txt >> $GITHUB_STEP_SUMMARY
+          # Pass the warnings on to the summary and the PR comment.
+          {
+            echo "warnings<<END_OF_WARNINGS"
+            grep -E '^⚠ .+ \[[a-z-]+\]$' sync.txt || true
+            echo "END_OF_WARNINGS"
+          } >> "$GITHUB_OUTPUT"
 
   suggestions:
     name: Style and Documentation Suggestions
     runs-on: ubuntu-latest
+    outputs:
+      warnings: ${{ steps.check.outputs.warnings }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -41,6 +52,7 @@ jobs:
           node-version: '22'
 
       - name: Check changed lines
+        id: check
         run: |
           set -o pipefail
           echo "## Suggestions" >> $GITHUB_STEP_SUMMARY
@@ -48,6 +60,12 @@ jobs:
           node scripts/check-style.js --base=origin/${{ github.base_ref }} | tee suggestions.txt
           node scripts/check-docs-sync.js --base=origin/${{ github.base_ref }} | tee -a suggestions.txt
           grep -v '^::' suggestions.txt >> $GITHUB_STEP_SUMMARY
+          # Pass the warnings on to the summary and the PR comment.
+          {
+            echo "warnings<<END_OF_WARNINGS"
+            grep -E '^⚠ .+ \[[a-z-]+\]$' suggestions.txt || true
+            echo "END_OF_WARNINGS"
+          } >> "$GITHUB_OUTPUT"
 
   content-rules:
     name: Content Rules
@@ -75,12 +93,15 @@ jobs:
   check-broken-links:
     name: Check for Broken Internal Links
     runs-on: ubuntu-latest
+    outputs:
+      warnings: ${{ steps.check.outputs.warnings }}
     steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Check for removed/changed anchors
+        id: check
         run: |
           echo "## Internal Link Check" >> $GITHUB_STEP_SUMMARY
 
@@ -91,6 +112,7 @@ jobs:
           FILES=("About.md" "Directory.md" "Resource guide.md" "About_es.md" "Directory_es.md" "Resource guide_es.md")
 
           WARNINGS=""
+          : > removed.txt
 
           for FILE in "${FILES[@]}"; do
             if [ -f "$FILE" ]; then
@@ -107,10 +129,18 @@ jobs:
                 WARNINGS="${WARNINGS}\n\n**$FILE** - Removed anchors:"
                 while IFS= read -r anchor; do
                   WARNINGS="${WARNINGS}\n- \`#${anchor}\`"
+                  echo "⚠ $FILE: Anchor #${anchor} was removed or renamed, so saved links to it may break [removed-anchor]" >> removed.txt
                 done <<< "$REMOVED"
               fi
             fi
           done
+
+          # Pass the warnings on to the summary and the PR comment.
+          {
+            echo "warnings<<END_OF_WARNINGS"
+            grep -E '^⚠ .+ \[[a-z-]+\]$' removed.txt || true
+            echo "END_OF_WARNINGS"
+          } >> "$GITHUB_OUTPUT"
 
           if [ -n "$WARNINGS" ]; then
             echo "⚠️ **Warning: Anchors removed or changed**" >> $GITHUB_STEP_SUMMARY
@@ -193,6 +223,50 @@ jobs:
             echo "⚠️ spell-check.cjs not found, skipping" >> $GITHUB_STEP_SUMMARY
           fi
 
+  # The warn-only checks pass even when they find something, so put their
+  # warnings where people will see them: in a comment on the PR.
+  warning-comment:
+    name: Post Warnings on PR
+    runs-on: ubuntu-latest
+    needs: [check-translation-sync, suggestions, check-broken-links]
+    # Pull requests from forks and Dependabot get a read-only token.
+    if: >-
+      !cancelled()
+      && github.event.pull_request.head.repo.full_name == github.repository
+      && github.actor != 'dependabot[bot]'
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Create or update the comment
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          CHECKS: |
+            [
+              { "title": "English/Spanish sync",
+                "result": ${{ toJSON(needs.check-translation-sync.result) }},
+                "warnings": ${{ toJSON(needs.check-translation-sync.outputs.warnings) }} },
+              { "title": "Removed anchors",
+                "result": ${{ toJSON(needs.check-broken-links.result) }},
+                "warnings": ${{ toJSON(needs.check-broken-links.outputs.warnings) }} },
+              { "title": "Style and documentation suggestions",
+                "result": ${{ toJSON(needs.suggestions.result) }},
+                "warnings": ${{ toJSON(needs.suggestions.outputs.warnings) }} }
+            ]
+        run: node scripts/pr-warning-comment.js
+
   summary:
     name: Check Summary
     runs-on: ubuntu-latest
@@ -200,29 +274,40 @@ jobs:
     if: always()
     steps:
       - name: Generate summary
+        env:
+          SYNC_RESULT: ${{ needs.check-translation-sync.result }}
+          SYNC_WARNINGS: ${{ needs.check-translation-sync.outputs.warnings }}
+          ANCHOR_RESULT: ${{ needs.check-broken-links.result }}
+          ANCHOR_WARNINGS: ${{ needs.check-broken-links.outputs.warnings }}
+          SUGGESTIONS_RESULT: ${{ needs.suggestions.result }}
+          SUGGESTIONS_WARNINGS: ${{ needs.suggestions.outputs.warnings }}
+          RULES_RESULT: ${{ needs.content-rules.result }}
+          LINT_RESULT: ${{ needs.markdown-lint.result }}
+          SPELL_RESULT: ${{ needs.spell-check.result }}
         run: |
-          echo "## PR Check Summary" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-
-          if [ "${{ needs.check-translation-sync.result }}" != "success" ]; then
-            echo "- ⚠️ Translation sync check had warnings" >> $GITHUB_STEP_SUMMARY
-          fi
-
-          if [ "${{ needs.check-broken-links.result }}" != "success" ]; then
-            echo "- ⚠️ Broken link check had warnings" >> $GITHUB_STEP_SUMMARY
-          fi
-
-          if [ "${{ needs.content-rules.result }}" == "failure" ]; then
-            echo "- ❌ Content rules failed" >> $GITHUB_STEP_SUMMARY
-          fi
-
-          if [ "${{ needs.markdown-lint.result }}" == "failure" ]; then
-            echo "- ❌ Markdown lint failed" >> $GITHUB_STEP_SUMMARY
-          fi
-
-          if [ "${{ needs.spell-check.result }}" == "failure" ]; then
-            echo "- ❌ Spell check failed" >> $GITHUB_STEP_SUMMARY
-          fi
-
-          echo "" >> $GITHUB_STEP_SUMMARY
-          echo "Note: Warnings don't block merges, but should be reviewed. Failures should be fixed before merging." >> $GITHUB_STEP_SUMMARY
+          # A warn-only check succeeds even when it warns, so look at its
+          # warnings as well as its result.
+          warn_only() { # name, result, warnings
+            if [ "$2" != "success" ]; then
+              echo "- ❌ $1 did not finish ($2)"
+            elif [ -n "$3" ]; then
+              echo "- ⚠️ $1: $(printf '%s\n' "$3" | wc -l) warning(s)"
+            else
+              echo "- ✅ $1"
+            fi
+          }
+          required() { # name, result
+            if [ "$2" = "success" ]; then echo "- ✅ $1"; else echo "- ❌ $1 ($2)"; fi
+          }
+          {
+            echo "## PR Check Summary"
+            echo ""
+            required "Content rules" "$RULES_RESULT"
+            required "Markdown lint" "$LINT_RESULT"
+            required "Spell check" "$SPELL_RESULT"
+            warn_only "Translation sync" "$SYNC_RESULT" "$SYNC_WARNINGS"
+            warn_only "Removed anchors" "$ANCHOR_RESULT" "$ANCHOR_WARNINGS"
+            warn_only "Style and documentation suggestions" "$SUGGESTIONS_RESULT" "$SUGGESTIONS_WARNINGS"
+            echo ""
+            echo "Note: Warnings don't block merges, but should be reviewed. Failures should be fixed before merging."
+          } >> "$GITHUB_STEP_SUMMARY"
