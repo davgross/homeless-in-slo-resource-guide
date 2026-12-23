@@ -1,6 +1,6 @@
 # Sobre esta Guía
 
-Esta guía de recursos ayuda a las personas sin hogar en el condado de San Luis Obispo a encontrar servicios y apoyo.
+Esta guía de recursos ayuda a las personas sin hogar en el condado de San Luis Obispo a encontrar servicios y apoyo. (Prueba.)
 Utiliza colores e íconos para ayudarte a identificar rápidamente el tipo de enlace o botón que estás viendo:
 
 ## Tipos de Enlaces
