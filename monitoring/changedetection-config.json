@@ -191,6 +191,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "#content"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -228,6 +231,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "footer"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -345,19 +351,6 @@
       "processor": "text_json_diff",
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=PH-6500"
     },
-    "053f2e73-04a0-44b3-9071-1ced83a71b20": {
-      "fetch_backend": "html_webdriver",
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "main"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.salvationarmyusa.org/location-finder/?services=7-c0a3f2d8bf-lz3kps"
-    },
     "0549ad40-e7ed-417f-a4ac-34691af180c5": {
       "fetch_backend": "html_webdriver",
       "filter_text_added": true,
@@ -464,15 +457,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.freecycle.org/town/SanLuisObispoCA"
-    },
-    "06dffdad-d9b1-477a-b818-b9fc2905992e": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.vftafoundation.org/helping_friends"
     },
     "06e48f52-9c5b-4bfe-ab03-f1f1c770ee14": {
       "filter_text_added": true,
@@ -1093,12 +1077,17 @@
         "#page-analytics-data",
         "#skip-content-button",
         "header",
+        "div.cmp-text ul",
         ".alert",
         ".modal",
+        "#modal-root",
+        "#page-analytics-data",
         ".csh-aem-breadcrumb",
         ".jump-nav",
         ".teaser",
-        ".footer"
+        ".experiencefragment",
+        ".footer",
+        ".ReactModalPortal"
       ],
       "url": "https://www.commonspirit.org/patient-resources/dignity-health-central-coast-financial-assistance"
     },
@@ -1174,6 +1163,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -1932,8 +1924,8 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "div.columns:nth-child(2)",
-        "div.column:nth-child(11)"
+        "article[about=\"/locations/santa-maria\"]",
+        "article[about=\"/locations/paso-robles\"]"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -2142,9 +2134,16 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "article"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".carousel",
+        "button"
+      ],
       "url": "https://prepareforyourcare.org/"
     },
     "1e06d739-3460-4fbe-aad5-6a817ce66f7e": {
@@ -2164,9 +2163,18 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        ".kadence-before-wrapper-item",
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "#booking-widget-config",
+        ".wp-block-kadence-form",
+        ".wp-block-buttons"
+      ],
       "url": "https://findyourally.com/"
     },
     "1edd1783-de96-4493-bbd4-f3c17c3dc038": {
@@ -3933,14 +3941,11 @@
       "filter_text_replaced": true,
       "ignore_text": [
         "Screenshot",
-        "**********************************************************************************",
-        "************************************************************************************************",
-        "&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&",
-        "* * * * * * * *",
-        "*************************************************************************************************************",
-        "++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++",
-        "* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * ***** *",
-        "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++"
+        "/^&+$/",
+        "/^\\*+(?: \\*+)*$/",
+        "/^\\*+$/",
+        "/^\\++$/",
+        "/^\\#+$/"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -4657,12 +4662,18 @@
       "url": "https://fpcslo.org/"
     },
     "3f4a9098-57f5-49a0-9d8a-890d0fe6739a": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header",
+        ".avia-slideshow",
+        "#av_section_5"
+      ],
       "url": "https://californiafarmworkers.org/what-we-do/"
     },
     "3f4ddbd8-474f-4370-aa11-baaed4a7b956": {
@@ -7079,9 +7090,17 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "header",
+        "iframe",
+        ".experiencefragment"
+      ],
       "url": "https://www.pge.com/es/account/billing-and-assistance/financial-assistance/relief-for-energy-assistance-through-community-help.html"
     },
     "5e0179c4-7468-46bd-83bf-1328fb727663": {
@@ -7523,6 +7542,11 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "#row-unique-12",
+        "#row-unique-14",
+        "#row-unique-18"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -8119,9 +8143,15 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "#outerContentWrapTS"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "#breadCrumbs"
+      ],
       "url": "https://www.prcity.com/RequestTracker.aspx"
     },
     "6b2d85fc-1b3f-4ee3-a6e9-363e27e2d79e": {
@@ -10006,7 +10036,9 @@
         "#page-analytics-data",
         ".experiencefragment",
         ".csh-aem-breadcrumb",
-        ".disclaimer"
+        ".disclaimer",
+        "div.cmp-text ul",
+        ".teaser"
       ],
       "url": "https://www.dignityhealth.org/central-coast/locations/arroyo-grande/patients-and-visitors/for-patients/billing-information/financial-assistance"
     },
@@ -10555,15 +10587,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.portsanluis.com/2163/RV-Camping"
-    },
-    "8a16b25c-3772-4d6d-a8f1-d6c101d0a509": {
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.womenadeslo.org/contact"
     },
     "8a1f8472-181e-4745-a48a-e3c4988f62cc": {
       "filter_text_added": true,
@@ -11357,6 +11380,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -11594,6 +11620,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -11613,6 +11642,15 @@
         "footer"
       ],
       "url": "https://selfhelp.courts.ca.gov/es/inmigracion"
+    },
+    "99443645-c4de-4221-ac6a-5aa13844d842": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://slocommunitycares.org/what-we-do"
     },
     "99801ba8-0c81-4b0f-bd3b-684aaf15452d": {
       "filter_text_added": true,
@@ -11763,16 +11801,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://slofoodbank.org/en/contact/"
-    },
-    "9b792d99-cc51-406a-9c62-a1e53910b881": {
-      "fetch_backend": "html_webdriver",
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.dioceseofmonterey.org/parishfinder"
     },
     "9ba0727e-4fc7-4d9f-958d-b85182aa7a26": {
       "filter_text_added": true,
@@ -12804,6 +12832,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -13017,13 +13048,21 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
-      "include_filters": [
-        ".shg-box-content"
-      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
-      "url": "https://www.genmobile.com/pages/lifeline-program"
+      "subtractive_selectors": [
+        "#accessiblyWidgetLandmark",
+        ".forhiding",
+        "#shopify-section-header",
+        "#store-messages",
+        ".shg-clearfix",
+        ".lifeline-custom-header",
+        "#mobileMenuDrawer",
+        "#gen-microsite-pagination-wrapper",
+        "#pagefooter"
+      ],
+      "url": "https://www.genmobile.com/pages/ca-state-california-lifeline-program"
     },
     "aca584b2-631c-49be-aa39-e6d55960fa5c": {
       "filter_text_added": true,
@@ -13232,12 +13271,12 @@
       "url": "https://www.communityhealthcenters.org/locations/los-robles/"
     },
     "ad7056ef-a3cf-496d-9a9e-c34f5723bca4": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "div.paragraph:nth-child(3)",
-        ".wsite-footer > div:nth-child(2)"
+        "#flex-footer"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -13601,6 +13640,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -13866,7 +13908,7 @@
         ".lwp-breadcrumbs",
         ".cencal-sidebar"
       ],
-      "url": "https://www.cencalhealth.org/providers/calaim/housing-homelessness-incentive-program/"
+      "url": "https://www.cencalhealth.org/providers/housing-homelessness-incentive-program/"
     },
     "b6d383e5-ee0b-4361-9dbf-9729d4b42718": {
       "filter_text_added": true,
@@ -15345,9 +15387,16 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "article"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".carousel",
+        "button"
+      ],
       "url": "https://prepareforyourcare.org/es/prepare/bienvenido"
     },
     "ceffc0de-213f-4a9b-9fcb-bc3cce427780": {
@@ -15521,6 +15570,10 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "include_filters": [
+        "main",
+        "footer"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -16717,7 +16770,8 @@
       "subtractive_selectors": [
         "#cm",
         "#c-s-in",
-        "._footerContent_61nos_15"
+        "._footerContent_61nos_15",
+        "#recent-made"
       ],
       "url": "https://www.slomakerspace.com/"
     },
@@ -17817,6 +17871,7 @@
       "url": "https://www.getcalfresh.org/en/faq"
     },
     "e9cc7a41-da41-40b9-a337-bc1fb6ccba3c": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
@@ -17824,7 +17879,9 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "subtractive_selectors": [
-        "figcaption"
+        "header",
+        "figcaption",
+        "footer"
       ],
       "url": "https://csada.net/"
     },
