@@ -50,7 +50,7 @@ export class FeedbackSystem {
           <form id="feedback-form">
             <div class="feedback-form-group">
               <label for="feedback-name">${s.nameLabel}</label>
-              <input type="text" id="feedback-name" name="name" placeholder="${s.namePlaceholder}">
+              <input type="text" id="feedback-name" name="name" maxlength="200" placeholder="${s.namePlaceholder}">
             </div>
 
             <div class="feedback-form-group">
@@ -58,6 +58,7 @@ export class FeedbackSystem {
               <input type="email"
                      id="feedback-email"
                      name="email"
+                     maxlength="254"
                      placeholder="${s.emailPlaceholder}"
                      aria-describedby="email-helper email-error"
                      aria-invalid="false">
@@ -88,6 +89,7 @@ export class FeedbackSystem {
                 id="feedback-message"
                 name="message"
                 rows="6"
+                maxlength="10000"
                 required
                 placeholder="${s.messagePlaceholder}"
                 aria-describedby="message-error"

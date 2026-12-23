@@ -13,7 +13,7 @@ Maintenance and validation scripts for the VivaSLO Resource Guide.
 - `upkeep-report.js`: the monthly report of content to review.
 - `claude-hook.js`: runs the checks after Claude Code edits a content file.
 - `git-content.js`: loads the content files before and after a change.
-- `content-rules.test.js`, `style-and-upkeep.test.js`, `pr-warning-comment.test.js`: tests (`npm run test:rules`).
+- `content-rules.test.js`, `style-and-upkeep.test.js`, `pr-warning-comment.test.js`, `feedback-endpoint.test.js`: tests (`npm run test:rules`).
 
 See `.github/README.md` for what is checked and when.
 

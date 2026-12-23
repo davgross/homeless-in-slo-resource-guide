@@ -6,6 +6,12 @@ main = "index.js"
 compatibility_date = "2025-01-01"
 compatibility_flags = ["nodejs_compat"]
 
+# No public address. Only the Pages Function calls this Worker, through its
+# service binding. With a workers.dev address, anyone could post to it directly
+# and skip the checks in functions/api/feedback.js.
+workers_dev = false
+preview_urls = false
+
 # Email Routing binding
 # NOTE: Before deploying, you must:
 # 1. Enable Email Routing for your domain in Cloudflare dashboard

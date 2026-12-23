@@ -4,25 +4,53 @@
  * using Cloudflare Email Routing through a service-bound Worker
  */
 
+// Size limits. The two feedback forms set matching maxlength attributes, so a
+// person using the site never reaches the server-side checks.
+export const MAX_MESSAGE_LENGTH = 10000;
+const MAX_BODY_BYTES = 64 * 1024;
+
+// The site's own addresses, in addition to whichever host served the request
+const SITE_HOSTS = ['vivaslo.org', 'homeless-in-slo-resource-guide.pages.dev'];
+
 export async function onRequestPost(context) {
   const { request, env } = context;
 
   try {
-    // Parse the request body
-    const data = await request.json();
+    if (!isAllowedOrigin(request)) {
+      return jsonResponse(403, { error: 'Feedback must be sent from the VivaSLO site' });
+    }
+
+    // Requiring JSON makes browsers ask permission (a CORS preflight) before
+    // sending from another site. No permission is given, so they stop there.
+    const contentType = request.headers.get('Content-Type') || '';
+    if (!/^application\/json\s*(;|$)/i.test(contentType)) {
+      return jsonResponse(415, { error: 'Expected JSON' });
+    }
+
+    const body = await readLimitedText(request, MAX_BODY_BYTES);
+    if (body === null) {
+      return jsonResponse(413, { error: 'Feedback is too long' });
+    }
+
+    let input;
+    try {
+      input = JSON.parse(body);
+    } catch {
+      return jsonResponse(400, { error: 'Invalid JSON' });
+    }
+
+    const data = cleanFeedback(input);
 
     // Validate required fields
     if (!data.message || !data.type) {
-      return new Response(JSON.stringify({
+      return jsonResponse(400, {
         error: 'Missing required fields',
         details: 'Message and type are required'
-      }), {
-        status: 400,
-        headers: {
-          'Content-Type': 'application/json',
-          'Access-Control-Allow-Origin': '*'
-        }
       });
+    }
+
+    if (data.message.length > MAX_MESSAGE_LENGTH) {
+      return jsonResponse(413, { error: 'Feedback is too long' });
     }
 
     // Format the email content
@@ -43,47 +71,101 @@ export async function onRequestPost(context) {
       throw new Error(errorData.error || 'Failed to send email');
     }
 
-    // Return success response
-    return new Response(JSON.stringify({
+    return jsonResponse(200, {
       success: true,
       message: 'Feedback submitted successfully'
-    }), {
-      status: 200,
-      headers: {
-        'Content-Type': 'application/json',
-        'Access-Control-Allow-Origin': '*'
-      }
     });
 
   } catch (error) {
+    // Log the cause, but do not describe our internals to the caller
     console.error('Error processing feedback:', error);
-
-    return new Response(JSON.stringify({
-      error: 'Failed to submit feedback',
-      details: error.message
-    }), {
-      status: 500,
-      headers: {
-        'Content-Type': 'application/json',
-        'Access-Control-Allow-Origin': '*'
-      }
-    });
+    return jsonResponse(500, { error: 'Failed to submit feedback' });
   }
 }
 
 /**
- * Handle OPTIONS requests for CORS
+ * Build a JSON response. It deliberately has no Access-Control-Allow-Origin
+ * header: only our own pages use this endpoint.
  */
-export async function onRequestOptions() {
-  return new Response(null, {
-    status: 204,
-    headers: {
-      'Access-Control-Allow-Origin': '*',
-      'Access-Control-Allow-Methods': 'POST, OPTIONS',
-      'Access-Control-Allow-Headers': 'Content-Type',
-      'Access-Control-Max-Age': '86400'
-    }
+function jsonResponse(status, body) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { 'Content-Type': 'application/json' }
   });
+}
+
+/**
+ * Check that a browser sent this request from one of our own pages.
+ *
+ * Browsers set Origin on every POST and page scripts cannot change it. A
+ * request without one did not come from a page on another site, so it is let
+ * through. This does not stop scripts run outside a browser, which can send any
+ * Origin; the rate limiting rule in the Cloudflare dashboard is for those.
+ */
+function isAllowedOrigin(request) {
+  const origin = request.headers.get('Origin');
+  if (origin === null) return true;
+
+  let host;
+  try {
+    host = new URL(origin).host;
+  } catch {
+    return false; // includes the literal "null" that sandboxed frames send
+  }
+
+  return host === new URL(request.url).host ||
+    SITE_HOSTS.some(site => host === site || host.endsWith(`.${site}`));
+}
+
+/**
+ * Read the request body as text, or return null if it exceeds maxBytes.
+ * Counts the bytes that arrive rather than trusting Content-Length.
+ */
+async function readLimitedText(request, maxBytes) {
+  if (!request.body) return '';
+
+  const reader = request.body.getReader();
+  const decoder = new TextDecoder();
+  let size = 0;
+  let text = '';
+
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > maxBytes) {
+      reader.cancel().catch(() => {});
+      return null;
+    }
+    text += decoder.decode(value, { stream: true });
+  }
+  return text + decoder.decode();
+}
+
+/**
+ * Keep only the fields we use, as strings of bounded length. Everything but
+ * the message becomes a single line, so it cannot forge other lines of the
+ * email. The message is not shortened here: cutting it silently would lose what
+ * someone wrote, so the caller rejects it instead.
+ */
+function cleanFeedback(input) {
+  const source = input && typeof input === 'object' ? input : {};
+  const line = (value, maxLength) => typeof value === 'string'
+    ? value.replace(/\s+/g, ' ').trim().slice(0, maxLength)
+    : '';
+
+  return {
+    name: line(source.name, 200),
+    email: line(source.email, 254),
+    type: line(source.type, 50),
+    timestamp: line(source.timestamp, 100),
+    section: line(source.section, 500),
+    directoryEntry: line(source.directoryEntry, 500),
+    url: line(source.url, 2000),
+    message: typeof source.message === 'string'
+      ? source.message.replace(/\r\n/g, '\n').trim()
+      : ''
+  };
 }
 
 /**
