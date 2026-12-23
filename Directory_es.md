@@ -145,21 +145,6 @@
    - [213-977-5253](tel:+1-213-977-5253) (admisión legal)
 - **Horario:** L–V 10am–7pm
 
-## <a id="Enhanced-Care-Management">Administración de la Atención Mejorada</a> (ECM)
-
-- **Sitio web:** [slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management](https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management)
-- **Teléfono:** [805-781-4687](tel:+1-805-781-4687) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
-- **Correo electrónico:** [ph.ecm@co.slo.ca.us](mailto:ph.ecm@co.slo.ca.us) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
-- Notas:
-   - [**CenCal Health**](#CenCal) es el punto de acceso a este programa.
-   - Proporcionado por [**Centro de Proyectos de Salud**](#Health-Projects-Center)
-   - Proporcionado por [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO) (incluido su centro de [**Outreach and Engagement Services**](#Outreach-and-Engagement-Services)). <!-- SOURCE NEEDED (Issue #69) -->
-   - Proporcionado por [**Esteem Health**](#Esteem-Health)
-   - Proporcionado por [**Independent Living Systems**](#Independent-Living-Systems)
-   - Proporcionado por [**Santa Maria Wisdom Center**](#Santa-Maria-Wisdom-Center)
-   - Proporcionado a jóvenes a través de [**Seneca Central Coast**](#Seneca-Central-Coast)
-   - **Cómo acceder:** Comuníquese con CenCal usted mismo o solicite a un proveedor de servicios sociales y de salud o a uno de los proveedores de ECM mencionados anteriormente que lo deriven.
-
 ## <a id="Social-Security-Administration">Administración del Seguro Social</a>
 
 - **Sitio web:** [ssa.gov](https://www.ssa.gov/)
@@ -977,16 +962,16 @@
 
 > *Vea también [**Medi-Cal**](#Medi-Cal)*
 
-- **Sitio web:** [Cencalhealth.org](https://cencalhealth.org/)
-- **Ubicaciones:** Vea [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services) <!-- Source: https://www.cencalhealth.org/contact-us/ -->
+- **Sitio web:** [Cencalhealth.org](https://cencalhealth.org/es/)
+- **Ubicaciones:** Vea [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services) <!-- Source: https://www.cencalhealth.org/es/contact-us/ -->
 - **Teléfono:**
-   - Oficina comercial: [800-421-2560](tel:+1-800-421-2560) o [805-685-9525](tel:+1-805-685-9525) <!-- Source: https://www.cencalhealth.org/contact-us/ -->
-   - Inscripción: [877-227-3051](tel:+1-877-227-3051) <!-- Source: https://www.cencalhealth.org/health-plans/careconnect/how-to-apply/ -->
-   - Servicios para miembros: [805-562-1698&#xA0;x1](tel:+1-805-562-1698;ext=1) o [877-814-1861](tel:+1-877-814-1861) (L–V, 8am–5pm) (TTY: [833-556-2560](tel:+1-833-556-2560)) <!-- Sources: https://www.cencalhealth.org/providers/housing-homelessness-incentive-program/ and https://www.cencalhealth.org/health-plans/careconnect/how-to-apply/ -->
-- **Cómo acceder:** Puede enviar una solicitud en línea a través de [Covered California](https://www.coveredca.com/) o puede obtener ayuda para solicitarla del [**Departamento de Servicios Sociales del Condado de SLO**](#SLO-County-Department-of-Social-Services) <!-- Source: https://www.cencalhealth.org/contact-us/ -->
+   - Oficina comercial: [800-421-2560](tel:+1-800-421-2560) o [805-685-9525](tel:+1-805-685-9525) <!-- Source: https://www.cencalhealth.org/es/contact-us/ -->
+   - Inscripción: [877-227-3051](tel:+1-877-227-3051) <!-- Source: https://www.cencalhealth.org/es/health-plans/careconnect/how-to-apply/ -->
+   - Servicios para miembros: [805-562-1698&#xA0;x1](tel:+1-805-562-1698;ext=1) o [877-814-1861](tel:+1-877-814-1861) (L–V, 8am–5pm) (TTY: [833-556-2560](tel:+1-833-556-2560)) <!-- Sources: https://www.cencalhealth.org/es/providers/housing-homelessness-incentive-program/ and https://www.cencalhealth.org/es/health-plans/careconnect/how-to-apply/ -->
+- **Cómo acceder:** Puede enviar una solicitud en línea a través de [Covered California](https://www.coveredca.com/) o puede obtener ayuda para solicitarla del [**Departamento de Servicios Sociales del Condado de SLO**](#SLO-County-Department-of-Social-Services) <!-- Source: https://www.cencalhealth.org/es/contact-us/ -->
 - Notas:
    - el punto de entrada para “CalAIM”
-   - un punto de entrada para [**Enhanced Care Management**](#Enhanced-Care-Management)
+   - un punto de entrada para la [**Gestión Mejorada de la Atención**](#Enhanced-Care-Management)
    - para el “CenCal Shuttle” (transporte de CenCal), *Vea [**Ride-On Transportation**](#Ride-On-Transportation)*
 
 ## CenCal Health Transportation
@@ -1132,7 +1117,7 @@
 - **Horario:** L–V 9am–5pm <!-- Source: https://www.hpcn.org/contact -->
 - **Cómo acceder:** Atención presencial solo con cita previa. Llame o utilice [el formulario de contacto de la web](https://www.hpcn.org/contact). <!-- Source: https://www.hpcn.org/contact -->
 - Notas:
-   - ofrece [**Administración de la Atención Mejorada**](#Enhanced-Care-Management) <!-- Source: https://www.hpcn.org/ecm -->
+   - ofrece [**Gestión Mejorada de la Atención**](#Enhanced-Care-Management) <!-- Source: https://www.hpcn.org/ecm -->
    - ofrece “Programa de Servicios Multipropósito para Personas Mayores” (MSSP) <!-- Source: https://www.hpcn.org/mssp -->
 
 ## <a id="SLO-Sobering-Center">Centro de Sobriedad SLO</a>
@@ -1284,7 +1269,7 @@
    - opera “Teen Wellness”
    - socia de [**SLO Hub**](#SLO-Hub)
    - punto de entrada para el [**Coordinated Entry System (CES)**](#CES)
-   - punto de entrada para el [**Administración de la Atención Mejorada**](#Enhanced-Care-Management)
+   - punto de entrada para la [**Gestión Mejorada de la Atención**](#Enhanced-Care-Management)
    - en la junta directiva de “Emergency Food and Shelter Program”
 
 ## Community Counseling Service
@@ -1637,7 +1622,7 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 - **Sitio web:** [esteem.health](https://www.esteem.health/)
 - **Teléfono:** [855-378-3361](tel:+1-855-378-3361) <!-- Source: https://www.esteem.health/ecm-signup -->
 - **Correo electrónico:** [info@esteem.health](mailto:info@esteem.health) <!-- Source: https://www.esteem.health/ecm-signup -->
-- Nota: ofrece [**Administración de la Atención Mejorada**](#Enhanced-Care-Management) <!-- Source: https://www.esteem.health/ecm-signup -->
+- Nota: ofrece [**Gestión Mejorada de la Atención**](#Enhanced-Care-Management) <!-- Source: https://www.esteem.health/ecm-signup -->
 
 ## <a id="UC-Cooperative-Extension">Extensión Cooperativa de la Universidad de California (UCCE) — Condado de SLO</a>
 
@@ -1794,6 +1779,21 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 - **Teléfono:** [805-242-4051](tel:+1-805-242-4051) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/genoa-pharmacy -->
 - **Horario:** L–V 8:30am–5pm (cerrado 12:30–1pm) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/genoa-pharmacy -->
 - Nota: la farmacia en el lugar de [**La Agencia de Salud del Condado de San Luis Obispo (SLOHA)**](#SLO-County-Behavioral-Health) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/genoa-pharmacy -->
+
+## <a id="Enhanced-Care-Management">Gestión Mejorada de la Atención</a> (ECM)
+
+- **Sitio web:** [slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management](https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management)
+- **Teléfono:** [805-781-4687](tel:+1-805-781-4687) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
+- **Correo electrónico:** [ph.ecm@co.slo.ca.us](mailto:ph.ecm@co.slo.ca.us) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
+- Notas:
+   - [**CenCal Health**](#CenCal) es el punto de acceso a este programa.
+   - Proporcionado por [**Centro de Proyectos de Salud**](#Health-Projects-Center)
+   - Proporcionado por [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO) (incluido su centro de [**Outreach and Engagement Services**](#Outreach-and-Engagement-Services)). <!-- SOURCE NEEDED (Issue #69) -->
+   - Proporcionado por [**Esteem Health**](#Esteem-Health)
+   - Proporcionado por [**Independent Living Systems**](#Independent-Living-Systems)
+   - Proporcionado por [**Santa Maria Wisdom Center**](#Santa-Maria-Wisdom-Center)
+   - Proporcionado a jóvenes a través de [**Seneca Central Coast**](#Seneca-Central-Coast)
+   - **Cómo acceder:** Comuníquese con CenCal usted mismo o solicite a un proveedor de servicios sociales y de salud o a uno de los proveedores de ECM mencionados anteriormente que lo deriven.
 
 ## GLAD
 
@@ -2099,7 +2099,7 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 - **Sitio web:** [ilshealth.com](https://ilshealth.com/)
 - **Teléfono:** [844-320-5182](tel:+1-844-320-5182)
 - **Correo electrónico:** [CommunitySupport@ilshealth.com](mailto:CommunitySupport@ilshealth.com)
-- **Nota:** ofrece [**Administración de la Atención Mejorada**](#Enhanced-Care-Management) <!-- Source: https://ilshealth.com/calaim-resources/ -->
+- **Nota:** ofrece [**Gestión Mejorada de la Atención**](#Enhanced-Care-Management) <!-- Source: https://ilshealth.com/calaim-resources/ -->
 
 ## <a id="Jewish-Family-Services">Jewish Family Services</a>
 
@@ -2988,7 +2988,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Ubicación:** <a href="#" class="map-link" data-lat="35.255366" data-lon="-120.641446" data-zoom="17" data-label="Ride-On Transportation">3620 Sacramento Dr. #201, SLO</a> <!-- Source: https://www.ride-on.org/ride-on-general-contact-information.php -->
 - **Teléfono:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: https://www.ride-on.org/ride-on-general-contact-information.php -->
 - **Correo electrónico:** [contact@ride-on.org](mailto:contact@ride-on.org) <!-- Source: https://www.ride-on.org/ -->
-- [**Medi-Cal**](#Medi-Cal) Shuttle también conocido como[CenCal Health Transportation](https://www.cencalhealth.org/members/transportation/)
+- [**Medi-Cal**](#Medi-Cal) Shuttle también conocido como [CenCal Health Transporte](https://www.cencalhealth.org/es/members/transportation/)
    - **Teléfono:** [855-659-4600](tel:+1-855-659-4600) (Ventura Transit System) <!-- Source: https://www.ride-on.org/ride-on-medi-cal-cen-cal-shuttle.php -->
 - Veterans Express Shuttle
    - **Teléfono:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: https://www.ride-on.org/ride-on-veterans-express-shuttle.php -->
@@ -3192,11 +3192,11 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Sitio web:** [smwisdomcenter.org](https://smwisdomcenter.org/)
 - **Ubicación:** <a href="#" class="map-link" data-lat="34.918860" data-lon="-120.443700" data-zoom="17" data-label="Wisdom Center">2255 S. Depot St., Santa Maria</a> <!-- Source: https://smwisdomcenter.org/ecm/ -->
 - **Teléfono:** [805-354-5320](tel:+1-805-354-5320) <!-- Source: https://smwisdomcenter.org/ecm/ -->
-   - Administración de la Atención Mejorada: [805-314-5551](tel:+1-805-314-5551)
+   - Gestión Mejorada de la Atención: [805-314-5551](tel:+1-805-314-5551)
 - **Correo electrónico:** [info@smwisdomcenter.org](mailto:info@smwisdomcenter.org) <!-- Source: https://smwisdomcenter.org/ecm/ -->
-   - Administración de la Atención Mejorada: [referrals@smwisdomcenter.org](mailto:referrals@smwisdomcenter.org)
+   - Gestión Mejorada de la Atención: [referrals@smwisdomcenter.org](mailto:referrals@smwisdomcenter.org)
 - **Horario:** L–V 9am–2pm <!-- Source: https://smwisdomcenter.org/ecm/ though I also see 8-3 and 8-5 in other places on their site -->
-- Nota: ofrece [**Administración de la Atención Mejorada**](#Enhanced-Care-Management) <!-- Source: https://smwisdomcenter.org/ecm/ -->
+- Nota: ofrece [**Gestión Mejorada de la Atención**](#Enhanced-Care-Management) <!-- Source: https://smwisdomcenter.org/ecm/ -->
 
 ## <a id="Second-Chances-Thrift-Store">Second Chances Thrift Store</a>
 
@@ -3214,7 +3214,7 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 - **Correo electrónico:** [info@senecacenter.org](mailto:info@senecacenter.org) <!-- Source: https://senecafoa.org/regions/central-coast/ -->
 - Notas:
    - anteriormente llamado “Kinship Center”
-   - ofrece [**Administración de la Atención Mejorada**](#Enhanced-Care-Management) <!-- Source: https://senecafoa.org/regions/central-coast/ -->
+   - ofrece [**Gestión Mejorada de la Atención**](#Enhanced-Care-Management) <!-- Source: https://senecafoa.org/regions/central-coast/ -->
 
 ## <a id="Senior-Connection">Senior Connection</a>
 

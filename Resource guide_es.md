@@ -513,9 +513,9 @@ Si lo aceptan en este refugio, puede quedarse hasta 90 días mientras busca vivi
 El [**CalWORKs Homeless Assistance Program**](Directory.md#CalWORKs) puede pagar un depósito de seguridad único y/o el último mes de renta y/o depósito de servicios públicos para familias sin hogar o que recibieron un aviso para pagar la renta o desocupar en su hogar de alquiler actual. <!-- Source: https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/homeless-assistance -->
 Para calificar debe cumplir con los requisitos de elegibilidad de CalWORKs y tener menos de $100 en activos líquidos. <!-- Source: https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/homeless-assistance -->
 
-Si es miembro de Medi-Cal ([**CenCal Health**](Directory.md#CenCal)), se encuentra sin hogar o en riesgo de quedarse sin hogar y necesita una vivienda estable por motivos de salud, podría calificar para los beneficios de CalAIM de Medi-Cal, que incluyen servicios de vivienda: [**Administración de la Atención Mejorada**](Directory.md#Enhanced-Care-Management) y “Apoyos Comunitarios.” <!-- Sources: https://www.cencalhealth.org/members/enhanced-care-management/ and https://www.cencalhealth.org/members/community-supports/ -->
-Para saber si califica para estos servicios y solicitarlos, llame al número de servicios para miembros de CenCal o pídale a su médico de cabecera u otro proveedor de servicios sociales que lo remita al programa Administración de la Atención Mejorada de CenCal. <!-- Source: https://cdss.ca.gov/inforesources/cdss-programs/enhanced-care-management-and-community-supports-referral-pathways -->
-Si califica, CenCal le asignará un administrador de casos que le ayudará a obtener los servicios de vivienda que necesita. <!-- Source: https://www.cencalhealth.org/members/enhanced-care-management/ -->
+Si es miembro de Medi-Cal ([**CenCal Health**](Directory.md#CenCal)), se encuentra sin hogar o en riesgo de quedarse sin hogar y necesita una vivienda estable por motivos de salud, podría calificar para los beneficios de CalAIM de Medi-Cal, que incluyen servicios de vivienda: [**Gestión Mejorada de la Atención**](Directory.md#Enhanced-Care-Management) y “Apoyos Comunitarios.” <!-- Sources: https://www.cencalhealth.org/es/members/enhanced-care-management/ and https://www.cencalhealth.org/es/members/community-supports/ -->
+Para saber si califica para estos servicios y solicitarlos, llame al número de servicios para miembros de CenCal o pídale a su médico de cabecera u otro proveedor de servicios sociales que lo remita al programa Gestión Mejorada de la Atención de CenCal. <!-- Source: https://cdss.ca.gov/inforesources/cdss-programs/enhanced-care-management-and-community-supports-referral-pathways -->
+Si califica, CenCal le asignará un administrador de casos que le ayudará a obtener los servicios de vivienda que necesita. <!-- Source: https://www.cencalhealth.org/es/members/enhanced-care-management/ -->
 Estos servicios pueden incluir ayuda financiera única para pagar depósitos de garantía, servicios públicos, alquiler y artículos esenciales para el hogar; ayuda para encontrar vivienda y negociar con los propietarios; y ayuda para pagar el alquiler. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2025/08/25-165_Universal-CS-Referral-Form_R4_Fillable_082025_tagged.pdf -->
 
 El [**Housing Support Program (HSP)**](Directory.md#Housing-Support-Program) de [**Family Care Network**](Directory.md#Family-Care-Network) proporciona asistencia financiera para depósitos de vivienda y renta a familias que están experimentando falta de vivienda o están en riesgo de quedarse sin hogar en el condado de SLO.<!-- Source: https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/housing-support-program-(hsp) -->
@@ -1203,9 +1203,9 @@ Operan en Nipomo y el área de Five-Cities, así como en el condado de Santa Bar
 
 ### <a id="transportation-to-medical-appointments">Transporte a Citas Médicas</a>
 
-El [CenCal/Medi-Cal Shuttle](https://www.cencalhealth.org/es/members/transportation/) ofrece transporte gratuito puerta a puerta a citas médicas para personas que están inscritas en Medi-Cal y que no pueden usar transporte público para llegar a sus citas. <!-- Source: https://www.cencalhealth.org/members/transportation/ -->
+El [CenCal/Medi-Cal Shuttle](https://www.cencalhealth.org/es/members/transportation/) ofrece transporte gratuito puerta a puerta a citas médicas para personas que están inscritas en Medi-Cal y que no pueden usar transporte público para llegar a sus citas. <!-- Source: https://www.cencalhealth.org/es/members/transportation/ -->
 Si espera que necesitará parar en una farmacia después de su cita, dígalo cuando haga su reservación de transporte, y ellos también pueden arreglar eso. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2025/04/350_2025-Q2-Regulatory-Member-Newsletter_M-MS-Q2RMNL-0425-E-SA-0225-N_R9_Web_tagged.pdf -->
-Haga una reservación de transporte al menos dos días antes de su cita médica llamando al [855-659-4600](tel:+1-855-659-4600) L–V 7am–5pm. <!-- Source: https://www.venturatransit.com/cencal/ and https://www.cencalhealth.org/members/transportation/ -->
+Haga una reservación de transporte al menos dos días antes de su cita médica llamando al [855-659-4600](tel:+1-855-659-4600) L–V 7am–5pm. <!-- Source: https://www.venturatransit.com/cencal/ and https://www.cencalhealth.org/es/members/transportation/ -->
 
 Si es paciente de [**Community Health Centers of the Central Coast (CHC)**](Directory.md#CHC), y necesita un viaje a su cita de CHC, puede obtener servicio de transporte. <!-- Source: https://www.communityhealthcenters.org/patient-resources/ -->
 El CHC Shuttle lo recoge en su ubicación y lo lleva a la clínica, luego lo devuelve después de su cita. <!-- https://centralcoastseniors.org/wp-content/uploads/CC-SRG-2023.pdf p. 109 -->
@@ -1554,16 +1554,16 @@ Llame a [Health Consumer Alliance](https://healthconsumer.org/) al [888-804-3536
 
 [**Medi-Cal**](Directory.md#Medi-Cal), el programa Medicaid de California, es un programa de seguro médico para personas de bajos ingresos que cumplan ciertos requisitos de elegibilidad. <!-- Source: https://www.dhcs.ca.gov/Medi-Cal/Pages/home.aspx -->
 
-[**CenCal**](Directory.md#CenCal) administra Medi-Cal en el condado de SLO. <!-- Source: https://www.cencalhealth.org/explore-cencal-health/ -->
+[**CenCal**](Directory.md#CenCal) administra Medi-Cal en el condado de SLO. <!-- Source: https://www.cencalhealth.org/es/explore-cencal-health/ -->
 
 Puede buscar una lista de proveedores locales de atención médica de CenCal en [“directorio de proveedores para miembros”](https://www.cencalhealth.org/es/members/provider-directory-for-members/).
 
-Los residentes sin hogar del condado de SLO que están inscritos en CenCal Health califican para la [**Administración de la Atención Mejorada (ECM)**](Directory.md#Enhanced-Care-Management). <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
+Los residentes sin hogar del condado de SLO que están inscritos en CenCal Health califican para la [**Gestión Mejorada de la Atención (ECM)**](Directory.md#Enhanced-Care-Management). <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
 Esto le ayuda a coordinar la atención que necesita entre múltiples proveedores de atención médica. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
 
 ##### Cómo Solicitar Medi-Cal
 
-Puede solicitar Medi-Cal en [www.coveredca.com](https://www.coveredca.com/) o [BenefitsCal.com](https://benefitscal.com/). <!-- Source: https://www.slocounty.ca.gov/departments/social-services/medical-resources/services/medi-cal -->
+Puede solicitar Medi-Cal en [www.coveredca.com](https://www.coveredca.com/es) o [BenefitsCal.com](https://benefitscal.com/). <!-- Source: https://www.slocounty.ca.gov/departments/social-services/medical-resources/services/medi-cal -->
 
 Puede obtener ayuda para solicitar del [**SLO County Department of Social Services**](Directory.md#SLO-County-Department-of-Social-Services) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/medical-resources/services/medi-cal -->
 o [**Catholic Charities**](Directory.md#Catholic-Charities). <!-- Source: https://catholiccharitiesdom.org/family-supportive-services/medi-cal/ -->
@@ -3659,7 +3659,7 @@ Para solicitar una bicicleta gratis para su hijo, complete el formulario “Soli
 
 La [**5Cities Homeless Coalition**](Directory.md#5CHC) tiene un programa de [Asistencia a Jóvenes sin Hogar](https://5chc.org/programs/homeless-youth-outreach) (Homeless Youth Outreach) que ofrece manejo de casos individualizado a jóvenes sin hogar no acompañados (edades 16–24) con el objetivo de ayudarles con necesidades inmediatas, vivienda, vida independiente, empleo estable y educación continua.
 
-Los jóvenes del Condado de SLO (edades 21 o menos, o jóvenes actuales o anteriores de hogares de crianza hasta la edad de 26) que están inscritos en [**CenCal Health**](Directory.md#CenCal) califican para [**Administración de la Atención Mejorada (ECM)**](Directory.md#Enhanced-Care-Management) a través de [**Seneca Central Coast**](Directory.md#Seneca-Central-Coast) si una de las siguientes es verdadera:
+Los jóvenes del Condado de SLO (edades 21 o menos, o jóvenes actuales o anteriores de hogares de crianza hasta la edad de 26) que están inscritos en [**CenCal Health**](Directory.md#CenCal) califican para [**Gestión Mejorada de la Atención (ECM)**](Directory.md#Enhanced-Care-Management) a través de [**Seneca Central Coast**](Directory.md#Seneca-Central-Coast) si una de las siguientes es verdadera:
 
 - Están experimentando falta de hogar.
 - Están en transición fuera del encarcelamiento.
@@ -3667,8 +3667,8 @@ Los jóvenes del Condado de SLO (edades 21 o menos, o jóvenes actuales o anteri
 - Tienen necesidades significativas de salud del comportamiento.
 - Experimentan hospitalización frecuente.
 
-La Administración de la Atención Mejorada le empareja con un profesional que puede ayudarle a encontrar proveedores médicos, hacer citas, organizar transporte a las citas y satisfacer otras necesidades de atención médica. <!-- Source: https://senecafoa.org/services/enhanced-care-management/ -->
-Para solicitar la Administración de la Atención Mejorada, contacte a [**CenCal Health**](Directory.md#CenCal) quien puede ayudarle con el proceso o contacte directamente a Seneca Central Coast. <!-- Source: https://senecafoa.org/services/enhanced-care-management/ -->
+La Gestión Mejorada de la Atención le empareja con un profesional que puede ayudarle a encontrar proveedores médicos, hacer citas, organizar transporte a las citas y satisfacer otras necesidades de atención médica. <!-- Source: https://senecafoa.org/services/enhanced-care-management/ -->
+Para solicitar la Gestión Mejorada de la Atención, contacte a [**CenCal Health**](Directory.md#CenCal) quien puede ayudarle con el proceso o contacte directamente a Seneca Central Coast. <!-- Source: https://senecafoa.org/services/enhanced-care-management/ -->
 
 [**Atascadero Recreation**](Directory.md#Atascadero-Parks-and-Recreation) tiene un [Centro para Adolescentes](https://www.atascadero.org/service/teen-center) (Teen Center), abierto las tardes de días laborables hasta las 6pm, con air hockey, billar, ping pong, PS5, películas, juegos de mesa, dodgeball y baloncesto.
 La membresía es $21/año. <!-- Source: https://www.atascadero.org/service/teen-center -->
