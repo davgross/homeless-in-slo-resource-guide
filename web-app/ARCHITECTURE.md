@@ -493,7 +493,13 @@ Recipient Email
 #### functions/api/feedback.js (Pages Function)
 
 - Receives POST requests from frontend
-- Validates and formats feedback data
+- Accepts only JSON sent from the site's own pages (checks `Origin`; sends no
+  CORS headers). Scripts outside a browser can forge `Origin`, so this is not
+  a substitute for a Cloudflare rate limiting rule
+- Rejects bodies over 64 KB and messages over 10,000 characters; the forms set
+  a matching `maxlength`
+- Validates and formats feedback data; shortens the other fields and puts each
+  on a single line
 - Calls email-sender-worker via service binding
 - Returns success/error response
 
@@ -520,6 +526,8 @@ Not part of the feedback flow; documented here with the other Functions.
 - Sends via Cloudflare Email Routing binding
 - Supports Reply-To headers when user provides email
 - Handles errors with detailed logging
+- Has no public address (`workers_dev = false`); reachable only through the
+  service binding
 
 **Configuration Requirements**:
 
@@ -1235,10 +1243,22 @@ For questions about this architecture:
 
 ---
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-23*
 *Document version: 1.10*
 
 ## Changelog
+
+### Version 1.11 (2026-12-23)
+
+Feedback endpoint hardening:
+
+- `functions/api/feedback.js` refuses posts from other websites, limits the
+  size of what it accepts, and no longer returns internal error details.
+- `email-sender-worker` no longer gets a public `workers.dev` address. This
+  takes effect when the Worker is next deployed.
+- Added `scripts/feedback-endpoint.test.js` (runs with `npm run test:rules`).
+- Removed the placeholder `Sitemap` line from `robots.txt`; the site has no
+  sitemap.
 
 ### Version 1.10 (2026-12-13)
 

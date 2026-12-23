@@ -353,18 +353,18 @@
 
                 <div class="feedback-field">
                     <label for="feedback-name">Your Name (optional)</label>
-                    <input type="text" id="feedback-name" placeholder="Your name">
+                    <input type="text" id="feedback-name" maxlength="200" placeholder="Your name">
                 </div>
 
                 <div class="feedback-field">
                     <label for="feedback-email">Your Email (optional)</label>
-                    <input type="email" id="feedback-email" placeholder="your.email@example.com">
+                    <input type="email" id="feedback-email" maxlength="254" placeholder="your.email@example.com">
                     <small class="feedback-note">If you'd like a response, please provide your email.</small>
                 </div>
 
                 <div class="feedback-field">
                     <label for="feedback-message">Your Feedback *</label>
-                    <textarea id="feedback-message" placeholder="Describe the issue or suggestion..." required></textarea>
+                    <textarea id="feedback-message" maxlength="10000" placeholder="Describe the issue or suggestion..." required></textarea>
                 </div>
 
                 <div class="feedback-buttons">
