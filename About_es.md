@@ -118,6 +118,14 @@ Sus comentarios ayudan a mantener este recurso actualizado y útil para todos.
 
 -----
 
+## Privacidad
+
+Este sitio web cuenta las visitas para ayudar a mejorar la guía.
+Usa una herramienta llamada Cloudflare Web Analytics.
+Esta herramienta no usa cookies y no recopila su información personal. <!-- Source: https://www.cloudflare.com/web-analytics/ https://developers.cloudflare.com/web-analytics/about/ -->
+
+-----
+
 ## Aviso Legal
 
 Esta información se proporciona solo como referencia.

@@ -11,7 +11,7 @@ const WHITELIST = new Set([
   'Bangers', 'BarreConnect', 'beermoney', 'BenefitsCal', 'BHBH', 'BikeLink', 'BlackHorse',
   'Brainfuse', 'Brookside', 'CalAIM', 'CalConnect', 'Calendly', 'CalFRESH', 'CalFresh',
   'CalRecycle', 'Caltrans', 'CalWORKS', 'CalWORKs', 'CAPSLO', 'CASA', 'CCADRC', 'CCATC', 'CCDS',
-  'CenCal', 'CES', 'CHC', 'CloudLibrary', 'CoastHills', 'craigslist', 'Cuesta', 'Denti',
+  'CenCal', 'CES', 'CHC', 'Cloudflare', 'CloudLibrary', 'CoastHills', 'craigslist', 'Cuesta', 'Denti',
   'EBSCOlearning', 'ECHO', 'Eckerd', 'eLearning', 'EmergencySlo', 'enTouch', 'EPaCE', 'EyeCare',
   'FamilyPACT', 'FindYourAlly', 'Fishes', 'flexercise', 'FlexJobs', 'Foodshare', 'Freecycle',
   'GALA', 'Genoa', 'GLAD', 'GriefShare', 'Gryphon', 'Hab', 'Habilitation', 'HASLO', 'HCHP',

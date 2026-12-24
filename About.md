@@ -118,6 +118,14 @@ Your feedback helps keep this resource current and useful for everyone.
 
 -----
 
+## Privacy
+
+This website counts visits to help make the guide better.
+It uses a tool called Cloudflare Web Analytics.
+This tool does not use cookies, and it does not collect your personal information. <!-- Source: https://www.cloudflare.com/web-analytics/ https://developers.cloudflare.com/web-analytics/about/ -->
+
+-----
+
 ## Disclaimer
 
 Information is provided for reference only.
