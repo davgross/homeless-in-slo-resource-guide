@@ -2992,15 +2992,15 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 
 ## <a id="Ride-On-Transportation">Ride-On Transportation</a>
 
-- **Sitio web:** [ride-on.org](https://www.ride-on.org/)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.255366" data-lon="-120.641446" data-zoom="17" data-label="Ride-On Transportation">3620 Sacramento Dr. #201, SLO</a> <!-- Source: https://www.ride-on.org/ride-on-general-contact-information.php -->
-- **Teléfono:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: https://www.ride-on.org/ride-on-general-contact-information.php -->
-- **Correo electrónico:** [contact@ride-on.org](mailto:contact@ride-on.org) <!-- Source: https://www.ride-on.org/ -->
+- **Sitio web:** [ride-on.org](http://www.ride-on.org/)
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.255366" data-lon="-120.641446" data-zoom="17" data-label="Ride-On Transportation">3620 Sacramento Dr. #201, SLO</a> <!-- Source: http://www.ride-on.org/ride-on-general-contact-information.php -->
+- **Teléfono:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: http://www.ride-on.org/ride-on-general-contact-information.php -->
+- **Correo electrónico:** [contact@ride-on.org](mailto:contact@ride-on.org) <!-- Source: http://www.ride-on.org/ -->
 - Viajes de Medi-Cal / CenCal: *Vea [**CenCal Health Transportation**](#CenCal-Health-Transportation)*
 - Veterans Express Shuttle
-   - **Teléfono:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: https://www.ride-on.org/ride-on-veterans-express-shuttle.php -->
-- **Horario:** L–V 6:30am–5:00pm (phone hours) <!-- Source: https://www.ride-on.org/ride-on-ride-request.php -->
-- **Cómo acceder:** Llame, o [envíe una solicitud de viaje en línea](https://www.ride-on.org/ride-on-ride-request.php)
+   - **Teléfono:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: http://www.ride-on.org/ride-on-veterans-express-shuttle.php -->
+- **Horario:** L–V 6:30am–5:00pm (phone hours) <!-- Source: http://www.ride-on.org/ride-on-ride-request.php -->
+- **Cómo acceder:** Llame, o [envíe una solicitud de viaje en línea](http://www.ride-on.org/ride-on-ride-request.php)
 
 ## RISE
 

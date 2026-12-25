@@ -607,11 +607,11 @@ https://www.redcross.org/get-help/disaster-relief-and-recovery-services/find-an-
 https://www.redcross.org/local/california/central-california/about-us/contact-us.html
 https://www.redcross.org/local/california/central-california/about-us/locations/pacific-coast.html
 https://www.renovateslo.com/
-https://www.ride-on.org/
-https://www.ride-on.org/ride-on-general-contact-information.php
-https://www.ride-on.org/ride-on-medi-cal-cen-cal-shuttle.php
-https://www.ride-on.org/ride-on-ride-request.php
-https://www.ride-on.org/ride-on-veterans-express-shuttle.php
+http://www.ride-on.org/
+http://www.ride-on.org/ride-on-general-contact-information.php
+http://www.ride-on.org/ride-on-medi-cal-cen-cal-shuttle.php
+http://www.ride-on.org/ride-on-ride-request.php
+http://www.ride-on.org/ride-on-veterans-express-shuttle.php
 https://www.salvationarmyusa.org/location-finder/
 https://www.samhsa.gov/find-help/helplines/national-helpline
 https://www.scpk.org/

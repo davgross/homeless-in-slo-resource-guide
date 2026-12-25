@@ -2922,15 +2922,15 @@ If you see one listed here that is no longer in service, please use the feedback
 
 ## <a id="Ride-On-Transportation">Ride-On Transportation</a>
 
-- **Website:** [ride-on.org](https://www.ride-on.org/)
-- **Location:** <a href="#" class="map-link" data-lat="35.255366" data-lon="-120.641446" data-zoom="17" data-label="Ride-On Transportation">3620 Sacramento Dr. #201, SLO</a> <!-- Source: https://www.ride-on.org/ride-on-general-contact-information.php -->
-- **Phone:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: https://www.ride-on.org/ride-on-general-contact-information.php -->
-- **Email:** [contact@ride-on.org](mailto:contact@ride-on.org) <!-- Source: https://www.ride-on.org/ -->
+- **Website:** [ride-on.org](http://www.ride-on.org/)
+- **Location:** <a href="#" class="map-link" data-lat="35.255366" data-lon="-120.641446" data-zoom="17" data-label="Ride-On Transportation">3620 Sacramento Dr. #201, SLO</a> <!-- Source: http://www.ride-on.org/ride-on-general-contact-information.php -->
+- **Phone:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: http://www.ride-on.org/ride-on-general-contact-information.php -->
+- **Email:** [contact@ride-on.org](mailto:contact@ride-on.org) <!-- Source: http://www.ride-on.org/ -->
 - Medi-Cal / CenCal rides: *See [**CenCal Health Transportation**](#CenCal-Health-Transportation)*
 - Veterans Express Shuttle
-   - **Phone:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: https://www.ride-on.org/ride-on-veterans-express-shuttle.php -->
-- **Hours:** M–F 6:30am–5:00pm (phone hours) <!-- Source: https://www.ride-on.org/ride-on-ride-request.php -->
-- **How to access:** Call, or [submit a ride request online](https://www.ride-on.org/ride-on-ride-request.php)
+   - **Phone:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: http://www.ride-on.org/ride-on-veterans-express-shuttle.php -->
+- **Hours:** M–F 6:30am–5:00pm (phone hours) <!-- Source: http://www.ride-on.org/ride-on-ride-request.php -->
+- **How to access:** Call, or [submit a ride request online](http://www.ride-on.org/ride-on-ride-request.php)
 
 ## RISE
 

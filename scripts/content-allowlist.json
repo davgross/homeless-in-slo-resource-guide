@@ -1,5 +1,7 @@
 {
-  "httpHosts": [],
+  "httpHosts": [
+    { "host": "www.ride-on.org", "reason": "HTTPS certificate is self-signed and expired June 2025; see issue #521" }
+  ],
   "distantPlaces": [
     { "label": "California Civil Rights Department", "reason": "State office in Sacramento" },
     { "label": "People’s Justice Project", "reason": "Office in Goleta" },
