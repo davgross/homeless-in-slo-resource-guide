@@ -1203,9 +1203,24 @@ Operan en Nipomo y el área de Five-Cities, así como en el condado de Santa Bar
 
 ### <a id="transportation-to-medical-appointments">Transporte a Citas Médicas</a>
 
-El [CenCal/Medi-Cal Shuttle](https://www.cencalhealth.org/es/members/transportation/) ofrece transporte gratuito puerta a puerta a citas médicas para personas que están inscritas en Medi-Cal y que no pueden usar transporte público para llegar a sus citas. <!-- Source: https://www.cencalhealth.org/es/members/transportation/ -->
-Si espera que necesitará parar en una farmacia después de su cita, dígalo cuando haga su reservación de transporte, y ellos también pueden arreglar eso. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2025/04/350_2025-Q2-Regulatory-Member-Newsletter_M-MS-Q2RMNL-0425-E-SA-0225-N_R9_Web_tagged.pdf -->
-Haga una reservación de transporte al menos dos días antes de su cita médica llamando al [855-659-4600](tel:+1-855-659-4600) L–V 7am–5pm. <!-- Source: https://www.venturatransit.com/cencal/ and https://www.cencalhealth.org/es/members/transportation/ -->
+Si tiene Medi-Cal a través de [**CenCal Health**](Directory.md#CenCal), puede obtener viajes gratuitos a citas médicas, dentales, de salud mental y de tratamiento de drogas o alcohol. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf and https://www.slocounty.ca.gov/departments/slo-health/behavioral-health/forms-documents/client-applications,-intake-forms-and-handbooks/transportation-for-cencal-members -->
+También puede obtener viajes para recoger medicamentos recetados y suministros médicos. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+Este programa se llama [**CenCal Health Transportation**](Directory.md#CenCal-Health-Transportation) (transporte de CenCal); algunas personas lo llaman “CenCal Shuttle” o “Medi-Cal Shuttle”.
+Hay dos tipos de viaje:
+
+- El **transporte no médico (NMT)** es para personas que pueden viajar en automóvil, taxi o autobús, pero que no tienen otra manera de llegar a la cita. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf and https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/ -->
+  No necesita un formulario de su médico. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+- El **transporte médico que no sea de emergencia (NEMT)** es para personas que necesitan una camioneta para sillas de ruedas u otro vehículo especial, o que necesitan que el conductor les ayude a llegar a la puerta y a salir de ella. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+  Su médico u otro proveedor de atención médica debe llenar primero un formulario, y CenCal debe aprobarlo. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+
+Para pedir cualquiera de los dos tipos de viaje, llame a Ventura Transit System al número de teléfono que aparece en [**CenCal Health Transportation**](Directory.md#CenCal-Health-Transportation) en el Directorio. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+Llame al menos cinco días hábiles antes de su cita. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/D26-27001_2027-Member-Handbook_APP-082826-E_R1_Web.pdf pp. 108–109 (this handbook is for CenCal CareConnect members; https://www.venturatransit.com/cencal/ says two business days; see issue #521) -->
+Si su cita es urgente, llame lo antes posible. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/D26-27001_2027-Member-Handbook_APP-082826-E_R1_Web.pdf pp. 108–109 -->
+Si necesita que alguien lo acompañe, o si su cita es fuera del Condado de SLO y del Condado de Santa Barbara, dígalo cuando llame, porque CenCal debe aprobarlo primero. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf and https://www.venturatransit.com/cencal/ -->
+
+Si tiene Medi-Cal de “Fee-for-Service” (pago por servicio; tiene Medi-Cal, pero no a través de CenCal), debe obtener viajes de otra manera. <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
+Pida a su proveedor de atención médica que le ayude a encontrar un viaje, o llame a un [proveedor de viajes aprobado por Medi-Cal](https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/). <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
+También puede preguntar al [**SLO County Department of Social Services**](Directory.md#SLO-County-Department-of-Social-Services) si pueden ayudarle a obtener un viaje. <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
 
 Si es paciente de [**Community Health Centers of the Central Coast (CHC)**](Directory.md#CHC), y necesita un viaje a su cita de CHC, puede obtener servicio de transporte. <!-- Source: https://www.communityhealthcenters.org/patient-resources/ -->
 El CHC Shuttle lo recoge en su ubicación y lo lleva a la clínica, luego lo devuelve después de su cita. <!-- https://centralcoastseniors.org/wp-content/uploads/CC-SRG-2023.pdf p. 109 -->
