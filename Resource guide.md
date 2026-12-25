@@ -2245,7 +2245,18 @@ You can learn more about the form and review one online, in several languages, a
 
 ### <a id="self-defense-classes">Self-Defense Classes and Martial Arts</a>
 
+[**Paso Robles Recreation Services**](Directory.md#Paso-Robles-Parks-and-Recreation) offers a self-defense class for women, and karate classes for adults and children. <!-- Sources: https://www.active.com/paso-robles-ca/martial-arts/self-defence-classes/self-defense-krav-maga-fundamentals-01-2027 and https://www.active.com/paso-robles-ca/martial-arts/karate-classes/shorin-ryu-karate-adult-family-karate-01-jan-2027 and https://www.active.com/paso-robles-ca/martial-arts/karate-classes/shorin-ryu-karate-beginning-01-jan-2027 -->
+The six-week self-defense class costs about $127, plus a $5 supply fee. <!-- Sources: https://www.active.com/paso-robles-ca/martial-arts/self-defence-classes/self-defense-krav-maga-fundamentals-01-2027 and https://anc.apm.activecommunities.com/prcityrecreation/activity/search/detail/30984 (checked December 2026) -->
+Adult karate classes cost about $86 per month. <!-- Source: https://anc.apm.activecommunities.com/prcityrecreation/activity/search/detail/30998 (checked December 2026) -->
+You must also pay a karate group fee of $50 per year for each family. <!-- Source: https://www.active.com/paso-robles-ca/martial-arts/karate-classes/shorin-ryu-karate-adult-family-karate-01-jan-2027 (checked December 2026) -->
+The first monthly payment includes a karate uniform. <!-- Source: https://www.active.com/paso-robles-ca/martial-arts/karate-classes/shorin-ryu-karate-adult-family-karate-01-jan-2027 (checked December 2026) -->
+Paso Robles residents with low incomes can apply for [a scholarship](https://www.prcity.com/1193/Scholarships).
+A scholarship can pay for half of the class fee, or sometimes more, but it does not pay for supply fees. <!-- Source: https://www.prcity.com/DocumentCenter/View/37482/Recreation-Scholarship-Application-2024 -->
+Bring proof of your identity, your income, and that you live in Paso Robles (for example, a current car registration or a government assistance letter). <!-- Source: https://www.prcity.com/DocumentCenter/View/37482/Recreation-Scholarship-Application-2024 -->
+Apply in person, and wait for approval before you register for a class. <!-- Source: https://www.prcity.com/DocumentCenter/View/37482/Recreation-Scholarship-Application-2024 -->
+
 Sometimes relatively inexpensive self-defense or martial arts classes are offered through the “Community Programs” at [**Cuesta College**](Directory.md#Cuesta-College) or [**San Luis Coastal Adult School**](Directory.md#San-Luis-Coastal-Adult-School).
+Ask them which classes they offer now.
 
 ### <a id="personal-safety-tips">Personal Safety Tips</a>
 

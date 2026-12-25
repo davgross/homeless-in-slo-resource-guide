@@ -2245,7 +2245,18 @@ Puede aprender más sobre el formulario y revisar uno en línea, en varios idiom
 
 ### <a id="self-defense-classes">Clases de Defensa Personal y Artes Marciales</a>
 
+[**Paso Robles Recreation Services**](Directory.md#Paso-Robles-Parks-and-Recreation) ofrece una clase de defensa personal para mujeres, y clases de karate para adultos y niños. <!-- Sources: https://www.active.com/paso-robles-ca/martial-arts/self-defence-classes/self-defense-krav-maga-fundamentals-01-2027 and https://www.active.com/paso-robles-ca/martial-arts/karate-classes/shorin-ryu-karate-adult-family-karate-01-jan-2027 and https://www.active.com/paso-robles-ca/martial-arts/karate-classes/shorin-ryu-karate-beginning-01-jan-2027 -->
+La clase de defensa personal dura seis semanas y cuesta aproximadamente $127, más una tarifa de $5 para materiales. <!-- Sources: https://www.active.com/paso-robles-ca/martial-arts/self-defence-classes/self-defense-krav-maga-fundamentals-01-2027 and https://anc.apm.activecommunities.com/prcityrecreation/activity/search/detail/30984 (checked December 2026) -->
+Las clases de karate para adultos cuestan aproximadamente $86 al mes. <!-- Source: https://anc.apm.activecommunities.com/prcityrecreation/activity/search/detail/30998 (checked December 2026) -->
+También debe pagar al grupo de karate una cuota de $50 al año por familia. <!-- Source: https://www.active.com/paso-robles-ca/martial-arts/karate-classes/shorin-ryu-karate-adult-family-karate-01-jan-2027 (checked December 2026) -->
+El primer pago mensual incluye un uniforme de karate. <!-- Source: https://www.active.com/paso-robles-ca/martial-arts/karate-classes/shorin-ryu-karate-adult-family-karate-01-jan-2027 (checked December 2026) -->
+Los residentes de Paso Robles con bajos ingresos pueden solicitar [una beca](https://www.prcity.com/1193/Scholarships).
+Una beca puede pagar la mitad de la tarifa de la clase, o a veces más, pero no paga las tarifas de materiales. <!-- Source: https://www.prcity.com/DocumentCenter/View/37482/Recreation-Scholarship-Application-2024 -->
+Lleve comprobantes de su identidad, de sus ingresos y de que vive en Paso Robles (por ejemplo, la matrícula actual de su automóvil o una carta actual de asistencia del gobierno). <!-- Source: https://www.prcity.com/DocumentCenter/View/37482/Recreation-Scholarship-Application-2024 -->
+Presente la solicitud en persona y espere la aprobación antes de inscribirse en una clase. <!-- Source: https://www.prcity.com/DocumentCenter/View/37482/Recreation-Scholarship-Application-2024 -->
+
 A veces se ofrecen clases de defensa personal o artes marciales relativamente económicas a través de los “Programas Comunitarios” en [**Cuesta College**](Directory.md#Cuesta-College) o [**San Luis Coastal Adult School**](Directory.md#San-Luis-Coastal-Adult-School) (Escuela para Adultos Costera de San Luis).
+Pregúnteles qué clases ofrecen ahora.
 
 ### <a id="personal-safety-tips">Consejos de Seguridad Personal</a>
 
