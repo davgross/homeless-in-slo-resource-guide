@@ -2120,12 +2120,12 @@ The [**Alano Club**](Directory.md#Alano-Club), <!-- Source: https://sloalanoclub
 
 > See [Shelter & Housing: Sober Living Homes](#sober-living-homes)
 
------
-
 ### Transportation to Treatment
 
 > If you have Medi-Cal, you may be able to get free rides to drug or alcohol treatment. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
 > See [Transportation to Medical Appointments](#transportation-to-medical-appointments) in the [Transportation](#transportation) section.
+
+-----
 
 ## <a id="tattoo-removal">Tattoo Removal</a>
 

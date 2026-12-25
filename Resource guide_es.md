@@ -2120,12 +2120,12 @@ El [**Alano Club**](Directory.md#Alano-Club), <!-- Source: https://sloalanoclub.
 
 > Vea [Refugio y Vivienda: Casas de Vida Sobria](#sober-living-homes)
 
------
-
 ### Transporte al Tratamiento
 
 > Si tiene Medi-Cal, es posible que pueda obtener viajes gratuitos al tratamiento de drogas o alcohol. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
 > Vea [Transporte a Citas Médicas](#transportation-to-medical-appointments) en la sección [Transporte](#transportation).
+
+-----
 
 ## <a id="tattoo-removal">Eliminación de Tatuajes</a>
 
