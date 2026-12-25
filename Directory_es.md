@@ -972,11 +972,19 @@
 - Notas:
    - el punto de entrada para “CalAIM”
    - un punto de entrada para la [**Gestión Mejorada de la Atención**](#Enhanced-Care-Management)
-   - para el “CenCal Shuttle” (transporte de CenCal), *Vea [**Ride-On Transportation**](#Ride-On-Transportation)*
+   - para viajes a citas médicas, *Vea [**CenCal Health Transportation**](#CenCal-Health-Transportation)*
 
-## CenCal Health Transportation
+## <a id="CenCal-Health-Transportation">CenCal Health Transportation</a>
 
-> *Vea [**Ride-On Transportation**](#Ride-On-Transportation)*
+> *Vea también [**CenCal Health**](#CenCal)*
+
+- **Sitio web:** [cencalhealth.org/es/members/transportation](https://www.cencalhealth.org/es/members/transportation/)
+- **Teléfono:** [855-659-4600](tel:+1-855-659-4600) (Ventura Transit System) <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+- **Horario:** L–V 7am–5pm (horario telefónico) <!-- Source: https://www.venturatransit.com/cencal/ -->
+- **Cómo acceder:** para personas que tienen Medi-Cal a través de CenCal Health; llame para pedir un viaje <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+- Notas:
+   - “CenCal Health Transportation” (transporte de CenCal) también se conoce como “CenCal Shuttle” o “Medi-Cal Shuttle”
+   - [**Ride-On Transportation**](#Ride-On-Transportation) ofrece algunos de estos viajes; puede pedir que sea su proveedor cuando llame <!-- Source: http://www.ride-on.org/ride-on-medi-cal-cen-cal-shuttle.php -->
 
 ## <a id="CARD">Center for Autism & Related Disorders</a>
 
@@ -2381,7 +2389,7 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 - Medi-Cal Rx:
    - **Sitio web:** [medi-calrx.dhcs.ca.gov](https://medi-calrx.dhcs.ca.gov/)
    - **Teléfono:** [800-977-2273](tel:+1-800-977-2273)
-- Medi-Cal Shuttle: *Vea [**Ride-On Transportation**](#Ride-On-Transportation)*
+- Viajes a citas médicas: *Vea [**CenCal Health Transportation**](#CenCal-Health-Transportation)*
 - Notas:
    - [**CenCal Health**](#CenCal) es el administrador local de Medi-Cal <!-- Source: https://www.slocounty.ca.gov/departments/social-services/medical-resources/services/medi-cal -->
    - solicite en [www.coveredca.com](https://www.coveredca.com/) o [BenefitsCal.com](https://benefitscal.com/) o en persona en las oficinas locales de [**Department of Social Services**](#SLO-County-Department-of-Social-Services) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/medical-resources/services/medi-cal -->
@@ -2984,16 +2992,15 @@ Si ve uno listado aquí que ya no está en servicio, por favor use el botón de 
 
 ## <a id="Ride-On-Transportation">Ride-On Transportation</a>
 
-- **Sitio web:** [ride-on.org](https://www.ride-on.org/)
-- **Ubicación:** <a href="#" class="map-link" data-lat="35.255366" data-lon="-120.641446" data-zoom="17" data-label="Ride-On Transportation">3620 Sacramento Dr. #201, SLO</a> <!-- Source: https://www.ride-on.org/ride-on-general-contact-information.php -->
-- **Teléfono:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: https://www.ride-on.org/ride-on-general-contact-information.php -->
-- **Correo electrónico:** [contact@ride-on.org](mailto:contact@ride-on.org) <!-- Source: https://www.ride-on.org/ -->
-- [**Medi-Cal**](#Medi-Cal) Shuttle también conocido como [CenCal Health Transporte](https://www.cencalhealth.org/es/members/transportation/)
-   - **Teléfono:** [855-659-4600](tel:+1-855-659-4600) (Ventura Transit System) <!-- Source: https://www.ride-on.org/ride-on-medi-cal-cen-cal-shuttle.php -->
+- **Sitio web:** [ride-on.org](http://www.ride-on.org/)
+- **Ubicación:** <a href="#" class="map-link" data-lat="35.255366" data-lon="-120.641446" data-zoom="17" data-label="Ride-On Transportation">3620 Sacramento Dr. #201, SLO</a> <!-- Source: http://www.ride-on.org/ride-on-general-contact-information.php -->
+- **Teléfono:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: http://www.ride-on.org/ride-on-general-contact-information.php -->
+- **Correo electrónico:** [contact@ride-on.org](mailto:contact@ride-on.org) <!-- Source: http://www.ride-on.org/ -->
+- Viajes de Medi-Cal / CenCal: *Vea [**CenCal Health Transportation**](#CenCal-Health-Transportation)*
 - Veterans Express Shuttle
-   - **Teléfono:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: https://www.ride-on.org/ride-on-veterans-express-shuttle.php -->
-- **Horario:** L–V 6:30am–5:00pm (phone hours) <!-- Source: https://www.ride-on.org/ride-on-ride-request.php -->
-- **Cómo acceder:** Llame, o [envíe una solicitud de viaje en línea](https://www.ride-on.org/ride-on-ride-request.php)
+   - **Teléfono:** [805-541-8747](tel:+1-805-541-8747) <!-- Source: http://www.ride-on.org/ride-on-veterans-express-shuttle.php -->
+- **Horario:** L–V 6:30am–5:00pm (phone hours) <!-- Source: http://www.ride-on.org/ride-on-ride-request.php -->
+- **Cómo acceder:** Llame, o [envíe una solicitud de viaje en línea](http://www.ride-on.org/ride-on-ride-request.php)
 
 ## RISE
 

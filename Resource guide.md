@@ -1203,9 +1203,25 @@ They operate in Nipomo and the Five-Cities area, as well as Santa Barbara County
 
 ### <a id="transportation-to-medical-appointments">Transportation to Medical Appointments</a>
 
-The [CenCal/Medi-Cal Shuttle](https://www.cencalhealth.org/members/transportation/) offers free, door-to-door transportation to medical appointments for people who are enrolled in Medi-Cal and who cannot use public transportation to get to their appointments. <!-- Source: https://www.cencalhealth.org/members/transportation/ -->
-If you expect you will need to stop at a pharmacy after your appointment, say so when you make your shuttle reservation, and they can arrange that also. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2025/04/350_2025-Q2-Regulatory-Member-Newsletter_M-MS-Q2RMNL-0425-E-SA-0225-N_R9_Web_tagged.pdf -->
-Make a shuttle reservation at least two days before your medical appointment by calling [855-659-4600](tel:+1-855-659-4600) M–F 7am–5pm. <!-- Source: https://www.venturatransit.com/cencal/ and https://www.cencalhealth.org/members/transportation/ -->
+If you have Medi-Cal through [**CenCal Health**](Directory.md#CenCal), you can get free rides to medical, dental, mental health, and drug or alcohol treatment appointments. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf and https://www.slocounty.ca.gov/departments/slo-health/behavioral-health/forms-documents/client-applications,-intake-forms-and-handbooks/transportation-for-cencal-members -->
+You can also get rides to collect prescriptions and medical supplies. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+This program is called [**CenCal Health Transportation**](Directory.md#CenCal-Health-Transportation) (some people call it the “CenCal Shuttle” or “Medi-Cal Shuttle”).
+There are two kinds of ride:
+
+- **Non-Medical Transportation (NMT)** is for people who can ride in a car, taxi, or bus, but who have no other way to get to the appointment. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf and https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/ -->
+  You do not need a form from your doctor. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+- **Non-Emergency Medical Transportation (NEMT)** is for people who need a wheelchair van or other special vehicle, or who need the driver to help them get to and from the door. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+  Your doctor or other health care provider must complete a form first, and CenCal must approve it. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+
+To ask for either kind of ride, call Ventura Transit System at the phone number in the [**CenCal Health Transportation**](Directory.md#CenCal-Health-Transportation) Directory entry. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+Call at least five business days before your appointment. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/12/26-191_2027-Medi-Cal-EOC_E_Web-2.pdf pp. 69–70 -->
+If your appointment is urgent, call as soon as you can. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/12/26-191_2027-Medi-Cal-EOC_E_Web-2.pdf pp. 69–70 -->
+Have your CenCal member ID card ready when you call. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/12/26-191_2027-Medi-Cal-EOC_E_Web-2.pdf pp. 69–70 -->
+If you need to bring someone to help you, or if your appointment is outside of SLO County and Santa Barbara County, say so when you call, because CenCal must approve this first. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf and https://www.venturatransit.com/cencal/ -->
+
+If you have “Fee-for-Service” Medi-Cal (you have Medi-Cal, but not through CenCal), you must get rides a different way. <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
+Ask your health care provider to help you find a ride, or call a [ride provider that Medi-Cal has approved](https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/). <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
+You can also ask the [**SLO County Department of Social Services**](Directory.md#SLO-County-Department-of-Social-Services) if they can help you get a ride. <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
 
 If you are a [**Community Health Centers of the Central Coast (CHC)**](Directory.md#CHC) patient, and you need a ride to your CHC appointment, you can get shuttle service. <!-- Source: https://www.communityhealthcenters.org/patient-resources/ -->
 The CHC Shuttle collects you at your location and takes you to the clinic, then returns you after your appointment. <!-- https://centralcoastseniors.org/wp-content/uploads/CC-SRG-2023.pdf p. 109 -->
@@ -1214,7 +1230,7 @@ CHC may also give you an RTA bus pass to help you get to your appointment. <!-- 
 Make a reservation at least 48 hours before your appointment by calling [877-743-3242](tel:+1-877-743-3242). <!-- https://centralcoastseniors.org/wp-content/uploads/CC-SRG-2023.pdf p. 109 -->
 
 Veterans who travel to VA health care facilities for VA-authorized appointments can get free curb-to-curb shuttle service through [**Veterans Transportation Service (VTS)**](Directory.md#Veterans-Transportation-Service). <!-- Source: https://www.vetride.va.gov/app/home -->
-Another option is the [“Veterans Express Shuttle”](https://www.ride-on.org/ride-on-veterans-express-shuttle.php) operated by [**Ride-On Transportation**](Directory.md#Ride-On-Transportation) (call [805-541-8747](tel:+1-805-541-8747) two to three days before your appointment). <!-- Source: https://www.ride-on.org/ride-on-veterans-express-shuttle.php -->
+Another option is the [“Veterans Express Shuttle”](http://www.ride-on.org/ride-on-veterans-express-shuttle.php) operated by [**Ride-On Transportation**](Directory.md#Ride-On-Transportation) (call [805-541-8747](tel:+1-805-541-8747) two to three days before your appointment). <!-- Source: http://www.ride-on.org/ride-on-veterans-express-shuttle.php -->
 There is also regularly-scheduled bus service between the SLO Veteran’s Memorial Building (<a href="#" class="map-link" data-lat="35.289321" data-lon="-120.652800" data-zoom="17" data-label="Veterans Memorial Building">801 Grand Ave.</a>) and the West Los Angeles VA Medical Center (WLA). <!-- Source: https://www.va.gov/greater-los-angeles-health-care/programs/transportation-services-and-schedules/ -->
 This bus is free to anyone with an appointment at the VA. <!-- Source: https://www.va.gov/greater-los-angeles-health-care/programs/transportation-services-and-schedules/ -->
 Schedule a bus reservation through VTS. <!-- Source: https://www.va.gov/greater-los-angeles-health-care/programs/transportation-services-and-schedules/ -->
@@ -2103,6 +2119,11 @@ The [**Alano Club**](Directory.md#Alano-Club), <!-- Source: https://sloalanoclub
 ### Sober Living Homes and Residential Treatment Options
 
 > See [Shelter & Housing: Sober Living Homes](#sober-living-homes)
+
+### Transportation to Treatment
+
+> If you have Medi-Cal, you may be able to get free rides to drug or alcohol treatment. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+> See [Transportation to Medical Appointments](#transportation-to-medical-appointments) in the [Transportation](#transportation) section.
 
 -----
 
