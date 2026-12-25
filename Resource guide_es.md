@@ -1210,12 +1210,13 @@ Hay dos tipos de viaje:
 
 - El **transporte no médico (NMT)** es para personas que pueden viajar en automóvil, taxi o autobús, pero que no tienen otra manera de llegar a la cita. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf and https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/ -->
   No necesita un formulario de su médico. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
-- El **transporte médico que no sea de emergencia (NEMT)** es para personas que necesitan una camioneta para sillas de ruedas u otro vehículo especial, o que necesitan que el conductor les ayude a llegar a la puerta y a salir de ella. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
+- El **transporte médico que no es de emergencia (NEMT)** es para personas que necesitan una camioneta para sillas de ruedas u otro vehículo especial, o que necesitan que el conductor les ayude a llegar a la puerta y a salir de ella. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
   Su médico u otro proveedor de atención médica debe llenar primero un formulario, y CenCal debe aprobarlo. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
 
 Para pedir cualquiera de los dos tipos de viaje, llame a Ventura Transit System al número de teléfono que aparece en [**CenCal Health Transportation**](Directory.md#CenCal-Health-Transportation) en el Directorio. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
-Llame al menos cinco días hábiles antes de su cita. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/D26-27001_2027-Member-Handbook_APP-082826-E_R1_Web.pdf pp. 108–109 (this handbook is for CenCal CareConnect members; https://www.venturatransit.com/cencal/ says two business days; see issue #521) -->
-Si su cita es urgente, llame lo antes posible. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/D26-27001_2027-Member-Handbook_APP-082826-E_R1_Web.pdf pp. 108–109 -->
+Llame al menos cinco días hábiles antes de su cita. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/12/26-191_2027-Medi-Cal-EOC_S_Web.pdf pp. 75–77 -->
+Si su cita es urgente, llame lo antes posible. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/12/26-191_2027-Medi-Cal-EOC_S_Web.pdf pp. 75–77 -->
+Tenga a la mano su tarjeta de identificación de miembro de CenCal cuando llame. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/12/26-191_2027-Medi-Cal-EOC_S_Web.pdf pp. 75–77 -->
 Si necesita que alguien lo acompañe, o si su cita es fuera del Condado de SLO y del Condado de Santa Barbara, dígalo cuando llame, porque CenCal debe aprobarlo primero. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf and https://www.venturatransit.com/cencal/ -->
 
 Si tiene Medi-Cal de “Fee-for-Service” (pago por servicio; tiene Medi-Cal, pero no a través de CenCal), debe obtener viajes de otra manera. <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->

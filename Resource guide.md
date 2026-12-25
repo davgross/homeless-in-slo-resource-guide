@@ -1214,8 +1214,9 @@ There are two kinds of ride:
   Your doctor or other health care provider must complete a form first, and CenCal must approve it. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
 
 To ask for either kind of ride, call Ventura Transit System at the phone number in the [**CenCal Health Transportation**](Directory.md#CenCal-Health-Transportation) Directory entry. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf -->
-Call at least five business days before your appointment. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/D26-27001_2027-Member-Handbook_APP-082826-E_R1_Web.pdf pp. 108–109 (this handbook is for CenCal CareConnect members; https://www.venturatransit.com/cencal/ says two business days; see issue #521) -->
-If your appointment is urgent, call as soon as you can. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/D26-27001_2027-Member-Handbook_APP-082826-E_R1_Web.pdf pp. 108–109 -->
+Call at least five business days before your appointment. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/12/26-191_2027-Medi-Cal-EOC_E_Web-2.pdf pp. 69–70 -->
+If your appointment is urgent, call as soon as you can. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/12/26-191_2027-Medi-Cal-EOC_E_Web-2.pdf pp. 69–70 -->
+Have your CenCal member ID card ready when you call. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/12/26-191_2027-Medi-Cal-EOC_E_Web-2.pdf pp. 69–70 -->
 If you need to bring someone to help you, or if your appointment is outside of SLO County and Santa Barbara County, say so when you call, because CenCal must approve this first. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf and https://www.venturatransit.com/cencal/ -->
 
 If you have “Fee-for-Service” Medi-Cal (you have Medi-Cal, but not through CenCal), you must get rides a different way. <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
