@@ -1268,10 +1268,10 @@ Aquí hay algunos consejos para mantener su bicicleta segura si está acampando:
 
 Un automóvil debe estar asegurado para ser conducido legalmente en California. <!-- Source: https://www.mylowcostauto.com/get-started/program-overview -->
 California tiene un programa de seguro de automóvil de bajo costo patrocinado por el estado. <!-- Source: https://www.mylowcostauto.com/get-started/program-overview -->
-Para calificar, debe tener una licencia de conducir válida de California, bajos ingresos (para una persona soltera, menos de $39,900 por año), un vehículo que no valga más de $25,000,<!-- Source; https://www.mylowcostauto.com/faq/english --> y tener:
+Para calificar, debe tener una licencia de conducir válida de California, bajos ingresos (para una persona soltera, $39,900 o menos por año en 2026; el límite es más alto para hogares más grandes y normalmente sube cada año), <!-- Sources: https://www.legalfina.com/en/laws/ca/insurance/classes_of_insurance/liability_workers_compensation_and_common_carrier_liability_insurance/general_regulations/california_lowcost_automobile_insurance_program (Insurance Code 11629.73) and https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines (250% of the federal poverty level; update when the new guidelines come out each January) --> un vehículo que no valga más de $25,000,<!-- Source; https://www.mylowcostauto.com/faq/english --> y tener:
 
 <!-- Source: https://www.mylowcostauto.com/faq/english -->
-- no más de un accidente por su culpa de solo daño a la propiedad o no más de un punto por una infracción de tránsito en los últimos tres años,
+- no más de un accidente por su culpa de solo daño a la propiedad *o* un punto por una infracción de tránsito en los últimos tres años (no califica si tiene ambos), <!-- Source: Insurance Code 11629.73(c) -->
 - ningún accidente por su culpa que involucre lesiones corporales o muerte en un historial de conducción en los tres años anteriores, y
 - ninguna condena por delito grave o delito menor por una violación del Código de Vehículos en su historial de conducción de vehículos motorizados.
 
@@ -1280,10 +1280,14 @@ Puede aplicar para este seguro en línea en [mylowcostauto.com](https://www.mylo
 La [**Family Care Network**](Directory.md#Family-Care-Network) puede ayudarle a pagar reparaciones de automóvil, pagos y gasolina si está sin dinero. <!-- Source: https://fcni.org/partner-with-us/fam/ -->
 Puede que primero necesite obtener una referencia de un Especialista de Recursos de Empleo del [**SLO County Department of Social Services**](Directory.md#SLO-County-Department-of-Social-Services). <!-- SOURCE NEEDED (issue #36) -->
 
-El “Programa de Asistencia al Consumidor” del [California Bureau of Automotive Repair (CAP)](https://www.bar.ca.gov/cap) puede ayudarle a reparar su automóvil para que cumpla con los estándares de emisiones de California. <!-- Source https://www.bar.ca.gov/cap -->
+El “Programa de Asistencia al Consumidor” (CAP) del [California Bureau of Automotive Repair](https://www.bar.ca.gov/cap) puede ayudarle a reparar su automóvil para que cumpla con los estándares de emisiones de California. <!-- Source https://www.bar.ca.gov/cap -->
 Este programa pagará hasta $1,450 en reparaciones necesarias en un centro de pruebas y reparación STAR para vehículos del año modelo 1996 o más nuevos, o hasta $1,100 para vehículos de 1976–1995. <!-- Source: https://www.bar.ca.gov/cap/repair -->
-Para calificar, debe verificar que tiene un ingreso familiar por debajo del 225% del nivel de pobreza establecido federalmente, y su vehículo debe reprobar su inspección de smog bienal. <!-- Source: https://www.bar.ca.gov/cap/repair#eligibility -->
-Puede solicitar en línea en su sitio web o llamando al [866-272-9642](tel:+1-866-272-9642) (L–V 8:30am–5pm). <!-- Source: https://www.bar.ca.gov/cap/repair -->
+Usted debe pagar al menos el 20% del costo total del diagnóstico y las reparaciones, más cualquier costo que pase del límite del programa.
+Por ejemplo, si el costo total es $2,000 para un vehículo de 1996 o más nuevo, usted paga $550. <!-- Source: https://www.bar.ca.gov/cap/repair -->
+Para calificar, debe verificar que tiene un ingreso familiar igual o menor al 225% del nivel de pobreza establecido federalmente, y su vehículo debe reprobar su inspección de smog bienal. <!-- Source: https://www.bar.ca.gov/cap/repair#eligibility -->
+Puede solicitar en línea en su sitio web, o llamar al [866-272-9642](tel:+1-866-272-9642) (L–V 8:30am–4:30pm, excepto días feriados estatales) para pedir que le envíen una solicitud por correo. <!-- Source: https://www.bar.ca.gov/cap/repair --><!-- Source: https://www.bar.ca.gov/contact-us -->
+Espere hasta recibir una carta de elegibilidad del programa antes de llevar su vehículo a reparar.
+El programa no le devolverá el dinero de reparaciones que ya pagó. <!-- Source: https://www.bar.ca.gov/cap/repair -->
 
 > Vea [Ayuda Financiera de Emergencia](#emergency-financial-help) para programas que pueden brindarle asistencia financiera para pagar gastos de emergencia como reparaciones de automóvil.
 

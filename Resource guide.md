@@ -1268,10 +1268,10 @@ Here are some tips for keeping your bike safe if you are camping:
 
 A car must be insured to be legally driven in California. <!-- Source: https://www.mylowcostauto.com/get-started/program-overview -->
 California has a state-sponsored, low-cost auto insurance program. <!-- Source: https://www.mylowcostauto.com/get-started/program-overview -->
-To qualify, you must have a valid California driver’s license, a low income (for a single person, under $39,900 per year), a vehicle that is worth no more than $25,000,<!-- Source; https://www.mylowcostauto.com/faq/english --> and have:
+To qualify, you must have a valid California driver’s license, a low income (for a single person, $39,900 or less per year in 2026; the limit is higher for larger households and usually increases each year), <!-- Sources: https://www.legalfina.com/en/laws/ca/insurance/classes_of_insurance/liability_workers_compensation_and_common_carrier_liability_insurance/general_regulations/california_lowcost_automobile_insurance_program (Insurance Code 11629.73) and https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines (250% of the federal poverty level; update when the new guidelines come out each January) --> a vehicle that is worth no more than $25,000,<!-- Source; https://www.mylowcostauto.com/faq/english --> and have:
 
 <!-- Source: https://www.mylowcostauto.com/faq/english -->
-- no more than one at-fault, property-damage-only accident or no more than one point for a moving violation in the past three years,
+- no more than one at-fault, property-damage-only accident *or* one point for a moving violation in the past three years (you do not qualify if you have both), <!-- Source: Insurance Code 11629.73(c) -->
 - no at-fault accidents involving bodily injury or death on a driving record in the previous three years, and
 - no felony or misdemeanor convictions for a violation of the Vehicle Code on your motor vehicle driving record.
 
@@ -1280,10 +1280,14 @@ You can apply for this insurance online at [mylowcostauto.com](https://www.mylow
 The [**Family Care Network**](Directory.md#Family-Care-Network) can help you pay for car repairs, payments, and gas if you’re broke. <!-- Source: https://fcni.org/partner-with-us/fam/ -->
 You may first need to get a referral from a [**SLO County Department of Social Services**](Directory.md#SLO-County-Department-of-Social-Services) Employment Resource Specialist. <!-- SOURCE NEEDED (issue #36) -->
 
-The [California Bureau of Automotive Repair (CAP)](https://www.bar.ca.gov/cap)’s “Consumer Assistance Program” can help you fix your car so that it satisfies California emissions standards. <!-- Source https://www.bar.ca.gov/cap -->
+The [California Bureau of Automotive Repair](https://www.bar.ca.gov/cap)’s “Consumer Assistance Program” (CAP) can help you fix your car so that it satisfies California emissions standards. <!-- Source https://www.bar.ca.gov/cap -->
 This program will pay for up to $1,450 in necessary repairs at a STAR test-and-repair center for model year 1996 or newer vehicles, or up to $1,100 for 1976–1995 vehicles. <!-- Source: https://www.bar.ca.gov/cap/repair -->
-To qualify, you must verify that you have a household income below 225% of the federally-set poverty level, and your vehicle must fail its biennial smog check. <!-- Source: https://www.bar.ca.gov/cap/repair#eligibility -->
-You can apply online at their website or by calling [866-272-9642](tel:+1-866-272-9642) (M–F 8:30am–5pm). <!-- Source: https://www.bar.ca.gov/cap/repair -->
+You must pay at least 20% of the total cost of diagnosis and repairs, plus any cost above the program’s limit.
+For example, if the total cost is $2,000 for a 1996 or newer vehicle, you pay $550. <!-- Source: https://www.bar.ca.gov/cap/repair -->
+To qualify, you must verify that you have a household income at or below 225% of the federally-set poverty level, and your vehicle must fail its biennial smog check. <!-- Source: https://www.bar.ca.gov/cap/repair#eligibility -->
+You can apply online at their website, or call [866-272-9642](tel:+1-866-272-9642) (M–F 8:30am–4:30pm, except state holidays) to ask them to mail you an application. <!-- Source: https://www.bar.ca.gov/cap/repair --><!-- Source: https://www.bar.ca.gov/contact-us -->
+Wait until you get a letter of eligibility from the program before you take your vehicle for repairs.
+The program will not repay you for repairs you already paid for. <!-- Source: https://www.bar.ca.gov/cap/repair -->
 
 > See [Emergency Financial Help](#emergency-financial-help) for programs that can give you financial assistance to pay for emergency expenses like car repairs.
 
