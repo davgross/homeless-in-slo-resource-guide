@@ -3795,7 +3795,7 @@ They also have a variety of [in-person support groups](https://storage.googleapi
 **Parkinson’s disease:** The Central Coast Parkinson Association holds monthly in-person [support groups](https://www.myccpa.org/support-groups) in Atascadero, Morro Bay, Pismo Beach, and San Luis Obispo.
 They also hold a monthly, online support group, and a monthly in-person group in Paso Robles, for caregivers only.
 
-[**Adventist Health Sierra Vista**](Directory.md#Adventist-Health-Sierra-Vista) hosts a [hope for stroke survivors](https://www.stroke.org/en/stroke-groups/hope-for-stroke-survivors-ahsl) group for people who have had strokes and for their caregivers.
+**Stroke:** [**Adventist Health Sierra Vista**](Directory.md#Adventist-Health-Sierra-Vista) hosts a [hope for stroke survivors](https://www.stroke.org/en/stroke-groups/hope-for-stroke-survivors-ahsl) group for people who have had strokes and for their caregivers.
 Another [hope for stroke](https://www.stroke.org/en/stroke-groups/hope-for-stroke) group meets in Templeton.
 
 ### <a id="grief-peer-support">Grief</a>
@@ -4102,7 +4102,7 @@ Visit [slocounty.gov/HSOC](https://www.slocounty.ca.gov/departments/social-servi
 Every two years, typically in January, a census of homeless people in the United States is attempted.
 This is called the [“Point-in-Time Count”](https://www.slocounty.ca.gov/departments/social-services/homeless-services-division/point-in-time-count).
 This helps the government estimate how many people are homeless, where homeless people are, and what their characteristics are.
-This in turn helps the government decide which policy responses to prioritize.
+That helps the government decide which policy responses to prioritize.
 You can read [the official report on SLO County’s 2026 Point-in-Time Count](https://www.slocounty.ca.gov/departments/social-services/forms-documents/homeless-services/point-in-time-count/2026/slo-2026-pithic-community-report).
 The Point-in-Time Count is conducted in part by volunteers. <!-- Source: https://www.slocounty.ca.gov/departments/social-services/homeless-services-division/point-in-time-count -->
 If you would like to help with the 2028 Count, email [HSD_PITCount@co.slo.ca.us](mailto:HSD_PITCount@co.slo.ca.us).
@@ -4173,7 +4173,7 @@ In some areas, you can also report a crime in a non-emergency situation, where y
 | Atascadero                | Police: [Crime Reporting](https://www.atascadero.org/service/crime-reporting) |
 | Paso Robles               | Police: [File a Police Report](https://www.prcity.com/671/File-a-Police-Report) |
 | SLO city                  | Police: [Online Reporting](https://www.slocity.org/government/department-directory/police-department/online-reporting) |
-| highways and other cities | call one of the phone numbers in the table above |
+| highways and other cities | call one of the phone numbers in the table above instead |
 
 You can also submit tips to law enforcement about crimes (anonymously if you choose) through SLO County Crime Stoppers.
 You can do this either by using the online tip form at [sanluisobispocounty.crimestoppersweb.com](https://sanluisobispocounty.crimestoppersweb.com/) or by calling [805-549-STOP](tel:+1-805-549-7867).

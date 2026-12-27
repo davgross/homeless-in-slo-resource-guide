@@ -3780,7 +3780,7 @@ Estos son algunos de ellos:
 **Cuidadores:** El [Coast Caregiver Resource Center](https://www.cottagehealth.org/services/rehabilitation/caregiver-services/) tiene varios grupos de apoyo, algunos de los cuales se reúnen en línea, otros en SLO o Morro Bay.
 Incluyen grupos para cuidadores de personas con demencia, para cuidadores LGBTQ, para cuidadores de pacientes con enfermedad de Parkinson, y grupos que se conducen en español.
 
-[**Adventist Health Sierra Vista**](Directory.md#Adventist-Health-Sierra-Vista) alberga un grupo de [esperanza para sobrevivientes de derrames cerebrales](https://www.stroke.org/en/stroke-groups/hope-for-stroke-survivors-ahsl) para personas que han tenido derrames cerebrales y para sus cuidadores.
+**Derrame cerebral:** [**Adventist Health Sierra Vista**](Directory.md#Adventist-Health-Sierra-Vista) alberga un grupo de [esperanza para sobrevivientes de derrames cerebrales](https://www.stroke.org/en/stroke-groups/hope-for-stroke-survivors-ahsl) para personas que han tenido derrames cerebrales y para sus cuidadores.
 Otro grupo de [esperanza para derrame cerebral](https://www.stroke.org/en/stroke-groups/hope-for-stroke) se reúne en Templeton.
 
 **Enfermedad de Alzheimer:** Hay [grupos de apoyo mensuales para Alzheimer](https://www.alz.org/cacentralcoast/support/supportgroups) para cuidadores y otras personas afectadas por la enfermedad de Alzheimer en Arroyo Grande, Atascadero, Cambria, Morro Bay, Nipomo, Paso Robles y SLO.
