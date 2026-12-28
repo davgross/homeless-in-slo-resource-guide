@@ -4011,6 +4011,19 @@ Esto es solo para personas en los EE.UU. con ingresos menores de $60,000 por añ
 Debe proporcionar un diagnóstico veterinario actual y un plan de tratamiento. <!-- Source: https://redrover.org/relief/urgent-care-grants/ -->
 Las subvenciones no cubren exámenes o pruebas. <!-- Source: https://redrover.org/relief/urgent-care-grants/ -->
 
+[Waggle](https://www.waggle.org/) es un sitio web nacional sin fines de lucro donde puede pedir a la gente que done dinero para las facturas veterinarias de su mascota. <!-- Source: https://www.waggle.org/pet-caregivers -->
+Es gratis [crear una página para recaudar fondos](https://www.waggle.org/signup-pg). <!-- Source: https://www.waggle.org/signup-pg -->
+Necesita la información de contacto de su veterinario, un presupuesto del costo del tratamiento y fotos de su mascota. <!-- Source: https://www.waggle.org/about-us/how-we-work -->
+Waggle debe aprobar su página antes de que la gente pueda donar. <!-- Source: https://www.waggle.org/signup-pg -->
+Luego comparta la página con personas que conoce y en las redes sociales. <!-- Source: https://www.waggle.org/about-us/how-we-work -->
+Recaudar dinero puede tomar tiempo, y es posible que no recaude suficiente para pagar toda la factura. <!-- Source: https://support.waggle.org/hc/en-us/articles/360033160332-My-pet-needs-urgent-treatment-How-quickly-can-I-raise-funds -->
+Si su mascota necesita atención ahora, no espere el dinero: busque tratamiento de inmediato y pregunte a su veterinario sobre formas de pagar. <!-- Source: https://support.waggle.org/hc/en-us/articles/360033160332-My-pet-needs-urgent-treatment-How-quickly-can-I-raise-funds -->
+Si usted paga la factura primero, pregunte a su veterinario si le hará un reembolso cuando Waggle le pague. <!-- Source: https://support.waggle.org/hc/en-us/articles/360033160332-My-pet-needs-urgent-treatment-How-quickly-can-I-raise-funds -->
+Waggle paga el dinero a su veterinario, no a usted. <!-- Source: https://www.waggle.org/pet-caregivers -->
+Su veterinario no necesita ser miembro de Waggle. <!-- Source: https://support.waggle.org/hc/en-us/articles/360033475031-Can-I-join-Waggle-if-my-veterinarian-is-not-a-Waggle-Partner -->
+Pida a su veterinario que envíe la factura a Waggle, porque Waggle no puede pagar sin ella. <!-- Source: https://www.waggle.org/about-us/how-we-work and https://charitypaws.com/help-vet-bills-waggle/ -->
+Usted aún debe pagar cualquier parte de la factura que Waggle no pague.
+
 -----
 
 ## <a id="disaster-preparedness">Planificación y Preparación para Desastres</a>
