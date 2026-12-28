@@ -15,7 +15,7 @@ const WHITELIST = new Set([
   'EBSCOlearning', 'ECHO', 'Eckerd', 'eLearning', 'EmergencySlo', 'enTouch', 'EPaCE', 'EyeCare',
   'FamilyPACT', 'FindYourAlly', 'Fishes', 'flexercise', 'FlexJobs', 'Foodshare', 'Freecycle',
   'GALA', 'Genoa', 'GLAD', 'GriefShare', 'Gryphon', 'Hab', 'Habilitation', 'HASLO', 'HCHP',
-  'HelpNow', 'HelpSLO', 'HiCAP', 'HiSET', 'Homekey', 'HomeShare', 'HouseKeys', 'HSP', 'IHSS',
+  'HealthWell', 'HelpNow', 'HelpSLO', 'HiCAP', 'HiSET', 'Homekey', 'HomeShare', 'HouseKeys', 'HSP', 'IHSS',
   'InfantSEE', 'Intergroup', 'iRideshare', 'Isabell', 'Kanopy', 'KOA', 'Kreuzberg', 'Kritter',
   'LearningExpress', 'LifeLine', 'Lifepoint', 'Lifesigns', 'LifeSteps', 'LinkedIn', 'Loaves',
   'Lumina', 'LyonHeart', 'MakerSpace', 'MaMa', 'Medi', 'Medi-Cal', 'MedStop', 'MHET', 'Middlehouse',
@@ -116,7 +116,7 @@ const WHITELIST = new Set([
 const SPANISH_WHITELIST = new Set([
   // Valid Spanish words missing from the aspell-es dictionary (last updated 2008)
   'amiotrófica', 'anticoncepción', 'autoayuda', 'bungaló', 'buprenorfina', 'cápita', 'carritos',
-  'ciberseguridad', 'conductual', 'congelantes', 'contras', 'copago', 'currículums',
+  'ciberseguridad', 'conductual', 'congelantes', 'contras', 'copago', 'copagos', 'currículums',
   'desactualizada', 'desescalada', 'discontinuarlo', 'empoderamiento', 'enrutado', 'fentanilo',
   'habitacionales', 'hidrocortisona', 'íconos', 'intoxicantes', 'kínder', 'lijadoras',
   'mamografías', 'membresía', 'membresías', 'membretado', 'menopáusicos', 'mentoría', 'metadona',
