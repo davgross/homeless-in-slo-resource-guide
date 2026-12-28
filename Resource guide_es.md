@@ -1657,13 +1657,6 @@ Para saber si califica, cómo solicitar y detalles sobre su paquete de beneficio
 
 Vea también [**SLO Vet Center**](Directory.md#SLO-Vet-Center), [**Veterans Administration Outpatient Clinic**](Directory.md#Veterans-Administration-Outpatient-Clinic) y [**Veterans Services (SLO County)**](Directory.md#Veterans-Services).
 
-[**HealthWell Foundation**](Directory.md#HealthWell-Foundation) ayuda a las personas que tienen seguro médico pero no pueden pagar todos sus gastos médicos. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
-Puede ayudar a pagar copagos, primas, deducibles y otros gastos de su bolsillo. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
-Debe tener algún seguro médico. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
-Su enfermedad y su medicamento deben estar cubiertos por un fondo abierto de HealthWell para esa enfermedad. <!-- Source: https://www.healthwellfoundation.org/disease-funds/ -->
-HealthWell revisa los ingresos de su hogar para ver si usted califica. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
-Puede solicitar en línea o por teléfono. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
-
 #### Fondeo Colectivo para Gastos Médicos
 
 Si espera tener gastos médicos altos que no puede pagar, podría intentar recaudar el dinero a través de donaciones de otros.
@@ -3007,6 +3000,13 @@ Personas y familias indocumentadas o de estatus migratorio mixto que han sido di
 Contacte a [beatriz@805undocufund.org](mailto:beatriz@805undocufund.org) o llame al [805-538-7070](tel:+1-805-538-7070) para solicitar. <!-- Source: https://www.805undocufund.org/programs#anchors-lt8rv4na -->
 Los estudiantes indocumentados o con estatus migratorio mixto (desde kínder hasta la universidad) del condado de SLO también pueden solicitar asistencia financiera a través de la [**Coalición para el Éxito de Estudiantes Indocumentados de la Costa Central**](Directory.md#Central-Coast-Coalition-for-Undocumented-Student-Success).
 Complete el formulario en [tinyurl.com/CCCUSS-Apply](https://tinyurl.com/CCCUSS-Apply) o envíe un correo electrónico a [ccc.undocu@gmail.com](mailto:ccc.undocu@gmail.com).
+
+[**HealthWell Foundation**](Directory.md#HealthWell-Foundation) ayuda a las personas que tienen seguro médico pero no pueden pagar todos sus gastos médicos. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+Puede ayudar a pagar copagos, primas, deducibles y otros gastos de su bolsillo. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+Debe tener algún seguro médico. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+Su enfermedad y su medicamento deben estar cubiertos por un fondo abierto de HealthWell para esa enfermedad. <!-- Source: https://www.healthwellfoundation.org/disease-funds/ -->
+HealthWell revisa los ingresos de su hogar para ver si usted califica. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+Puede solicitar en línea o por teléfono. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
 
 ### <a id="financial-aid-get-referral">Debe Pedir a Otra Agencia que Solicite en Su Nombre</a>
 
