@@ -4010,6 +4010,19 @@ This is only for people in the U.S. with income under $60,000 per year. <!-- Sou
 You must supply a current veterinary diagnosis and treatment plan. <!-- Source: https://redrover.org/relief/urgent-care-grants/ -->
 Grants do not cover exams or testing. <!-- Source: https://redrover.org/relief/urgent-care-grants/ -->
 
+[Waggle](https://www.waggle.org/) is a national nonprofit website where you can ask people to donate money for your pet’s vet bills. <!-- Source: https://www.waggle.org/pet-caregivers -->
+It is free to [create a fundraising page](https://www.waggle.org/signup-pg). <!-- Source: https://www.waggle.org/signup-pg -->
+You need your veterinarian’s contact information, a cost estimate for the treatment, and photos of your pet. <!-- Source: https://www.waggle.org/about-us/how-we-work -->
+Waggle must approve your page before people can donate. <!-- Source: https://www.waggle.org/signup-pg -->
+Then share the page with people you know and on social media. <!-- Source: https://www.waggle.org/about-us/how-we-work -->
+It can take time to raise money, and you may not raise enough to pay the whole bill. <!-- Source: https://support.waggle.org/hc/en-us/articles/360033160332-My-pet-needs-urgent-treatment-How-quickly-can-I-raise-funds -->
+If your pet needs care now, do not wait for the money: get treatment right away, and ask your veterinarian about ways to pay. <!-- Source: https://support.waggle.org/hc/en-us/articles/360033160332-My-pet-needs-urgent-treatment-How-quickly-can-I-raise-funds -->
+If you pay the bill first, ask your veterinarian if they will refund you when Waggle pays them. <!-- Source: https://support.waggle.org/hc/en-us/articles/360033160332-My-pet-needs-urgent-treatment-How-quickly-can-I-raise-funds -->
+Waggle pays the money to your veterinarian, not to you. <!-- Source: https://www.waggle.org/pet-caregivers -->
+Your veterinarian does not need to be a Waggle member. <!-- Source: https://support.waggle.org/hc/en-us/articles/360033475031-Can-I-join-Waggle-if-my-veterinarian-is-not-a-Waggle-Partner -->
+Ask your veterinarian to send the bill to Waggle, because Waggle cannot pay without it. <!-- Source: https://www.waggle.org/about-us/how-we-work and https://charitypaws.com/help-vet-bills-waggle/ -->
+You must still pay any part of the bill that Waggle does not pay.
+
 -----
 
 ## <a id="disaster-preparedness">Disaster Planning/Preparation</a>
