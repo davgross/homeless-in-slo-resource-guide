@@ -1657,6 +1657,13 @@ To learn if you qualify, how to apply, and details about your medical benefits p
 
 See also [**SLO Vet Center**](Directory.md#SLO-Vet-Center), [**Veterans Administration Outpatient Clinic**](Directory.md#Veterans-Administration-Outpatient-Clinic), and [**Veterans Services (SLO County)**](Directory.md#Veterans-Services).
 
+[**HealthWell Foundation**](Directory.md#HealthWell-Foundation) helps people who have health insurance but cannot pay all of their medical costs. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+It can help pay copays, premiums, deductibles, and other out-of-pocket costs. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+You must have some health insurance. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+Your illness and your medicine must be covered by an open HealthWell fund for that illness. <!-- Source: https://www.healthwellfoundation.org/disease-funds/ -->
+HealthWell checks your household income to see if you qualify. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+You can apply online or by phone. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+
 #### Crowdfunding Medical Expenses
 
 If you expect to have high medical expenses that you cannot afford, you might try to raise the money through donations from others.

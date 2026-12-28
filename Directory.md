@@ -1652,6 +1652,14 @@ It is a “Bank On” certified account. <!-- Source: https://www.myeecu.org/acc
    - offers [**Enhanced Care Management**](#Enhanced-Care-Management) <!-- Source: https://www.hpcn.org/ecm -->
    - offers “Multipurpose Senior Services Program” <!-- Source: https://www.hpcn.org/mssp -->
 
+## <a id="HealthWell-Foundation">HealthWell Foundation</a>
+
+- **Website:** [healthwellfoundation.org](https://www.healthwellfoundation.org/) <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+- **Phone:** [800-675-8416](tel:+1-800-675-8416) <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+- **Hours:** M–F 9am–5pm Eastern Time <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+- **How to access:** Apply [online](https://www.healthwellfoundation.org/patients/apply/) or by phone. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+- Note: Helps people who have health insurance pay copays, premiums, deductibles, and other out-of-pocket medical costs through Disease Funds for specific illnesses. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+
 ## <a id="Hearst-Cancer-Resource-Center">Hearst Cancer Resource Center</a>
 
 - **Website:** [dignityhealth.org/central-coast/locations/frenchhospital/services/hearst-cancer-resource-center](https://www.dignityhealth.org/central-coast/locations/frenchhospital/services/hearst-cancer-resource-center)

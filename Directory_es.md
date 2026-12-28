@@ -1953,6 +1953,14 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 
 > *Vea [**HiCAP (programa de asesoría y apoyo en seguros de salud)**](#HiCAP)*
 
+## <a id="HealthWell-Foundation">HealthWell Foundation</a>
+
+- **Sitio web:** [healthwellfoundation.org](https://www.healthwellfoundation.org/) <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+- **Teléfono:** [800-675-8416](tel:+1-800-675-8416) <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+- **Horario:** L–V 9am–5pm Eastern Time <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+- **Cómo acceder:** Solicite [en línea](https://www.healthwellfoundation.org/patients/apply/) o por teléfono. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+- Nota: Ayuda a las personas que tienen seguro médico a pagar copagos, primas, deducibles y otros gastos médicos de su bolsillo a través de fondos para enfermedades específicas. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+
 ## <a id="Hearst-Cancer-Resource-Center">Hearst Cancer Resource Center</a>
 
 - **Sitio web:** [dignityhealth.org/central-coast/locations/frenchhospital/services/hearst-cancer-resource-center](https://www.dignityhealth.org/central-coast/locations/frenchhospital/services/hearst-cancer-resource-center)

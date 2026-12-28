@@ -1657,6 +1657,13 @@ Para saber si califica, cómo solicitar y detalles sobre su paquete de beneficio
 
 Vea también [**SLO Vet Center**](Directory.md#SLO-Vet-Center), [**Veterans Administration Outpatient Clinic**](Directory.md#Veterans-Administration-Outpatient-Clinic) y [**Veterans Services (SLO County)**](Directory.md#Veterans-Services).
 
+[**HealthWell Foundation**](Directory.md#HealthWell-Foundation) ayuda a las personas que tienen seguro médico pero no pueden pagar todos sus gastos médicos. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+Puede ayudar a pagar copagos, primas, deducibles y otros gastos de su bolsillo. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+Debe tener algún seguro médico. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+Su enfermedad y su medicamento deben estar cubiertos por un fondo abierto de HealthWell para esa enfermedad. <!-- Source: https://www.healthwellfoundation.org/disease-funds/ -->
+HealthWell revisa los ingresos de su hogar para ver si usted califica. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+Puede solicitar en línea o por teléfono. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+
 #### Fondeo Colectivo para Gastos Médicos
 
 Si espera tener gastos médicos altos que no puede pagar, podría intentar recaudar el dinero a través de donaciones de otros.
