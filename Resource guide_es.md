@@ -3029,6 +3029,15 @@ Debe tener un número de Seguro Social y un seguro médico que pague al menos la
 Good Days debe tener un fondo abierto para su enfermedad. <!-- Source: https://mygooddays.org/patients/how-to-apply/qualify/ -->
 Solicite [en línea](https://mygooddays.org/apply/) o llame al [877-968-7233](tel:+1-877-968-7233). <!-- Source: https://mygooddays.org/contact-us/ -->
 
+[The Assistance Fund](https://tafcares.org/) también ayuda a personas que tienen seguro médico a pagar el tratamiento de ciertas enfermedades, como asma, epilepsia, insuficiencia cardíaca y trastorno de estrés postraumático (TEPT). <!-- Source: https://taf-wordpress-bucket-prod-static-objects.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/03/02145432/TAF-Flyer-English-2026-WEB.pdf -->
+Para algunas enfermedades, puede ayudar a pagar copagos, primas, pruebas médicas y viajes para recibir tratamiento. <!-- Source: “Reimbursements” page at https://tafcares.org/ -->
+Es posible que primero tenga que pagar algunos costos y luego enviar un comprobante de pago para que le devuelvan su dinero. <!-- Source: “Reimbursements” page at https://tafcares.org/ -->
+Debe ser residente de EE.UU. y cumplir con los límites de ingresos. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+Su seguro debe cubrir el tratamiento que necesita ayuda para pagar. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+No puede recibir esta ayuda si ya recibe ayuda de otra organización benéfica como esta. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+Solicite en línea o llame al [855-845-3663](tel:+1-855-845-3663) para hablar con una persona bilingüe. <!-- Source: https://taf-wordpress-bucket-prod-static-objects.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/03/02145432/TAF-Flyer-English-2026-WEB.pdf -->
+Si el programa para su enfermedad no acepta nuevas solicitudes, pida que lo pongan en la lista de espera. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+
 ### <a id="financial-aid-get-referral">Debe Pedir a Otra Agencia que Solicite en Su Nombre</a>
 
 [**North County NeighborAid**](Directory.md#North-County-NeighborAid) (administrado por [**Center for Family Strengthening**](Directory.md#CFS)) da asistencia en efectivo y regalos de bienes a personas necesitadas en el norte del Condado de SLO. <!-- Source: https://cfsslo.org/north-county-neighboraid/ -->

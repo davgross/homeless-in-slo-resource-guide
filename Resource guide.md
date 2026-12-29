@@ -3029,6 +3029,15 @@ You must have a Social Security number, and health insurance that pays at least 
 Good Days must have an open fund for your illness. <!-- Source: https://mygooddays.org/patients/how-to-apply/qualify/ -->
 Apply [online](https://mygooddays.org/apply/) or call [877-968-7233](tel:+1-877-968-7233). <!-- Source: https://mygooddays.org/contact-us/ -->
 
+[The Assistance Fund](https://tafcares.org/) also helps people who have health insurance pay for treatment of certain illnesses, such as asthma, epilepsy, heart failure, and PTSD. <!-- Source: https://taf-wordpress-bucket-prod-static-objects.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/03/02145432/TAF-Flyer-English-2026-WEB.pdf -->
+For some illnesses, it can help pay copays, premiums, medical tests, and travel to treatment. <!-- Source: “Reimbursements” page at https://tafcares.org/ -->
+You may need to pay some costs first, and then send proof of payment so that they can repay you. <!-- Source: “Reimbursements” page at https://tafcares.org/ -->
+You must be a U.S. resident and meet income limits. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+Your insurance must cover the treatment that you need help to pay for. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+You cannot get this help if you already get help from another charity like this one. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+Apply online or call [855-845-3663](tel:+1-855-845-3663) to talk to a bilingual helper. <!-- Source: https://taf-wordpress-bucket-prod-static-objects.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/03/02145432/TAF-Flyer-English-2026-WEB.pdf -->
+If the program for your illness does not accept new applications, ask to join the waitlist. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+
 ### <a id="financial-aid-get-referral">You Must Ask Some Other Agency to Apply on Your Behalf</a>
 
 [**North County NeighborAid**](Directory.md#North-County-NeighborAid) (managed by [**Center for Family Strengthening**](Directory.md#CFS)) gives cash assistance and gifts of goods to needy people in northern SLO County. <!-- Source: https://cfsslo.org/north-county-neighboraid/ -->
