@@ -1887,6 +1887,14 @@ Puede solicitar WIC en las oficinas de WIC del condado con cita previa.
 El [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) ofrece varios servicios sin costo para todos los pacientes con cáncer en el Condado de SLO.
 Estos incluyen navegación de pacientes por enfermeras y personal bilingüe, un dietista registrado, grupos de apoyo, programas de bienestar, un centro de apariencia/pelucas, asistencia de transporte y asistencia financiera.
 
+Si tiene un cáncer de la sangre (como leucemia, linfoma o mieloma), el [Programa de Ayuda al Paciente](https://bloodcancerunited.org/es/resources/newsroom/programa-de-ayuda-al-paciente) de Blood Cancer United puede darle un pago único de $100. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+Puede usar este dinero para cosas como transporte, comida, vivienda o servicios públicos. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+No hay límite de ingresos y no necesita tener seguro médico. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+A veces el programa deja de aceptar solicitudes cuando se le acaba el dinero. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+Llame al [877-557-2672](tel:+1-877-557-2672) para preguntar si está abierto y para solicitar la ayuda. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+Si no sabe su número de Seguro Social o su número de extranjero (“Alien ID number”), puede solicitar por teléfono, pero debe enviar documentos que demuestren quién es usted. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+Cuando llame, pregunte cómo le enviarán el dinero, y dígales si no tiene una dirección postal o una cuenta bancaria.
+
 #### Personas con Diabetes
 
 [**Alianza para Acceso Farmacéutico**](Directory.md#APA)

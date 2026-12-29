@@ -1851,6 +1851,14 @@ Ask your doctor to refer you to that program. <!-- Source: https://capslo.org/rc
 [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) offers several no-cost services to all cancer patients in SLO County.
 These include nurse and bilingual patient navigation, a registered dietitian, support groups, wellness programs, an appearance/wig center, transportation assistance, and financial assistance.
 
+If you have a blood cancer (such as leukemia, lymphoma, or myeloma), the Blood Cancer United [Patient Aid Program](https://bloodcancerunited.org/financial-assistance/patient-aid-program) can give you a one-time payment of $100. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+You can use this money for things like transportation, food, housing, or utilities. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+There is no income limit, and you do not need to have health insurance. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+The program sometimes stops accepting applications when it has no more money. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+Call [877-557-2672](tel:+1-877-557-2672) to ask if it is open and to apply. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+If you do not know your Social Security number or Alien ID number, you can apply by phone, but you must send documents that prove who you are. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+When you call, ask how they will send you the money, and tell them if you do not have a mailing address or a bank account.
+
 #### Children
 
 [**California Children’s Services**](Directory.md#California-Childrens-Services) pays for and helps arrange doctor visits, hospital stays, surgery, physical therapy, tests, medical equipment, etc. for children and youths whose parents otherwise could not afford it. <!-- Source: https://www.dhcs.ca.gov/services/ccs/Pages/benefits.aspx -->
