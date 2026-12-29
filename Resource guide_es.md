@@ -1240,6 +1240,13 @@ El programa [“Camino a la Recuperación”](https://www.cancer.org/support-pro
 Llame varios días antes de su cita para reservar su viaje. <!-- Source: https://www.cancer.org/support-programs-and-services/road-to-recovery.html -->
 El [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) también puede ayudar a pacientes con cáncer del Condado de SLO con asistencia de transporte. <!-- Source: email from Shauna Soltero, May 2026; https://www.dignityhealth.org/central-coast/locations/frenchhospital/services/hearst-cancer-resource-center -->
 
+Si necesita viajar lejos para recibir atención médica, [Angel Flight West](https://angelflightwest.org/request-a-flight/) tal vez pueda llevarlo gratis en un avión pequeño con un piloto voluntario. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+Debe tener una necesidad económica, u otra razón importante por la que no puede usar transporte comercial o público. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+Debe poder caminar, subir al avión de manera segura y sentarse derecho con un cinturón de seguridad. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+Su equipo médico debe darle una autorización médica antes del vuelo. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+[Pida el vuelo en línea](https://angelflightwest.org/request-a-flight/online-flight-request/) al menos una semana antes de la fecha en que necesita viajar. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+Si tiene preguntas, llame al [310-390-2958](tel:+1-310-390-2958). <!-- Source: https://angelflightwest.org/ -->
+
 [**Cambria’s Anonymous Neighbors (CAN)**](Directory.md#Cambrias-Anonymous-Neighbors) organiza viajes a citas médicas dentro del Condado de SLO para residentes de Cambria o San Simeon.
 Llámeles al menos cuatro días antes de su cita para programar un viaje. <!-- Source: https://www.joslynrec.org/CAN/index.html -->
 

@@ -1240,6 +1240,13 @@ The [**American Cancer Society**](Directory.md#American-Cancer-Society)’s [“
 Call several days in advance of your appointment to reserve your ride. <!-- Source: https://www.cancer.org/support-programs-and-services/road-to-recovery.html -->
 [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) also can help SLO County cancer patients with transportation assistance. <!-- Source: email from Shauna Soltero, May 2026; https://www.dignityhealth.org/central-coast/locations/frenchhospital/services/hearst-cancer-resource-center -->
 
+If you need to travel far for medical care, [Angel Flight West](https://angelflightwest.org/request-a-flight/) may be able to fly you there for free in a small plane with a volunteer pilot. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+You must have a financial need, or another strong reason why you cannot use commercial or public transportation. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+You must be able to walk, get on the plane safely, and sit upright with a seat belt. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+Your medical team must give you a medical release before the flight. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+[Ask for a flight online](https://angelflightwest.org/request-a-flight/online-flight-request/) at least one week before you need to travel. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+If you have questions, call [310-390-2958](tel:+1-310-390-2958). <!-- Source: https://angelflightwest.org/ -->
+
 [**Cambria’s Anonymous Neighbors (CAN)**](Directory.md#Cambrias-Anonymous-Neighbors) arranges medical appointment rides within SLO County for residents of Cambria or San Simeon.
 Call them at least four days in advance of your appointment to schedule a ride. <!-- Source: https://www.joslynrec.org/CAN/index.html -->
 
