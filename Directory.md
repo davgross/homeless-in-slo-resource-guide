@@ -1897,9 +1897,7 @@ It is a “Bank On” certified account. <!-- Source: https://www.myeecu.org/acc
 ## <a id="Legacy-Church-Pantry">Legacy Church Pantry</a>
 
 - **Website:** [ourlegacy.church](https://www.ourlegacy.church/)
-- **Locations:**
-   - Food pantry: <a href="#" class="map-link" data-lat="35.512659" data-lon="-120.702113" data-zoom="17" data-label="Legacy Church Food Pantry">6030 Del Rio Rd., Atascadero</a>
-   - Church: <a href="#" class="map-link" data-lat="35.489669" data-lon="-120.674958" data-zoom="17" data-label="Legacy Church">5545 Ardilla Ave., Atascadero</a> <!-- Source: https://www.ourlegacy.church/ministries -->
+- **Location:** <a href="#" class="map-link" data-lat="35.489669" data-lon="-120.674958" data-zoom="17" data-label="Legacy Church Food Pantry">5545 Ardilla Ave., Atascadero</a> <!-- Source: https://www.ourlegacy.church/ministries -->
 - **Phone:** [805-610-0817](tel:+1-805-610-0817) <!-- Source: https://www.ourlegacy.church/ministries -->
 - **Email:** [info@ourlegacy.church](mailto:info@ourlegacy.church) <!-- Source: https://www.ourlegacy.church/ministries -->
 - **Hours** (food pantry): Th 1–2pm <!-- Source: https://www.ourlegacy.church/ministries -->
