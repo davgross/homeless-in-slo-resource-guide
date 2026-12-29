@@ -3023,6 +3023,12 @@ Su enfermedad y su medicamento deben estar cubiertos por un fondo abierto de Hea
 HealthWell revisa los ingresos de su hogar para ver si usted califica. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
 Puede solicitar en línea o por teléfono. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
 
+[Good Days](https://mygooddays.org/) es un programa similar.
+Puede ayudar a pagar copagos, primas, pruebas de diagnóstico y costos de viaje para personas con ciertas enfermedades graves. <!-- Source: https://mygooddays.org/patients/assistance-types/ -->
+Debe tener un número de Seguro Social y un seguro médico que pague al menos la mitad del costo de su tratamiento. <!-- Source: https://mygooddays.org/patients/how-to-apply/qualify/ -->
+Good Days debe tener un fondo abierto para su enfermedad. <!-- Source: https://mygooddays.org/patients/how-to-apply/qualify/ -->
+Solicite [en línea](https://mygooddays.org/apply/) o llame al [877-968-7233](tel:+1-877-968-7233). <!-- Source: https://mygooddays.org/contact-us/ -->
+
 ### <a id="financial-aid-get-referral">Debe Pedir a Otra Agencia que Solicite en Su Nombre</a>
 
 [**North County NeighborAid**](Directory.md#North-County-NeighborAid) (administrado por [**Center for Family Strengthening**](Directory.md#CFS)) da asistencia en efectivo y regalos de bienes a personas necesitadas en el norte del Condado de SLO. <!-- Source: https://cfsslo.org/north-county-neighboraid/ -->

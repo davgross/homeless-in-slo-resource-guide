@@ -3023,6 +3023,12 @@ Your illness and your medicine must be covered by an open HealthWell fund for th
 HealthWell checks your household income to see if you qualify. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
 You can apply online or by phone. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
 
+[Good Days](https://mygooddays.org/) is a similar program.
+It can help pay copays, premiums, diagnostic tests, and travel costs for people with certain serious illnesses. <!-- Source: https://mygooddays.org/patients/assistance-types/ -->
+You must have a Social Security number, and health insurance that pays at least half the cost of your treatment. <!-- Source: https://mygooddays.org/patients/how-to-apply/qualify/ -->
+Good Days must have an open fund for your illness. <!-- Source: https://mygooddays.org/patients/how-to-apply/qualify/ -->
+Apply [online](https://mygooddays.org/apply/) or call [877-968-7233](tel:+1-877-968-7233). <!-- Source: https://mygooddays.org/contact-us/ -->
+
 ### <a id="financial-aid-get-referral">You Must Ask Some Other Agency to Apply on Your Behalf</a>
 
 [**North County NeighborAid**](Directory.md#North-County-NeighborAid) (managed by [**Center for Family Strengthening**](Directory.md#CFS)) gives cash assistance and gifts of goods to needy people in northern SLO County. <!-- Source: https://cfsslo.org/north-county-neighboraid/ -->
