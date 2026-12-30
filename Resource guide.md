@@ -3016,12 +3016,12 @@ Contact [beatriz@805undocufund.org](mailto:beatriz@805undocufund.org) or call [8
 Undocumented or mixed-status students (kindergarten through college) in SLO County can also apply for financial assistance through the [**Central Coast Coalition for Undocumented Student Success**](Directory.md#Central-Coast-Coalition-for-Undocumented-Student-Success).
 Complete the form at [tinyurl.com/CCCUSS-Apply](https://tinyurl.com/CCCUSS-Apply) or email them at [ccc.undocu@gmail.com](mailto:ccc.undocu@gmail.com).
 
-[**HealthWell Foundation**](Directory.md#HealthWell-Foundation) helps people who have health insurance but cannot pay all of their medical costs. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+[HealthWell Foundation](https://www.healthwellfoundation.org/) helps people who have health insurance but cannot pay all of their medical costs. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
 It can help pay copays, premiums, deductibles, and other out-of-pocket costs. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
 You must have some health insurance. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
 Your illness and your medicine must be covered by an open HealthWell fund for that illness. <!-- Source: https://www.healthwellfoundation.org/disease-funds/ -->
 HealthWell checks your household income to see if you qualify. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
-You can apply online or by phone. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+Apply [online](https://www.healthwellfoundation.org/patients/apply/) or call [800-675-8416](tel:+1-800-675-8416) (M–F 9am–5pm Eastern Time). <!-- Source: https://www.healthwellfoundation.org/patients/ -->
 
 [Good Days](https://mygooddays.org/) is a similar program.
 It can help pay copays, premiums, diagnostic tests, and travel costs for people with certain serious illnesses. <!-- Source: https://mygooddays.org/patients/assistance-types/ -->
