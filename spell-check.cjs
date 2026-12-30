@@ -78,7 +78,7 @@ const WHITELIST = new Set([
   'microchipping', 'mimetext', 'motorhome', 'myeloma', 'NaloxBoxes', 'Naloxone', 'naloxone', 'Narcan',
   'nonprofit', 'ODbL', 'OK', 'ok', 'Okay', 'okay', 'onboarding', 'OpenDyslexic', 'OpenStreetMap',
   'opioid', 'outpatient', 'pantries', 'parolee', 'parolees', 'pickleball', 'pilates', 'prediabetes',
-  'preparer', 'prosthetics', 'psych', 'psychiatric', 'psychiatry', 'psychology', 'pwa', 'qigong',
+  'preparer', 'prosthetics', 'psych', 'psychiatric', 'psychiatry', 'psychology', 'pupillary', 'pwa', 'qigong',
   'rangeland', 'recuperative', 'recycler', 'recyclers', 'rehab', 'rehousing', 'respite',
   'responders', 'résumé', 'rideshare', 'ridesharing', 'Rummikub', 'signup', 'smartphone',
   'smartphones', 'sober', 'sobering', 'sobriety', 'strengths', 'Suboxone', 'suboxone', 'subreddit',

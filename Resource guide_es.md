@@ -1766,6 +1766,21 @@ Puede encontrar una lista de ópticos de Medi-Cal en [provdir.cencalhealth.org](
 
 La [**Sociedad de San Vicente de Paúl**](Directory.md#Society-of-St-Vincent-de-Paul) puede ayudarle a reemplazar lentes perdidos o rotos. <!-- Flyer on SVdP office door, May 2026 -->
 
+[New Eyes for the Needy](https://new-eyes.org/application) da lentes nuevos con receta a personas que tienen bajos ingresos. <!-- Source: https://new-eyes.org/application -->
+Debe pagar una cuota de solicitud de $15. <!-- Source: https://voucherapp.new-eyes.org/apply -->
+New Eyes no reembolsa esta cuota, así que asegúrese de que cumple los requisitos antes de presentar la solicitud. <!-- Source: https://new-eyes.org/directapplicant -->
+Puede pagar con tarjeta de crédito, débito o prepagada. <!-- Source: instructions for agencies in the application portal (visible after sign-in), read from the page code of https://voucherapp.new-eyes.org/ on 30 December 2026 -->
+La cuota cubre un par de lentes básicos de visión sencilla o bifocales con línea, y el envío. <!-- Source: https://shop.neweyesglasses.org/pages/faqs -->
+Los ingresos de su hogar deben ser iguales o inferiores al 250% del nivel federal de pobreza (para una persona sola, $39,900 o menos al año en 2026; [el límite es más alto para hogares más grandes](https://new-eyes.org/incomelevel)). <!-- Source: https://new-eyes.org/incomelevel -->
+Debe tener una receta de lentes de los últimos 24 meses. <!-- Source: https://new-eyes.org/application -->
+New Eyes no paga exámenes de la vista. <!-- Source: https://new-eyes.org/who-is-eligible -->
+También necesita su “distancia pupilar” (la distancia entre los centros de sus ojos): pídala en su examen de la vista, o [mídala usted mismo](https://new-eyes.org/pdmeasurement). <!-- Source: https://voucherapp.new-eyes.org/apply -->
+Si tiene un administrador de casos o un trabajador social, pídale que presente la solicitud por usted. <!-- Source: https://voucherapp.new-eyes.org/apply -->
+Si no lo tiene, [presente la solicitud en línea usted mismo](https://voucherapp.new-eyes.org/apply). <!-- Source: https://voucherapp.new-eyes.org/apply -->
+Debe subir una foto de un documento que demuestre necesidad económica, como una tarjeta de CalFresh (SNAP), una carta de SSI, una carta de beneficios de desempleo o una declaración de impuestos. <!-- Source: https://new-eyes.org/directapplicant -->
+Si New Eyes aprueba su solicitud, le envía por correo electrónico un vale para pedir sus lentes en línea. <!-- Source: https://new-eyes.org/application -->
+Si tiene preguntas, envíe un correo electrónico a [info@new-eyes.org](mailto:info@new-eyes.org). <!-- Source: https://new-eyes.org/contact-us -->
+
 ### <a id="mental-health">Salud Mental</a>
 
 Puede obtener apoyo de salud mental las 24 horas de Central Coast Hotline (llame [805-783-0607](tel:+1-805-783-0607), o envíe un mensaje de texto al [805-783-0607](sms:+1-805-783-0607)).

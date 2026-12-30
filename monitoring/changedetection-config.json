@@ -1141,6 +1141,18 @@
       "processor": "text_json_diff",
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=BH-3800"
     },
+    "0df3e219-3368-4fc8-ad2e-e131a9886b08": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://new-eyes.org/directapplicant"
+    },
     "0e174f25-db8e-4e7e-afb6-975372594a5f": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -4007,6 +4019,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.slocm.org/visit"
+    },
+    "31818b6a-edbd-48e5-8866-9f58a39942e7": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://new-eyes.org/incomelevel"
     },
     "31a6c076-b779-4b7c-98f1-2d840f1e5459": {
       "filter_text_added": true,
@@ -7901,6 +7925,18 @@
       "processor": "text_json_diff",
       "url": "https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/homeless-assistance"
     },
+    "658d5239-792d-498a-ab3c-0f1cc1d88ae6": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://shop.neweyesglasses.org/pages/faqs"
+    },
     "659f2edd-5def-4323-8e68-033dabf80934": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -9126,6 +9162,16 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://static1.squarespace.com/static/59681974579fb3a01279b99b/t/691783a98308c513367e2078/1763148713791/MHRG+-+MASTER+UPDATE+-+11-15-25.pdf"
+    },
+    "7516bc81-8397-4c5e-92b6-b9051c707454": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://voucherapp.new-eyes.org/apply"
     },
     "756abbb8-2327-4f88-b8f6-8e073cc4c2aa": {
       "filter_text_added": true,
@@ -12112,6 +12158,18 @@
       "processor": "text_json_diff",
       "url": "https://www.slohealthaccess.org/covered-ca.html"
     },
+    "9c8ad09f-9471-421a-8820-fd143f37a2f0": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://new-eyes.org/application"
+    },
     "9ccdeef8-2f42-472d-92d8-0eb9e8be916d": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -14220,6 +14278,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.slo.courts.ca.gov/self-help"
+    },
+    "b66caff4-768f-4014-bcf9-720baad6ca33": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://new-eyes.org/who-is-eligible"
     },
     "b68f487a-d2c5-472b-80fd-813fc0c71a80": {
       "fetch_backend": "html_webdriver",
@@ -19936,6 +20006,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://slocu.com/"
+    },
+    "ff11792f-e97d-4ed4-a51d-68fb3ca7dce8": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://new-eyes.org/contact-us"
     },
     "ff1b55a9-d156-4ce8-8ac0-77323bb5b22d": {
       "fetch_backend": "html_webdriver",
