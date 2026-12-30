@@ -2215,6 +2215,19 @@ Hospice care is part of the Veterans Health Administration (VHA)’s medical ben
 If you are a veteran who is enrolled with the VHA, and you have a clinical need for end-of-life hospice care, you can get this without a copay through the VHA. <!-- Source: https://www.va.gov/geriatrics/pages/Hospice_Care.asp -->
 Contact the local [**Veterans Administration Outpatient Clinic**](Directory.md#Veterans-Administration-Outpatient-Clinic) or call the national department of Veterans Affairs at [800-827-1000](tel:+1-800-827-1000).
 
+[Dream Foundation](https://www.dreamfoundation.org/) gives a final “Dream” to adults who have a life-limiting illness and who do not have the money to pay for the Dream themselves. <!-- Source: https://www.dreamfoundation.org/dream-program/ -->
+For example, a Dream can be a trip to visit family, a dinner with family, or a laptop. <!-- Source: https://www.dreamfoundation.org/dream-faq/ -->
+You must be 18 or older. <!-- Source: https://www.dreamfoundation.org/dream-program/ -->
+Your doctor must say that you may have 12 months or less to live, or that you may be too ill to participate in the Dream after 12 months. <!-- Source: https://www.dreamfoundation.org/df7/wp-content/uploads/2026/06/General-4-10-2026.pdf -->
+You must live in the United States, but you do not need to be a U.S. citizen. <!-- Source: https://www.dreamfoundation.org/dream-faq/ -->
+You must show proof of your income, such as a tax return, SSI or disability statement, or bank statement. <!-- Source: https://www.dreamfoundation.org/df7/wp-content/uploads/2026/06/General-4-10-2026.pdf -->
+If your Dream includes travel, you need a photo ID, and a credit or debit card with enough money for meals and local transportation. <!-- Source: https://www.dreamfoundation.org/dream-faq/ -->
+Dream Foundation does not pay for housing, medical treatment, vehicle repairs, or funerals. <!-- Source: https://www.dreamfoundation.org/general-dream-application-preview/ -->
+Apply [online](https://www.dreamfoundation.org/general-dream-application-preview/), or print the form there and mail it. <!-- Source: https://www.dreamfoundation.org/general-dream-application-preview/ -->
+If you are in hospice care, ask your hospice social worker to [apply for you](https://www.dreamfoundation.org/health-care-professionals/), because that is faster. <!-- Source: https://www.dreamfoundation.org/df7/wp-content/uploads/2026/06/General-4-10-2026.pdf -->
+Veterans can use the [Dreams for Veterans application](https://www.dreamfoundation.org/dreams-for-veterans-application-preview/). <!-- Source: https://www.dreamfoundation.org/dreams-for-veterans-application-preview/ -->
+For help, call [888-437-3267](tel:+1-888-437-3267) <!-- Source: https://www.dreamfoundation.org/df7/wp-content/uploads/2026/06/General-4-10-2026.pdf --> or email [application@dreamfoundation.org](mailto:application@dreamfoundation.org). <!-- Source: https://www.dreamfoundation.org/general-dream-application-preview/ -->
+
 ### <a id="advance-directives">Advance Directives</a>
 
 <!-- See issue #37 -->

@@ -5611,6 +5611,15 @@
       "processor": "text_json_diff",
       "url": "https://www.slocity.org/home/showpublisheddocument/37652/638875686889030000"
     },
+    "4971990a-d6f4-4c58-8e80-9eea377c4da9": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.dreamfoundation.org/df7/wp-content/uploads/2026/06/General-4-10-2026.pdf"
+    },
     "499c1f99-72ad-47af-a629-7bde79ac590b": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -8048,6 +8057,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php/component/cpx/?task=search.query&view=&page=3&search_history_id=262841941&unit_list=0&akaSort=0&query=%20&simple_query=&code=PN&limit=&name="
+    },
+    "6902b2e8-58db-4023-ac38-ef3f1785038e": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.dreamfoundation.org/general-dream-application-preview/"
     },
     "69524843-dbc1-464d-8b30-46787f8c8e9a": {
       "filter_text_added": true,
@@ -14805,6 +14826,18 @@
       "processor": "text_json_diff",
       "url": "https://www.slocity.org/government/department-directory/utilities-department/utility-billing/customer-assistance-programs"
     },
+    "bf03397b-be60-4186-82f6-9eb8290b1206": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.dreamfoundation.org/dreams-for-veterans-application-preview/"
+    },
     "bf218ccf-86d6-4a1b-a7dc-8ecf257b3a7d": {
       "fetch_backend": "html_requests",
       "filter_text_added": true,
@@ -15356,6 +15389,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://public.alertsense.com/SignUp/?RegionId=1317"
+    },
+    "c843605c-6bc5-48fa-a198-d29b3b8af9bc": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.dreamfoundation.org/dream-faq/"
     },
     "c87a76a6-ad04-409f-89c8-aa7f21654ef7": {
       "filter_text_added": true,
@@ -18758,6 +18803,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.slosheriff.org/community-resources/forms-and-applications/"
+    },
+    "f1756dff-4344-4480-9c57-49add63292ec": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.dreamfoundation.org/dream-program/"
     },
     "f1a63c9c-222e-4e9d-a878-25676fa608d4": {
       "fetch_backend": "html_requests",
