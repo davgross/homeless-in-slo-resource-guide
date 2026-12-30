@@ -1240,6 +1240,13 @@ The [**American Cancer Society**](Directory.md#American-Cancer-Society)’s [“
 Call several days in advance of your appointment to reserve your ride. <!-- Source: https://www.cancer.org/support-programs-and-services/road-to-recovery.html -->
 [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) also can help SLO County cancer patients with transportation assistance. <!-- Source: email from Shauna Soltero, May 2026; https://www.dignityhealth.org/central-coast/locations/frenchhospital/services/hearst-cancer-resource-center -->
 
+If you need to travel far for medical care, [Angel Flight West](https://angelflightwest.org/request-a-flight/) may be able to fly you there for free in a small plane with a volunteer pilot. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+You must have a financial need, or another strong reason why you cannot use commercial or public transportation. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+You must be able to walk, get on the plane safely, and sit upright with a seat belt. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+Your medical team must give you a medical release before the flight. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+[Ask for a flight online](https://angelflightwest.org/request-a-flight/online-flight-request/) at least one week before you need to travel. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+If you have questions, call [310-390-2958](tel:+1-310-390-2958). <!-- Source: https://angelflightwest.org/ -->
+
 [**Cambria’s Anonymous Neighbors (CAN)**](Directory.md#Cambrias-Anonymous-Neighbors) arranges medical appointment rides within SLO County for residents of Cambria or San Simeon.
 Call them at least four days in advance of your appointment to schedule a ride. <!-- Source: https://www.joslynrec.org/CAN/index.html -->
 
@@ -1850,6 +1857,14 @@ Ask your doctor to refer you to that program. <!-- Source: https://capslo.org/rc
 
 [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) offers several no-cost services to all cancer patients in SLO County.
 These include nurse and bilingual patient navigation, a registered dietitian, support groups, wellness programs, an appearance/wig center, transportation assistance, and financial assistance.
+
+If you have a blood cancer (such as leukemia, lymphoma, or myeloma), the Blood Cancer United [Patient Aid Program](https://bloodcancerunited.org/financial-assistance/patient-aid-program) can give you a one-time payment of $100. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+You can use this money for things like transportation, food, housing, or utilities. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+There is no income limit, and you do not need to have health insurance. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+The program sometimes stops accepting applications when it has no more money. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+Call [877-557-2672](tel:+1-877-557-2672) to ask if it is open and to apply. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+If you do not know your Social Security number or Alien ID number, you can apply by phone, but you must send documents that prove who you are. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+When you call, ask how they will send you the money, and tell them if you do not have a mailing address or a bank account.
 
 #### Children
 
@@ -3007,6 +3022,32 @@ You must have some health insurance. <!-- Source: https://www.healthwellfoundati
 Your illness and your medicine must be covered by an open HealthWell fund for that illness. <!-- Source: https://www.healthwellfoundation.org/disease-funds/ -->
 HealthWell checks your household income to see if you qualify. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
 You can apply online or by phone. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+
+[Good Days](https://mygooddays.org/) is a similar program.
+It can help pay copays, premiums, diagnostic tests, and travel costs for people with certain serious illnesses. <!-- Source: https://mygooddays.org/patients/assistance-types/ -->
+You must have a Social Security number, and health insurance that pays at least half the cost of your treatment. <!-- Source: https://mygooddays.org/patients/how-to-apply/qualify/ -->
+Good Days must have an open fund for your illness. <!-- Source: https://mygooddays.org/patients/how-to-apply/qualify/ -->
+Apply [online](https://mygooddays.org/apply/) or call [877-968-7233](tel:+1-877-968-7233). <!-- Source: https://mygooddays.org/contact-us/ -->
+
+[The Assistance Fund](https://tafcares.org/) also helps people who have health insurance pay for treatment of certain illnesses, such as asthma, epilepsy, heart failure, and PTSD. <!-- Source: https://taf-wordpress-bucket-prod-static-objects.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/03/02145432/TAF-Flyer-English-2026-WEB.pdf -->
+For some illnesses, it can help pay copays, premiums, medical tests, and travel to treatment. <!-- Source: “Reimbursements” page at https://tafcares.org/ -->
+You may need to pay some costs first, and then send proof of payment so that they can repay you. <!-- Source: “Reimbursements” page at https://tafcares.org/ -->
+You must be a U.S. resident and meet income limits. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+Your insurance must cover the treatment that you need help to pay for. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+You cannot get this help if you already get help from another charity like this one. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+Apply online or call [855-845-3663](tel:+1-855-845-3663) to talk to a bilingual helper. <!-- Source: https://taf-wordpress-bucket-prod-static-objects.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/03/02145432/TAF-Flyer-English-2026-WEB.pdf -->
+If the program for your illness does not accept new applications, ask to join the waitlist. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+
+[TotalAssist](https://totalassist.org/) gives grants to people with certain serious or long-term illnesses. <!-- Source: https://totalassist.org/about/ -->
+The grants can help pay copays, deductibles, health insurance premiums, and other treatment costs. <!-- Source: https://totalassist.org/about/ -->
+You must be a legal U.S. resident and meet income limits. <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+For most of its funds, you must have health insurance that covers medicines. <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+Some funds are only for people who have government insurance, such as Medicare or Medi-Cal (Medicaid). <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+TotalAssist also has a [transportation fund](https://totalassist.org/funds/transportation/), and you do not need health insurance for that fund. <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+To apply, you must give your Social Security number or Alien Number, a mailing address, and an email address. <!-- Source: https://totalassist.org/help/help-articles/information-required-for-applications/ -->
+Apply [online](https://totalassist.org/apply-patients/) or call [866-512-3861](tel:+1-866-512-3861). <!-- Source: https://totalassist.org/apply-patients/ -->
+Interpreters are available by phone. <!-- Source: https://totalassist.org/apply-patients/ -->
+If the fund that you need is closed, you can [ask to get a message when it opens](https://totalassist.org/notify). <!-- Source: https://totalassist.org/notify -->
 
 ### <a id="financial-aid-get-referral">You Must Ask Some Other Agency to Apply on Your Behalf</a>
 

@@ -1240,6 +1240,13 @@ El programa [“Camino a la Recuperación”](https://www.cancer.org/support-pro
 Llame varios días antes de su cita para reservar su viaje. <!-- Source: https://www.cancer.org/support-programs-and-services/road-to-recovery.html -->
 El [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) también puede ayudar a pacientes con cáncer del Condado de SLO con asistencia de transporte. <!-- Source: email from Shauna Soltero, May 2026; https://www.dignityhealth.org/central-coast/locations/frenchhospital/services/hearst-cancer-resource-center -->
 
+Si necesita viajar lejos para recibir atención médica, [Angel Flight West](https://angelflightwest.org/request-a-flight/) tal vez pueda llevarlo gratis en un avión pequeño con un piloto voluntario. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+Debe tener una necesidad económica, u otra razón importante por la que no puede usar transporte comercial o público. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+Debe poder caminar, subir al avión de manera segura y sentarse derecho con un cinturón de seguridad. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+Su equipo médico debe darle una autorización médica antes del vuelo. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+[Pida el vuelo en línea](https://angelflightwest.org/request-a-flight/online-flight-request/) al menos una semana antes de la fecha en que necesita viajar. <!-- Source: https://angelflightwest.org/request-a-flight/eligibility/ -->
+Si tiene preguntas, llame al [310-390-2958](tel:+1-310-390-2958). <!-- Source: https://angelflightwest.org/ -->
+
 [**Cambria’s Anonymous Neighbors (CAN)**](Directory.md#Cambrias-Anonymous-Neighbors) organiza viajes a citas médicas dentro del Condado de SLO para residentes de Cambria o San Simeon.
 Llámeles al menos cuatro días antes de su cita para programar un viaje. <!-- Source: https://www.joslynrec.org/CAN/index.html -->
 
@@ -1886,6 +1893,14 @@ Puede solicitar WIC en las oficinas de WIC del condado con cita previa.
 
 El [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) ofrece varios servicios sin costo para todos los pacientes con cáncer en el Condado de SLO.
 Estos incluyen navegación de pacientes por enfermeras y personal bilingüe, un dietista registrado, grupos de apoyo, programas de bienestar, un centro de apariencia/pelucas, asistencia de transporte y asistencia financiera.
+
+Si tiene un cáncer de la sangre (como leucemia, linfoma o mieloma), el [Programa de Ayuda al Paciente](https://bloodcancerunited.org/es/resources/newsroom/programa-de-ayuda-al-paciente) de Blood Cancer United puede darle un pago único de $100. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+Puede usar este dinero para cosas como transporte, comida, vivienda o servicios públicos. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+No hay límite de ingresos y no necesita tener seguro médico. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+A veces el programa deja de aceptar solicitudes cuando se le acaba el dinero. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+Llame al [877-557-2672](tel:+1-877-557-2672) para preguntar si está abierto y para solicitar la ayuda. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+Si no sabe su número de Seguro Social o su número de extranjero (“Alien ID number”), puede solicitar por teléfono, pero debe enviar documentos que demuestren quién es usted. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
+Cuando llame, pregunte cómo le enviarán el dinero, y dígales si no tiene una dirección postal o una cuenta bancaria.
 
 #### Personas con Diabetes
 
@@ -3007,6 +3022,32 @@ Debe tener algún seguro médico. <!-- Source: https://www.healthwellfoundation.
 Su enfermedad y su medicamento deben estar cubiertos por un fondo abierto de HealthWell para esa enfermedad. <!-- Source: https://www.healthwellfoundation.org/disease-funds/ -->
 HealthWell revisa los ingresos de su hogar para ver si usted califica. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
 Puede solicitar en línea o por teléfono. <!-- Source: https://www.healthwellfoundation.org/patients/ -->
+
+[Good Days](https://mygooddays.org/) es un programa similar.
+Puede ayudar a pagar copagos, primas, pruebas de diagnóstico y costos de viaje para personas con ciertas enfermedades graves. <!-- Source: https://mygooddays.org/patients/assistance-types/ -->
+Debe tener un número de Seguro Social y un seguro médico que pague al menos la mitad del costo de su tratamiento. <!-- Source: https://mygooddays.org/patients/how-to-apply/qualify/ -->
+Good Days debe tener un fondo abierto para su enfermedad. <!-- Source: https://mygooddays.org/patients/how-to-apply/qualify/ -->
+Solicite [en línea](https://mygooddays.org/apply/) o llame al [877-968-7233](tel:+1-877-968-7233). <!-- Source: https://mygooddays.org/contact-us/ -->
+
+[The Assistance Fund](https://tafcares.org/) también ayuda a personas que tienen seguro médico a pagar el tratamiento de ciertas enfermedades, como asma, epilepsia, insuficiencia cardíaca y trastorno de estrés postraumático (TEPT). <!-- Source: https://taf-wordpress-bucket-prod-static-objects.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/03/02145432/TAF-Flyer-English-2026-WEB.pdf -->
+Para algunas enfermedades, puede ayudar a pagar copagos, primas, pruebas médicas y viajes para recibir tratamiento. <!-- Source: “Reimbursements” page at https://tafcares.org/ -->
+Es posible que primero tenga que pagar algunos costos y luego enviar un comprobante de pago para que le devuelvan su dinero. <!-- Source: “Reimbursements” page at https://tafcares.org/ -->
+Debe ser residente de EE.UU. y cumplir con los límites de ingresos. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+Su seguro debe cubrir el tratamiento que necesita ayuda para pagar. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+No puede recibir esta ayuda si ya recibe ayuda de otra organización benéfica como esta. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+Solicite en línea o llame al [855-845-3663](tel:+1-855-845-3663) para hablar con una persona bilingüe. <!-- Source: https://taf-wordpress-bucket-prod-static-objects.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/03/02145432/TAF-Flyer-English-2026-WEB.pdf -->
+Si el programa para su enfermedad no acepta nuevas solicitudes, pida que lo pongan en la lista de espera. <!-- Source: https://tafcares.org/patients/eligibility/ -->
+
+[TotalAssist](https://totalassist.org/) da subvenciones a personas con ciertas enfermedades graves o de largo plazo. <!-- Source: https://totalassist.org/about/ -->
+Las subvenciones pueden ayudar a pagar copagos, deducibles, primas de seguro médico y otros costos de tratamiento. <!-- Source: https://totalassist.org/about/ -->
+Debe ser residente legal de EE.UU. y cumplir con los límites de ingresos. <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+Para la mayoría de sus fondos, debe tener un seguro médico que cubra medicamentos. <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+Algunos fondos son solo para personas que tienen seguro del gobierno, como Medicare o Medi-Cal (Medicaid). <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+TotalAssist también tiene un [fondo de transporte](https://totalassist.org/funds/transportation/), y no necesita seguro médico para ese fondo. <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+Para solicitar, debe dar su número de Seguro Social o número de extranjero (“Alien Number”), una dirección postal y un correo electrónico. <!-- Source: https://totalassist.org/help/help-articles/information-required-for-applications/ -->
+Solicite [en línea](https://totalassist.org/apply-patients/) o llame al [866-512-3861](tel:+1-866-512-3861). <!-- Source: https://totalassist.org/apply-patients/ -->
+Hay intérpretes disponibles por teléfono. <!-- Source: https://totalassist.org/apply-patients/ -->
+Si el fondo que necesita está cerrado, puede [inscribirse para recibir un mensaje cuando abra](https://totalassist.org/notify). <!-- Source: https://totalassist.org/notify -->
 
 ### <a id="financial-aid-get-referral">Debe Pedir a Otra Agencia que Solicite en Su Nombre</a>
 
