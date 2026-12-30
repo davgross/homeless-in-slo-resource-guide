@@ -5575,6 +5575,15 @@
       "processor": "text_json_diff",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSd0dB-A6zwwnTexekCxR4uoPS_QrnglZJ4fS4YwCgmaUSMFzw/viewform"
     },
+    "4787b173-660b-439b-879a-d04bf4635d4b": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf"
+    },
     "478d589e-5414-4c54-a93c-79c2daeda703": {
       "fetch_backend": "html_webdriver",
       "filter_text_added": true,
@@ -9682,6 +9691,15 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-promotion/tobacco-control-program"
+    },
+    "79e1c9ba-dab8-42c1-91bb-a5e10e293d62": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://healthlaw.org/wp-content/uploads/2025/12/NHeLP-MediCalServicesGuide-2025-Ch10.pdf"
     },
     "7a366633-0752-4a3b-be58-c0b0add3d2fc": {
       "filter_text_added": true,
@@ -17962,6 +17980,18 @@
       "processor": "text_json_diff",
       "url": "https://www.5citiesmow.com/"
     },
+    "e4512880-32ae-4baf-b56a-13bd7d1aab0a": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "#main-content"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.limbsforlife.org/get-help/forms/"
+    },
     "e49d970c-024c-46aa-8c92-f48584fef633": {
       "fetch_backend": "html_webdriver",
       "filter_text_added": true,
@@ -19651,6 +19681,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.law.cornell.edu/regulations/california/14-CCR-1402"
+    },
+    "f9defee2-3f25-4189-9da6-2d4eb67edca2": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "#main-content"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.limbsforlife.org/get-help/"
     },
     "f9e211c9-49c5-47f9-8b6c-c6ec96784974": {
       "filter_text_added": true,
