@@ -2215,6 +2215,19 @@ El cuidado de hospicio es parte del paquete de beneficios médicos de la Veteran
 Si usted es un veterano inscrito en la VHA y tiene una necesidad clínica de cuidado de hospicio al final de la vida, puede obtener esto sin copago a través de la VHA. <!-- Source: https://www.va.gov/geriatrics/pages/Hospice_Care.asp -->
 Contacte la [**Veterans Administration Outpatient Clinic**](Directory.md#Veterans-Administration-Outpatient-Clinic) local o llame al departamento nacional de Asuntos de Veteranos al [800-827-1000](tel:+1-800-827-1000).
 
+[Dream Foundation](https://www.dreamfoundation.org/) concede un último “Sueño” a adultos que tienen una enfermedad que limita la vida y que no tienen dinero para pagar el Sueño por su cuenta. <!-- Source: https://www.dreamfoundation.org/dream-program/ -->
+Por ejemplo, un Sueño puede ser un viaje para visitar a la familia, una cena con la familia o una computadora portátil. <!-- Source: https://www.dreamfoundation.org/dream-faq/ -->
+Debe tener 18 años o más. <!-- Source: https://www.dreamfoundation.org/dream-program/ -->
+Su médico debe decir que es posible que a usted le queden 12 meses o menos de vida, o que después de 12 meses es posible que esté demasiado enfermo para participar en el Sueño. <!-- Source: https://www.dreamfoundation.org/df7/wp-content/uploads/2026/06/General-4-10-2026.pdf -->
+Debe vivir en los Estados Unidos, pero no necesita ser ciudadano estadounidense. <!-- Source: https://www.dreamfoundation.org/dream-faq/ -->
+Debe mostrar un comprobante de sus ingresos, como una declaración de impuestos, un comprobante de SSI o de discapacidad, o un estado de cuenta bancario. <!-- Source: https://www.dreamfoundation.org/df7/wp-content/uploads/2026/06/General-4-10-2026.pdf -->
+Si su Sueño incluye un viaje, necesita una identificación con foto y una tarjeta de crédito o débito con dinero suficiente para comidas y transporte local. <!-- Source: https://www.dreamfoundation.org/dream-faq/ -->
+Dream Foundation no paga vivienda, tratamiento médico, reparaciones de vehículos ni funerales. <!-- Source: https://www.dreamfoundation.org/general-dream-application-preview/ -->
+Solicite [en línea](https://www.dreamfoundation.org/general-dream-application-preview/), o imprima el [formulario en español](https://www.dreamfoundation.org/df7/wp-content/uploads/2026/06/Spanish-General-App-4-10-26.pdf) y envíelo por correo. <!-- Source: https://www.dreamfoundation.org/general-dream-application-preview/ -->
+Si está en cuidado de hospicio, pida al trabajador social de su hospicio que [presente la solicitud por usted](https://www.dreamfoundation.org/health-care-professionals/), porque así es más rápido. <!-- Source: https://www.dreamfoundation.org/df7/wp-content/uploads/2026/06/General-4-10-2026.pdf -->
+Los veteranos pueden usar la [solicitud de Dreams for Veterans (sueños para veteranos)](https://www.dreamfoundation.org/df7/wp-content/uploads/2026/06/Spanish-Veteran-App-4-10-26.pdf). <!-- Source: https://www.dreamfoundation.org/dreams-for-veterans-application-preview/ -->
+Para obtener ayuda, llame al [888-437-3267](tel:+1-888-437-3267) <!-- Source: https://www.dreamfoundation.org/df7/wp-content/uploads/2026/06/General-4-10-2026.pdf --> o envíe un correo electrónico a [application@dreamfoundation.org](mailto:application@dreamfoundation.org). <!-- Source: https://www.dreamfoundation.org/general-dream-application-preview/ -->
+
 ### <a id="advance-directives">Directivas Anticipadas</a>
 
 <!-- See issue #37 -->
