@@ -1730,11 +1730,10 @@ Limbs for Life puede ayudarle a encontrar una clínica, o puede consultar [su li
 Para presentar una solicitud, [use el formulario en línea o imprima el formulario en papel](https://www.limbsforlife.org/get-help/forms/). <!-- Source: https://www.limbsforlife.org/get-help/forms/ -->
 Debe enviar copias de su identificación con foto y comprobantes de sus ingresos. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
 Si no tiene ingresos y alguien le ayuda con comida o alojamiento, pida a esa persona que escriba una carta que lo diga. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
-La solicitud está solo en inglés, pero es posible que alguien de su clínica pueda ayudarle a traducirla. <!-- Source: https://www.limbsforlife.org/get-help/ -->
 Espere al menos dos meses para recibir una decisión después de enviar todo. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
 Limbs for Life no puede ayudar a todas las personas que presentan una solicitud. <!-- Source: https://www.limbsforlife.org/get-help/ -->
 No reciba la prótesis antes de que aprueben su solicitud, porque no pagan prótesis que usted ya recibió. <!-- Source: https://www.limbsforlife.org/get-help/ -->
-Si tiene preguntas, o para preguntar sobre una prótesis para un niño, llame al [888-235-5462](tel:+1-888-235-5462) o envíe un correo electrónico a [admin@limbsforlife.org](mailto:admin@limbsforlife.org). <!-- Source: https://www.limbsforlife.org/get-help/ -->
+Si tiene preguntas, llame al [888-235-5462](tel:+1-888-235-5462) o envíe un correo electrónico a [admin@limbsforlife.org](mailto:admin@limbsforlife.org). <!-- Source: https://www.limbsforlife.org/get-help/ -->
 
 [**PathPoint**](Directory.md#PathPoint) tiene una biblioteca de préstamo de dispositivos de tecnología de asistencia para personas con discapacidades del desarrollo. <!-- Source: https://www.pathpoint.org/AssistiveTechnology/ -->
 

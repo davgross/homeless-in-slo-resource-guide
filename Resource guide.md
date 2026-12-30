@@ -1730,11 +1730,10 @@ Limbs for Life can help you find a clinic, or you can look at [their list of cli
 To apply, [use the online form or print the paper form](https://www.limbsforlife.org/get-help/forms/). <!-- Source: https://www.limbsforlife.org/get-help/forms/ -->
 You must send copies of your photo ID and proof of your income. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
 If you have no income and someone helps you with food or shelter, ask them to write a letter that says so. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
-The application is only in English, but someone at your clinic may be able to help you translate it. <!-- Source: https://www.limbsforlife.org/get-help/ -->
 Expect to wait at least two months for a decision after you send everything. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
 Limbs for Life cannot help everyone who applies. <!-- Source: https://www.limbsforlife.org/get-help/ -->
 Do not get the leg before they approve you, because they do not pay for legs that you already received. <!-- Source: https://www.limbsforlife.org/get-help/ -->
-For questions, or to ask about a leg for a child, call [888-235-5462](tel:+1-888-235-5462) or email [admin@limbsforlife.org](mailto:admin@limbsforlife.org). <!-- Source: https://www.limbsforlife.org/get-help/ -->
+For questions, call [888-235-5462](tel:+1-888-235-5462) or email [admin@limbsforlife.org](mailto:admin@limbsforlife.org). <!-- Source: https://www.limbsforlife.org/get-help/ -->
 
 [**PathPoint**](Directory.md#PathPoint) has a lending library of assistive technology devices for people with developmental disabilities. <!-- Source: https://www.pathpoint.org/AssistiveTechnology/ -->
 
