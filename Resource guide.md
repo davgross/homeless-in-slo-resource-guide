@@ -3038,6 +3038,17 @@ You cannot get this help if you already get help from another charity like this 
 Apply online or call [855-845-3663](tel:+1-855-845-3663) to talk to a bilingual helper. <!-- Source: https://taf-wordpress-bucket-prod-static-objects.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/03/02145432/TAF-Flyer-English-2026-WEB.pdf -->
 If the program for your illness does not accept new applications, ask to join the waitlist. <!-- Source: https://tafcares.org/patients/eligibility/ -->
 
+[TotalAssist](https://totalassist.org/) gives grants to people with certain serious or long-term illnesses. <!-- Source: https://totalassist.org/about/ -->
+The grants can help pay copays, deductibles, health insurance premiums, and other treatment costs. <!-- Source: https://totalassist.org/about/ -->
+You must be a legal U.S. resident and meet income limits. <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+For most of its funds, you must have health insurance that covers medicines. <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+Some funds are only for people who have government insurance, such as Medicare or Medi-Cal (Medicaid). <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+TotalAssist also has a [transportation fund](https://totalassist.org/funds/transportation/), and you do not need health insurance for that fund. <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+To apply, you must give your Social Security number or Alien Number, a mailing address, and an email address. <!-- Source: https://totalassist.org/help/help-articles/information-required-for-applications/ -->
+Apply [online](https://totalassist.org/apply-patients/) or call [866-512-3861](tel:+1-866-512-3861). <!-- Source: https://totalassist.org/apply-patients/ -->
+Interpreters are available by phone. <!-- Source: https://totalassist.org/apply-patients/ -->
+If the fund that you need is closed, you can [ask to get a message when it opens](https://totalassist.org/notify). <!-- Source: https://totalassist.org/notify -->
+
 ### <a id="financial-aid-get-referral">You Must Ask Some Other Agency to Apply on Your Behalf</a>
 
 [**North County NeighborAid**](Directory.md#North-County-NeighborAid) (managed by [**Center for Family Strengthening**](Directory.md#CFS)) gives cash assistance and gifts of goods to needy people in northern SLO County. <!-- Source: https://cfsslo.org/north-county-neighboraid/ -->

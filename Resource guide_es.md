@@ -3038,6 +3038,17 @@ No puede recibir esta ayuda si ya recibe ayuda de otra organización benéfica c
 Solicite en línea o llame al [855-845-3663](tel:+1-855-845-3663) para hablar con una persona bilingüe. <!-- Source: https://taf-wordpress-bucket-prod-static-objects.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/03/02145432/TAF-Flyer-English-2026-WEB.pdf -->
 Si el programa para su enfermedad no acepta nuevas solicitudes, pida que lo pongan en la lista de espera. <!-- Source: https://tafcares.org/patients/eligibility/ -->
 
+[TotalAssist](https://totalassist.org/) da subvenciones a personas con ciertas enfermedades graves o de largo plazo. <!-- Source: https://totalassist.org/about/ -->
+Las subvenciones pueden ayudar a pagar copagos, deducibles, primas de seguro médico y otros costos de tratamiento. <!-- Source: https://totalassist.org/about/ -->
+Debe ser residente legal de EE.UU. y cumplir con los límites de ingresos. <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+Para la mayoría de sus fondos, debe tener un seguro médico que cubra medicamentos. <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+Algunos fondos son solo para personas que tienen seguro del gobierno, como Medicare o Medi-Cal (Medicaid). <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+TotalAssist también tiene un [fondo de transporte](https://totalassist.org/funds/transportation/), y no necesita seguro médico para ese fondo. <!-- Source: https://totalassist.org/help/help-articles/eligibility-requirements/ -->
+Para solicitar, debe dar su número de Seguro Social o número de extranjero (“Alien Number”), una dirección postal y un correo electrónico. <!-- Source: https://totalassist.org/help/help-articles/information-required-for-applications/ -->
+Solicite [en línea](https://totalassist.org/apply-patients/) o llame al [866-512-3861](tel:+1-866-512-3861). <!-- Source: https://totalassist.org/apply-patients/ -->
+Hay intérpretes disponibles por teléfono. <!-- Source: https://totalassist.org/apply-patients/ -->
+Si el fondo que necesita está cerrado, puede [inscribirse para recibir un mensaje cuando abra](https://totalassist.org/notify). <!-- Source: https://totalassist.org/notify -->
+
 ### <a id="financial-aid-get-referral">Debe Pedir a Otra Agencia que Solicite en Su Nombre</a>
 
 [**North County NeighborAid**](Directory.md#North-County-NeighborAid) (administrado por [**Center for Family Strengthening**](Directory.md#CFS)) da asistencia en efectivo y regalos de bienes a personas necesitadas en el norte del Condado de SLO. <!-- Source: https://cfsslo.org/north-county-neighboraid/ -->

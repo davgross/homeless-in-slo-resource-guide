@@ -24,7 +24,7 @@ const WHITELIST = new Set([
   'ParentConnectionSLO', 'Parkwood', 'PathPoint', 'PrepareSLO', 'ProCitizen', 'Rapha',
   'RecycleFest', 'ReMaker', 'Removery', 'ReStore', 'RiderPortal', 'RTA', 'Runabout', 'Safeline',
   'SESLOC', 'SkillsBuild', 'SLOCo', 'SLOCOG', 'SLOLAF', 'SmartShare', 'StateSideLegal', 'Sunny',
-  'Terrace', 'Tikva', 'TMHA', 'TranzCentralCoast', 'Tri', 'UndocuSupport', 'UnitedHealthcare',
+  'Terrace', 'Tikva', 'TMHA', 'TotalAssist', 'TranzCentralCoast', 'Tri', 'UndocuSupport', 'UnitedHealthcare',
   'Universalists', 'Vento', 'VetWell', 'Vineyard', 'Vituity', 'VivaSLO', 'Warmline', 'Waterman',
   'WestLaw', 'WIC', 'Womenade', 'YMCA', 'YouthWorks', 'Zumba',
 
