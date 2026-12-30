@@ -1714,6 +1714,27 @@ También le ayudan a acceder a una biblioteca de préstamo sin costo de disposit
 
 El [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) tiene un centro de apariencia/pelucas para pacientes con cáncer que han perdido el cabello durante el tratamiento oncológico. <!-- Source: email from Shauna Soltero, May 2026 -->
 
+[Limbs for Life](https://www.limbsforlife.org/get-help/) ayuda a personas que han perdido una pierna, y que no tienen otra forma de pagar, a obtener una prótesis de pierna (pierna artificial) gratis. <!-- Source: https://www.limbsforlife.org/get-help/ -->
+Si tiene Medi-Cal, primero pregunte a su médico sobre una prótesis de pierna, porque Medi-Cal puede cubrirla si usted la necesita por razones médicas. <!-- Source: https://healthlaw.org/wp-content/uploads/2025/12/NHeLP-MediCalServicesGuide-2025-Ch10.pdf -->
+Limbs for Life solo puede ayudarle si no tiene seguro médico, Medi-Cal ni Medicare que pague alguna parte de la prótesis. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
+Si tiene seguro médico pero este se negó a pagar una prótesis de pierna, puede presentar una solicitud. <!-- Source: https://www.limbsforlife.org/get-help/ -->
+También debe:
+
+- tener una amputación arriba o abajo de la rodilla (no solo de una parte del pie) <!-- Source: https://www.limbsforlife.org/get-help/ -->
+- tener ingresos iguales o cercanos al nivel federal de pobreza <!-- Source: https://www.limbsforlife.org/get-help/ -->
+- ser ciudadano de EE. UU. o tener una tarjeta verde (“green card”) <!-- Source: https://www.limbsforlife.org/get-help/ -->
+- pasar una verificación de antecedentes penales (Limbs for Life la paga) <!-- Source: https://www.limbsforlife.org/get-help/ -->
+
+También necesita una clínica de prótesis que acepte trabajar con Limbs for Life, y una receta de su médico. <!-- Source: https://www.limbsforlife.org/get-help/ -->
+Limbs for Life puede ayudarle a encontrar una clínica, o puede consultar [su lista de clínicas](https://www.limbsforlife.org/get-help/clinic-partners/). <!-- Source: https://www.limbsforlife.org/get-help/ -->
+Para presentar una solicitud, [use el formulario en línea o imprima el formulario en papel](https://www.limbsforlife.org/get-help/forms/). <!-- Source: https://www.limbsforlife.org/get-help/forms/ -->
+Debe enviar copias de su identificación con foto y comprobantes de sus ingresos. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
+Si no tiene ingresos y alguien le ayuda con comida o alojamiento, pida a esa persona que escriba una carta que lo diga. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
+Espere al menos dos meses para recibir una decisión después de enviar todo. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
+Limbs for Life no puede ayudar a todas las personas que presentan una solicitud. <!-- Source: https://www.limbsforlife.org/get-help/ -->
+No reciba la prótesis antes de que aprueben su solicitud, porque no pagan prótesis que usted ya recibió. <!-- Source: https://www.limbsforlife.org/get-help/ -->
+Si tiene preguntas, llame al [888-235-5462](tel:+1-888-235-5462) o envíe un correo electrónico a [admin@limbsforlife.org](mailto:admin@limbsforlife.org). <!-- Source: https://www.limbsforlife.org/get-help/ -->
+
 [**PathPoint**](Directory.md#PathPoint) tiene una biblioteca de préstamo de dispositivos de tecnología de asistencia para personas con discapacidades del desarrollo. <!-- Source: https://www.pathpoint.org/AssistiveTechnology/ -->
 
 [**South Bay Seniors People Helping People**](Directory.md#South-Bay-Seniors-People-Helping-People) puede prestarle tecnología de asistencia como andadores y sillas de ruedas. <!-- Source: https://southbayseniorspeoplehelpingpeople.com/services/ -->

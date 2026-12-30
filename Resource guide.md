@@ -1714,6 +1714,27 @@ They also help you access a no-cost lending library of assistive technology devi
 
 The [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) has an appearance/wig center for cancer patients who have lost their hair during cancer therapy. <!-- Source: email from Shauna Soltero, May 2026 -->
 
+[Limbs for Life](https://www.limbsforlife.org/get-help/) helps people who have lost a leg, and who have no other way to pay, to get a free prosthetic (artificial) leg. <!-- Source: https://www.limbsforlife.org/get-help/ -->
+If you have Medi-Cal, ask your doctor about a prosthetic leg first, because Medi-Cal can cover one if you medically need it. <!-- Source: https://healthlaw.org/wp-content/uploads/2025/12/NHeLP-MediCalServicesGuide-2025-Ch10.pdf -->
+Limbs for Life can only help you if you have no insurance, Medi-Cal, or Medicare that will pay for any part of the leg. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
+If you have insurance but it refused to pay for a prosthetic leg, you can apply. <!-- Source: https://www.limbsforlife.org/get-help/ -->
+You must also:
+
+- have an amputation above or below the knee (not only part of the foot) <!-- Source: https://www.limbsforlife.org/get-help/ -->
+- have an income at or near the federal poverty level <!-- Source: https://www.limbsforlife.org/get-help/ -->
+- be a U.S. citizen or have a green card <!-- Source: https://www.limbsforlife.org/get-help/ -->
+- pass a criminal background check (Limbs for Life pays for this) <!-- Source: https://www.limbsforlife.org/get-help/ -->
+
+You also need a prosthetic clinic that agrees to work with Limbs for Life, and a prescription from your doctor. <!-- Source: https://www.limbsforlife.org/get-help/ -->
+Limbs for Life can help you find a clinic, or you can look at [their list of clinics](https://www.limbsforlife.org/get-help/clinic-partners/). <!-- Source: https://www.limbsforlife.org/get-help/ -->
+To apply, [use the online form or print the paper form](https://www.limbsforlife.org/get-help/forms/). <!-- Source: https://www.limbsforlife.org/get-help/forms/ -->
+You must send copies of your photo ID and proof of your income. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
+If you have no income and someone helps you with food or shelter, ask them to write a letter that says so. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
+Expect to wait at least two months for a decision after you send everything. <!-- Source: https://www.limbsforlife.org/wp-content/uploads/2026/03/2026-LFL-Application.pdf -->
+Limbs for Life cannot help everyone who applies. <!-- Source: https://www.limbsforlife.org/get-help/ -->
+Do not get the leg before they approve you, because they do not pay for legs that you already received. <!-- Source: https://www.limbsforlife.org/get-help/ -->
+For questions, call [888-235-5462](tel:+1-888-235-5462) or email [admin@limbsforlife.org](mailto:admin@limbsforlife.org). <!-- Source: https://www.limbsforlife.org/get-help/ -->
+
 [**PathPoint**](Directory.md#PathPoint) has a lending library of assistive technology devices for people with developmental disabilities. <!-- Source: https://www.pathpoint.org/AssistiveTechnology/ -->
 
 [**South Bay Seniors People Helping People**](Directory.md#South-Bay-Seniors-People-Helping-People) can loan you assistive technology like walkers and wheelchairs. <!-- Source: https://southbayseniorspeoplehelpingpeople.com/services/ -->
