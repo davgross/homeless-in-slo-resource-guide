@@ -6946,6 +6946,15 @@
       ],
       "url": "https://www.dor.ca.gov/"
     },
+    "574f8ad3-b73e-4b1a-8907-6a78d027f0b0": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf"
+    },
     "575b3408-fd54-4467-be91-d6b6a0e0d813": {
       "filter_text_added": true,
       "filter_text_removed": true,

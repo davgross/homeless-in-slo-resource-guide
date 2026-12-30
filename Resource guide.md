@@ -1755,6 +1755,16 @@ The [**Healthcare for the Homeless Program**](Directory.md#HCHP) dispenses some 
 
 [**SLO Noor Foundation**](Directory.md#SLO-Noor-Foundation) helps its patients access free or discounted prescription medications through referrals and partnerships, including with the [**Alliance for Pharmaceutical Access**](Directory.md#APA) which operates on-site.
 
+Some drug companies give free medicine to people who cannot pay for it, through “patient assistance programs”. <!-- Source: https://apameds.org/what-we-do/ -->
+[**Alliance for Pharmaceutical Access**](Directory.md#APA) can help you apply to these programs. <!-- Source: https://apameds.org/what-we-do/ -->
+
+For example, the [Johnson & Johnson Patient Assistance Program](https://www.jjpatientassistance.com/) can give you some J&J medicines at no cost for up to one year, such as Invega, Risperdal Consta, Symtuza, and Invokana. <!-- Source: https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf -->
+You may qualify if you have no insurance, or if your insurance (including Medi-Cal or Medicare) will not pay for the medicine. <!-- Source: https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf -->
+Your income must be at or below 300% of the federal poverty level (for a single person, $47,880 or less per year in 2027). <!-- Source: https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf -->
+If you have Medicare Part D and a low income, you must first show that you do not qualify for [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help). <!-- Source: https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf -->
+If you have a tax return, an insurance card, or a letter that shows your insurance refused to pay, include a copy. <!-- Source: https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf -->
+Apply [online](https://www.jjpatientassistance.com/) or call [833-742-0791](tel:+1-833-742-0791), Monday–Friday 5am–5pm Pacific Time. <!-- Source: https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf -->
+
 [**Cuesta College**](Directory.md#Cuesta-College) students can get over-the-counter and some prescription medicines (many free of charge) from [Student Health Services](https://www.cuesta.edu/student-support/student-health-services/index.html). <!-- Source: https://www.cuesta.edu/student-support/student-health-services/ -->
 
 ### <a id="dental-care">Dental Care</a>
