@@ -88,6 +88,9 @@ const WHITELIST = new Set([
   'unsheltered', 'vanpool', 'vet', 'veteran', 'veterans', 'vets', 'victimizer', 'VitalChek', 'Vite',
   'vite', 'voicemail', 'waitlist', 'waitlisted', 'waitlisting', 'website', 'Wi-Fi',
 
+  // Brand names of medicines
+  'Consta', 'Invega', 'Invokana', 'Risperdal', 'Symtuza',
+
   // Hyphenated prefixes
   'pre', 'tri',
 

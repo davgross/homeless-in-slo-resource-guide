@@ -1755,6 +1755,16 @@ El [**Healthcare for the Homeless Program**](Directory.md#HCHP) (Programa de Ate
 
 [**La Fundación SLO Noor**](Directory.md#SLO-Noor-Foundation) ayuda a sus pacientes a acceder a medicamentos recetados gratuitos o con descuento a través de referencias y asociaciones, incluida la [**Alianza para Acceso Farmacéutico**](Directory.md#APA), que opera en el sitio.
 
+Algunas compañías farmacéuticas dan medicamentos gratis a personas que no pueden pagarlos, por medio de “programas de asistencia al paciente” (“patient assistance programs”). <!-- Source: https://apameds.org/what-we-do/ -->
+La [**Alianza para Acceso Farmacéutico**](Directory.md#APA) puede ayudarle a presentar solicitudes a estos programas. <!-- Source: https://apameds.org/what-we-do/ -->
+
+Por ejemplo, el [Johnson & Johnson Patient Assistance Program](https://www.jjpatientassistance.com/) (programa de asistencia al paciente) puede darle gratis algunos medicamentos de J&J hasta por un año, como Invega, Risperdal Consta, Symtuza e Invokana. <!-- Source: https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf -->
+Es posible que califique si no tiene seguro médico, o si su seguro (incluso Medi-Cal o Medicare) no paga el medicamento. <!-- Source: https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf -->
+Sus ingresos deben ser iguales o menores al 300% del nivel federal de pobreza (para una persona sola, $47,880 o menos al año en 2027). <!-- Source: https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf -->
+Si tiene Medicare Parte D y bajos ingresos, primero debe demostrar que no califica para [Extra Help](https://www.ssa.gov/medicare/part-d-extra-help) (Ayuda Adicional). <!-- Source: https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf -->
+Si tiene una declaración de impuestos, una tarjeta de seguro o una carta que muestre que su seguro se negó a pagar, incluya una copia. <!-- Source: https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf -->
+Presente su solicitud [en línea](https://www.jjpatientassistance.com/) o llame al [833-742-0791](tel:+1-833-742-0791), de lunes a viernes de 5am a 5pm, hora del Pacífico. <!-- Source: https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf -->
+
 Los estudiantes de [**Cuesta College**](Directory.md#Cuesta-College) pueden obtener medicamentos de venta libre y algunos medicamentos con receta (muchos sin costo) de [Student Health Services](https://www.cuesta.edu/student-support/student-health-services/index.html). <!-- Source: https://www.cuesta.edu/student-support/student-health-services/ -->
 
 ### <a id="dental-care">Cuidado Dental</a>
