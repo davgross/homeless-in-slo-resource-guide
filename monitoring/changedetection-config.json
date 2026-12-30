@@ -395,6 +395,19 @@
       ],
       "url": "https://senecafoa.org/services/enhanced-care-management/"
     },
+    "05b605fe-105f-4c44-b782-d3df1d781260": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://angelflightwest.org/request-a-flight/eligibility/"
+    },
     "05e36f0a-a8f7-4602-a4d0-15a59792ffde": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -1159,6 +1172,20 @@
       "processor": "text_json_diff",
       "url": "https://rv.elks322.org/contact-us/"
     },
+    "0efbbfae-0ece-4f41-99be-92bd22b661f3": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main",
+        "footer"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://angelflightwest.org/"
+    },
     "0f0cfd30-1727-43ff-a06e-b8ba51608ae1": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -1596,6 +1623,15 @@
       "processor": "text_json_diff",
       "url": "https://www.slohealthaccess.org/medi-cal.html"
     },
+    "1501a9f0-8c4b-4f31-8514-e8b23ba5950c": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.healthwellfoundation.org/patients/apply/"
+    },
     "1521331c-63b4-4a12-9bb2-c6d2f6aef6fb": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -1633,6 +1669,18 @@
         "._subHeader_g8hbc_10"
       ],
       "url": "https://www.instructables.com/Basic-Street-Safety-for-Women/"
+    },
+    "163062b9-79b0-4a80-bc92-6e42ae8dcdb1": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.waggle.org/pet-caregivers"
     },
     "166358f3-3246-4c5d-83f4-e238ede64f5f": {
       "fetch_backend": "html_webdriver",
@@ -1998,6 +2046,15 @@
       ],
       "url": "https://va.gov/health-care/about-va-health-benefits/"
     },
+    "1ae52812-e59c-49ea-901f-ca4875535475": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://slocommunitycares.org/contact"
+    },
     "1ae9473f-c195-41b2-9ceb-c26cbc7c2291": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -2327,6 +2384,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://ae.slcusd.org/"
+    },
+    "20379533-26ef-4324-b292-e6653f37c6ae": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        ".events-landing"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.active.com/paso-robles-ca/martial-arts/self-defence-classes/self-defense-krav-maga-fundamentals-01-2027"
     },
     "203be963-3c63-46c0-b362-09003ab13f8d": {
       "filter_text_added": true,
@@ -2750,6 +2819,19 @@
       "processor": "text_json_diff",
       "url": "https://woodshumanesociety.org/resources/pet-loss/"
     },
+    "22ead6a5-f108-4f9b-b195-3fc40b1cacff": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://bloodcancerunited.org/financial-assistance/patient-aid-program"
+    },
     "2304c27a-aa87-4164-b640-85f3a094f3be": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -2793,6 +2875,10 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        ".widget-header",
+        ".widget-footer"
+      ],
       "url": "https://atascaderoseniorcenter.org/faq"
     },
     "23ce63eb-6ca0-4bfd-a6fd-e1e185f4b6c7": {
@@ -2853,6 +2939,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.gsfpi.com/"
+    },
+    "252f8bdc-3340-4af4-8fc8-0753737f6cb8": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.healthwellfoundation.org/patients/"
     },
     "25376acb-318a-4e4a-84d0-09e1d2de290c": {
       "filter_text_added": true,
@@ -3332,6 +3430,20 @@
       "processor": "text_json_diff",
       "url": "https://www.pasocares.org/contact"
     },
+    "29041473-571b-40b4-9d05-dfa64ba5a01e": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        ".slo-notification",
+        ".dept-main-content",
+        ".dept-panel-custom-content"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/maternal-child-health/navigateslo"
+    },
     "291f1f80-a48f-4a0b-9acb-631f744daa68": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -3615,7 +3727,7 @@
         "[data-aid=\"HEADER_SECTION\"]",
         ".widget-social"
       ],
-      "url": "https://crestonchurch.com/contact-us"
+      "url": "https://crestonchurch.com/contact"
     },
     "2de10715-1c0f-41b8-bee6-ff2f9781a82a": {
       "filter_text_added": true,
@@ -4183,6 +4295,18 @@
       "processor": "text_json_diff",
       "url": "https://www.pshhc.org/rental-faq/#1603302191846-0d88dd41-feca"
     },
+    "35b6c35e-95fd-4ac0-9c97-4511ab7e980a": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.healthwellfoundation.org/"
+    },
     "35ea9fc5-c5ea-456f-b2f7-07b19d63bdfd": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -4558,9 +4682,13 @@
       "processor": "text_json_diff",
       "subtractive_selectors": [
         ".opacity-overlay",
+        ".haslo-utility",
+        ".haslo-carousel",
         "nav",
         ".main-image-wrapper",
-        "footer"
+        ".haslo-footer-social",
+        ".haslo-footer-base",
+        "#haslo-consent"
       ],
       "url": "https://www.haslo.org/"
     },
@@ -4761,6 +4889,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://capslo.org/s-a-f-e-family-resource-centers/"
+    },
+    "4098c1cb-afa8-4ed1-8a42-380894488510": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://totalassist.org/funds/transportation/"
     },
     "40dde0a2-f87f-4bc5-bdfe-b29d0e50da3a": {
       "filter_text_added": true,
@@ -5204,6 +5344,31 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://aging.fsacares.org/resources/aging-and-adult-faq/"
+    },
+    "45732000-1f44-4b41-81bf-a435cc35e78d": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        ".article-body"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://support.waggle.org/hc/en-us/articles/360033160332-My-pet-needs-urgent-treatment-How-quickly-can-I-raise-funds"
+    },
+    "45c58db6-22bf-4740-ada4-9dd3b9e13dc7": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://totalassist.org/about/"
     },
     "45ff07bd-2db5-430d-be62-1a78407a9996": {
       "filter_text_added": true,
@@ -5953,6 +6118,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.sesloc.org/why-sesloc/financial-education/greenpath-financial-counseling/"
+    },
+    "4e1f976d-2e36-4a15-9d7a-23bdd37a6a75": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://totalassist.org/"
     },
     "4e657b81-05c4-40f5-8054-5f7ae3e151a8": {
       "fetch_backend": "html_webdriver",
@@ -7391,6 +7568,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "ignore_text": [
+        "/Copyright\\ \\d+\\ Goodwill\\ Central\\ Coast\\.\\ All\\ rights\\ reserved\\.\\ \\|\\ Website\\ Design\\ \\&\\ Development/"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -7416,7 +7596,7 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        ".footer-main"
+        ".footer-elem"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -7828,6 +8008,12 @@
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
+      "subtractive_selectors": [
+        "nav",
+        ".ysi-button-widget",
+        ".ysi-contact-us-widget",
+        ".ysi-copyright"
+      ],
       "url": "https://cortinadarroyograndeseniorapts.com/"
     },
     "6750988e-9e4d-43ba-8589-d4994052c74b": {
@@ -8138,6 +8324,18 @@
       "processor": "text_json_diff",
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php/component/cpx/?task=search.query&view=&page=2&search_history_id=262841087&unit_list=0&akaSort=0&query=%20&simple_query=&code=DD-1500.4150&limit=&name="
     },
+    "6af2ca68-87e5-4c3f-91db-4437aa7dd2dd": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        ".events-landing"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.active.com/paso-robles-ca/martial-arts/karate-classes/shorin-ryu-karate-adult-family-karate-01-jan-2027"
+    },
     "6af78bcd-2666-4eef-9a96-de81447a04bf": {
       "fetch_backend": "html_webdriver",
       "filter_text_added": true,
@@ -8408,6 +8606,15 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://southbayseniorspeoplehelpingpeople.com/contact/"
+    },
+    "6e61f84d-acee-4b79-b872-e5c1ac0be6a4": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.prcity.com/DocumentCenter/View/37482/Recreation-Scholarship-Application-2024"
     },
     "6e6a1e65-3be8-43ff-aa99-81c501cebbb5": {
       "filter_text_added": true,
@@ -9001,6 +9208,18 @@
       "processor": "text_json_diff",
       "url": "https://uuslo.org/ministers-discretionary-fund"
     },
+    "76365f08-b040-4945-941a-d573060e5ad3": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://totalassist.org/apply-patients/"
+    },
     "7647dc8e-4647-44b0-906e-a4872e4d453e": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -9030,6 +9249,30 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://al-anon.org/es/recien-llegados/rincon-para-adolescentes-alateen/"
+    },
+    "7720e0d1-72ef-4fda-8827-5786b69cb395": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "#event-details-section"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.active.com/paso-robles-ca/martial-arts/karate-classes/shorin-ryu-karate-beginning-01-jan-2027"
+    },
+    "77380c8b-6a7c-4338-9911-7465887f6c39": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "#content"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.centralcoastbreastfeeding.com/lactation-consultants"
     },
     "775e79c6-ddb5-4788-a4c5-a88e24a64800": {
       "filter_text_added": true,
@@ -9454,6 +9697,18 @@
       "processor": "text_json_diff",
       "url": "https://aging.fsacares.org/programs/"
     },
+    "7b12fdb3-95a0-4227-96d0-6cf07563cd66": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "article"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://mygooddays.org/patients/assistance-types/"
+    },
     "7b3685b1-0034-4fd0-a368-d084cd38af1a": {
       "fetch_backend": "html_requests",
       "filter_text_added": true,
@@ -9664,16 +9919,6 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php/component/cpx/?task=search.query&view=&page=2&search_history_id=262840599&unit_list=0&akaSort=0&query=%20&simple_query=&code=BD-5000.1500&limit=&name="
-    },
-    "7d7a21fc-b398-49bc-852c-2fda2ab0b05d": {
-      "fetch_backend": "html_webdriver",
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://medi-calrx.dhcs.ca.gov/"
     },
     "7dcfee49-45a1-4af8-9a07-6075e37288ac": {
       "filter_text_added": true,
@@ -9931,6 +10176,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://members.slochamber.org/directory/Details/child-development-resource-center-of-the-central-coast-2095758"
+    },
+    "7f766633-9bbb-4808-b27b-ddbd69078a7a": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.waggle.org/signup-pg"
     },
     "7f81e165-caf2-4c2d-82fc-d092aa67f990": {
       "fetch_backend": "html_webdriver",
@@ -10956,6 +11213,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "ignore_text": [
+        "/Copyright\\ \\d+\\ Goodwill\\ Central\\ Coast\\.\\ All\\ rights\\ reserved\\.\\ \\|\\ Website\\ Design\\ \\&\\ Development/"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -11338,9 +11598,7 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        ".contact-wrapper",
-        "#contactInfo",
-        ".span-4"
+        ".haslo-contact-addresses"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -11988,6 +12246,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "ignore_text": [
+        "/Copyright\\ \\d+\\ Goodwill\\ Central\\ Coast\\.\\ All\\ rights\\ reserved\\.\\ \\|\\ Website\\ Design\\ \\&\\ Development/"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -12123,6 +12384,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.ccc-uss.org/"
+    },
+    "a013273f-d331-4e27-bb09-9da13c15418f": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.healthwellfoundation.org/disease-funds/"
     },
     "a03205e4-4e81-453f-b72d-7f3317ea847a": {
       "filter_text_added": true,
@@ -12291,6 +12564,19 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://luminaalliance.org/thriftstore/"
+    },
+    "a2616798-b280-4395-bbaf-71ec81fa098f": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://angelflightwest.org/request-a-flight/"
     },
     "a26b0bfb-294d-414d-9e8a-143532f4c8bd": {
       "filter_text_added": true,
@@ -12481,6 +12767,18 @@
       "processor": "text_json_diff",
       "url": "https://www.ccfreetax.org/"
     },
+    "a4ad50f9-c558-450c-a760-d3e3fd234744": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://totalassist.org/help/help-articles/eligibility-requirements/"
+    },
     "a4ea5e42-56cc-4120-b369-96d2cd1118ef": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -12587,6 +12885,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://choosework.ssa.gov/"
+    },
+    "a6750382-9965-4fdb-8253-9f293a54c5b1": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "article"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://mygooddays.org/apply/"
     },
     "a6ef9c48-3f3f-468b-bd38-80986a8054a0": {
       "filter_text_added": true,
@@ -12736,19 +13046,6 @@
       ],
       "url": "https://www.myfreetaxes.org/es/file-with-virtual-help/"
     },
-    "a84a8831-f3c0-47aa-aa53-d12762d8175b": {
-      "fetch_backend": "html_webdriver",
-      "filter_text_added": true,
-      "filter_text_removed": true,
-      "filter_text_replaced": true,
-      "include_filters": [
-        "#rt-showcase > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1)"
-      ],
-      "method": "GET",
-      "notification_format": "System default",
-      "processor": "text_json_diff",
-      "url": "https://www.thepetfund.com/"
-    },
     "a86a26b4-250e-469e-9f21-eafb9261a822": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -12888,6 +13185,18 @@
       "processor": "text_json_diff",
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php/component/cpx/?task=search.query&view=&page=9&search_history_id=262842494&unit_list=0&akaSort=0&query=%20&simple_query=&code=TJ-3000&limit=&name="
     },
+    "aa4d2caf-8e68-4eb1-97ae-b98c4ec4ab63": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "[role=main]"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://tafcares.org/patients/eligibility/"
+    },
     "aac632f2-2dbd-4a91-b66b-66f33c13581d": {
       "fetch_backend": "html_webdriver",
       "filter_text_added": true,
@@ -12933,6 +13242,18 @@
       "processor": "text_json_diff",
       "url": "https://user.govoutreach.com/sanluisobispoca/faq.php?cmd=shell"
     },
+    "ab6fb87e-7a44-4eda-89c0-54ecc0f3e3f4": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.waggle.org/about-us/how-we-work"
+    },
     "ab737465-3584-4e24-9f77-c976fe08779c": {
       "fetch_backend": "html_requests",
       "filter_text_added": true,
@@ -12957,6 +13278,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "ignore_text": [
+        "/Copyright\\ \\d+\\ Goodwill\\ Central\\ Coast\\.\\ All\\ rights\\ reserved\\.\\ \\|\\ Website\\ Design\\ \\&\\ Development/"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -13752,6 +14076,19 @@
       "processor": "text_json_diff",
       "url": "https://slobar.org/legal-resources/listing/creative-mediation/"
     },
+    "b550f526-7bb1-4ced-9af4-a7d20fff9468": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://angelflightwest.org/request-a-flight/online-flight-request/"
+    },
     "b5729440-5893-462e-8e8b-802e809d6ecc": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -13828,6 +14165,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.freecycle.org/pages/about"
+    },
+    "b624db77-31bb-4f30-94b0-1a718a871b0b": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.waggle.org/"
     },
     "b654661a-63c7-4df5-a5ac-a7d260cec5f8": {
       "filter_text_added": true,
@@ -13963,6 +14312,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "ignore_text": [
+        "/Copyright\\ \\d+\\ Goodwill\\ Central\\ Coast\\.\\ All\\ rights\\ reserved\\.\\ \\|\\ Website\\ Design\\ \\&\\ Development/"
+      ],
       "method": "GET",
       "notification_format": "System default",
       "processor": "text_json_diff",
@@ -14194,6 +14546,18 @@
       "processor": "text_json_diff",
       "url": "https://www.slo.courts.ca.gov/self-help/family-law/domestic-violence"
     },
+    "b966cc60-f8fc-428b-93be-fcc50b8e660a": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        ".entry-content"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://charitypaws.com/help-vet-bills-waggle/"
+    },
     "b9fe0b74-b0fe-435f-aa99-711673ad3103": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -14377,6 +14741,19 @@
       "processor": "text_json_diff",
       "url": "https://agapeslo.church/"
     },
+    "bceb457e-ef12-4eef-8676-da13855f8fdb": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "#moduleContent"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.prcity.com/1053/Report-a-Concern-MyPaso311"
+    },
     "bd60af2a-5376-4c85-98a8-a4dc2858bee3": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -14434,7 +14811,7 @@
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        ".contentInner"
+        "main"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -14902,6 +15279,9 @@
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
+      "ignore_text": [
+        "/Copyright\\ \\d+\\ Goodwill\\ Central\\ Coast\\.\\ All\\ rights\\ reserved\\.\\ \\|\\ Sitemap\\ \\|\\ Website\\ Design\\ \\&\\ Development/"
+      ],
       "include_filters": [
         "footer .elementor-widget-text-editor"
       ],
@@ -15427,6 +15807,19 @@
       "processor": "text_json_diff",
       "url": "https://www.slocounty.ca.gov/departments/social-services/medical-resources/services/medi-cal"
     },
+    "cf3fc2ed-1648-4438-b31a-d62f62c3895e": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "[role=main]"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://anc.apm.activecommunities.com/prcityrecreation/activity/search/detail/30984"
+    },
     "cf58e25c-ef6f-49e6-bf51-19c20c519313": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -15500,6 +15893,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "http://slocounty.ca.gov/Departments/Veterans-Services"
+    },
+    "d03c3b0f-d81e-4895-82b6-6c15c1fb6ef5": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "article"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://mygooddays.org/patients/how-to-apply/qualify/"
     },
     "d0498858-109b-4c92-a347-8a4608f4994c": {
       "filter_text_added": true,
@@ -15611,6 +16016,19 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://cencalhealth.org/"
+    },
+    "d1d6e8c9-dff7-48e1-ad2d-be95afd652dd": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        ".article-body"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://support.waggle.org/hc/en-us/articles/360033475031-Can-I-join-Waggle-if-my-veterinarian-is-not-a-Waggle-Partner"
     },
     "d21680b9-9122-4ade-b2ad-159f54a2e4a1": {
       "filter_text_added": true,
@@ -15895,11 +16313,12 @@
       "url": "https://docs.google.com/spreadsheets/d/1cJFBbDUZQF6fGYOzpi790Tkb0Orlb-b5GFHmpFDm61c/edit?gid=374953232#gid=374953232"
     },
     "d3ba620f-d783-4b8b-950f-087564499d21": {
+      "fetch_backend": "html_webdriver",
       "filter_text_added": true,
       "filter_text_removed": true,
       "filter_text_replaced": true,
       "include_filters": [
-        "#page-6695a0e5d6dcda40f9dc6b1b"
+        "main"
       ],
       "method": "GET",
       "notification_format": "System default",
@@ -16890,6 +17309,18 @@
       "processor": "text_json_diff",
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=PH-2400"
     },
+    "dcf83611-6e11-407a-a18f-6e4a6e3f5abf": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "article"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://mygooddays.org/"
+    },
     "dcffdcf9-ffc1-45f4-9997-27170e75a127": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -17352,6 +17783,19 @@
       "processor": "text_json_diff",
       "url": "https://mixteco.org/social-services/"
     },
+    "e3360069-f1d8-42d9-a593-41f8906902ac": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "[role=main]"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://anc.apm.activecommunities.com/prcityrecreation/activity/search/detail/30998"
+    },
     "e3eff3d0-a91e-4f02-8dd0-797331516115": {
       "fetch_backend": "html_webdriver",
       "filter_text_added": true,
@@ -17668,6 +18112,19 @@
       "processor": "text_json_diff",
       "url": "https://www.disabilityrightsca.org/get-help"
     },
+    "e6ac8fb7-fd63-43e4-b6f0-a27c7177513b": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://bloodcancerunited.org/es/resources/newsroom/programa-de-ayuda-al-paciente"
+    },
     "e7804305-9729-4b74-bcc3-5f0c51afc4e8": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -17947,6 +18404,20 @@
       "processor": "text_json_diff",
       "url": "https://www.statesidelegal.org/helpnavigate?clear=true"
     },
+    "ebc141bc-cfa1-4bd0-af08-54637cdc9ed7": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        ".slo-notification",
+        ".dept-main-content",
+        ".dept-panel-custom-content"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/slo-wic-locations"
+    },
     "ebdc2f55-375c-4350-98a9-fbe6c6664a87": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -18223,6 +18694,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://capslo.org/Pops2/"
+    },
+    "f049e5ea-36e2-4497-81e6-0991426d3550": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "article"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://mygooddays.org/contact-us/"
     },
     "f0e0ff2a-0edb-4a5f-bbb2-a362534fd74c": {
       "filter_text_added": true,
@@ -18562,6 +19045,15 @@
       ],
       "url": "https://www.scpk.org/"
     },
+    "f3c265f3-b312-4612-8abf-f2ad6e8df4eb": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://slocommunitycares.org/"
+    },
     "f3d99de6-80e2-4002-8a1d-fcf5ce5c2816": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -18635,6 +19127,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.va.gov/education/about-gi-bill-benefits/"
+    },
+    "f4467d12-328e-49c1-a10c-bf93aa5249fa": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "[role=main]"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://tafcares.org/"
     },
     "f45a97b1-c640-4ae7-ab16-4fc1415fbeb1": {
       "fetch_backend": "html_webdriver",
@@ -18746,6 +19250,19 @@
       "processor": "text_json_diff",
       "url": "https://uuslo.org/care-for-our-neighbors#wcf"
     },
+    "f600549e-7f06-407a-8e03-be53e5269126": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "#moduleContent"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.prcity.com/1340/Property-or-Neighborhood-Concern"
+    },
     "f6095184-399b-4ec6-8e15-1896ed765d50": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -18757,6 +19274,18 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.cccslo.org/locations.php"
+    },
+    "f62fbcb9-4f41-4286-9ac7-85504ee197d1": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://totalassist.org/help/help-articles/information-required-for-applications/"
     },
     "f66304c1-d875-4ac0-a9c5-13bd1aba2344": {
       "filter_text_added": true,
@@ -19069,6 +19598,18 @@
       "processor": "text_json_diff",
       "url": "https://www.needhelppayingbills.com/html/san_luis_obispo_county_assista.html"
     },
+    "fb5d2031-5561-4637-925d-edf5b16da311": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://totalassist.org/notify"
+    },
     "fbb91500-0444-4bd5-86ba-408efd5df450": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -19089,6 +19630,20 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://www.pge.com/es/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html"
+    },
+    "fc34317e-d21d-4bab-9721-5b60782ee1ea": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        ".slo-notification",
+        ".dept-main-content",
+        ".dept-panel-custom-content"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.slocounty.ca.gov/departments/slo-health/public-health/all-public-health-services/health-promotion/women,-infants-and-children-%28wic%29/breastfeeding-support"
     },
     "fc8d4954-3223-4f8a-b49f-2a26181c74e1": {
       "filter_text_added": true,
@@ -19386,6 +19941,15 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://cambriavineyardchurch.org/"
+    },
+    "ffe6d83e-fa9b-4c8b-94a4-d38a1aa29c7d": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://taf-wordpress-bucket-prod-static-objects.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/03/02145432/TAF-Flyer-English-2026-WEB.pdf"
     }
   }
 }
