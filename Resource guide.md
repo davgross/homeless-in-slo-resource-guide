@@ -1766,6 +1766,21 @@ You can find a list of Medi-Cal opticians at [provdir.cencalhealth.org](https://
 
 The [**Society of St. Vincent de Paul**](Directory.md#Society-of-St-Vincent-de-Paul) can help you replace lost or broken eyeglasses. <!-- Flyer on SVdP office door, May 2026 -->
 
+[New Eyes for the Needy](https://new-eyes.org/application) gives new prescription eyeglasses to people who have a low income. <!-- Source: https://new-eyes.org/application -->
+You must pay a $15 application fee. <!-- Source: https://voucherapp.new-eyes.org/apply -->
+New Eyes does not refund this fee, so make sure that you qualify before you apply. <!-- Source: https://new-eyes.org/directapplicant -->
+You can pay with a credit card, debit card, or prepaid card. <!-- Source: instructions for agencies in the application portal (visible after sign-in), read from the page code of https://voucherapp.new-eyes.org/ on 30 December 2026 -->
+The fee covers one basic pair of glasses with single-vision or lined bifocal lenses, and shipping. <!-- Source: https://shop.neweyesglasses.org/pages/faqs -->
+Your household income must be at or below 250% of the federal poverty level (for a single person, $39,900 or less per year in 2026; [the limit is higher for larger households](https://new-eyes.org/incomelevel)). <!-- Source: https://new-eyes.org/incomelevel -->
+You must have an eyeglasses prescription from the last 24 months. <!-- Source: https://new-eyes.org/application -->
+New Eyes does not pay for eye exams. <!-- Source: https://new-eyes.org/who-is-eligible -->
+You also need your “pupillary distance” (the distance between the centers of your eyes): ask for this at your eye exam, or [measure it yourself](https://new-eyes.org/pdmeasurement). <!-- Source: https://voucherapp.new-eyes.org/apply -->
+If you have a case manager or social worker, ask them to apply for you. <!-- Source: https://voucherapp.new-eyes.org/apply -->
+If you do not, [apply online yourself](https://voucherapp.new-eyes.org/apply). <!-- Source: https://voucherapp.new-eyes.org/apply -->
+You must upload a photo of one document that shows financial need, such as a CalFresh (SNAP) card, an SSI letter, an unemployment benefits letter, or a tax return. <!-- Source: https://new-eyes.org/directapplicant -->
+If New Eyes approves you, they email you a voucher to order your glasses online. <!-- Source: https://new-eyes.org/application -->
+For questions, email [info@new-eyes.org](mailto:info@new-eyes.org). <!-- Source: https://new-eyes.org/contact-us -->
+
 ### <a id="mental-health">Mental Health</a>
 
 You can get 24-hour mental health support from Central Coast Hotline (call [805-783-0607](tel:+1-805-783-0607), or text [805-783-0607](sms:+1-805-783-0607)).
