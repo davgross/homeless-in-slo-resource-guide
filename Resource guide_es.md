@@ -1928,6 +1928,17 @@ Las oficinas de [**Community Health Centers**](Directory.md#CHC) en 260 Station 
 
 El [**Healthcare for the Homeless Program**](Directory.md#HCHP) ofrece cuidado pediátrico y chequeos de niño sano. <!-- Source: https://nhchc.org/grantee-directory/community-health-centers-of-the-central-coast/ -->
 
+El [Hearing Aid Coverage for Children Program](https://haccp.dhcs.ca.gov/) puede ayudarle a pagar audífonos si vive en California y tiene menos de 21 años. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+Puede solicitar la cobertura en línea sin importar su situación migratoria. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+Los ingresos de su hogar deben ser inferiores al 600% del nivel federal de pobreza. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+No puede recibir esta cobertura si cumple los requisitos de Medi-Cal o si ya participa en California Children’s Services. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+Tampoco puede recibirla si otro seguro médico cubre más de $1,500 al año en gastos relacionados con los audífonos. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+Para inscribirse, necesita una receta vigente para audífonos o una referencia de un profesional de la salud. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+
+Para obtener ayuda con el sitio web, llame al [833-956-2878](tel:+1-833-956-2878) de lunes a viernes de 8am a 5pm, excepto los días festivos. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+La llamada es gratuita. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+Hay ayuda en varios idiomas y por TTY. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+
 [InfantSEE](https://www.infantsee.org/) le ayuda a obtener una prueba de ojos/visión gratuita para bebés. <!-- Source: https://www.infantsee.org/about-us -->
 
 [Centro Dental Infantil de Tolosa](https://tolosachildrensdental.org/) ([805-238-5334](tel:+1-805-238-5334)) acepta Medi-Cal <!-- Source: https://tolosachildrensdental.org/about-us/ -->
