@@ -1,6 +1,12 @@
 
 # How to Contribute to VivaSLO
 
+## Working on an Issue
+
+Before you start work on [an issue](https://github.com/davgross/homeless-in-slo-resource-guide/issues), please leave a comment on it so we can assign it to you.
+(GitHub does not let us assign an issue to you until you comment on it.)
+This also helps to keep two people from working on the same thing.
+
 ## Contributing Content
 
 If you want to add, correct, or improve the content of VivaSLO, you will be most interested in the following files:
