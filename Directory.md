@@ -1229,6 +1229,12 @@
 - **Phone:** [800-776-5746](tel:+1-800-776-5746) (TTY: [800-719-5798](tel:+1-800-719-5798)) <!-- Source: https://www.disabilityrightsca.org/get-help -->
 - **Hours:** M/Tu/Th/F 9am–3pm <!-- Source: https://www.disabilityrightsca.org/get-help -->
 
+## <a id="Disabled-American-Veterans">Disabled American Veterans (DAV)</a>
+
+- **Website:** [dav.org/get-help-now](https://www.dav.org/get-help-now/) ([SLO Chapter 45](https://davwebsites.dav.org/CA/45/SystemPages/Home.aspx)) <!-- Source: https://www.dav.org/get-help-now/ and https://www.dav.org/find-your-local-office/ -->
+- **Location:** <a href="#" class="map-link" data-lat="35.288803" data-lon="-120.652687" data-zoom="17" data-label="Disabled American Veterans (DAV) Chapter 45">801 Grand Ave., SLO</a> (Veterans Hall, Chapter 45) <!-- Source: https://www.dav.org/find-your-local-office/ -->
+- **Phone:** [877-426-2838](tel:+1-877-426-2838) <!-- Source: https://www.dav.org/get-help-now/ -->
+
 ## <a id="Discipleship-Home">Discipleship Home</a>
 
 - **Website:** [thediscipleshiphome.com](https://thediscipleshiphome.com/)
