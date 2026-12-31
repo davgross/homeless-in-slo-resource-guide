@@ -1231,15 +1231,9 @@
 
 ## <a id="Disabled-American-Veterans">Disabled American Veterans (DAV)</a>
 
-- **Website:** [dav.org/get-help-now](https://www.dav.org/get-help-now/) <!-- Source: https://www.dav.org/get-help-now/ -->
+- **Website:** [dav.org/get-help-now](https://www.dav.org/get-help-now/) ([SLO Chapter 45](https://davwebsites.dav.org/CA/45/SystemPages/Home.aspx)) <!-- Source: https://www.dav.org/get-help-now/ and https://www.dav.org/find-your-local-office/ -->
+- **Location:** <a href="#" class="map-link" data-lat="35.288803" data-lon="-120.652687" data-zoom="17" data-label="Disabled American Veterans (DAV) Chapter 45">801 Grand Ave., SLO</a> (Veterans Hall, Chapter 45) <!-- Source: https://www.dav.org/find-your-local-office/ -->
 - **Phone:** [877-426-2838](tel:+1-877-426-2838) <!-- Source: https://www.dav.org/get-help-now/ -->
-- Note: Free help for veterans and their families.
-  You do not need to be a member, and membership is no cost. <!-- Source: https://www.dav.org/get-help-now/ and https://www.dav.org/about-dav/ -->
-- Note: Local volunteers can help you apply for Department of Veterans Affairs benefits, and help with appeals. <!-- Source: https://www.dav.org/get-help-now/va-benefits-help/ -->
-- Note: Volunteers in California take veterans to Department of Veterans Affairs (VA) medical appointments for free. <!-- Source: https://www.dav.org/get-help-now/medical-transportation/ -->
-- Note: DAV can also help homeless veterans, and connect you to other help. <!-- Source: https://www.dav.org/get-help-now/veteran-topics-resources/homeless-veterans-assistance/ -->
-- Note: DAV has no office in SLO County.
-  The nearest California offices (as of the December 2026 directory) are at the VA hospital in Fresno and at the West Los Angeles VA Medical Center. <!-- Source: https://www.dav.org/wp-content/uploads/HSCDirectory.pdf -->
 
 ## <a id="Discipleship-Home">Discipleship Home</a>
 
