@@ -1229,6 +1229,18 @@
 - **Phone:** [800-776-5746](tel:+1-800-776-5746) (TTY: [800-719-5798](tel:+1-800-719-5798)) <!-- Source: https://www.disabilityrightsca.org/get-help -->
 - **Hours:** M/Tu/Th/F 9am–3pm <!-- Source: https://www.disabilityrightsca.org/get-help -->
 
+## <a id="Disabled-American-Veterans">Disabled American Veterans (DAV)</a>
+
+- **Website:** [dav.org/get-help-now](https://www.dav.org/get-help-now/) <!-- Source: https://www.dav.org/get-help-now/ -->
+- **Phone:** [877-426-2838](tel:+1-877-426-2838) <!-- Source: https://www.dav.org/get-help-now/ -->
+- Note: Free help for veterans and their families.
+  You do not need to be a member, and membership is no cost. <!-- Source: https://www.dav.org/get-help-now/ and https://www.dav.org/about-dav/ -->
+- Note: Local volunteers can help you apply for Department of Veterans Affairs benefits, and help with appeals. <!-- Source: https://www.dav.org/get-help-now/va-benefits-help/ -->
+- Note: Volunteers in California take veterans to Department of Veterans Affairs (VA) medical appointments for free. <!-- Source: https://www.dav.org/get-help-now/medical-transportation/ -->
+- Note: DAV can also help homeless veterans, and connect you to other help. <!-- Source: https://www.dav.org/get-help-now/veteran-topics-resources/homeless-veterans-assistance/ -->
+- Note: DAV has no office in SLO County.
+  The nearest California offices (as of the December 2026 directory) are at the VA hospital in Fresno and at the West Los Angeles VA Medical Center. <!-- Source: https://www.dav.org/wp-content/uploads/HSCDirectory.pdf -->
+
 ## <a id="Discipleship-Home">Discipleship Home</a>
 
 - **Website:** [thediscipleshiphome.com](https://thediscipleshiphome.com/)

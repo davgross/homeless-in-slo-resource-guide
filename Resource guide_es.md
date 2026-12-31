@@ -654,6 +654,8 @@ Los veteranos sin hogar pueden obtener ayuda del programa V.A. Supportive Housin
 Llame al [877-4AID-VET](tel:+1-877-424-3838) <!-- Source: https://www.va.gov/homeless/nationalcallcenter.asp -->
 o solicite ayuda de [**SLO County Veterans Services**](Directory.md#Veterans-Services). <!-- SOURCE NEEDED -->
 
+[**Disabled American Veterans (DAV)**](Directory.md#Disabled-American-Veterans) también puede ayudar a veteranos sin hogar, y conectarle con otra ayuda. <!-- Source: https://www.dav.org/get-help-now/veteran-topics-resources/homeless-veterans-assistance/ -->
+
 ### <a id="sober-living-homes">Casas de Vida Sobria y Opciones de Tratamiento Residencial</a>
 
 [**SLO Hub**](Directory.md#SLO-Hub) le ayuda a encontrar un programa residencial de recuperación que sea adecuado para usted, y puede pagar el depósito y la renta de los primeros meses de su residencia si no puede pagarla o si su seguro no la cubre. <!-- SOURCE NEEDED -->
@@ -1235,6 +1237,7 @@ También hay servicio de autobús programado regularmente entre el SLO Veteran�
 Este autobús es gratuito para cualquier persona con una cita en el VA. <!-- Source: https://www.va.gov/greater-los-angeles-health-care/programs/transportation-services-and-schedules/ -->
 Programe una reservación de autobús a través de VTS. <!-- Source: https://www.va.gov/greater-los-angeles-health-care/programs/transportation-services-and-schedules/ -->
 Sale de SLO a las 6am, llega a WLA a las 11:15am, sale de WLA a las 3:25pm y regresa a SLO a las 8:30pm. <!-- Source: https://www.va.gov/greater-los-angeles-health-care/programs/transportation-services-and-schedules/ -->
+Voluntarios de [**Disabled American Veterans (DAV)**](Directory.md#Disabled-American-Veterans) también llevan a veteranos a citas médicas del VA gratis. <!-- Source: https://www.dav.org/get-help-now/medical-transportation/ -->
 
 El programa [“Camino a la Recuperación”](https://www.cancer.org/support-programs-and-services/road-to-recovery.html) de [**American Cancer Society**](Directory.md#American-Cancer-Society) ofrece viajes gratuitos hacia y desde citas médicas relacionadas con el cáncer.
 Llame varios días antes de su cita para reservar su viaje. <!-- Source: https://www.cancer.org/support-programs-and-services/road-to-recovery.html -->
@@ -3167,6 +3170,8 @@ Puede solicitar beneficios de desempleo del [**Employment Development Department
 Si tiene preguntas, también puede enviar un correo electrónico a [WSBSanLuisObispoInfo@edd.ca.gov](mailto:WSBSanLuisObispoInfo@edd.ca.gov).
 
 Si es veterano militar de EE.UU., puede obtener ayuda aprendiendo sobre, solicitando y recibiendo beneficios gubernamentales a los que tiene derecho de las [**County Veterans Services**](Directory.md#Veterans-Services). <!-- Source: https://www.slocounty.ca.gov/departments/veterans-services -->
+[**Disabled American Veterans (DAV)**](Directory.md#Disabled-American-Veterans) también puede ayudarle a solicitar beneficios del VA y ayudar con apelaciones. <!-- Source: https://www.dav.org/get-help-now/va-benefits-help/ -->
+No necesita ser miembro. <!-- Source: https://www.dav.org/get-help-now/ -->
 
 Si es trabajador agrícola, puede obtener ayuda solicitando beneficios del [Programa de Asistencia Civil](https://californiafarmworkers.org/what-we-do/civil-assistance-program/) de la Fundación de Trabajadores Agrícolas de California.
 
