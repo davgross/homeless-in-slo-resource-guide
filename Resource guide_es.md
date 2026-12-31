@@ -1948,6 +1948,11 @@ Llame al [877-557-2672](tel:+1-877-557-2672) para preguntar si está abierto y p
 Si no sabe su número de Seguro Social o su número de extranjero (“Alien ID number”), puede solicitar por teléfono, pero debe enviar documentos que demuestren quién es usted. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
 Cuando llame, pregunte cómo le enviarán el dinero, y dígales si no tiene una dirección postal o una cuenta bancaria.
 
+La línea de ayuda [Cancer Justice](https://publiccounsel.org/es/issues/consumer-rights-economic-justice/cancer-justice/) de Public Counsel da información legal gratuita a personas que tienen cáncer y a sus seres queridos. <!-- Source: https://publiccounsel.org/issues/consumer-rights-economic-justice/cancer-justice/ -->
+Un abogado puede responder a sus preguntas sobre negaciones del seguro médico, sus derechos en el trabajo, facturas médicas y vivienda. <!-- Source: https://publiccounsel.org/issues/consumer-rights-economic-justice/cancer-justice/ -->
+También pueden referirle a otra ayuda legal. <!-- Source: https://publiccounsel.org/issues/consumer-rights-economic-justice/cancer-justice/ -->
+Llame al [866-843-2572](tel:+1-866-843-2572) o al [213-736-1455](tel:+1-213-736-1455), L–V 9am–5pm. <!-- Source: https://publiccounsel.org/issues/consumer-rights-economic-justice/cancer-justice/ -->
+
 #### Personas con Diabetes
 
 [**Alianza para Acceso Farmacéutico**](Directory.md#APA)
@@ -2526,6 +2531,13 @@ Pueden ayudarle si está presentando un reclamo, respondiendo a un reclamo prese
 La Línea de Derecho de SLO ([805-548-8884](tel:+1-805-548-8884)) da consejos legales básicos gratuitos a personas que no pueden pagar un abogado, y puede ayudarle a encontrar asistencia legal adicional. <!-- Source: https://slobarlris.org/slolawline/ -->
 Llame para hacer una cita para una consulta telefónica. <!-- Source: https://slobarlris.org/slolawline/ -->
 
+Si usted se representa a sí mismo (sin abogado) en un caso civil en un tribunal *federal*, la [Federal Pro Se Clinic](https://publiccounsel.org/es/services/federal-court/) (clínica federal para personas sin abogado) de Public Counsel puede darle consejo legal gratuito. <!-- Source: https://publiccounsel.org/services/federal-court/ -->
+También puede ayudarle a preparar sus documentos para el tribunal. <!-- Source: https://publiccounsel.org/services/federal-court/ -->
+Ayuda con casos en el Tribunal de Distrito de EE. UU. para el Distrito Central de California, que incluye el Condado de SLO. <!-- Source: https://www.law.cornell.edu/uscode/text/28/84 -->
+No puede ayudar con casos de tribunales estatales, criminales, de bancarrota, de habeas corpus ni de apelaciones, y no puede representarle en el tribunal. <!-- Source: https://publiccounsel.org/services/federal-court/ -->
+La clínica está en Los Ángeles, pero algunos días puede reunirse con ella en línea por Zoom. <!-- Source: https://publiccounsel.org/services/federal-court/ -->
+Vea [la página web de la clínica](https://publiccounsel.org/es/services/federal-court/) para conocer las fechas y llenar el formulario de admisión, lo cual debe hacer antes de entrar a la reunión de Zoom. <!-- Source: https://publiccounsel.org/services/federal-court/ -->
+
 Los veteranos militares estadounidenses pueden obtener ayuda del sitio web [StateSideLegal](https://www.statesidelegal.org/), que tiene información sobre cómo presentar reclamos de beneficios y apelaciones de denegación, cómo defender reclamos de derechos civiles y otros asuntos legales. <!-- Source: https://www.statesidelegal.org/ -->
 
 ### <a id="legal-consultation">Consulta Legal en General</a>
@@ -2916,7 +2928,7 @@ La oficina de correos puede dejar de aceptar correo de entrega general para uste
 
 - [Bancos y Cooperativas de Crédito](#banks-and-credit-unions)
 - [Clases de Educación Financiera y Asistencia Individual](#financial-literacy)
-- [Consolidación de Deudas](#debt-consolidation)
+- [Deudas y Bancarrota](#debt-consolidation)
 
 ### <a id="banks-and-credit-unions">Bancos y Cooperativas de Crédito</a>
 
@@ -2954,9 +2966,17 @@ También ofrecen [asesoramiento financiero profesional individual](https://www.s
 
 [**Goodwill Central Coast**](Directory.md#Goodwill) tiene una “Plataforma de Oportunidades” gratuita que incluye servicios de asesoramiento financiero individual para ayudarle a alcanzar sus metas personales de dinero. <!-- Source: https://www.ccgoodwill.org/mission-services-financial-literacy-central-coast/ -->
 
-### <a id="debt-consolidation">Consolidación de Deudas</a>
+### <a id="debt-consolidation">Deudas y Bancarrota</a>
 
 [Money Management International](https://www.moneymanagement.org/) ([866-889-9347](tel:+1-866-889-9347)) y [National Foundation for Credit Counseling](https://www.nfcc.org/) ([800-388-2227](tel:+1-800-388-2227)) son grupos sin fines de lucro que pueden ayudarle a manejar tarjetas de crédito u otras deudas.
+
+La Legal Aid Foundation of Santa Barbara County tiene una [Consumer Debt & Bankruptcy Clinic](https://lafsbc.org/services/) (clínica de deudas y bancarrota) gratuita que también atiende al Condado de SLO. <!-- Source: https://www.cacb.uscourts.gov/pro-bono-opportunities -->
+Abogados voluntarios dan información gratuita sobre la bancarrota y otros problemas de deudas a personas que no tienen abogado. <!-- Source: https://lafsbc.org/services/ -->
+Pueden ayudar si, por ejemplo, los cobradores de deudas lo acosan, alguien lo demanda por una deuda o le quitan dinero de su sueldo para pagar una deuda. <!-- Source: https://www.slo.courts.ca.gov/self-help/bankruptcy -->
+La clínica abre los viernes 10am–12pm, excepto los días feriados del tribunal. <!-- Source: https://lafsbc.org/services/ -->
+El primer y el tercer viernes de cada mes, la clínica es en persona en Santa Barbara. <!-- Source: https://lafsbc.org/services/ -->
+Los demás viernes es solo por teléfono: llame al [805-242-3104](tel:+1-805-242-3104) durante el horario de la clínica. <!-- Source: https://lafsbc.org/services/ -->
+También puede hacer una cita en [bkclinic.timetap.com](https://bkclinic.timetap.com/). <!-- Source: https://lafsbc.org/services/ -->
 
 -----
 
@@ -3812,6 +3832,12 @@ Los jóvenes del Condado de SLO (edades 21 o menos, o jóvenes actuales o anteri
 
 La Gestión Mejorada de la Atención le empareja con un profesional que puede ayudarle a encontrar proveedores médicos, hacer citas, organizar transporte a las citas y satisfacer otras necesidades de atención médica. <!-- Source: https://senecafoa.org/services/enhanced-care-management/ -->
 Para solicitar la Gestión Mejorada de la Atención, contacte a [**CenCal Health**](Directory.md#CenCal) quien puede ayudarle con el proceso o contacte directamente a Seneca Central Coast. <!-- Source: https://senecafoa.org/services/enhanced-care-management/ -->
+
+Si tiene entre 16 y 26 años y alguna vez estuvo en un hogar de crianza, [Public Counsel](https://publiccounsel.org/es/get-help/) puede darle consejo gratuito sobre un asunto legal en California. <!-- Source: https://publiccounsel.org/get-help/ -->
+Pueden ayudar con cosas como beneficios públicos, vivienda, multas de tránsito, órdenes de restricción, cambios de nombre, custodia de hijos y el sellado de antecedentes juveniles. <!-- Source: https://publiccounsel.org/get-help/ -->
+Solo pueden ir al tribunal con usted en el Condado de Los Ángeles. <!-- Source: https://publiccounsel.org/get-help/ -->
+Para pedir ayuda, vaya a su [página de ayuda](https://publiccounsel.org/es/get-help/) y elija “Soy un joven en edad de transición (de 16 a 26 años) que ha estado en acogida.” <!-- Source: https://publiccounsel.org/get-help/ -->
+A veces dejan de aceptar solicitudes nuevas por un tiempo; la página dice cuándo volverán a aceptarlas. <!-- Source: https://publiccounsel.org/get-help/ -->
 
 [**Atascadero Recreation**](Directory.md#Atascadero-Parks-and-Recreation) tiene un [Centro para Adolescentes](https://www.atascadero.org/service/teen-center) (Teen Center), abierto las tardes de días laborables hasta las 6pm, con air hockey, billar, ping pong, PS5, películas, juegos de mesa, dodgeball y baloncesto.
 La membresía es $21/año. <!-- Source: https://www.atascadero.org/service/teen-center -->

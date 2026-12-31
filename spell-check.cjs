@@ -71,7 +71,7 @@ const WHITELIST = new Set([
   'bootcamps', 'breathwork', 'buprenorphine', 'café', 'carpool', 'carpooling', 'checkbox',
   'coinsurance', 'contactless', 'copay', 'copayment', 'copayments', 'copays', 'COVID', 'COVID-19',
   'cybersecurity', 'DD214', 'décor', 'deductible', 'detox', 'dodgeball', 'DOMPurify', 'dropdown',
-  'eligibility', 'email', 'farmworker', 'farmworkers', 'fentanyl', 'hemoccult', 'homebound',
+  'eligibility', 'email', 'farmworker', 'farmworkers', 'fentanyl', 'habeas', 'hemoccult', 'homebound',
   'homebuilding', 'homeless', 'homelessness', 'homeownership', 'hotline', 'hotspot', 'hotspots',
   'houseless', 'hydrocortisone', 'iCloud', 'ineligible', 'inpatient', 'iPhones', 'jobseekers',
   'Latinx', 'Leaflet', 'lengthy', 'login', 'Lyft', 'mahjong', 'md', 'meds', 'mentorship',
