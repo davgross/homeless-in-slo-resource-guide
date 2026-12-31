@@ -3671,6 +3671,18 @@
       "processor": "text_json_diff",
       "url": "https://slobangers.com/"
     },
+    "2c5a3550-ff75-46bf-b531-77707d434c60": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://lafsbc.org/services/"
+    },
     "2c762d80-ed9a-45fa-8287-024483028af6": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -9689,6 +9701,20 @@
       "processor": "text_json_diff",
       "url": "https://www.slocounty.ca.gov/departments/health-agency/behavioral-health/all-behavioral-health-services/drug-and-alcohol-services/drug-alcohol-services-walk-in-clinics"
     },
+    "799ac07e-e147-42c4-974a-0f4d1c91c111": {
+      "fetch_backend": "html_webdriver",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "article.node",
+        "#block-system-main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.cacb.uscourts.gov/pro-bono-opportunities"
+    },
     "79b1c56c-5c63-4865-9704-1c0e68752113": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -10833,6 +10859,19 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://slo.rider.peaktransit.com/"
+    },
+    "8901b223-d007-4499-922d-4edf57739052": {
+      "fetch_backend": "html_requests",
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "#field_2_33"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://publiccounsel.org/get-help/"
     },
     "8914c3ea-5bdf-40d2-a475-fb7a34084b3b": {
       "fetch_backend": "html_requests",
@@ -12294,6 +12333,18 @@
       "processor": "text_json_diff",
       "url": "https://tokentransit.com/riders/download"
     },
+    "9d60e00c-8f65-4a6f-97a1-b2cf0c8b0818": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://publiccounsel.org/services/federal-court/"
+    },
     "9d81b25e-276d-49e9-8030-f5c491d0a762": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -12469,6 +12520,23 @@
       "notification_format": "System default",
       "processor": "text_json_diff",
       "url": "https://centralcoastseniors.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&code=LR"
+    },
+    "9fbd885f-034e-4196-8c1c-e4aca3628f16": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "ignore_text": [
+        "Online Case Lookup Errors",
+        "There is a known issue with re:SearchCA where some cases may be missing information."
+      ],
+      "include_filters": [
+        ".page > div:nth-child(4)",
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.slo.courts.ca.gov/self-help/bankruptcy"
     },
     "9fce450e-5cb8-45b5-b474-53e739069f4e": {
       "filter_text_added": true,
@@ -15553,6 +15621,18 @@
       "processor": "text_json_diff",
       "url": "https://www.ciymca.org/summer-camp"
     },
+    "c940c951-008f-4957-96aa-a0ab7cc7ccb5": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "#tab_default_1"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://www.law.cornell.edu/uscode/text/28/84"
+    },
     "c95eb0b0-5f9a-4c3e-b894-e7e1b9dcec2e": {
       "filter_text_added": true,
       "filter_text_removed": true,
@@ -17848,6 +17928,18 @@
         ".course-amount"
       ],
       "url": "https://alison.com"
+    },
+    "e2710b08-052e-40bf-8a3a-a6ebda8e24b5": {
+      "filter_text_added": true,
+      "filter_text_removed": true,
+      "filter_text_replaced": true,
+      "include_filters": [
+        "main"
+      ],
+      "method": "GET",
+      "notification_format": "System default",
+      "processor": "text_json_diff",
+      "url": "https://publiccounsel.org/issues/consumer-rights-economic-justice/cancer-justice/"
     },
     "e28bbf99-e2ee-4617-8929-2896de7ffa3f": {
       "fetch_backend": "html_requests",

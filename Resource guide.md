@@ -1912,6 +1912,11 @@ Call [877-557-2672](tel:+1-877-557-2672) to ask if it is open and to apply. <!--
 If you do not know your Social Security number or Alien ID number, you can apply by phone, but you must send documents that prove who you are. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
 When you call, ask how they will send you the money, and tell them if you do not have a mailing address or a bank account.
 
+Public Counsel’s [Cancer Justice](https://publiccounsel.org/issues/consumer-rights-economic-justice/cancer-justice/) helpline gives free legal information to people who have cancer and to their loved ones. <!-- Source: https://publiccounsel.org/issues/consumer-rights-economic-justice/cancer-justice/ -->
+An attorney can answer your questions about health insurance denials, your rights at work, medical bills, and housing. <!-- Source: https://publiccounsel.org/issues/consumer-rights-economic-justice/cancer-justice/ -->
+They can also refer you to other legal help. <!-- Source: https://publiccounsel.org/issues/consumer-rights-economic-justice/cancer-justice/ -->
+Call [866-843-2572](tel:+1-866-843-2572) or [213-736-1455](tel:+1-213-736-1455), M–F 9am–5pm. <!-- Source: https://publiccounsel.org/issues/consumer-rights-economic-justice/cancer-justice/ -->
+
 #### Children
 
 [**California Children’s Services**](Directory.md#California-Childrens-Services) pays for and helps arrange doctor visits, hospital stays, surgery, physical therapy, tests, medical equipment, etc. for children and youths whose parents otherwise could not afford it. <!-- Source: https://www.dhcs.ca.gov/services/ccs/Pages/benefits.aspx -->
@@ -2526,6 +2531,13 @@ They can help you if you are filing a claim, responding to a claim filed against
 The SLO Law Line ([805-548-8884](tel:+1-805-548-8884)) gives free basic legal advice to people who cannot afford an attorney, and can help you find additional legal assistance. <!-- Source: https://slobarlris.org/slolawline/ -->
 Call to make an appointment for a telephone consultation. <!-- Source: https://slobarlris.org/slolawline/ -->
 
+If you represent yourself (without a lawyer) in a civil case in *federal* court, Public Counsel’s [Federal Pro Se Clinic](https://publiccounsel.org/services/federal-court/) can give you free legal advice. <!-- Source: https://publiccounsel.org/services/federal-court/ -->
+It can also help you prepare your court documents. <!-- Source: https://publiccounsel.org/services/federal-court/ -->
+It helps with cases in the U.S. District Court for the Central District of California, which includes SLO County. <!-- Source: https://www.law.cornell.edu/uscode/text/28/84 -->
+It cannot help with state court, criminal, bankruptcy, habeas corpus, or appeals cases, and it cannot represent you in court. <!-- Source: https://publiccounsel.org/services/federal-court/ -->
+The clinic is in Los Angeles, but on some days you can meet with it online by Zoom. <!-- Source: https://publiccounsel.org/services/federal-court/ -->
+See [the clinic’s web page](https://publiccounsel.org/services/federal-court/) for the dates and to complete the intake form, which you must do before you join the Zoom meeting. <!-- Source: https://publiccounsel.org/services/federal-court/ -->
+
 U.S. military veterans can get help from the [StateSideLegal](https://www.statesidelegal.org/) website, which has information about how to file benefits claims and denial appeals, how to defend civil rights claims, and other legal matters. <!-- Source: https://www.statesidelegal.org/ -->
 
 ### <a id="legal-consultation">Legal Consultation in General</a>
@@ -2916,7 +2928,7 @@ The post office may stop accepting general delivery mail for you if you try to u
 
 - [Banks and Credit Unions](#banks-and-credit-unions)
 - [Financial Literacy Classes and 1-on-1 Assistance](#financial-literacy)
-- [Debt Consolidation](#debt-consolidation)
+- [Debt and Bankruptcy](#debt-consolidation)
 
 ### <a id="banks-and-credit-unions">Banks and Credit Unions</a>
 
@@ -2954,9 +2966,17 @@ They also offer free [one-on-one, professional financial counseling](https://www
 
 [**Goodwill Central Coast**](Directory.md#Goodwill) has a free “Opportunity Platform” that includes one-on-one financial coaching services to help you achieve your personal money goals. <!-- Source: https://www.ccgoodwill.org/mission-services-financial-literacy-central-coast/ -->
 
-### <a id="debt-consolidation">Debt Consolidation</a>
+### <a id="debt-consolidation">Debt and Bankruptcy</a>
 
 [Money Management International](https://www.moneymanagement.org/) ([866-889-9347](tel:+1-866-889-9347)) and [National Foundation for Credit Counseling](https://www.nfcc.org/) ([800-388-2227](tel:+1-800-388-2227)) are nonprofit groups that can help you manage credit card or other debt.
+
+The Legal Aid Foundation of Santa Barbara County has a free [Consumer Debt & Bankruptcy Clinic](https://lafsbc.org/services/) that also serves SLO County. <!-- Source: https://www.cacb.uscourts.gov/pro-bono-opportunities -->
+Volunteer lawyers give free information about bankruptcy and other debt problems to people who do not have a lawyer. <!-- Source: https://lafsbc.org/services/ -->
+They can help if, for example, debt collectors harass you, someone sues you for a debt, or money is taken from your wages to pay a debt. <!-- Source: https://www.slo.courts.ca.gov/self-help/bankruptcy -->
+The clinic is open on Fridays 10am–12pm, except court holidays. <!-- Source: https://lafsbc.org/services/ -->
+On the first and third Friday of each month, the clinic is in person in Santa Barbara. <!-- Source: https://lafsbc.org/services/ -->
+On other Fridays, it is by phone only: call [805-242-3104](tel:+1-805-242-3104) during clinic hours. <!-- Source: https://lafsbc.org/services/ -->
+You can also make an appointment at [bkclinic.timetap.com](https://bkclinic.timetap.com/). <!-- Source: https://lafsbc.org/services/ -->
 
 -----
 
@@ -3811,6 +3831,12 @@ SLO County youth (ages 21 or below, or current or former foster youth up to age 
 
 Enhanced Care Management teams you up with a professional who can help you find medical providers, make appointments, arrange transportation to appointments, and meet other healthcare needs. <!-- Source: https://senecafoa.org/services/enhanced-care-management/ -->
 To apply for Enhanced Care Management, contact [**CenCal Health**](Directory.md#CenCal) who can help you with the process, or contact Seneca Central Coast directly. <!-- Source: https://senecafoa.org/services/enhanced-care-management/ -->
+
+If you are age 16–26 and were ever in foster care, [Public Counsel](https://publiccounsel.org/get-help/) can give you free advice about a legal issue in California. <!-- Source: https://publiccounsel.org/get-help/ -->
+They can help with things like public benefits, housing, traffic tickets, restraining orders, name changes, child custody, and sealing juvenile records. <!-- Source: https://publiccounsel.org/get-help/ -->
+They can only go to court with you in Los Angeles County. <!-- Source: https://publiccounsel.org/get-help/ -->
+To ask for help, go to their [Get Help page](https://publiccounsel.org/get-help/) and choose “I’m a transition-age youth (ages 16–26) who has experienced foster care.” <!-- Source: https://publiccounsel.org/get-help/ -->
+They sometimes stop taking new requests for a while; the page says when they will start again. <!-- Source: https://publiccounsel.org/get-help/ -->
 
 [**Atascadero Recreation**](Directory.md#Atascadero-Parks-and-Recreation) has a [Teen Center](https://www.atascadero.org/service/teen-center), open weekday afternoons until 6pm, with air hockey, pool, ping pong, PS5, movies, board games, dodgeball, and basketball.
 Membership is $21/year. <!-- Source: https://www.atascadero.org/service/teen-center -->
