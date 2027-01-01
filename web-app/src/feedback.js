@@ -47,7 +47,7 @@ export class FeedbackSystem {
             ${s.intro}
           </p>
 
-          <form id="feedback-form">
+          <form id="feedback-form" novalidate>
             <div class="feedback-form-group">
               <label for="feedback-name">${s.nameLabel}</label>
               <input type="text" id="feedback-name" name="name" maxlength="200" placeholder="${s.namePlaceholder}">
