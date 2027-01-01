@@ -2739,6 +2739,7 @@ Esta sección de la guía le muestra cómo obtener o reemplazar documentos como 
 - [Tarjetas de Identificación y Licencias de Conducir](#id-cards-drivers-licenses)
 - [Certificados de Nacimiento, Defunción y Matrimonio](#birth-death-marriage-certificates)
 - [Documentos de Casos Civiles](#civil-case-documents)
+- [Transcripciones de Declaraciones de Impuestos](#tax-transcripts)
 - [Pasaportes](#passports)
 - [Consejos](#document-tips)
 
@@ -2822,6 +2823,52 @@ Si no puede ir a las oficinas del tribunal, puede seguir el procedimiento descri
 Si tiene un abogado, ese abogado puede buscar estos documentos en línea ellos mismos.
 
 > Vea la sección de [Ayuda Legal y Protección para Víctimas de Crímenes](#legal-help) para algunos consejos sobre cómo obtener ayuda de un abogado.
+
+### <a id="tax-transcripts">Transcripciones de Declaraciones de Impuestos</a>
+
+Algunos programas le piden sus declaraciones de impuestos anteriores para demostrar sus ingresos.
+Si no tiene copias, puede obtener gratis una “transcripción” de su declaración de impuestos federales del Servicio de Impuestos Internos (IRS). <!-- Source: https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them -->
+Una transcripción muestra la mayor parte de la información de su declaración de impuestos, pero no es una fotocopia. <!-- Source: https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them -->
+Pregunte al programa si acepta una transcripción.
+Normalmente puede obtener transcripciones del año tributario actual y de los tres años anteriores. <!-- Source: https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them -->
+
+**Por correo:** Esta es la manera más fácil si el IRS tiene su dirección actual.
+Llame al [800-908-9946](tel:+1-800-908-9946) a cualquier hora, o llene el [formulario de pedido en línea](https://sa.www4.irs.gov/oat/). <!-- Sources: https://www.irs.gov/individuals/get-transcript and https://www.irs.gov/individuals/transcript-services-for-individuals-faqs -->
+No necesita una cuenta en línea. <!-- Source: https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them -->
+Debe dar la dirección postal de su declaración de impuestos más reciente. <!-- Source: https://www.irs.gov/individuals/get-transcript -->
+El IRS enviará la transcripción por correo a esa dirección en 5–10 días. <!-- Source: https://www.irs.gov/individuals/get-transcript -->
+
+**Si su dirección cambió:** No pida una transcripción a su dirección anterior, porque el correo no se la reenviará. <!-- Source: https://www.irs.gov/individuals/transcript-services-for-individuals-faqs -->
+Primero, envíe al IRS el [Formulario 8822](https://www.irs.gov/forms-pubs/about-form-8822) para informarles de su nueva dirección. <!-- Source: https://www.irs.gov/individuals/transcript-services-for-individuals-faqs -->
+El IRS normalmente necesita de cuatro a seis semanas para cambiar su dirección. <!-- Source: https://www.irs.gov/individuals/transcript-services-for-individuals-faqs -->
+Después, envíe el [Formulario 4506-T](https://www.irs.gov/pub/irs-pdf/f4506tsp.pdf) para pedir la transcripción. <!-- Source: https://www.irs.gov/individuals/transcript-services-for-individuals-faqs -->
+
+> Vea [Recepción de Correo, Apartados Postales, Etc.](#mail-drops-post-office-boxes) para maneras de recibir correo si no tiene una dirección postal estable.
+
+**En línea:** Esta es la manera más rápida, pero puede ser difícil registrarse. <!-- Source: https://www.irs.gov/individuals/get-transcript -->
+Vaya a [irs.gov/es/individuals/get-transcript](https://www.irs.gov/es/individuals/get-transcript) e inicie sesión en su cuenta, o cree una. <!-- Source: https://www.irs.gov/individuals/get-transcript -->
+Puede usar una cuenta de Login.gov o una cuenta de ID.me. <!-- Source: https://www.irs.gov/help/creating-an-account-for-irsgov -->
+Para crear una cuenta, necesita:
+
+- una dirección de correo electrónico <!-- Source: https://www.irs.gov/help/creating-an-account-for-irsgov -->
+- un número de Seguro Social (ID.me también acepta un número de identificación personal del contribuyente, o ITIN) <!-- Source: https://www.irs.gov/help/creating-an-account-for-irsgov -->
+- una identificación con foto, como una licencia de conducir, una identificación estatal o un pasaporte <!-- Source: https://www.irs.gov/help/creating-an-account-for-irsgov -->
+- una manera de demostrar quién es usted cuando inicia sesión, como un código enviado a su teléfono celular <!-- Source: https://www.irs.gov/help/creating-an-account-for-irsgov -->
+
+Si no tiene un teléfono inteligente o una tableta con cámara, elija ID.me. <!-- Source: https://www.irs.gov/help/creating-an-account-for-irsgov -->
+ID.me puede verificar su identidad en una videollamada si no tiene un teléfono inteligente, pero es posible que tenga que mostrar más documentos. <!-- Source: https://help.id.me/hc/en-us/articles/360052242853-Verifying-with-an-extended-video-call -->
+
+> Vea la sección de [Acceso a Internet / Correo Electrónico / Asistencia con Acceso Digital](#internet-and-email) de esta guía para maneras de obtener una dirección de correo electrónico y de usar una computadora.
+
+**En persona:** Si no puede usar las otras maneras, llame al [844-545-5640](tel:+1-844-545-5640) para hacer una cita en una oficina del IRS. <!-- Source: https://www.irs.gov/help/contact-your-local-irs-office -->
+La oficina más cercana está en <a href="#" class="map-link" data-lat="34.917133" data-lon="-120.437676" data-zoom="17" data-label="Oficina del IRS">2384 Professional Parkway, Santa Maria</a>. <!-- Sources: https://apps.irs.gov/app/office-locator/ and https://211santabarbaracounty.org/211-service/211santaba-40378909/ -->
+Cuando llame, pregunte si esa oficina puede ayudarle a obtener una transcripción.
+Lleve dos formas de identificación, y una de ellas debe ser una identificación vigente del gobierno con foto. <!-- Source: https://www.irs.gov/help/contact-your-local-irs-office -->
+Lleve también su número de Seguro Social o ITIN. <!-- Source: https://www.irs.gov/help/contact-your-local-irs-office -->
+
+**Si no presentó una declaración de impuestos:** Pregunte al programa si acepta una “carta de verificación de no presentación” (“verification of non-filing letter”) del IRS.
+Esta carta dice que el IRS no tiene registro de una declaración de impuestos suya para ese año. <!-- Source: https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them -->
+Puede obtenerla en su cuenta en línea, o puede enviar el [Formulario 4506-T](https://www.irs.gov/pub/irs-pdf/f4506tsp.pdf) para pedirla. <!-- Source: https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them -->
 
 ### <a id="passports">Pasaportes</a>
 
@@ -3088,6 +3135,8 @@ Esto es por algunas razones:
 1. Puede calificar para ciertos créditos tributarios reembolsables que pueden poner dinero en su bolsillo, incluso si no pagó impuestos durante todo el año. <!-- Source: https://www.irs.gov/credits-deductions/individuals/refundable-tax-credits -->
 1. Algunos programas para personas de bajos ingresos requieren que esas personas muestren su declaración de impuestos más reciente para probar que califican.
 1. Presentar una declaración de impuestos, incluso si no tiene efecto práctico, puede ser un gesto de cumplimiento con la ley que puede ser útil, por ejemplo si está involucrado en el proceso de inmigración de EE.UU. <!-- SOURCE NEEDED -->
+
+> Vea [Transcripciones de Declaraciones de Impuestos](#tax-transcripts) para maneras de obtener información de sus declaraciones de impuestos anteriores.
 
 Evite usar preparadores de impuestos comerciales que cobran tarifas altas, o que ofrecen préstamos de anticipación de reembolso (los llamados reembolsos “instantáneos”). <!-- Source: https://en.wikipedia.org/wiki/Refund_anticipation_loan -->
 Algunos de estos preparadores dan asesoramiento tributario de mala calidad, y la mayoría de ellos son malas ofertas comparadas con los servicios gratuitos.
