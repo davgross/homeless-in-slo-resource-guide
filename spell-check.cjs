@@ -127,7 +127,7 @@ const SPANISH_WHITELIST = new Set([
   'paramédicos', 'pimpón', 'póker', 'postparto', 'postraumático', 'prepagada', 'quiropráctico',
   'reacondicionada', 'reacondicionadas', 'realojamiento', 'recortador', 'rehabilitativa',
   'sanitizador', 'serle', 'softbol', 'subrepresentados', 'subsección', 'terminalmente', 'toallitas',
-  'tutoriales',
+  'tutoriales', 'videollamada',
 
   // Proper names in their Spanish form
   'Haití', 'Paúl',

@@ -2739,6 +2739,7 @@ This section of the guide shows you how to obtain or replace documents like thes
 - [ID Cards and Driver’s Licenses](#id-cards-drivers-licenses)
 - [Birth, Death, and Marriage Certificates](#birth-death-marriage-certificates)
 - [Civil Case Documents](#civil-case-documents)
+- [Tax Return Transcripts](#tax-transcripts)
 - [Passports](#passports)
 - [Tips](#document-tips)
 
@@ -2822,6 +2823,52 @@ If you cannot go to the court offices, you can follow the procedure described on
 If you have a lawyer, that lawyer may be able to search for these documents online themselves.
 
 > See the [Legal Help & Crime Victim Protection](#legal-help) section for some tips on getting help from a lawyer.
+
+### <a id="tax-transcripts">Tax Return Transcripts</a>
+
+Some programs ask for your past tax returns to prove your income.
+If you do not have copies, you can get a free “transcript” of your federal tax return from the Internal Revenue Service (IRS). <!-- Source: https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them -->
+A transcript shows most of the information from your tax return, but it is not a photocopy. <!-- Source: https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them -->
+Ask the program if it will accept a transcript.
+You can usually get transcripts for the current tax year and the three years before it. <!-- Source: https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them -->
+
+**By mail:** This is the easiest way if the IRS has your current address.
+Call [800-908-9946](tel:+1-800-908-9946) at any time, or complete the [online order form](https://sa.www4.irs.gov/oat/). <!-- Sources: https://www.irs.gov/individuals/get-transcript and https://www.irs.gov/individuals/transcript-services-for-individuals-faqs -->
+You do not need an online account. <!-- Source: https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them -->
+You must give the mailing address from your latest tax return. <!-- Source: https://www.irs.gov/individuals/get-transcript -->
+The IRS will mail the transcript to that address in 5–10 days. <!-- Source: https://www.irs.gov/individuals/get-transcript -->
+
+**If your address changed:** Do not order a transcript to your old address, because the post office will not forward it to you. <!-- Source: https://www.irs.gov/individuals/transcript-services-for-individuals-faqs -->
+First, send the IRS [Form 8822](https://www.irs.gov/forms-pubs/about-form-8822) to tell them your new address. <!-- Source: https://www.irs.gov/individuals/transcript-services-for-individuals-faqs -->
+The IRS usually needs four to six weeks to change your address. <!-- Source: https://www.irs.gov/individuals/transcript-services-for-individuals-faqs -->
+Then send [Form 4506-T](https://www.irs.gov/forms-pubs/about-form-4506-t) to ask for the transcript. <!-- Source: https://www.irs.gov/individuals/transcript-services-for-individuals-faqs -->
+
+> See [Mail Drops, Post Office Boxes, Etc.](#mail-drops-post-office-boxes) for ways to get mail if you do not have a stable mailing address.
+
+**Online:** This is the fastest way, but it can be hard to create an account. <!-- Source: https://www.irs.gov/individuals/get-transcript -->
+Go to [irs.gov/individuals/get-transcript](https://www.irs.gov/individuals/get-transcript) and sign in to your account, or create one. <!-- Source: https://www.irs.gov/individuals/get-transcript -->
+You can use a Login.gov account or an ID.me account. <!-- Source: https://www.irs.gov/help/creating-an-account-for-irsgov -->
+To create an account, you need:
+
+- an email address <!-- Source: https://www.irs.gov/help/creating-an-account-for-irsgov -->
+- a Social Security number (ID.me also accepts an Individual Taxpayer Identification Number, or ITIN) <!-- Source: https://www.irs.gov/help/creating-an-account-for-irsgov -->
+- a photo ID, such as a driver’s license, state ID, or passport <!-- Source: https://www.irs.gov/help/creating-an-account-for-irsgov -->
+- a way to prove who you are when you sign in, such as a code sent to your cell phone <!-- Source: https://www.irs.gov/help/creating-an-account-for-irsgov -->
+
+If you do not have a smartphone or tablet with a camera, choose ID.me. <!-- Source: https://www.irs.gov/help/creating-an-account-for-irsgov -->
+ID.me can check your identity on a video call if you do not have a smartphone, but you may need to show more documents. <!-- Source: https://help.id.me/hc/en-us/articles/360052242853-Verifying-with-an-extended-video-call -->
+
+> See the [Internet Access / Email / Digital Access Assistance](#internet-and-email) section of this guide for ways to get an email address and to use a computer.
+
+**In person:** If you cannot use the other ways, call [844-545-5640](tel:+1-844-545-5640) to make an appointment at an IRS office. <!-- Source: https://www.irs.gov/help/contact-your-local-irs-office -->
+The closest office is at <a href="#" class="map-link" data-lat="34.917014" data-lon="-120.438214" data-zoom="17" data-label="IRS office">2384 Professional Parkway, Santa Maria</a>. <!-- Sources: https://apps.irs.gov/app/office-locator/ and https://211santabarbaracounty.org/211-service/211santaba-40378909/ -->
+When you call, ask if that office can help you get a transcript.
+Bring two forms of ID, and one of them must be a current government photo ID. <!-- Source: https://www.irs.gov/help/contact-your-local-irs-office -->
+Also bring your Social Security number or ITIN. <!-- Source: https://www.irs.gov/help/contact-your-local-irs-office -->
+
+**If you did not file a tax return:** Ask the program if it will accept a “verification of non-filing letter” from the IRS.
+This letter says that the IRS has no record of a tax return from you for that year. <!-- Source: https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them -->
+You can get it from your online account, or you can send [Form 4506-T](https://www.irs.gov/forms-pubs/about-form-4506-t) to ask for it. <!-- Source: https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them -->
 
 ### <a id="passports">Passports</a>
 
@@ -3088,6 +3135,8 @@ This is for a few reasons:
 1. You may qualify for certain refundable tax credits that can put money in your pocket, even if you did not pay taxes all year. <!-- Source: https://www.irs.gov/credits-deductions/individuals/refundable-tax-credits -->
 1. Some programs for low-income people require those people to show their most recent tax return to prove that they qualify.
 1. Filing a tax return, even if it is of no practical effect, can be a gesture of compliance with the law that can be helpful, for example if you are engaged in the U.S. immigration process. <!-- SOURCE NEEDED -->
+
+> See [Tax Return Transcripts](#tax-transcripts) for ways to get information from your past tax returns.
 
 Avoid using commercial tax preparers that charge high fees, or that offer refund anticipation loans (so-called “instant” refunds). <!-- Source: https://en.wikipedia.org/wiki/Refund_anticipation_loan -->
 Some of these preparers give poor-quality tax advice, and most of them are bad bargains compared to the free services.
