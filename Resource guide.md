@@ -1930,6 +1930,17 @@ The [**Community Health Centers**](Directory.md#CHC) offices at 260 Station Way 
 
 The [**Healthcare for the Homeless Program**](Directory.md#HCHP) offers pediatric care and well child check-ups. <!-- Source: https://nhchc.org/grantee-directory/community-health-centers-of-the-central-coast/ -->
 
+The [Hearing Aid Coverage for Children Program](https://haccp.dhcs.ca.gov/) can help pay for hearing aids if you live in California and are under 21. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+You can apply online regardless of your immigration status. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+Your household income must be below 600% of the federal poverty level. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+You cannot get this coverage if you qualify for Medi-Cal or are already in California Children’s Services. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+You also cannot get it if another health plan covers more than $1,500 a year in hearing aid costs. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+To enroll, you need a valid prescription for hearing aids or a referral from a health care provider. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+
+For help using the website, call [833-956-2878](tel:+1-833-956-2878) M–F 8am–5pm except holidays. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+The call is free. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+Help is available in several languages and by TTY. <!-- Source: https://haccp.dhcs.ca.gov/ -->
+
 [InfantSEE](https://www.infantsee.org/) helps you get a free eye/vision test for infants. <!-- Source: https://www.infantsee.org/about-us -->
 
 [Tolosa Children’s Dental Center](https://tolosachildrensdental.org/) ([805-238-5334](tel:+1-805-238-5334)) accepts Medi-Cal <!-- Source: https://tolosachildrensdental.org/about-us/ -->
