@@ -2861,7 +2861,7 @@ ID.me can check your identity on a video call if you do not have a smartphone, b
 > See the [Internet Access / Email / Digital Access Assistance](#internet-and-email) section of this guide for ways to get an email address and to use a computer.
 
 **In person:** If you cannot use the other ways, call [844-545-5640](tel:+1-844-545-5640) to make an appointment at an IRS office. <!-- Source: https://www.irs.gov/help/contact-your-local-irs-office -->
-The closest office is at <a href="#" class="map-link" data-lat="34.917014" data-lon="-120.438214" data-zoom="17" data-label="IRS office">2384 Professional Parkway, Santa Maria</a>. <!-- Sources: https://apps.irs.gov/app/office-locator/ and https://211santabarbaracounty.org/211-service/211santaba-40378909/ -->
+The closest office is at <a href="#" class="map-link" data-lat="34.917133" data-lon="-120.437676" data-zoom="17" data-label="IRS office">2384 Professional Parkway, Santa Maria</a>. <!-- Sources: https://apps.irs.gov/app/office-locator/ and https://211santabarbaracounty.org/211-service/211santaba-40378909/ -->
 When you call, ask if that office can help you get a transcript.
 Bring two forms of ID, and one of them must be a current government photo ID. <!-- Source: https://www.irs.gov/help/contact-your-local-irs-office -->
 Also bring your Social Security number or ITIN. <!-- Source: https://www.irs.gov/help/contact-your-local-irs-office -->

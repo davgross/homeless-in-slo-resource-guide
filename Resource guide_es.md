@@ -2861,7 +2861,7 @@ ID.me puede verificar su identidad en una videollamada si no tiene un teléfono 
 > Vea la sección de [Acceso a Internet / Correo Electrónico / Asistencia con Acceso Digital](#internet-and-email) de esta guía para maneras de obtener una dirección de correo electrónico y de usar una computadora.
 
 **En persona:** Si no puede usar las otras maneras, llame al [844-545-5640](tel:+1-844-545-5640) para hacer una cita en una oficina del IRS. <!-- Source: https://www.irs.gov/help/contact-your-local-irs-office -->
-La oficina más cercana está en <a href="#" class="map-link" data-lat="34.917014" data-lon="-120.438214" data-zoom="17" data-label="Oficina del IRS">2384 Professional Parkway, Santa Maria</a>. <!-- Sources: https://apps.irs.gov/app/office-locator/ and https://211santabarbaracounty.org/211-service/211santaba-40378909/ -->
+La oficina más cercana está en <a href="#" class="map-link" data-lat="34.917133" data-lon="-120.437676" data-zoom="17" data-label="Oficina del IRS">2384 Professional Parkway, Santa Maria</a>. <!-- Sources: https://apps.irs.gov/app/office-locator/ and https://211santabarbaracounty.org/211-service/211santaba-40378909/ -->
 Cuando llame, pregunte si esa oficina puede ayudarle a obtener una transcripción.
 Lleve dos formas de identificación, y una de ellas debe ser una identificación vigente del gobierno con foto. <!-- Source: https://www.irs.gov/help/contact-your-local-irs-office -->
 Lleve también su número de Seguro Social o ITIN. <!-- Source: https://www.irs.gov/help/contact-your-local-irs-office -->
