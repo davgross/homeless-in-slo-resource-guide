@@ -3431,9 +3431,9 @@ You can get help learning about, applying for, and receiving government benefits
 
 **In this section:**
 
-1. [Finding Steady Work](#finding-steady-work)
-1. [Making Ends Meet: Recycling](#recycling)
-1. [Making Ends Meet: Gig Jobs](#gig-jobs)
+- [Finding Steady Work](#finding-steady-work)
+- [Making Ends Meet: Recycling](#recycling)
+- [Making Ends Meet: Gig Jobs](#gig-jobs)
 
 ### <a id="finding-steady-work">Finding Steady Work</a>
 
@@ -3778,11 +3778,11 @@ The free [**Front Porch**](Directory.md#Front-Porch) cafe on the Cal Poly campus
 
 **In this section:**
 
-1. [Family Resource Centers](#family-resource-centers)
-1. [Help with Parenting](#parenting)
-1. [Daycare, Preschool, and After-School Programs](#daycare)
-1. [Holiday Gifts for Children](#holiday-gifts-for-children)
-1. [Resources for Homeless Youth](#homeless-youth)
+- [Family Resource Centers](#family-resource-centers)
+- [Help with Parenting](#parenting)
+- [Daycare, Preschool, and After-School Programs](#daycare)
+- [Holiday Gifts for Children](#holiday-gifts-for-children)
+- [Resources for Homeless Youth](#homeless-youth)
 
 [**Help Me Grow SLO County**](Directory.md#Help-Me-Grow) offers no-cost developmental screenings for infants, and connections to resources and education if these screenings discover developmental issues. <!-- Source: https://www.slohelpmegrow.org/services -->
 

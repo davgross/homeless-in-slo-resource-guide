@@ -3431,9 +3431,9 @@ Puede obtener ayuda para informarse sobre, solicitar y recibir beneficios del go
 
 **En esta sección:**
 
-1. [Encontrar Trabajo Estable](#finding-steady-work)
-1. [Llegar a Fin de Mes: Reciclaje](#recycling)
-1. [Llegar a Fin de Mes: Trabajos de Aplicaciones](#gig-jobs)
+- [Encontrar Trabajo Estable](#finding-steady-work)
+- [Llegar a Fin de Mes: Reciclaje](#recycling)
+- [Llegar a Fin de Mes: Trabajos de Aplicaciones](#gig-jobs)
 
 ### <a id="finding-steady-work">Encontrar Trabajo Estable</a>
 
@@ -3779,11 +3779,11 @@ El [**40 Prado Homeless Services Center**](Directory.md#40-Prado) tiene enchufes
 
 **En esta sección:**
 
-1. [Centros de Recursos Familiares](#family-resource-centers)
-1. [Ayuda con la Crianza](#parenting)
-1. [Guardería, Preescolar y Programas Después de la Escuela](#daycare)
-1. [Regalos de Temporada para Niños](#holiday-gifts-for-children)
-1. [Recursos para Jóvenes sin Hogar](#homeless-youth)
+- [Centros de Recursos Familiares](#family-resource-centers)
+- [Ayuda con la Crianza](#parenting)
+- [Guardería, Preescolar y Programas Después de la Escuela](#daycare)
+- [Regalos de Temporada para Niños](#holiday-gifts-for-children)
+- [Recursos para Jóvenes sin Hogar](#homeless-youth)
 
 [**Ayúdame a Crecer del Condado de SLO**](Directory.md#Help-Me-Grow) ofrece evaluaciones de desarrollo sin costo para bebés, y conexiones a recursos y educación si estas evaluaciones descubren problemas de desarrollo. <!-- Source: https://www.slohelpmegrow.org/services -->
 
