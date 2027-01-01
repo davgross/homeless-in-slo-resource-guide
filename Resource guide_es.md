@@ -736,12 +736,11 @@ Si fue separado de sus pertenencias porque fue arrestado, es posible que quienes
 Pueden haberlas dejado donde estaban cuando fue arrestado.
 Si aseguraron sus pertenencias, deben devolvérselas cuando sea liberado de la cárcel o deben decirle el proceso que puede usar para recuperarlas, a menos que estén guardando la propiedad como evidencia.
 
-En el caso del SLO County Sheriff, si estaban guardando la propiedad como evidencia pero luego deciden devolvérsela, le informarán enviándole una carta que le dice dónde recuperar la propiedad. <!-- Source: Probation Department Policy/Procedure Manual 5.6.12 https://www.slocounty.ca.gov/departments/probation/forms-documents/education-and-training-materials-documents/procedures/5-support-services-procedures/evidence/5-6-property-evidence-manual -->
-Luego tiene 30 días para recuperar la propiedad, o puede ser destruida. <!-- Source: Probation Department Policy/Procedure Manual 5.6.12 https://www.slocounty.ca.gov/departments/probation/forms-documents/education-and-training-materials-documents/procedures/5-support-services-procedures/evidence/5-6-property-evidence-manual -->
-Si no tiene una dirección postal estable, o si el Sheriffs Department no conoce su dirección postal, ¡puede que nunca vea esta carta!
-En tal caso, es posible que desee comunicarse con el Sheriffs Department para informarles cómo contactarlo si deciden liberar su propiedad.
+En el caso del SLO County Sheriff, si estaban guardando la propiedad como evidencia pero luego deciden que ya no necesitan guardarla, se lo notificarán. <!-- Source: Probation Department Policy/Procedure Manual 5.6.12 https://www.slocounty.ca.gov/departments/probation/forms-documents/education-and-training-materials-documents/procedures/5-support-services-procedures/evidence/5-6-property-evidence-manual -->
+Luego tiene 30 días para recuperar la propiedad, o pueden destruirla. <!-- Source: Probation Department Policy/Procedure Manual 5.6.12 https://www.slocounty.ca.gov/departments/probation/forms-documents/education-and-training-materials-documents/procedures/5-support-services-procedures/evidence/5-6-property-evidence-manual -->
+Debe llevar una identificación con foto para recuperar su propiedad. <!-- Source: Probation Department Policy/Procedure Manual 5.6.12 https://www.slocounty.ca.gov/departments/probation/forms-documents/education-and-training-materials-documents/procedures/5-support-services-procedures/evidence/5-6-property-evidence-manual -->
 
-### <a id="recovering-towed-vehicle">Recuperación de un Vehículo Remolcado o Propiedad de un Vehículo Remolcad</a>
+### <a id="recovering-towed-vehicle">Recuperación de un Vehículo Remolcado o Propiedad de un Vehículo Remolcado</a>
 
 Si su vehículo fue remolcado, es posible que alguna de las diferentes compañías privadas de remolque lo haya remolcado hasta su patio de remolque.
 Si fue remolcado desde una propiedad privada (por ejemplo, el estacionamiento de un negocio), debería haber un letrero en esa propiedad que advierta a quienes estacionen allí que podrían ser remolcados y que muestre el nombre y la información de contacto de la compañía de remolque.
@@ -1085,7 +1084,7 @@ Puede encontrar un mapa de estas estaciones de hidratación [en este enlace](htt
 - [Bicicletas](#bicycles)
 - [Seguro y Reparación de Automóviles](#auto-insurance-and-repair)
 
-> Vea [Recuperación de un Vehículo Remolcado o Propiedad de un Vehículo Remolcad](#recovering-towed-vehicle) para obtener detalles sobre cómo recuperar su vehículo si fue remolcado.
+> Vea [Recuperación de un Vehículo Remolcado o Propiedad de un Vehículo Remolcado](#recovering-towed-vehicle) para obtener detalles sobre cómo recuperar su vehículo si fue remolcado.
 
 > Vea [Ayuda Financiera de Emergencia](#emergency-financial-help) para conocer programas que pueden brindarle asistencia financiera para pagar gastos de emergencia, como reparaciones de automóviles o para cargar gasolina en su automóvil.
 

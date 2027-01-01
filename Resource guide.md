@@ -735,10 +735,9 @@ If you were separated from your property because you were arrested, it is possib
 They may have just left them wherever they were when you were arrested.
 If they did secure your belongings, they should return these to you when you are released from jail or they should tell you the process you can use to retrieve them, unless they are keeping the property as evidence.
 
-In the case of the SLO County Sheriff, if they were keeping the property as evidence but then decide to return it to you, they will inform you by sending you a letter that tells you where to retrieve the property. <!-- Source: Probation Department Policy/Procedure Manual 5.6.12 https://www.slocounty.ca.gov/departments/probation/forms-documents/education-and-training-materials-documents/procedures/5-support-services-procedures/evidence/5-6-property-evidence-manual -->
-You then have 30 days to retrieve the property, or it may be destroyed. <!-- Source: Probation Department Policy/Procedure Manual 5.6.12 https://www.slocounty.ca.gov/departments/probation/forms-documents/education-and-training-materials-documents/procedures/5-support-services-procedures/evidence/5-6-property-evidence-manual -->
-If you do not have a stable mailing address, or if the Sheriffs Department does not know your mailing address, you may never see this letter!
-In such a case, you may want to contact the Sheriffs department to let them know how to contact you if they decide to release your property.
+In the case of the SLO County Sheriff, if they were keeping the property as evidence but then they decide they no longer need to keep it, they will notify you. <!-- Source: Probation Department Policy/Procedure Manual 5.6.12 https://www.slocounty.ca.gov/departments/probation/forms-documents/education-and-training-materials-documents/procedures/5-support-services-procedures/evidence/5-6-property-evidence-manual -->
+You then have 30 days to retrieve the property, or they may destroy it. <!-- Source: Probation Department Policy/Procedure Manual 5.6.12 https://www.slocounty.ca.gov/departments/probation/forms-documents/education-and-training-materials-documents/procedures/5-support-services-procedures/evidence/5-6-property-evidence-manual -->
+You need to bring a photo ID to retrieve your property. <!-- Source: Probation Department Policy/Procedure Manual 5.6.12 https://www.slocounty.ca.gov/departments/probation/forms-documents/education-and-training-materials-documents/procedures/5-support-services-procedures/evidence/5-6-property-evidence-manual -->
 
 ### <a id="recovering-towed-vehicle">Recovering a Towed Vehicle, or Property from Towed Vehicle</a>
 
