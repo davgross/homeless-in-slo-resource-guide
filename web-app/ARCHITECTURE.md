@@ -1243,10 +1243,18 @@ For questions about this architecture:
 
 ---
 
-*Last updated: 2026-12-23*
-*Document version: 1.10*
+*Last updated: 2027-01-01*
+*Document version: 1.12*
 
 ## Changelog
+
+### Version 1.12 (2027-01-01)
+
+- The "In this section:" box now also covers numbered lists. The rule matched
+  only `ul`, so sections whose mini table of contents is an `ol` showed the
+  list outside the shaded box.
+- The two sections that used numbered lists there now use bullets, like the
+  other sections, in both languages.
 
 ### Version 1.11 (2026-12-23)
 

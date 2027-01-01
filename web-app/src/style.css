@@ -2826,7 +2826,8 @@ textarea[aria-invalid="true"]:focus {
 }
 
 /* Mini TOC styling (for section subsections):
-   the label paragraph and the list after it form one box */
+   the label paragraph and the list after it (bulleted or numbered)
+   form one box */
 .content-section p.section-mini-toc {
   background-color: #f8f9fa;
   padding: var(--spacing-md) var(--spacing-md) var(--spacing-sm);
@@ -2835,7 +2836,7 @@ textarea[aria-invalid="true"]:focus {
   margin: var(--spacing-lg) 0 0;
 }
 
-.content-section p.section-mini-toc + ul {
+.content-section p.section-mini-toc + :is(ul, ol) {
   background-color: #f8f9fa;
   border-left: 4px solid var(--primary-color);
   border-radius: 0 0 4px 4px;
