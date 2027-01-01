@@ -78,6 +78,17 @@ test('dates in source comments', () => {
   assert.equal(iso('room 2024'), null);
 });
 
+test('Directory subentries are checked for sources separately', () => {
+  const found = text => upkeep.entriesWithoutSource(text).map(s => `${s.line} ${s.heading}`);
+  const parent = '## <a id="a">A</a>\n\n';
+  const sourced = '### North\n\nx <!-- Source: y -->\n\n';
+  assert.deepEqual(found(`${parent}${sourced}${sourced}`), []);
+  assert.deepEqual(found(`${parent}${sourced}### South\n\nx\n`), ['7 A: South']);
+  assert.deepEqual(found(`${parent}x\n\n${sourced}`), ['1 A']);
+  assert.deepEqual(found(`<!--\n${parent}### North\n\nx\n-->\n`), []);
+  assert.deepEqual(found(parent), ['1 A']);
+});
+
 test('upkeep findings', () => {
   const today = Date.parse('2026-12-18');
   const old = upkeep.oldSources({ 'Directory.md': 'a <!-- Source: call, 1 Dec. 2025 -->\nb <!-- Source: call, 1 Dec. 2026 -->' }, today);

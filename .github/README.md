@@ -116,7 +116,8 @@ On the first of each month, opens or updates the "Monthly Upkeep Report" issue
 - Source comments dated more than 12 months ago. To accept one, add
   `{ "file": "…", "contains": "part of the comment", "reason": "…" }` to
   `oldSources` in `scripts/content-allowlist.json`
-- Directory entries with no source comment
+- Directory entries with no source comment. If an entry is divided into subentries
+  (`###` headings), each subentry is checked separately
 - Source pages that changedetection does not watch (Facebook and Instagram are left out)
 - One-way Directory cross-references. To accept one, add
   `{ "from": "ID", "to": "ID", "reason": "…" }` to `oneWayReferences` in
