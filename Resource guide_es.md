@@ -2032,6 +2032,11 @@ Puede solicitar WIC en las oficinas de WIC del condado con cita previa.
 El [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) ofrece varios servicios sin costo para todos los pacientes con cáncer en el Condado de SLO.
 Estos incluyen navegación de pacientes por enfermeras y personal bilingüe, un dietista registrado, grupos de apoyo, programas de bienestar, un centro de apariencia/pelucas, asistencia de transporte y asistencia financiera.
 
+[CancerCare](https://www.cancercare.org/espanol) da ayuda gratuita por teléfono a las personas que tienen cáncer y a quienes las cuidan. <!-- Source: https://www.cancercare.org/resourcenavigation -->
+Pueden ayudarle a encontrar programas para cosas como transporte, dinero y grupos de apoyo, y pueden decirle cómo solicitarlos. <!-- Source: https://www.cancercare.org/services/resourcenavigation/resource-navigation-faqs -->
+Llame al [800-813-4673](tel:+1-800-813-4673), L–V 7am–1pm. <!-- Source: https://www.cancercare.org/resourcenavigation (10am–4pm Eastern Time) -->
+La ayuda está disponible en inglés y español. <!-- Source: https://www.cancercare.org/resourcenavigation -->
+
 Si tiene un cáncer de la sangre (como leucemia, linfoma o mieloma), el [Programa de Ayuda al Paciente](https://bloodcancerunited.org/es/resources/newsroom/programa-de-ayuda-al-paciente) de Blood Cancer United puede darle un pago único de $100. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
 Puede usar este dinero para cosas como transporte, comida, vivienda o servicios públicos. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
 No hay límite de ingresos y no necesita tener seguro médico. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
@@ -4004,6 +4009,8 @@ Estos son algunos de ellos:
 ### <a id="conditions-peer-support">Discapacidades, Condiciones Médicas y Enfermedades Mentales</a>
 
 **Cáncer:** [Comunidad de Apoyo contra el Cáncer](https://cscslo.org/spanish-programs/) ofrece una variedad de servicios sin costo para personas con cáncer, incluyendo clases de educación sobre la salud y ejercicio, así como varios grupos de apoyo, algunos de los cuales se reúnen en Templeton, algunos en línea.
+CancerCare tiene [grupos de apoyo en línea](https://www.cancercare.org/support_groups) gratuitos para personas con cáncer, cuidadores y personas que perdieron a un ser querido por el cáncer. <!-- Source: https://www.cancercare.org/services/support-group-faqs -->
+Usted escribe mensajes en un foro privado en línea a cualquier hora del día. <!-- Source: https://www.cancercare.org/services/support-group-faqs -->
 
 **Cuidadores:** El [Coast Caregiver Resource Center](https://www.cottagehealth.org/services/rehabilitation/caregiver-services/) tiene varios grupos de apoyo, algunos de los cuales se reúnen en línea, otros en SLO o Morro Bay.
 Incluyen grupos para cuidadores de personas con demencia, para cuidadores LGBTQ, para cuidadores de pacientes con enfermedad de Parkinson, y grupos que se conducen en español.

@@ -1985,6 +1985,11 @@ Ask your doctor to refer you to that program. <!-- Source: https://capslo.org/rc
 [**Hearst Cancer Resource Center**](Directory.md#Hearst-Cancer-Resource-Center) offers several no-cost services to all cancer patients in SLO County.
 These include nurse and bilingual patient navigation, a registered dietitian, support groups, wellness programs, an appearance/wig center, transportation assistance, and financial assistance.
 
+[CancerCare](https://www.cancercare.org/resourcenavigation) gives free help by phone to people who have cancer, and to their caregivers. <!-- Source: https://www.cancercare.org/resourcenavigation -->
+They can help you find programs for things like transportation, money, and support groups, and they can tell you how to apply. <!-- Source: https://www.cancercare.org/services/resourcenavigation/resource-navigation-faqs -->
+Call [800-813-4673](tel:+1-800-813-4673), M–F 7am–1pm. <!-- Source: https://www.cancercare.org/resourcenavigation (10am–4pm Eastern Time) -->
+Help is available in English and Spanish. <!-- Source: https://www.cancercare.org/resourcenavigation -->
+
 If you have a blood cancer (such as leukemia, lymphoma, or myeloma), the Blood Cancer United [Patient Aid Program](https://bloodcancerunited.org/financial-assistance/patient-aid-program) can give you a one-time payment of $100. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
 You can use this money for things like transportation, food, housing, or utilities. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
 There is no income limit, and you do not need to have health insurance. <!-- Source: https://bloodcancerunited.org/financial-assistance/patient-aid-program -->
@@ -4010,6 +4015,8 @@ To register for a group, call [800-272-3900](tel:+1-800-272-3900).
 To join, contact organizer Julie Scurich at [jscurich@alsnetwork.org](mailto:jscurich@alsnetwork.org) or [831-247-9878](tel:+1-831-247-9878). <!-- Source: e.g. https://alsnetwork.org/event/san-luis-obispo-connect-support-chat2026-08-15/ -->
 
 **Cancer:** [Cancer Support Community](https://cscslo.org/) offers a variety of no-cost services for people with cancer, including health education and exercise classes, as well as several support groups, some of which meet in Templeton, some online.
+CancerCare has free [online support groups](https://www.cancercare.org/support_groups) for people with cancer, caregivers, and people who lost a loved one to cancer. <!-- Source: https://www.cancercare.org/services/support-group-faqs -->
+You write messages on a private message board at any time of day. <!-- Source: https://www.cancercare.org/services/support-group-faqs -->
 
 **Caregivers:** The [Coast Caregiver Resource Center](https://www.cottagehealth.org/services/rehabilitation/caregiver-services/) has several support groups, some of which meet online, others in SLO or Morro Bay.
 They include groups for caregivers of people with dementia, for LGBTQ caregivers, for caregivers of Parkinson’s disease patients, and groups that are conducted in Spanish.
