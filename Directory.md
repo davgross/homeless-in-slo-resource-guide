@@ -605,10 +605,10 @@
 ## <a id="CalWORKs">CalWORKs Homeless Assistance Program</a>
 
 - **Website:** [slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/homeless-assistance](https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/homeless-assistance)
-- **Locations:** See [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services)
-- **Phone:** [805-781-1600](tel:+1-805-781-1600)
-- **Hours:** M–F 8am–4pm (4–5pm by appointment only)
-- **How to access:** Contact [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services)
+- **Locations:** See [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/homeless-assistance -->
+- **Phone:** [805-781-1600](tel:+1-805-781-1600) <!-- SOURCE NEEDED -->
+- **Hours:** M–F 8am–4pm (4–5pm by appointment only) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/homeless-assistance -->
+- **How to access:** Contact [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services) or register at [BenefitsCal.com](https://benefitscal.com/) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/homeless-assistance -->
 
 ## <a id="Cambria-Recycling-Center">Cambria Recycling Center</a>
 
@@ -676,8 +676,8 @@
 ## <a id="CSADA">Care for Senior and Disabled Animals</a>
 
 - **Website:** [csada.net](https://csada.net)
-- **Phone:** [831-277-3800](tel:+1-831-277-3800)
-- **Email:** [csada@csadainc.com](mailto:csada@csadainc.com)
+- **Phone:** [831-277-3800](tel:+1-831-277-3800) <!-- SOURCE NEEDED -->
+- **Email:** [csada@csadainc.com](mailto:csada@csadainc.com) <!-- SOURCE NEEDED -->
 - **How to access:** Ask your veterinarian or shelter to contact them to ask if they will help to pay for treatment or adoption of your pet.
 
 ## <a id="CASA">CASA (Court Appointed Special Advocates)</a>
@@ -1108,12 +1108,12 @@
 ## <a id="CES">Coordinated Entry System (CES)</a>
 
 - **How to access:**
-   - South County: Contact [**5Cities Homeless Coalition**](#5CHC)
-   - County-wide: Contact [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services)
-   - Or initiate contact via other participating agencies like [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO), [**Transitions Mental Health Association (TMHA)**](#TMHA), [**Good Samaritan Shelter**](#Good-Samaritan-Shelter), [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services), [**SLO County Health Department**](#SLO-County-Health-Department)
+   - South County: Contact [**5Cities Homeless Coalition**](#5CHC) <!-- SOURCE NEEDED -->
+   - County-wide: Contact [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services) <!-- SOURCE NEEDED -->
+   - Or initiate contact via other participating agencies like [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO), [**Transitions Mental Health Association (TMHA)**](#TMHA), [**Good Samaritan Shelter**](#Good-Samaritan-Shelter), [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services), [**SLO County Health Department**](#SLO-County-Health-Department) <!-- SOURCE NEEDED -->
 - Notes:
-   - Point of entry for [**Housing Now**](#Housing-Now), (at least some of) [**Peoples’ Self-Help Housing**](#Peoples-Self-Help-Housing), [**Welcome Home Village**](#Welcome-Home-Village)
-   - Overseen by “Homeless Services Oversight Council (HSOC)”
+   - Point of entry for [**Housing Now**](#Housing-Now), (at least some of) [**Peoples’ Self-Help Housing**](#Peoples-Self-Help-Housing), [**Welcome Home Village**](#Welcome-Home-Village) <!-- SOURCE NEEDED -->
+   - Overseen by “Homeless Services Oversight Council (HSOC)” <!-- SOURCE NEEDED -->
 
 ## <a id="Cottage-Urgent-Care">Cottage Urgent Care</a>
 
@@ -1208,8 +1208,8 @@
 ## <a id="Dignity-Health">Dignity Health</a>
 
 - Website: [dignityhealth.org](https://www.dignityhealth.org/)
-- Operates [**Arroyo Grande Community Hospital**](#Arroyo-Grande-Community-Hospital), [**French Hospital Medical Center**](#French-Hospital-Medical-Center), and [**Dignity Health Urgent Care**](#Dignity-Health-Urgent-Care)
-- Operates the “Substance Use Navigator” program
+- Operates [**Arroyo Grande Community Hospital**](#Arroyo-Grande-Community-Hospital), [**French Hospital Medical Center**](#French-Hospital-Medical-Center), and [**Dignity Health Urgent Care**](#Dignity-Health-Urgent-Care) <!-- SOURCE NEEDED -->
+- Operates the “Substance Use Navigator” program <!-- SOURCE NEEDED -->
 
 ## <a id="Dignity-Health-Urgent-Care">Dignity Health Urgent Care</a>
 
@@ -1590,12 +1590,12 @@ It is a “Bank On” certified account. <!-- Source: https://www.myeecu.org/acc
 ## <a id="Gryphon-Society">Gryphon Society</a>
 
 - **Website:** [gryphonsociety.weebly.com](https://gryphonsociety.weebly.com/)
-- **Locations:** Various; gender-segregated
+- **Locations:** Various; gender-segregated <!-- Source: https://gryphonsociety.weebly.com/ -->
 - **Phone:**
-   - [805-550-8140](tel:+1-805-550-8140) (men)
-   - [805-748-8491](tel:+1-805-748-8491) (women)
-   - [805-748-6204](tel:+1-805-748-6204)
-- **Email:** [info@gryphonsociety.weebly.com](mailto:info@gryphonsociety.weebly.com)
+   - [805-550-8140](tel:+1-805-550-8140) (men) <!-- SOURCE NEEDED -->
+   - [805-748-8491](tel:+1-805-748-8491) (women) <!-- SOURCE NEEDED -->
+   - [805-748-6204](tel:+1-805-748-6204) <!-- SOURCE NEEDED -->
+- **Email:** [info@gryphonsociety.weebly.com](mailto:info@gryphonsociety.weebly.com) <!-- SOURCE NEEDED -->
 
 ## <a id="Habitat-for-Humanity">Habitat for Humanity SLO County</a>
 
@@ -1788,10 +1788,10 @@ It is a “Bank On” certified account. <!-- Source: https://www.myeecu.org/acc
 
 ## <a id="Housing-Now">Housing Now</a>
 
-- **How to access:** via the [**Coordinated Entry System (CES)**](#CES)
+- **How to access:** via the [**Coordinated Entry System (CES)**](#CES) <!-- SOURCE NEEDED -->
 - Notes:
-   - Formerly known as “50 Now” and “70 Now”
-   - Operated by [**Transitions Mental Health Association (TMHA)**](#TMHA)
+   - Formerly known as “50 Now” and “70 Now” <!-- SOURCE NEEDED -->
+   - Operated by [**Transitions Mental Health Association (TMHA)**](#TMHA) <!-- SOURCE NEEDED -->
 
 ## <a id="Housing-Support-Program">Housing Support Program</a> (HSP)
 
@@ -1846,7 +1846,7 @@ It is a “Bank On” certified account. <!-- Source: https://www.myeecu.org/acc
 ## <a id="Jewish-Family-Services">Jewish Family Services</a>
 
 - **Website:** [jccslo.com/jewish-family-services.html](https://www.jccslo.com/jewish-family-services.html)
-- **How to access:** Use the online form; they cannot process assistance requests by phone or email
+- **How to access:** Use the online form; they cannot process assistance requests by phone or email <!-- SOURCE NEEDED -->
 
 ## <a id="Judson-Terrace">Judson Terrace</a>
 
@@ -3252,15 +3252,15 @@ If you see one listed here that is no longer in service, please use the feedback
 ## <a id="SLO-Cal-Careers-Center">SLO Cal Careers Center</a>
 
 - **Website:** [SLOCalCareers.org](https://SLOCalCareers.org)
-- **Location:** <a href="#" class="map-link" data-lat="35.269138" data-lon="-120.666145" data-zoom="17" data-label="SLO Cal Careers Center">285 South St. #K, SLO</a>
-- **Phone:** [805-439-2557](tel:+1-805-439-2557)
+- **Location:** <a href="#" class="map-link" data-lat="35.269138" data-lon="-120.666145" data-zoom="17" data-label="SLO Cal Careers Center">285 South St. #K, SLO</a> <!-- Source: https://www.admin.sloedge.com/contact-us -->
+- **Phone:** [805-439-2557](tel:+1-805-439-2557) <!-- Source: https://www.admin.sloedge.com/contact-us -->
 - **Email:**
-   - [SLOCal@eckerd.org](mailto:SLOCal@eckerd.org)
-   - [info@slocalcareers.org](mailto:info@slocalcareers.org)
-- **Hours:** M–F 9am–4pm
+   - [SLOCal@eckerd.org](mailto:SLOCal@eckerd.org) <!-- Source: https://www.admin.sloedge.com/contact-us -->
+   - [info@slocalcareers.org](mailto:info@slocalcareers.org) <!-- SOURCE NEEDED -->
+- **Hours:** M–F 9am–4pm <!-- Source: https://www.admin.sloedge.com/contact-us -->
 - Notes:
-   - a.k.a. “America’s Job Center of California”
-   - formerly “Business and Career One Stop”
+   - a.k.a. “America’s Job Center of California” <!-- SOURCE NEEDED -->
+   - formerly “Business and Career One Stop” <!-- SOURCE NEEDED -->
 
 ## <a id="SLO-Community-Cares">SLO Community Cares</a>
 
@@ -3434,7 +3434,7 @@ If you see one listed here that is no longer in service, please use the feedback
 
 > *See also [**SLO County Public Health Department**](#SLO-County-Public-Health-Department)*
 
-- Note: entry-point for the [**Coordinated Entry System (CES)**](#CES)
+- Note: entry-point for the [**Coordinated Entry System (CES)**](#CES) <!-- SOURCE NEEDED -->
 
 ## <a id="SLO-County-Law-Library">SLO County Law Library</a>
 
