@@ -223,49 +223,41 @@ jobs:
             echo "⚠️ spell-check.cjs not found, skipping" >> $GITHUB_STEP_SUMMARY
           fi
 
-  # The warn-only checks pass even when they find something, so put their
-  # warnings where people will see them: in a comment on the PR.
-  warning-comment:
-    name: Post Warnings on PR
+  # The warn-only checks pass even when they find something, so their warnings
+  # also go in a comment on the PR. This workflow cannot post it: pull requests
+  # from forks and Dependabot get a read-only token. So save the warnings here,
+  # and pr-warning-comment.yml posts them.
+  save-warnings:
+    name: Save Warnings
     runs-on: ubuntu-latest
     needs: [check-translation-sync, suggestions, check-broken-links]
-    # Pull requests from forks and Dependabot get a read-only token.
-    if: >-
-      !cancelled()
-      && github.event.pull_request.head.repo.full_name == github.repository
-      && github.actor != 'dependabot[bot]'
-    permissions:
-      contents: read
-      pull-requests: write
+    if: ${{ !cancelled() }}
+    permissions: {}
     steps:
-      - uses: actions/checkout@v7
-        with:
-          persist-credentials: false
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: '22'
-
-      - name: Create or update the comment
+      - name: Write the warnings to a file
         env:
-          GITHUB_TOKEN: ${{ github.token }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-          CHECKS: |
-            [
-              { "title": "English/Spanish sync",
-                "result": ${{ toJSON(needs.check-translation-sync.result) }},
-                "warnings": ${{ toJSON(needs.check-translation-sync.outputs.warnings) }} },
-              { "title": "Removed anchors",
-                "result": ${{ toJSON(needs.check-broken-links.result) }},
-                "warnings": ${{ toJSON(needs.check-broken-links.outputs.warnings) }} },
-              { "title": "Style and documentation suggestions",
-                "result": ${{ toJSON(needs.suggestions.result) }},
-                "warnings": ${{ toJSON(needs.suggestions.outputs.warnings) }} }
-            ]
-        run: node scripts/pr-warning-comment.js
+          WARNINGS: |
+            {
+              "pr": ${{ github.event.pull_request.number }},
+              "checks": {
+                "sync": {
+                  "result": ${{ toJSON(needs.check-translation-sync.result) }},
+                  "warnings": ${{ toJSON(needs.check-translation-sync.outputs.warnings) }} },
+                "anchors": {
+                  "result": ${{ toJSON(needs.check-broken-links.result) }},
+                  "warnings": ${{ toJSON(needs.check-broken-links.outputs.warnings) }} },
+                "suggestions": {
+                  "result": ${{ toJSON(needs.suggestions.result) }},
+                  "warnings": ${{ toJSON(needs.suggestions.outputs.warnings) }} }
+              }
+            }
+        run: printf '%s' "$WARNINGS" > pr-warnings.json
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: pr-warnings
+          path: pr-warnings.json
+          retention-days: 7
 
   summary:
     name: Check Summary
