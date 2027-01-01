@@ -79,11 +79,10 @@ prevent merging unless the check is marked as required in the repo's `main` rule
 - ❌ **Red X**: Failures that should be fixed before merging
 
 A check that only warns still gets a green checkmark. To make its warnings
-visible, the "Post Warnings on PR" job lists them in one comment on the pull
+visible, a second workflow (`pr-warning-comment.yml`, below) lists them in one comment on the pull
 request (`scripts/pr-warning-comment.js`). Later pushes update that comment, and
 it says so when no warnings are left. A pull request that never had warnings gets
-no comment. Neither do pull requests from forks or Dependabot, because GitHub
-gives them a read-only token; check the workflow run's summary for those.
+no comment.
 
 You can see detailed results in:
 - The "Checks" tab on your pull request
@@ -94,6 +93,19 @@ You can see detailed results in:
 The workflow runs on every pull request, so that its checks can safely be made required.
 
 To adjust translation pairs, edit `PAIRS` in `scripts/content-rules.js`.
+
+### pr-warning-comment.yml
+
+Runs after `pr-checks.yml` finishes, and posts its warnings as a comment on the pull request.
+It is separate because GitHub gives `pr-checks.yml` a read-only token when a pull
+request comes from a fork or Dependabot. `pr-checks.yml` saves the warnings in an artifact
+named `pr-warnings`, and this workflow downloads them.
+
+- It always uses the version of the workflow and script on `main`, so a change to
+  either one has no effect until it is merged.
+- It does not show in the pull request's list of checks. Look for it in the Actions tab.
+- **Security:** it can write to pull requests, so it must never check out or run code from
+  a pull request, and it must treat the saved warnings as untrusted.
 
 ### monthly-upkeep.yml
 

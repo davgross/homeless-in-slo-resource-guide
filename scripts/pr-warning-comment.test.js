@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { MARKER, buildComment, syncComment } from './pr-warning-comment.js';
+import { MARKER, buildComment, parseWarnings, syncComment } from './pr-warning-comment.js';
 
 const at = { sha: 'abcdef1234567', runUrl: 'https://example.com/run' };
 const check = (warnings, result = 'success') => [{ title: 'Translation sync', result, warnings }];
@@ -59,4 +59,41 @@ test('does not overwrite results for a newer commit', async () => {
   const fake = fakeApi([mine], 'newer');
   assert.match(await run(check(WARNING), fake), /skipped/);
   assert.equal(fake.writes.length, 0);
+});
+
+test('reads the saved warnings', () => {
+  const ok = { result: 'success', warnings: '' };
+  const { pr, checks } = parseWarnings(JSON.stringify({
+    pr: 5, checks: { sync: { result: 'success', warnings: WARNING }, anchors: ok, suggestions: ok },
+  }));
+  assert.equal(pr, 5);
+  assert.equal(checks.length, 3);
+  assert.match(buildComment(checks, at).body, /English\/Spanish sync/);
+});
+
+test('does not trust the saved warnings', () => {
+  for (const pr of ['5', '5/../6', 0, -1, 1.5, null, undefined]) {
+    assert.throws(() => parseWarnings(JSON.stringify({ pr, checks: {} })), /PR number/);
+  }
+  assert.throws(() => parseWarnings('null'), /PR number/);
+
+  // Unknown checks are dropped, and missing or malformed ones are not "clean".
+  const { checks } = parseWarnings(JSON.stringify({
+    pr: 5, checks: { evil: { result: 'success', warnings: 'x' }, sync: { result: 'success', warnings: ['x'] } },
+  }));
+  assert.deepEqual(checks.map(c => c.result), ['success', undefined, undefined]);
+  assert.ok(checks.every(c => c.warnings === ''));
+  assert.match(buildComment(checks, at).body, /did not finish/);
+});
+
+test('makes links and hidden characters harmless', () => {
+  const { body } = buildComment(check('a https://evil.example www.evil.example #12 &lt; \u202Eb'), at);
+  assert.ok(!body.includes('https://evil') && !body.includes('www.evil'));
+  assert.ok(!body.includes('#12') && !body.includes(' &lt;') && !body.includes('\u202E'));
+});
+
+test('stays under the size limit for a GitHub comment', () => {
+  const huge = Array(100).fill('#1'.repeat(5000)).join('\n');
+  const checks = ['a', 'b', 'c'].map(title => ({ title, result: 'success', warnings: huge }));
+  assert.ok(buildComment(checks, at).body.length < 65536);
 });

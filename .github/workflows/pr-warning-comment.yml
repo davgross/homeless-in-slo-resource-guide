@@ -1,0 +1,65 @@
+name: PR Warning Comment
+
+# Posts the warnings from "Pull Request Checks" as a comment on the PR.
+#
+# SECURITY: this workflow can write to pull requests, even when the PR comes
+# from a fork. It always runs the version of itself that is on main. Keep it safe:
+# - Never check out or run code from the pull request here.
+# - Treat the downloaded file as untrusted. Whoever opens a PR can change
+#   what is in it. scripts/pr-warning-comment.js validates and escapes it.
+
+on:
+  workflow_run:
+    workflows: [Pull Request Checks]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  warning-comment:
+    name: Post Warnings on PR
+    runs-on: ubuntu-latest
+    if: >-
+      github.event.workflow_run.event == 'pull_request'
+      && github.event.workflow_run.conclusion != 'cancelled'
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: write
+    steps:
+      # With workflow_run, this checks out main, not the pull request.
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      # A run has no saved warnings if it is still waiting for approval, or if
+      # it used a version of pr-checks.yml that did not save them.
+      - name: Download the warnings
+        id: download
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+        run: |
+          found=$(gh api "repos/$GH_REPO/actions/runs/$RUN_ID/artifacts?name=pr-warnings" --jq '.total_count')
+          if [ "$found" = "0" ]; then
+            echo "::notice::That run saved no warnings, so there is nothing to post."
+            exit 0
+          fi
+          # Not in the workspace, which has scripts that this job runs.
+          gh run download "$RUN_ID" --name pr-warnings --dir "$RUNNER_TEMP/pr-warnings"
+          echo "file=$RUNNER_TEMP/pr-warnings/pr-warnings.json" >> "$GITHUB_OUTPUT"
+
+      - name: Create or update the comment
+        if: steps.download.outputs.file
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WARNINGS_FILE: ${{ steps.download.outputs.file }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+        run: node scripts/pr-warning-comment.js

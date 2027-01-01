@@ -7,21 +7,46 @@
  * single comment up to date instead, and posts nothing if there never was
  * anything to say.
  *
- * Run by .github/workflows/pr-checks.yml. Environment:
- *   CHECKS        JSON: [{ "title", "result", "warnings" }], where warnings has
- *                 one warning per line and result is the job's result
- *   GITHUB_TOKEN, GITHUB_REPOSITORY, PR_NUMBER, HEAD_SHA, RUN_URL
+ * Run by .github/workflows/pr-warning-comment.yml. Environment:
+ *   WARNINGS_FILE  JSON saved by pr-checks.yml: { "pr", "checks": { "sync",
+ *                  "anchors", "suggestions" } }. Each check has a "result" (the
+ *                  job's result) and "warnings" (one per line). Do not trust
+ *                  it: whoever opens a pull request can change it.
+ *   GITHUB_TOKEN, GITHUB_REPOSITORY, HEAD_SHA, RUN_URL  from GitHub itself
  */
 
+import { readFileSync, statSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 export const MARKER = '<!-- pr-check-warnings -->';
-const MAX_PER_CHECK = 30; // GitHub rejects comments over 65,536 characters.
+// GitHub rejects comments over 65,536 characters.
+const MAX_PER_CHECK = 30;
+const MAX_LINE = 300;
+const MAX_FILE_BYTES = 1_000_000;
 
-/** Show text literally: no Markdown, HTML, or @mentions. */
-const escape = text => text
-  .replace(/[\\`*_[\]<>#|~]/g, '\\$&')
-  .replace(/@/g, '@\u2060');
+const TITLES = {
+  sync: 'English/Spanish sync',
+  anchors: 'Removed anchors',
+  suggestions: 'Style and documentation suggestions',
+};
+
+const shorten = text => (text.length > MAX_LINE ? `${text.slice(0, MAX_LINE)}…` : text);
+
+/** Show text literally: no Markdown, HTML, @mentions, links, or hidden characters. */
+const escape = text => shorten(text.replace(/[\p{Cc}\p{Cf}]/gu, ''))
+  .replace(/[\\`*_[\]<>#|~&]/g, '\\$&')
+  .replace(/@|:(?=\/\/)|www(?=\.)|#(?=\d)/gi, '$&\u2060');
+
+/** Check the saved file, and keep only the parts we expect. */
+export function parseWarnings(json) {
+  const data = JSON.parse(json);
+  if (!Number.isSafeInteger(data?.pr) || data.pr < 1) throw new Error('The warnings file has no valid PR number');
+  const checks = Object.entries(TITLES).map(([key, title]) => {
+    const { result, warnings } = data.checks?.[key] ?? {};
+    return { title, result, warnings: typeof warnings === 'string' ? warnings : '' };
+  });
+  return { pr: data.pr, checks };
+}
 
 const lines = text => (text ?? '').split('\n').map(l => l.replace(/^⚠\s*/, '').trim()).filter(Boolean);
 
@@ -47,7 +72,8 @@ export function buildComment(checks, { sha, runUrl }) {
 
 /** Create, update, or leave alone the comment. Returns what it did. */
 export async function syncComment(checks, { api, repo, pr, sha, runUrl }) {
-  // A slow run for an older commit must not overwrite a newer result.
+  // A slow run for an older commit must not overwrite a newer result. This also
+  // stops a changed warnings file from commenting on some other pull request.
   const { head } = await api('GET', `/repos/${repo}/pulls/${pr}`);
   if (head.sha !== sha) return 'skipped: a newer commit was pushed';
 
@@ -79,8 +105,10 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     if (!res.ok) throw new Error(`${method} ${path}: HTTP ${res.status} ${await res.text()}`);
     return res.json();
   };
-  const outcome = await syncComment(JSON.parse(env.CHECKS), {
-    api, repo: env.GITHUB_REPOSITORY, pr: env.PR_NUMBER, sha: env.HEAD_SHA, runUrl: env.RUN_URL,
+  if (statSync(env.WARNINGS_FILE).size > MAX_FILE_BYTES) throw new Error('The warnings file is too big');
+  const { pr, checks } = parseWarnings(readFileSync(env.WARNINGS_FILE, 'utf8'));
+  const outcome = await syncComment(checks, {
+    api, repo: env.GITHUB_REPOSITORY, pr, sha: env.HEAD_SHA, runUrl: env.RUN_URL,
   });
   console.log(`PR warning comment: ${outcome}`);
 }
