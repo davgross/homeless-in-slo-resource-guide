@@ -736,7 +736,7 @@ The search index is built in step 10, *not* on the critical path. See
     aria-selected; focus stays on the input, per the
     ARIA combobox pattern)
    ↓
-6. Navigate to section/entry
+6. Navigate to section/entry and move focus there
    ↓
 7. Close dropdown, clear aria-activedescendant
 ```
@@ -1244,9 +1244,14 @@ For questions about this architecture:
 ---
 
 *Last updated: 2027-01-01*
-*Document version: 1.12*
+*Document version: 1.13*
 
 ## Changelog
+
+### Version 1.13 (2027-01-01)
+
+- TalkBack can reach the search results: the highlight `<mark>` has `role="none"`.
+- Opening a section from search, or using the Index button, moves focus there.
 
 ### Version 1.12 (2027-01-01)
 

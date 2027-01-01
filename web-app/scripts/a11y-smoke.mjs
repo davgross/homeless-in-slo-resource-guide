@@ -91,6 +91,9 @@ comboRole==='combobox' ? pass('input has role=combobox') : fail('input has role=
 const listboxChildren = await page.$$eval('#search-listbox > *', els=>[...new Set(els.map(e=>e.getAttribute('role')))]);
 JSON.stringify(listboxChildren)==='["option"]' ? pass('listbox contains only options') : fail('listbox children', JSON.stringify(listboxChildren));
 
+const markRoles = await page.$$eval('#search-listbox mark', els=>[...new Set(els.map(e=>e.getAttribute('role')))]);
+JSON.stringify(markRoles)==='["none"]' ? pass('highlights in results have role=none') : fail('highlights in results have role=none', JSON.stringify(markRoles));
+
 await page.keyboard.press('ArrowDown');
 let ad = await page.$eval('#search-input', el=>el.getAttribute('aria-activedescendant'));
 ad==='search-option-0' ? pass('ArrowDown sets aria-activedescendant', ad) : fail('ArrowDown activedescendant', String(ad));
@@ -107,10 +110,18 @@ ad = await page.$eval('#search-input', el=>el.getAttribute('aria-activedescendan
 ad==='search-option-0' ? pass('ArrowUp goes back', ad) : fail('ArrowUp', String(ad));
 
 // Enter activates
+const openedId = await page.$eval('#search-option-0', el=>el.dataset.resultId);
 await page.keyboard.press('Enter');
 await new Promise(r=>setTimeout(r,1200));
 const resultsHidden = await page.$eval('#search-results', el=>el.hidden);
 resultsHidden ? pass('Enter activates result and closes list') : fail('Enter closes list');
+const landedOn = await page.evaluate(()=>document.activeElement.id);
+landedOn===openedId ? pass('focus moves to the opened section', landedOn) : fail('focus moves to the opened section', landedOn);
+
+await page.click('#toc-btn');
+await new Promise(r=>setTimeout(r,500));
+const indexFocus = await page.evaluate(()=>document.activeElement.id);
+indexFocus==='table-of-contents' ? pass('Index button moves focus to the Index') : fail('Index button moves focus to the Index', indexFocus);
 
 // --- 2. Escape closes ---
 await page.focus('#search-input');
