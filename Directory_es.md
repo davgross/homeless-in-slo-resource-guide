@@ -971,6 +971,7 @@
 - **Cómo acceder:** Puede enviar una solicitud en línea a través de [Covered California](https://www.coveredca.com/) o puede obtener ayuda para solicitarla del [**Departamento de Servicios Sociales del Condado de SLO**](#SLO-County-Department-of-Social-Services) <!-- Source: https://www.cencalhealth.org/es/contact-us/ -->
 - Notas:
    - el punto de entrada para “CalAIM”
+   - las personas que tienen Medi-Cal de Pago por Servicio (“Fee-for-Service”) no son miembros de CenCal; *Vea [**Medi-Cal**](#Medi-Cal)* <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
    - un punto de entrada para la [**Gestión Mejorada de la Atención**](#Enhanced-Care-Management)
    - para viajes a citas médicas, *Vea [**CenCal Health Transportation**](#CenCal-Health-Transportation)*
 
@@ -1801,6 +1802,7 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 - **Correo electrónico:** [ph.ecm@co.slo.ca.us](mailto:ph.ecm@co.slo.ca.us) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
 - Notas:
    - [**CenCal Health**](#CenCal) es el punto de acceso a este programa.
+   - No está disponible para personas que tienen Medi-Cal de Pago por Servicio (“Fee-for-Service”). <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
    - Proporcionado por [**Centro de Proyectos de Salud**](#Health-Projects-Center)
    - Proporcionado por [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO) (incluido su centro de [**Outreach and Engagement Services**](#Outreach-and-Engagement-Services)). <!-- SOURCE NEEDED (Issue #69) -->
    - Proporcionado por [**Esteem Health**](#Esteem-Health)
@@ -2390,12 +2392,16 @@ Es una cuenta certificada “Bank On”. <!-- Source: https://www.myeecu.org/acc
 - Medi-Cal Dental:
    - **Sitio web:** [dental.dhcs.ca.gov](https://dental.dhcs.ca.gov/)
    - **Teléfono:** [800-322-6384](tel:+1-800-322-6384) (TTY: [800-735-2922](tel:+1-800-735-2922))
+- Línea de ayuda de Medi-Cal (incluye ayuda para personas que tienen Medi-Cal de Pago por Servicio o “Fee-for-Service”):
+   - **Sitio web:** [dhcs.ca.gov/es/medi-cal/find-care](https://www.dhcs.ca.gov/es/medi-cal/find-care/) (encontrar un médico) <!-- Source: https://www.centralcoastcoverage.org/ -->
+   - **Teléfono:** [800-541-5555](tel:+1-800-541-5555) (TTY: 711) <!-- Source: https://www.centralcoastcoverage.org/ -->
+   - **Horario:** L–V 8am–5pm <!-- Source: https://www.centralcoastcoverage.org/ -->
 - Medi-Cal Rx:
    - **Sitio web:** [medi-calrx.dhcs.ca.gov](https://medi-calrx.dhcs.ca.gov/)
    - **Teléfono:** [800-977-2273](tel:+1-800-977-2273)
 - Viajes a citas médicas: *Vea [**CenCal Health Transportation**](#CenCal-Health-Transportation)*
 - Notas:
-   - [**CenCal Health**](#CenCal) es el administrador local de Medi-Cal <!-- Source: https://www.slocounty.ca.gov/departments/social-services/medical-resources/services/medi-cal -->
+   - [**CenCal Health**](#CenCal) es el administrador local de Medi-Cal para la mayoría de las personas <!-- Source: https://www.slocounty.ca.gov/departments/social-services/medical-resources/services/medi-cal -->
    - solicite en [www.coveredca.com](https://www.coveredca.com/) o [BenefitsCal.com](https://benefitscal.com/) o en persona en las oficinas locales de [**Department of Social Services**](#SLO-County-Department-of-Social-Services) <!-- Source: https://www.slocounty.ca.gov/departments/social-services/medical-resources/services/medi-cal -->
 
 ## <a id="MISP">Medically Indigent Services Program (MISP)</a>

@@ -517,6 +517,7 @@ If you are a Medi-Cal ([**CenCal Health**](Directory.md#CenCal)) member, you are
 To see if you qualify for these services and to apply for them, call CenCal’s member services number, or ask your primary doctor or another social services provider to refer you to CenCal’s Enhanced Care Management program. <!-- Source: https://cdss.ca.gov/inforesources/cdss-programs/enhanced-care-management-and-community-supports-referral-pathways -->
 If you qualify, CenCal will assign a case manager to you who will help you get the housing services you need. <!-- Source: https://www.cencalhealth.org/members/enhanced-care-management/ -->
 These services may include one-time financial help to pay security deposits, utilities, rent, and essential household items; help in finding housing and negotiating with landlords; and help paying rent. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2025/08/25-165_Universal-CS-Referral-Form_R4_Fillable_082025_tagged.pdf -->
+You cannot get Enhanced Care Management or Community Supports if you have [Fee-for-Service Medi-Cal](#fee-for-service-medi-cal). <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
 
 [**Family Care Network**](Directory.md#Family-Care-Network)’s [**Housing Support Program (HSP)**](Directory.md#Housing-Support-Program) provides financial assistance for housing deposits and rent to families that are experiencing homelessness or are at risk of homelessness in SLO County.<!-- Source: https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/housing-support-program-(hsp) -->
 They also offer case management, life skills workshops (budgeting, credit repair, communication), and paperwork assistance. <!-- Source: email from Sarah Davenport, 12/15/25 -->
@@ -1222,7 +1223,7 @@ If your appointment is urgent, call as soon as you can. <!-- Source: https://www
 Have your CenCal member ID card ready when you call. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/12/26-191_2027-Medi-Cal-EOC_E_Web-2.pdf pp. 69–70 -->
 If you need to bring someone to help you, or if your appointment is outside of SLO County and Santa Barbara County, say so when you call, because CenCal must approve this first. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf and https://www.venturatransit.com/cencal/ -->
 
-If you have “Fee-for-Service” Medi-Cal (you have Medi-Cal, but not through CenCal), you must get rides a different way. <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
+If you have [“Fee-for-Service” Medi-Cal](#fee-for-service-medi-cal) (you have Medi-Cal, but not through CenCal), you must get rides a different way. <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
 Ask your health care provider to help you find a ride, or call a [ride provider that Medi-Cal has approved](https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/). <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
 You can also ask the [**SLO County Department of Social Services**](Directory.md#SLO-County-Department-of-Social-Services) if they can help you get a ride. <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
 
@@ -1586,12 +1587,40 @@ Call the [Health Consumer Alliance](https://healthconsumer.org/) at [888-804-353
 
 [**Medi-Cal**](Directory.md#Medi-Cal), California’s Medicaid program, is a health insurance program for low-income people who meet certain eligibility requirements. <!-- Source: https://www.dhcs.ca.gov/Medi-Cal/Pages/home.aspx -->
 
-[**CenCal**](Directory.md#CenCal) administers Medi-Cal in SLO County. <!-- Source: https://www.cencalhealth.org/explore-cencal-health/ -->
+[**CenCal**](Directory.md#CenCal) administers Medi-Cal for most people in SLO County. <!-- Source: https://www.cencalhealth.org/explore-cencal-health/ -->
+Some people have [Fee-for-Service Medi-Cal](#fee-for-service-medi-cal) instead. <!-- Source: https://www.centralcoastcoverage.org/ -->
 
 You can search a list of local CenCal health care providers at [cencalhealth.org/members/provider-directory-for-members/](https://www.cencalhealth.org/members/provider-directory-for-members/).
 
 Homeless SLO County residents who are enrolled in CenCal Health qualify for [**Enhanced Care Management**](Directory.md#Enhanced-Care-Management). <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
 This helps you coordinate the care you need across multiple healthcare providers. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
+
+##### <a id="fee-for-service-medi-cal">Fee-for-Service Medi-Cal</a>
+
+Starting January 1, 2027, some people have “Fee-for-Service” Medi-Cal instead of Medi-Cal through CenCal. <!-- Source: https://www.centralcoastcoverage.org/ -->
+This change is for:
+
+- people who are undocumented
+- some people with green cards who are in the five-year waiting period for full federal Medicaid
+- people who the government allows to stay in the U.S. without a formal immigration status (“PRUCOL”) <!-- Source: https://www.centralcoastcoverage.org/ -->
+
+If this change is for you:
+
+- You still have Medi-Cal, but you must renew it on time. <!-- Source: https://www.centralcoastcoverage.org/ -->
+- “Fee-for-Service” does not mean that you pay.
+  Medi-Cal still pays for your care. <!-- Source: https://www.centralcoastcoverage.org/ -->
+- You can go to any doctor, clinic, or hospital that accepts Fee-for-Service Medi-Cal. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
+  Ask your doctor or clinic if they accept it.
+- Show your Medi-Cal Benefits Identification Card (BIC) when you get care. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
+  Your CenCal card will not work. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
+- You can still get medicine through [**Medi-Cal Rx**](Directory.md#Medi-Cal). <!-- Source: https://www.centralcoastcoverage.org/ -->
+- You can still get mental health care and drug or alcohol treatment from the county. <!-- Source: https://www.centralcoastcoverage.org/ -->
+- You cannot get Enhanced Care Management or Community Supports. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
+- You must get rides to medical appointments a different way.
+  See [Transportation to Medical Appointments](#transportation-to-medical-appointments).
+
+To find a doctor or ask questions, call the Medi-Cal Helpline at the phone number in the [**Medi-Cal**](Directory.md#Medi-Cal) Directory entry. <!-- Source: https://www.centralcoastcoverage.org/ -->
+You can also search for a doctor at [dhcs.ca.gov/medi-cal/find-care](https://www.dhcs.ca.gov/medi-cal/find-care/). <!-- Source: https://www.centralcoastcoverage.org/ -->
 
 ##### How to Apply for Medi-Cal
 
@@ -1604,9 +1633,57 @@ If you are a patient of Adventist Health, you can get help from them by calling 
 
 If you are a farm laborer, you may also be able to get help applying for Medi-Cal from the [Civil Assistance Program](https://californiafarmworkers.org/what-we-do/civil-assistance-program/) of the California Farmworker Foundation. <!-- Sources: https://californiafarmworkers.org/what-we-do/ and https://plantingseedsblog.cdfa.ca.gov/wordpress/?p=28082 -->
 
+##### Help with Old Medical Bills
+
+When you apply for Medi-Cal, ask if it can pay medical bills from before you applied.
+If you apply on or after January 1, 2027, Medi-Cal can pay for:
+
+- one month before you applied, if you are age 19–64 and do not have children age 18 or younger
+- two months before you applied, for everyone else <!-- Source: https://www.centralcoastcoverage.org/ -->
+
 ##### Help to Keep Your Medi-Cal
 
 Medi-Cal rules are changing. <!-- Source: https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/ -->
+To keep your Medi-Cal:
+
+- Tell the [**SLO County Department of Social Services**](Directory.md#SLO-County-Department-of-Social-Services) if your address or phone number changes.
+  You can also do this at [BenefitsCal.com](https://benefitscal.com/). <!-- Source: https://www.cencalhealth.org/dont-lose-coverage/ -->
+- Open all letters from Medi-Cal and the county right away.
+  Your renewal forms come in a large yellow envelope. <!-- Source: https://www.cencalhealth.org/dont-lose-coverage/ -->
+- Answer the letters and renew on time.
+  If you do not, you can lose your Medi-Cal. <!-- Source: https://www.cencalhealth.org/dont-lose-coverage/ -->
+
+If you lost your Medi-Cal because you missed a renewal deadline, send the missing information within 90 days.
+If you still qualify, you can get your Medi-Cal back without a new application. <!-- Source: https://www.centralcoastcoverage.org/ -->
+
+New work rules start January 1, 2027, for some adults ages 19–64. <!-- Source: https://www.centralcoastcoverage.org/ -->
+Medi-Cal will send you a letter if the rules are for you. <!-- Source: https://www.centralcoastcoverage.org/ -->
+These adults must do at least one of these things:
+
+- earn at least $580 each month from work <!-- Source: https://www.centralcoastcoverage.org/ -->
+- do 80 hours each month of work, job training, or volunteer work (you can mix these)
+- go to school at least half-time <!-- Source: https://www.centralcoastcoverage.org/ -->
+
+You do not have to follow the work rules if you:
+
+- are pregnant, or were pregnant in the last year
+- take care of a child age 13 or younger, or a person with a disability <!-- Sources: https://www.centralcoastcoverage.org/ and https://www.cmadocs.org/newsroom/news/view/california-seeks-six-month-delay-of-medi-cal-work-requirements -->
+- have a disability
+- have a serious physical or mental health condition
+- have a drug or alcohol use problem
+- left jail or prison in the last 90 days
+- have Medicare
+- are American Indian or Alaska Native
+- are under age 26 and were in foster care on your 18th birthday <!-- Source: https://www.centralcoastcoverage.org/ -->
+
+Being homeless does not excuse you from the work rules. <!-- Source: https://medicaidmatters.org/exemptions/ -->
+But many homeless people have a health condition, disability, or drug or alcohol use problem that does excuse them. <!-- Source: https://medicaidmatters.org/exemptions/ -->
+If you have one of these, tell the county Medi-Cal office. <!-- Source: https://www.cmadocs.org/newsroom/news/view/california-seeks-six-month-delay-of-medi-cal-work-requirements -->
+
+California plans to let people keep their Medi-Cal through June 30, 2027, even if they do not meet the work rules. <!-- Source: https://www.chhs.ca.gov/blog/2026/11/19/california-to-use-hold-harmless-option-for-federal-medicaid-work-requirements/ -->
+The federal government must approve this plan. <!-- Source: https://www.chhs.ca.gov/blog/2026/11/19/california-to-use-hold-harmless-option-for-federal-medicaid-work-requirements/ -->
+You must still renew on time and answer letters. <!-- Source: https://www.chhs.ca.gov/blog/2026/11/19/california-to-use-hold-harmless-option-for-federal-medicaid-work-requirements/ -->
+
 [Central Coast Coverage](https://www.centralcoastcoverage.org/) gives free help to Medi-Cal members in SLO County and Santa Barbara County. <!-- Source: https://www.centralcoastcoverage.org/about-us -->
 CenCal Health and local community groups run it together. <!-- Source: https://www.centralcoastcoverage.org/about-us -->
 They can help you:
@@ -2697,10 +2774,10 @@ If you have been in jail or prison and are reentering the community after doing 
 If you were born in SLO County, you can obtain a copy of your birth certificate from the [**SLO County Clerk-Recorder**](Directory.md#SLO-County-Clerk-Recorder). <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/vital-records-(births,-deaths,-marriages)/birth-certificates -->
 You will need to show valid identification (typically, a government-issued photo ID like a driver’s license or passport). <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/vital-records-(births,-deaths,-marriages)/birth-certificates -->
 
-There is also a $34 fee. <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/forms-documents/fees/fee-schedule-effective-1-1-2024 -->
+There is also a $32 fee. <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/forms-documents/fees/fee-changes-effective-1-1-27 -->
 However, if you are homeless, you can request an “Affidavit of Homeless Status for Fee Exempt Certified Copy of Birth Certificate.” <!-- Source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Assembly-Bill-(AB)-1733.aspx -->
 You need to sign this and you also need to get a signature from a “homeless services provider.” <!-- Source: https://www.cdph.ca.gov/documents/chsi/affidavit%20for%20free%20certified%20copy%20of%20birth%20certificate%20-%208-15.pdf -->
-This exempts you from having to pay the $34 fee. <!-- Source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Assembly-Bill-(AB)-1733.aspx -->
+This exempts you from having to pay the $32 fee. <!-- Source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Assembly-Bill-(AB)-1733.aspx -->
 Homeless services providers like [**40 Prado Homeless Services Center**](Directory.md#40-Prado), the [**5Cities Homeless Coalition (5CHC)**](Directory.md#5CHC), or the [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) can help you with this process. <!-- SOURCE NEEDED -->
 
 You can obtain a “certified copy” of a birth certificate for yourself or your child or other close relative. <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/vital-records-(births,-deaths,-marriages)/birth-certificates -->
@@ -3849,6 +3926,7 @@ SLO County youth (ages 21 or below, or current or former foster youth up to age 
 
 Enhanced Care Management teams you up with a professional who can help you find medical providers, make appointments, arrange transportation to appointments, and meet other healthcare needs. <!-- Source: https://senecafoa.org/services/enhanced-care-management/ -->
 To apply for Enhanced Care Management, contact [**CenCal Health**](Directory.md#CenCal) who can help you with the process, or contact Seneca Central Coast directly. <!-- Source: https://senecafoa.org/services/enhanced-care-management/ -->
+You cannot get Enhanced Care Management if you have [Fee-for-Service Medi-Cal](#fee-for-service-medi-cal). <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
 
 If you are age 16–26 and were ever in foster care, [Public Counsel](https://publiccounsel.org/get-help/) can give you free advice about a legal issue in California. <!-- Source: https://publiccounsel.org/get-help/ -->
 They can help with things like public benefits, housing, traffic tickets, restraining orders, name changes, child custody, and sealing juvenile records. <!-- Source: https://publiccounsel.org/get-help/ -->

@@ -517,6 +517,7 @@ Si es miembro de Medi-Cal ([**CenCal Health**](Directory.md#CenCal)), se encuent
 Para saber si califica para estos servicios y solicitarlos, llame al número de servicios para miembros de CenCal o pídale a su médico de cabecera u otro proveedor de servicios sociales que lo remita al programa Gestión Mejorada de la Atención de CenCal. <!-- Source: https://cdss.ca.gov/inforesources/cdss-programs/enhanced-care-management-and-community-supports-referral-pathways -->
 Si califica, CenCal le asignará un administrador de casos que le ayudará a obtener los servicios de vivienda que necesita. <!-- Source: https://www.cencalhealth.org/es/members/enhanced-care-management/ -->
 Estos servicios pueden incluir ayuda financiera única para pagar depósitos de garantía, servicios públicos, alquiler y artículos esenciales para el hogar; ayuda para encontrar vivienda y negociar con los propietarios; y ayuda para pagar el alquiler. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2025/08/25-165_Universal-CS-Referral-Form_R4_Fillable_082025_tagged.pdf -->
+No puede recibir la Gestión Mejorada de la Atención ni los Apoyos Comunitarios si tiene [Medi-Cal de Pago por Servicio](#fee-for-service-medi-cal). <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
 
 El [**Housing Support Program (HSP)**](Directory.md#Housing-Support-Program) de [**Family Care Network**](Directory.md#Family-Care-Network) proporciona asistencia financiera para depósitos de vivienda y renta a familias que están experimentando falta de vivienda o están en riesgo de quedarse sin hogar en el condado de SLO.<!-- Source: https://www.slocounty.ca.gov/departments/social-services/cash-assistance-programs/services/housing-support-program-(hsp) -->
 También ofrecen administración de casos y talleres de habilidades para la vida (presupuesto, reparación de crédito, comunicación), y asistencia con documentos. <!-- Source: email from Sarah Davenport, 12/15/25 -->
@@ -1222,7 +1223,7 @@ Si su cita es urgente, llame lo antes posible. <!-- Source: https://www.cencalhe
 Tenga a la mano su tarjeta de identificación de miembro de CenCal cuando llame. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/12/26-191_2027-Medi-Cal-EOC_S_Web.pdf pp. 75–77 -->
 Si necesita que alguien lo acompañe, o si su cita es fuera del Condado de SLO y del Condado de Santa Barbara, dígalo cuando llame, porque CenCal debe aprobarlo primero. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/07/2026-Provider-Manual-v9-Sep.pdf and https://www.venturatransit.com/cencal/ -->
 
-Si tiene Medi-Cal de “Fee-for-Service” (pago por servicio; tiene Medi-Cal, pero no a través de CenCal), debe obtener viajes de otra manera. <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
+Si tiene [Medi-Cal de Pago por Servicio (“Fee-for-Service”)](#fee-for-service-medi-cal) (tiene Medi-Cal, pero no a través de CenCal), debe obtener viajes de otra manera. <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
 Pida a su proveedor de atención médica que le ayude a encontrar un viaje, o llame a un [proveedor de viajes aprobado por Medi-Cal](https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/). <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
 También puede preguntar al [**SLO County Department of Social Services**](Directory.md#SLO-County-Department-of-Social-Services) si pueden ayudarle a obtener un viaje. <!-- Source: https://www.dhcs.ca.gov/medi-cal/help/ -->
 
@@ -1586,12 +1587,40 @@ Llame a [Health Consumer Alliance](https://healthconsumer.org/) al [888-804-3536
 
 [**Medi-Cal**](Directory.md#Medi-Cal), el programa Medicaid de California, es un programa de seguro médico para personas de bajos ingresos que cumplan ciertos requisitos de elegibilidad. <!-- Source: https://www.dhcs.ca.gov/Medi-Cal/Pages/home.aspx -->
 
-[**CenCal**](Directory.md#CenCal) administra Medi-Cal en el condado de SLO. <!-- Source: https://www.cencalhealth.org/es/explore-cencal-health/ -->
+[**CenCal**](Directory.md#CenCal) administra Medi-Cal para la mayoría de las personas en el condado de SLO. <!-- Source: https://www.cencalhealth.org/es/explore-cencal-health/ -->
+Algunas personas tienen [Medi-Cal de Pago por Servicio](#fee-for-service-medi-cal) en su lugar. <!-- Source: https://www.centralcoastcoverage.org/ -->
 
 Puede buscar una lista de proveedores locales de atención médica de CenCal en [“directorio de proveedores para miembros”](https://www.cencalhealth.org/es/members/provider-directory-for-members/).
 
 Los residentes sin hogar del condado de SLO que están inscritos en CenCal Health califican para la [**Gestión Mejorada de la Atención (ECM)**](Directory.md#Enhanced-Care-Management). <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
 Esto le ayuda a coordinar la atención que necesita entre múltiples proveedores de atención médica. <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
+
+##### <a id="fee-for-service-medi-cal">Medi-Cal de Pago por Servicio (“Fee-for-Service”)</a>
+
+A partir del 1 de enero de 2027, algunas personas tienen Medi-Cal de Pago por Servicio (“Fee-for-Service” o FFS) en lugar de Medi-Cal a través de CenCal. <!-- Source: https://www.centralcoastcoverage.org/ -->
+Este cambio es para:
+
+- personas indocumentadas
+- algunas personas con “green card” (tarjeta de residente permanente) que están en el período de espera de cinco años para recibir Medicaid federal completo
+- personas a quienes el gobierno permite quedarse en EE. UU. sin un estatus migratorio formal (“PRUCOL”) <!-- Source: https://www.centralcoastcoverage.org/ -->
+
+Si este cambio es para usted:
+
+- Todavía tiene Medi-Cal, pero debe renovarlo a tiempo. <!-- Source: https://www.centralcoastcoverage.org/ -->
+- “Pago por Servicio” no significa que usted paga.
+  Medi-Cal todavía paga por su atención. <!-- Source: https://www.centralcoastcoverage.org/ -->
+- Puede ir a cualquier médico, clínica u hospital que acepte Medi-Cal de Pago por Servicio. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
+  Pregunte a su médico o clínica si lo acepta.
+- Muestre su Tarjeta de Identificación de Beneficios (BIC) de Medi-Cal cuando reciba atención. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
+  Su tarjeta de CenCal no funcionará. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
+- Todavía puede obtener medicinas a través de [**Medi-Cal Rx**](Directory.md#Medi-Cal). <!-- Source: https://www.centralcoastcoverage.org/ -->
+- Todavía puede recibir atención de salud mental y tratamiento de drogas o alcohol del condado. <!-- Source: https://www.centralcoastcoverage.org/ -->
+- No puede recibir la Gestión Mejorada de la Atención ni los Apoyos Comunitarios. <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
+- Debe obtener viajes a citas médicas de otra manera.
+  Vea [Transporte a Citas Médicas](#transportation-to-medical-appointments).
+
+Para encontrar un médico o hacer preguntas, llame a la línea de ayuda de Medi-Cal al número de teléfono en la entrada de [**Medi-Cal**](Directory.md#Medi-Cal) del Directorio. <!-- Source: https://www.centralcoastcoverage.org/ -->
+También puede buscar un médico en [dhcs.ca.gov/es/medi-cal/find-care](https://www.dhcs.ca.gov/es/medi-cal/find-care/). <!-- Source: https://www.centralcoastcoverage.org/ -->
 
 ##### Cómo Solicitar Medi-Cal
 
@@ -1604,9 +1633,57 @@ Si es paciente de Adventist Health, puede obtener ayuda de ellos llamando al [84
 
 Si es trabajador agrícola, también puede obtener ayuda para solicitar Medi-Cal del [Programa de Asistencia Civil](https://californiafarmworkers.org/what-we-do/civil-assistance-program/) de la California Farmworker Foundation. <!-- Sources: https://californiafarmworkers.org/what-we-do/ and https://plantingseedsblog.cdfa.ca.gov/wordpress/?p=28082 -->
 
+##### Ayuda con Facturas Médicas Anteriores
+
+Cuando solicite Medi-Cal, pregunte si puede pagar facturas médicas de antes de su solicitud.
+Si presenta su solicitud el 1 de enero de 2027 o después, Medi-Cal puede pagar por:
+
+- un mes antes de su solicitud, si tiene entre 19 y 64 años y no tiene hijos de 18 años o menos
+- dos meses antes de su solicitud, para todas las demás personas <!-- Source: https://www.centralcoastcoverage.org/ -->
+
 ##### Ayuda para Mantener su Medi-Cal
 
 Las reglas de Medi-Cal están cambiando. <!-- Source: https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/ -->
+Para mantener su Medi-Cal:
+
+- Avise al [**SLO County Department of Social Services**](Directory.md#SLO-County-Department-of-Social-Services) si cambia su dirección o número de teléfono.
+  También puede hacerlo en [BenefitsCal.com](https://benefitscal.com/). <!-- Source: https://www.cencalhealth.org/dont-lose-coverage/ -->
+- Abra de inmediato todas las cartas de Medi-Cal y del condado.
+  Sus formularios de renovación llegan en un sobre amarillo grande. <!-- Source: https://www.cencalhealth.org/dont-lose-coverage/ -->
+- Responda a las cartas y renueve a tiempo.
+  Si no lo hace, puede perder su Medi-Cal. <!-- Source: https://www.cencalhealth.org/dont-lose-coverage/ -->
+
+Si perdió su Medi-Cal porque no cumplió con una fecha límite de renovación, envíe la información que falta dentro de 90 días.
+Si todavía califica, puede recuperar su Medi-Cal sin una nueva solicitud. <!-- Source: https://www.centralcoastcoverage.org/ -->
+
+Las nuevas reglas de trabajo comienzan el 1 de enero de 2027 para algunos adultos de 19 a 64 años. <!-- Source: https://www.centralcoastcoverage.org/ -->
+Medi-Cal le enviará una carta si las reglas son para usted. <!-- Source: https://www.centralcoastcoverage.org/ -->
+Estos adultos deben hacer al menos una de estas cosas:
+
+- ganar al menos $580 al mes por su trabajo <!-- Source: https://www.centralcoastcoverage.org/ -->
+- hacer 80 horas al mes de trabajo, capacitación laboral o trabajo voluntario (puede combinarlos)
+- ir a la escuela al menos medio tiempo <!-- Source: https://www.centralcoastcoverage.org/ -->
+
+No tiene que cumplir las reglas de trabajo si usted:
+
+- está embarazada o estuvo embarazada en el último año
+- cuida a un niño de 13 años o menos, o a una persona con una discapacidad <!-- Sources: https://www.centralcoastcoverage.org/ and https://www.cmadocs.org/newsroom/news/view/california-seeks-six-month-delay-of-medi-cal-work-requirements -->
+- tiene una discapacidad
+- tiene una condición grave de salud física o mental
+- tiene un problema de consumo de drogas o alcohol
+- salió de la cárcel o prisión en los últimos 90 días
+- tiene Medicare
+- es indígena americano o nativo de Alaska
+- tiene menos de 26 años y estaba en un hogar de crianza cuando cumplió 18 años <!-- Source: https://www.centralcoastcoverage.org/ -->
+
+Estar sin hogar no lo exime de las reglas de trabajo. <!-- Source: https://medicaidmatters.org/exemptions/ -->
+Pero muchas personas sin hogar tienen una condición de salud, una discapacidad o un problema de consumo de drogas o alcohol que sí las exime. <!-- Source: https://medicaidmatters.org/exemptions/ -->
+Si tiene uno de estos, dígaselo a la oficina de Medi-Cal del condado. <!-- Source: https://www.cmadocs.org/newsroom/news/view/california-seeks-six-month-delay-of-medi-cal-work-requirements -->
+
+California planea permitir que las personas mantengan su Medi-Cal hasta el 30 de junio de 2027, aunque no cumplan las reglas de trabajo. <!-- Source: https://www.chhs.ca.gov/blog/2026/11/19/california-to-use-hold-harmless-option-for-federal-medicaid-work-requirements/ -->
+El gobierno federal debe aprobar este plan. <!-- Source: https://www.chhs.ca.gov/blog/2026/11/19/california-to-use-hold-harmless-option-for-federal-medicaid-work-requirements/ -->
+Usted todavía debe renovar a tiempo y responder a las cartas. <!-- Source: https://www.chhs.ca.gov/blog/2026/11/19/california-to-use-hold-harmless-option-for-federal-medicaid-work-requirements/ -->
+
 [Central Coast Coverage](https://es.centralcoastcoverage.org/) da ayuda gratis a los miembros de Medi-Cal en el condado de SLO y el condado de Santa Barbara. <!-- Source: https://www.centralcoastcoverage.org/about-us -->
 CenCal Health y grupos comunitarios locales lo administran juntos. <!-- Source: https://www.centralcoastcoverage.org/about-us -->
 Le pueden ayudar a:
@@ -2697,10 +2774,10 @@ Si ha estado en la cárcel o prisión y está reingresando a la comunidad despu�
 Si nació en el Condado de SLO, puede obtener una copia de su certificado de nacimiento del [**SLO County Clerk-Recorder**](Directory.md#SLO-County-Clerk-Recorder). <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/vital-records-(births,-deaths,-marriages)/birth-certificates -->
 Necesitará mostrar identificación válida (típicamente, una identificación con foto emitida por el gobierno como una licencia de conducir o pasaporte). <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/vital-records-(births,-deaths,-marriages)/birth-certificates -->
 
-También hay una tarifa de $34. <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/forms-documents/fees/fee-schedule-effective-1-1-2024 -->
+También hay una tarifa de $32. <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/forms-documents/fees/fee-changes-effective-1-1-27 -->
 Sin embargo, si está sin hogar, puede solicitar una “Declaración Jurada de Estado de Persona Sin Hogar para Copia Certificada de Certificado de Nacimiento Exenta de Tarifa”. <!-- Source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Assembly-Bill-(AB)-1733.aspx -->
 Necesita firmar esto y también necesita obtener una firma de un “proveedor de servicios para personas sin hogar”. <!-- Source: https://www.cdph.ca.gov/documents/chsi/affidavit%20for%20free%20certified%20copy%20of%20birth%20certificate%20-%208-15.pdf -->
-Esto lo exime de tener que pagar la tarifa de $34. <!-- Source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Assembly-Bill-(AB)-1733.aspx -->
+Esto lo exime de tener que pagar la tarifa de $32. <!-- Source: https://www.cdph.ca.gov/Programs/CHSI/Pages/Assembly-Bill-(AB)-1733.aspx -->
 Proveedores de servicios para personas sin hogar como [**40 Prado Homeless Services Center**](Directory.md#40-Prado), la [**5Cities Homeless Coalition (5CHC)**](Directory.md#5CHC) o la [**El Camino Homeless Organization (ECHO)**](Directory.md#ECHO) pueden ayudarle con este proceso. <!-- SOURCE NEEDED -->
 
 Puede obtener una “copia certificada” de un certificado de nacimiento para usted mismo o su hijo u otro pariente cercano. <!-- Source: https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/vital-records-(births,-deaths,-marriages)/birth-certificates -->
@@ -3850,6 +3927,7 @@ Los jóvenes del Condado de SLO (edades 21 o menos, o jóvenes actuales o anteri
 
 La Gestión Mejorada de la Atención le empareja con un profesional que puede ayudarle a encontrar proveedores médicos, hacer citas, organizar transporte a las citas y satisfacer otras necesidades de atención médica. <!-- Source: https://senecafoa.org/services/enhanced-care-management/ -->
 Para solicitar la Gestión Mejorada de la Atención, contacte a [**CenCal Health**](Directory.md#CenCal) quien puede ayudarle con el proceso o contacte directamente a Seneca Central Coast. <!-- Source: https://senecafoa.org/services/enhanced-care-management/ -->
+No puede recibir la Gestión Mejorada de la Atención si tiene [Medi-Cal de Pago por Servicio](#fee-for-service-medi-cal). <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
 
 Si tiene entre 16 y 26 años y alguna vez estuvo en un hogar de crianza, [Public Counsel](https://publiccounsel.org/es/get-help/) puede darle consejo gratuito sobre un asunto legal en California. <!-- Source: https://publiccounsel.org/get-help/ -->
 Pueden ayudar con cosas como beneficios públicos, vivienda, multas de tránsito, órdenes de restricción, cambios de nombre, custodia de hijos y el sellado de antecedentes juveniles. <!-- Source: https://publiccounsel.org/get-help/ -->

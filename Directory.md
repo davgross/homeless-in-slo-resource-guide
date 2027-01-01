@@ -744,6 +744,7 @@
 - Notes:
    - entry-point for [**Enhanced Care Management**](#Enhanced-Care-Management)
    - entry-point for “CalAIM”
+   - people who have Fee-for-Service Medi-Cal are not CenCal members; *See [**Medi-Cal**](#Medi-Cal)* <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
    - for rides to medical appointments, *See [**CenCal Health Transportation**](#CenCal-Health-Transportation)*
 
 ## <a id="CenCal-Health-Transportation">CenCal Health Transportation</a>
@@ -1359,6 +1360,7 @@ It is a “Bank On” certified account. <!-- Source: https://www.myeecu.org/acc
 - **Email:** [ph.ecm@co.slo.ca.us](mailto:ph.ecm@co.slo.ca.us) <!-- Source: https://www.slocounty.ca.gov/departments/health-agency/public-health/all-public-health-services/health-care-access/enhanced-care-management -->
 - Notes:
    - [**CenCal Health**](#CenCal) is the entry-point for this program
+   - not available to people who have Fee-for-Service Medi-Cal <!-- Source: https://www.cencalhealth.org/wp-content/uploads/2026/10/Medi-Cal-Fee-for-Service-Transition-Guide-2026.pdf -->
    - provided by [**Community Action Partnership San Luis Obispo (CAPSLO)**](#CAPSLO) (including its [**Outreach and Engagement Services**](#Outreach-and-Engagement-Services) center) <!-- SOURCE NEEDED (Issue #69) -->
    - provided by [**Esteem Health**](#Esteem-Health)
    - provided by [**Health Projects Center**](#Health-Projects-Center)
@@ -2367,12 +2369,16 @@ If you see one listed here that is no longer in service, please use the feedback
 - Medi-Cal Dental:
    - **Website:** [dental.dhcs.ca.gov](https://dental.dhcs.ca.gov/)
    - **Phone:** [800-322-6384](tel:+1-800-322-6384) (TTY: [800-735-2922](tel:+1-800-735-2922))
+- Medi-Cal Helpline (including help for people who have Fee-for-Service Medi-Cal):
+   - **Website:** [dhcs.ca.gov/medi-cal/find-care](https://www.dhcs.ca.gov/medi-cal/find-care/) (find a doctor) <!-- Source: https://www.centralcoastcoverage.org/ -->
+   - **Phone:** [800-541-5555](tel:+1-800-541-5555) (TTY: 711) <!-- Source: https://www.centralcoastcoverage.org/ -->
+   - **Hours:** M–F 8am–5pm <!-- Source: https://www.centralcoastcoverage.org/ -->
 - Medi-Cal Rx:
    - **Website:** [medi-calrx.dhcs.ca.gov](https://medi-calrx.dhcs.ca.gov/)
    - **Phone:** [800-977-2273](tel:+1-800-977-2273)
 - Rides to medical appointments: *See [**CenCal Health Transportation**](#CenCal-Health-Transportation)*
 - Notes:
-   - [**CenCal Health**](#CenCal) is the local Medi-Cal administrator <!-- Source: https://www.slocounty.ca.gov/departments/social-services/medical-resources/services/medi-cal -->
+   - [**CenCal Health**](#CenCal) is the local Medi-Cal administrator for most people <!-- Source: https://www.slocounty.ca.gov/departments/social-services/medical-resources/services/medi-cal -->
    - Apply at [www.coveredca.com](https://www.coveredca.com/) or [BenefitsCal.com](https://benefitscal.com/) or in person at local [**SLO County Department of Social Services**](#SLO-County-Department-of-Social-Services) offices <!-- Source: https://www.slocounty.ca.gov/departments/social-services/medical-resources/services/medi-cal -->
 
 ## <a id="Medically-Fragile-Homeless-Program">Medically Fragile Homeless Program</a>
