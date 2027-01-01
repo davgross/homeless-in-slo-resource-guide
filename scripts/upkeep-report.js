@@ -40,9 +40,22 @@ export function oldSources(texts, today, accepted = []) {
 
 const isRealEntry = s => s.id && /^#{2} /.test(s.text) && !/^> \*See \[/m.test(s.text);
 
+/**
+ * Some entries are divided into subentries (one for each office, for example).
+ * Each subentry is checked separately, and a heading with only subentries under it is skipped.
+ */
 export function entriesWithoutSource(directory) {
-  const live = new Set(splitSections(stripComments(directory)).map(s => s.id)); // not commented out
-  return splitSections(directory).filter(s => isRealEntry(s) && live.has(s.id) && !s.text.includes('<!--'));
+  // Empty the comments, so that entries that are commented out are not found. Keep line numbers the same.
+  const sections = splitSections(directory.replace(/<!--([\s\S]*?)-->/g, (_, body) => `<!--${body.replace(/[^\n]/g, '')}-->`));
+  let entry = null;
+  return sections.flatMap((s, i) => {
+    const isSubentry = /^#{3,} /.test(s.text);
+    if (!isSubentry) entry = isRealEntry(s) ? s : null;
+    if (!entry || s.text.includes('<!--')) return [];
+    const isEmpty = !s.text.split('\n').slice(1).join('').trim();
+    if (isEmpty && /^#{3,} /.test(sections[i + 1]?.text ?? '')) return [];
+    return [isSubentry ? { ...s, heading: `${entry.heading}: ${s.heading}` } : s];
+  });
 }
 
 const decodeUrl = url => { try { return decodeURIComponent(url); } catch { return url; } };
