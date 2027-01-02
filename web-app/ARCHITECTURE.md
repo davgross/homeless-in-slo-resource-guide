@@ -1244,9 +1244,14 @@ For questions about this architecture:
 ---
 
 *Last updated: 2027-01-01*
-*Document version: 1.13*
+*Document version: 1.14*
 
 ## Changelog
+
+### Version 1.14 (2027-01-01)
+
+- The feedback form's Send button is reset after a successful send, not only
+  after a failed one, so a second message can be sent without reloading.
 
 ### Version 1.13 (2027-01-01)
 
