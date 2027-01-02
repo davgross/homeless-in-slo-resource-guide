@@ -107,6 +107,35 @@ named `pr-warnings`, and this workflow downloads them.
 - **Security:** it can write to pull requests, so it must never check out or run code from
   a pull request, and it must treat the saved warnings as untrusted.
 
+### accessibility.yml
+
+Runs on pull requests that change `web-app/`, the guide content (About, Directory, Resource guide,
+and their `_es.md` versions), or the workflow itself. You can also run it from the Actions tab.
+
+It builds the app and runs `npm run test:a11y`, which tests keyboard use, focus, dialogs, and
+page layout in headless Chrome. It fails if any test fails. A content change alone can cause
+this, for example if a long heading or a wide table makes the page scroll sideways.
+
+See [Accessibility Tests](../web-app/README.md#accessibility-tests) for how to run it locally,
+and [Accessibility Status](../ACCESSIBILITY_AUDIT.md) for what it does not cover.
+
+### check-links.yml
+
+Every Monday, checks the web links in the markdown files (you can also run it from the Actions
+tab). If any are broken, it opens or updates the "🔗 Broken Links Report" issue. It closes
+that issue when all links work again.
+
+See [`scripts/README.md`](../scripts/README.md) for how the link checker works.
+
+### check-vendor-updates.yml
+
+On the first of each month, checks whether the fonts and the Leaflet map library have newer
+versions (you can also run it from the Actions tab). They are copied into `web-app/public/`, so
+Dependabot does not see them. If something is out of date, it opens the "Vendored assets have
+upstream updates" issue, or comments on it if it is already open.
+
+See [Checking Vendored Assets](../web-app/README.md#checking-vendored-assets) for how to update them.
+
 ### monthly-upkeep.yml
 
 On the first of each month, opens or updates the "Monthly Upkeep Report" issue
