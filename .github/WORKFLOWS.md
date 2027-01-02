@@ -1,4 +1,4 @@
-# GitHub Configuration
+# Workflows and Checks
 
 This directory contains GitHub Actions workflows and optional Git hooks for the Resource Guide project.
 

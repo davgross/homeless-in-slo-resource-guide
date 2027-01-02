@@ -15,7 +15,7 @@ Maintenance and validation scripts for the VivaSLO Resource Guide.
 - `git-content.js`: loads the content files before and after a change.
 - `content-rules.test.js`, `style-and-upkeep.test.js`, `pr-warning-comment.test.js`, `feedback-endpoint.test.js`: tests (`npm run test:rules`).
 
-See `.github/README.md` for what is checked and when.
+See `.github/WORKFLOWS.md` for what is checked and when.
 
 ## Link Checking
 

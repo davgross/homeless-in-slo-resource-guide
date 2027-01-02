@@ -12,7 +12,7 @@ Utiliza colores e íconos para ayudarte a identificar rápidamente el tipo de en
 | **Enlace telefónico**            | [805-555-0123](tel:+1-805-555-0123)                                | Llama al número de teléfono. |
 | **Enlace de correo electrónico** | [contact@ejemplo.org](mailto:contact@ejemplo.org)                  | Abre tu correo electrónico para enviar un mensaje. |
 | **Enlace SMS/Texto**             | [805-555-0123](sms:+1-805-555-0123)                                | Abre tu aplicación de mensajería de texto. |
-| **Enlace externo**               | [Sitio web de ejemplo](https://example.com)                        | Abre un sitio web en una nueva pestaña. |
+| **Enlace externo**               | [Sitio web de ejemplo](https://example.com)                        | Abre un sitio web en la misma pestaña. Para volver a esta guía, usa el botón Atrás de tu navegador. |
 
 ## Botones y Funciones
 
