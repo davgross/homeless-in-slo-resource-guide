@@ -74,6 +74,8 @@ Use typical Latin American Spanish conventions for grammatical things like the O
 
 The progressive web app lives in `web-app/`. Its documentation rules are in `web-app/CLAUDE.md`, which loads when you work on files there.
 
+The GitHub Actions workflows in `.github/workflows/` are described in `.github/README.md`, which is also the README that GitHub shows on the repo's front page. Whenever you add, delete, rename, or significantly change a workflow, update its entry there in the same pull request.
+
 ## Working Guidelines
 
 - Prioritize accuracy and up-to-dateness of information

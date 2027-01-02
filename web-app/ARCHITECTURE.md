@@ -968,7 +968,7 @@ searchIndex = [
 6. **Tree Shaking**: Unused code removed
 7. **Minification**: JS/CSS minified in production
 8. **Caching**: Aggressive service worker caching
-9. **Font Loading**: Preconnect to Google Fonts, dns-prefetch for CDN fonts
+9. **Font Loading**: Fonts are self-hosted, with `font-display: swap` so text shows while they load
 
 ### Loading Performance
 
@@ -1248,9 +1248,14 @@ For questions about this architecture:
 ---
 
 *Last updated: 2027-01-02*
-*Document version: 1.15*
+*Document version: 1.16*
 
 ## Changelog
+
+### Version 1.16 (2027-01-02)
+
+- Rewrote `../ACCESSIBILITY_AUDIT.md` to describe the current state.
+- Corrected the font loading note: fonts are self-hosted, not from Google Fonts.
 
 ### Version 1.15 (2027-01-02)
 
