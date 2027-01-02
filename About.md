@@ -12,7 +12,7 @@ It uses colors and icons to help you quickly know what kind of link or button yo
 | **Phone Link**     | [805-555-0123](tel:+1-805-555-0123)                       | Calls the phone number |
 | **Email Link**     | [contact@example.org](mailto:contact@example.org)         | Opens your email to send a message |
 | **SMS/Text Link**  | [805-555-0123](sms:+1-805-555-0123)                       | Opens your text messaging app |
-| **External Link**  | [Example Website](https://example.com)                    | Opens a website in a new tab |
+| **External Link**  | [Example Website](https://example.com)                    | Opens a website in the same tab. To return to this guide, use your browser’s Back button. |
 
 ## Buttons and Features
 
