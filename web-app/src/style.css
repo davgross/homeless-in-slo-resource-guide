@@ -209,6 +209,7 @@ textarea:focus:not(:focus-visible) {
   overflow: hidden;
   clip: rect(0, 0, 0, 0);
   border: 0;
+  white-space: nowrap;
 }
 
 /* App Layout */
@@ -1010,6 +1011,13 @@ tbody tr:hover {
   position: relative;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
   animation: slideUp 0.3s ease;
+}
+
+/* The focused entry name is invisible, so show its ring around the whole box */
+.directory-modal:has(> #directory-entry-title:focus-visible) {
+  outline: 3px solid var(--focus-ring-inner);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--focus-ring-outer);
 }
 
 .directory-modal-header {

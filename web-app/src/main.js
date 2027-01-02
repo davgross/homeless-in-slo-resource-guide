@@ -663,7 +663,7 @@ function setupDirectoryLinks(container) {
       e.preventDefault();
       e.stopPropagation();
       const entryId = link.dataset.directoryLink;
-      showDirectoryEntry(entryId);
+      showDirectoryEntry(entryId, link);
     });
   });
 }
@@ -829,7 +829,7 @@ function setupDirectoryOverlay() {
 }
 
 // Show a specific directory entry in overlay
-function showDirectoryEntry(entryId) {
+function showDirectoryEntry(entryId, trigger) {
   const entry = state.directoryEntries.get(entryId);
 
   if (!entry) {
@@ -910,18 +910,18 @@ function showDirectoryEntry(entryId) {
   // Setup map link handlers within the modal
   setupMapLinks(content);
 
-  // Give the entry heading an id so the dialog can be named by it
-  const entryHeading = content.querySelector('.directory-entry h2');
-  let labelledBy;
-  if (entryHeading) {
-    entryHeading.id = 'directory-entry-title';
-    labelledBy = 'directory-entry-title';
-  }
+  // Start on the name, so it is read before the buttons. VoiceOver only reads
+  // the next entry's name if the element is new.
+  const oldTitle = document.getElementById('directory-entry-title');
+  const entryTitle = oldTitle.cloneNode();
+  entryTitle.textContent = entry.title;
+  oldTitle.replaceWith(entryTitle);
 
   // Show overlay with dialog semantics, focus trap and background inerting
   openModal(overlay, {
-    labelledBy,
-    label: labelledBy ? undefined : entry.title
+    labelledBy: 'directory-entry-title',
+    initialFocus: entryTitle,
+    trigger
   });
 }
 
