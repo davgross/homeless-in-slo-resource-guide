@@ -81,9 +81,16 @@ function clearBackgroundInert() {
  * @param {string}      options.labelledBy  id of the element naming the dialog
  * @param {string}      options.label       accessible name, if there is no heading
  * @param {HTMLElement} options.initialFocus element to focus first
+ * @param {HTMLElement} options.trigger     what was pressed to open it
  */
 export function openModal(modal, options = {}) {
-  // If another modal is somehow open, close it cleanly first
+  // Safari doesn't focus a tapped link, so callers can pass it. Keep the first
+  // trigger when one modal opens another.
+  if (!activeModal) {
+    previouslyFocused = options.trigger || document.activeElement;
+  }
+
+  // If another modal is open, close it cleanly first
   if (activeModal && activeModal !== modal) {
     closeModal(activeModal, { restoreFocus: false });
   }
@@ -91,12 +98,8 @@ export function openModal(modal, options = {}) {
   // Re-opening the modal that is already open (a directory entry linking to
   // another entry) only swaps its content. The background is already inert,
   // so inerting it again would record nothing to restore and leave the whole
-  // page dead after close. Keep the original trigger for focus restore too.
+  // page dead after close.
   const reopening = activeModal === modal;
-
-  if (!reopening) {
-    previouslyFocused = document.activeElement;
-  }
 
   modal.setAttribute('role', 'dialog');
   modal.setAttribute('aria-modal', 'true');
@@ -114,9 +117,7 @@ export function openModal(modal, options = {}) {
     setBackgroundInert(modal);
   }
 
-  // Focus the requested element, else the dialog container itself. Focusing
-  // the container (rather than the first button) means a screen reader reads
-  // the dialog's name first, so the user hears what they just opened.
+  // Focus the requested element, else the dialog container itself
   const target = options.initialFocus || modal.querySelector('.directory-modal, .feedback-modal-content, .qr-modal-content') || modal;
   if (target === modal || !target.hasAttribute('tabindex')) {
     target.setAttribute('tabindex', '-1');
@@ -140,7 +141,7 @@ export function openModal(modal, options = {}) {
     const first = focusable[0];
     const last = focusable[focusable.length - 1];
 
-    if (e.shiftKey && (document.activeElement === first || !modal.contains(document.activeElement))) {
+    if (e.shiftKey && ([first, target].includes(document.activeElement) || !modal.contains(document.activeElement))) {
       last.focus();
       e.preventDefault();
     } else if (!e.shiftKey && document.activeElement === last) {

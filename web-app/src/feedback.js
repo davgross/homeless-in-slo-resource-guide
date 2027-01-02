@@ -378,7 +378,7 @@ export class FeedbackSystem {
   closeFeedbackModal() {
     if (this.feedbackModal.hidden) return;
 
-    // Returns focus to the button that opened the form
+    // Returns focus to what opened the form, or to the entry's link
     closeModal(this.feedbackModal);
 
     // Reset form
