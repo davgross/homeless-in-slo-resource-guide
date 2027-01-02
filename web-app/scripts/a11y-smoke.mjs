@@ -442,6 +442,32 @@ const popups = await page.evaluate(()=>({
   ? pass('opening one toolbar popup closes the other')
   : fail('popups overlap', JSON.stringify(popups));
 
+// --- 12b. Feedback form can be used again after a successful send ---
+// fetch is stubbed, so no feedback leaves the browser.
+const resend = await page.evaluate(async ()=>{
+  const sleep = ms => new Promise(r=>setTimeout(r,ms));
+  const realFetch = window.fetch;
+  let sent = 0;
+  window.fetch = async () => { sent++; return new Response('{"success":true}', {status: 200}); };
+  const submitBtn = document.querySelector('#feedback-form [type="submit"]');
+  const label = submitBtn.textContent.trim();
+  const sendOnce = async () => {
+    document.getElementById('feedback-button').click();
+    document.getElementById('feedback-type').value = 'other';
+    document.getElementById('feedback-message').value = 'test';
+    submitBtn.click();
+    await sleep(200);
+    document.getElementById('feedback-done').click();
+  };
+  await sendOnce();
+  const labelRestored = submitBtn.textContent.trim() === label;
+  await sendOnce();
+  window.fetch = realFetch;
+  return {sent, labelRestored};
+});
+resend.sent===2 && resend.labelRestored
+  ? pass('feedback form can send a second message') : fail('feedback form can send a second message', JSON.stringify(resend));
+
 // --- 13. Language resolution is cached (was ~1700 storage reads per load) ---
 const cold = await browser.newPage();
 await cold.evaluateOnNewDocument(()=>{

@@ -562,8 +562,8 @@ export class FeedbackSystem {
     } catch (error) {
       console.error('Error submitting feedback:', error);
       alert(s.errorAlert(this.recipientEmail));
-
-      // Re-enable submit button
+    } finally {
+      // Re-enable on success too: the same form is reused for the next message
       submitBtn.disabled = false;
       submitBtn.textContent = s.submitButton;
     }
