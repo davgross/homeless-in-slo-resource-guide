@@ -243,7 +243,7 @@ function initTOCButton() {
     // Find the TOC heading in the resources section
     const tocHeading = document.querySelector('#resources-section a[id="table-of-contents"]');
     if (tocHeading) {
-      tocHeading.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+      jumpToAnchor(tocHeading);
     }
   });
 
@@ -1362,7 +1362,8 @@ function highlightMatches(text, query) {
     highlightedText = highlightedText.replace(termRegex, '<mark>$1</mark>');
   });
 
-  return highlightedText;
+  // TalkBack skips a search result that contains a plain <mark>
+  return highlightedText.replaceAll('<mark>', '<mark role="none">');
 }
 
 // Display search results
@@ -1431,6 +1432,12 @@ function escapeHtml(text) {
   return div.innerHTML;
 }
 
+function jumpToAnchor(anchor) {
+  anchor.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+  anchor.tabIndex = -1;
+  anchor.focus({ preventScroll: true });
+}
+
 // Navigate to a specific section within Resources
 function navigateToResourceSection(anchorId) {
   // Save current scroll position
@@ -1460,7 +1467,7 @@ function navigateToResourceSection(anchorId) {
       if (anchor) {
         // Use browser's native scroll with scroll-padding-top
         // This automatically accounts for the dynamic header height
-        anchor.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+        jumpToAnchor(anchor);
       } else {
         console.warn('Anchor not found:', anchorId);
         // Fallback: try to scroll to top of resources
