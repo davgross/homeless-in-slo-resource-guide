@@ -142,7 +142,7 @@ Here are some guidelines to help you craft your content for VivaSLO:
 Automatic checks run on every pull request.
 To run them yourself, run `npm install` once in the top directory, and then `npm run check:content`.
 If a check is wrong about your change, add an exception (with the reason) to [`scripts/content-allowlist.json`](./scripts/content-allowlist.json).
-See [`.github/README.md`](./.github/README.md) for details.
+See [`.github/WORKFLOWS.md`](./.github/WORKFLOWS.md) for details.
 
 ## Contributing Code
 
