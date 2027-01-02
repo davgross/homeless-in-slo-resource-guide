@@ -255,6 +255,20 @@ if (!nested.found) {
                                 : fail('focus after entry-to-entry navigation', nested.focus);
 }
 
+// --- 4c. Empty feedback form: our own error messages must show ---
+const formErrors = await page.evaluate(()=>{
+  document.getElementById('feedback-button').click();
+  document.querySelector('#feedback-form [type="submit"]').click();
+  const result = {
+    errors: ['type-error','message-error'].filter(id=>!document.getElementById(id).hidden),
+    focus: document.activeElement.id
+  };
+  document.querySelector('.feedback-close-btn').click();
+  return result;
+});
+formErrors.errors.length===2 && formErrors.focus==='feedback-type'
+  ? pass('empty feedback form shows both errors') : fail('empty feedback form shows both errors', JSON.stringify(formErrors));
+
 // --- 5. font-size scaling is multiplicative ---
 const scaleBefore = await page.evaluate(()=>getComputedStyle(document.documentElement).fontSize);
 await page.evaluate(()=>{document.documentElement.style.setProperty('--font-size-scale','150%');});
