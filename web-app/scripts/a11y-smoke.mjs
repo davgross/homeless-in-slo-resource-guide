@@ -161,6 +161,29 @@ if (dirLink) {
   info.role==='dialog' && info.modal==='true' ? pass('directory modal has dialog semantics', JSON.stringify(info)) : fail('dialog semantics', JSON.stringify(info));
   info.labelledby ? pass('dialog is labelled', info.labelledby) : fail('dialog labelled');
 
+  // Focus must start on the entry's name, with the buttons after it
+  const startsOn = await page.evaluate(()=>{
+    const el = document.activeElement;
+    const entry = document.querySelector('#directory-overlay .directory-entry h2').textContent.trim();
+    const button = document.querySelector('.directory-feedback-btn');
+    return el.textContent.trim()===entry && Boolean(el.compareDocumentPosition(button) & Node.DOCUMENT_POSITION_FOLLOWING);
+  });
+  startsOn ? pass("focus starts on the entry's name, before the buttons") : fail("focus starts on the entry's name, before the buttons");
+
+  // A long entry must scroll with the keyboard as soon as it opens
+  await page.setViewport({width: 390, height: 300});
+  await page.keyboard.press('PageDown');
+  await new Promise(r=>setTimeout(r,500));
+  const scrolled = await page.$eval('.directory-modal', el=>el.scrollTop);
+  await page.setViewport({width: 390, height: 844});
+  scrolled>0 ? pass('Page Down scrolls an open entry') : fail('Page Down scrolls an open entry');
+
+  await page.keyboard.down('Shift');
+  await page.keyboard.press('Tab');
+  await page.keyboard.up('Shift');
+  const stayed = await page.evaluate(()=>document.getElementById('directory-overlay').contains(document.activeElement));
+  stayed ? pass('Shift+Tab right after opening stays in the dialog') : fail('Shift+Tab right after opening stays in the dialog');
+
   // Everything outside the modal must be inert, at every level of the tree
   const bgInert = await page.evaluate(()=>{
     const modal=document.getElementById('directory-overlay');
@@ -234,12 +257,23 @@ const nested = await page.evaluate(async ()=>{
       trigger.removeAttribute('id');
       continue;
     }
+    let heard = '';
+    overlay.addEventListener('focusin', e=>{ heard = e.target.textContent.trim(); }, {once: true});
+    const box = overlay.querySelector('.directory-modal');
+    box.style.maxHeight = '150px';
+    box.scrollTop = 1000;
+    const wasScrolled = box.scrollTop>0;
     inner.click();
     await sleep(200);
+    const startsAtTop = wasScrolled && box.scrollTop===0;
+    box.style.maxHeight = '';
+    const nameFirst = heard===overlay.querySelector('.directory-entry h2').textContent.trim();
     overlay.querySelector('.close-btn').click();
     await sleep(300);
     return {
       found: true,
+      nameFirst,
+      startsAtTop,
       inert: [...document.querySelectorAll('[inert]')].map(e=>e.id||e.className||e.tagName),
       focus: document.activeElement.id
     };
@@ -249,6 +283,10 @@ const nested = await page.evaluate(async ()=>{
 if (!nested.found) {
   fail('entry linking to another entry found');
 } else {
+  nested.nameFirst ? pass('focus moves to the name of an entry opened from another entry')
+                   : fail('focus moves to the name of an entry opened from another entry');
+  nested.startsAtTop ? pass('an entry opened from a scrolled entry starts at the top')
+                     : fail('an entry opened from a scrolled entry starts at the top');
   nested.inert.length===0 ? pass('inert cleared after entry-to-entry navigation')
                           : fail('page left inert after entry-to-entry navigation', nested.inert.slice(0,6).join(','));
   nested.focus==='__nestedtrig' ? pass('focus returns to original trigger after entry-to-entry navigation')
@@ -268,6 +306,29 @@ const formErrors = await page.evaluate(()=>{
 });
 formErrors.errors.length===2 && formErrors.focus==='feedback-type'
   ? pass('empty feedback form shows both errors') : fail('empty feedback form shows both errors', JSON.stringify(formErrors));
+
+// --- 4d. Focus goes back to the link when it never had focus (a tap in Safari) ---
+const tapped = await page.evaluate(()=>{
+  const link = document.querySelector('a[data-directory-link]');
+  const closeEntry = () => document.querySelector('#directory-overlay .close-btn').click();
+  const result = {};
+
+  document.activeElement.blur();
+  link.click();
+  closeEntry();
+  result.entry = document.activeElement===link;
+
+  // Same after opening the feedback form from inside the entry
+  link.focus();
+  link.click();
+  document.querySelector('.directory-feedback-btn').focus();
+  document.activeElement.click();
+  document.querySelector('.feedback-close-btn').click();
+  result.feedback = document.activeElement===link;
+  return result;
+});
+tapped.entry ? pass('focus returns to a link that was only tapped') : fail('focus returns to a link that was only tapped');
+tapped.feedback ? pass('focus returns to the link after feedback from an entry') : fail('focus returns to the link after feedback from an entry');
 
 // --- 5. font-size scaling is multiplicative ---
 const scaleBefore = await page.evaluate(()=>getComputedStyle(document.documentElement).fontSize);

@@ -419,15 +419,19 @@ this module each of them handled focus differently and none handled it fully.
 **Responsibilities:**
 
 - Applies `role="dialog"`, `aria-modal="true"` and `aria-labelledby`
-- Moves focus to the dialog container, so a screen reader announces the
-  dialog's name before its first control
+- Moves focus to the dialog container. The directory entry starts on a hidden
+  copy of its name instead (`#directory-entry-title`), because VoiceOver and
+  TalkBack read the buttons first when the container has focus. It is inside
+  the scrolling box, so the arrow keys still scroll a long entry
 - Traps `Tab` inside the dialog, registering exactly one handler per
   open and removing it on close
 - Makes everything outside the dialog `inert` — walking *up* the ancestor
   chain and inerting siblings at each level, because the directory overlay is
   nested inside `#app` and inerting only `<body>`'s children would leave the
   header, toolbar and guide reachable
-- Restores focus to the element that opened the dialog
+- Restores focus to the element that opened the dialog. Callers can pass it as
+  `trigger`, because Safari doesn't focus a link when it is tapped. If one
+  dialog opens another, focus goes back to what opened the first one
 - Handles re-opening the dialog that is already open (a directory entry
   linking to another entry) as a content swap: it does not re-inert the
   background, keeps the original trigger for focus restore, and replaces the
@@ -435,7 +439,7 @@ this module each of them handled focus differently and none handled it fully.
   already-inert background used to record nothing to restore, leaving every
   link on the page dead after close; `npm run test:a11y` section 4b covers it
 
-**API:** `openModal(el, {labelledBy, label, initialFocus})`, `closeModal(el)`,
+**API:** `openModal(el, {labelledBy, label, initialFocus, trigger})`, `closeModal(el)`,
 `isModalOpen()`
 
 ### 10. motion.js - Reduced Motion
@@ -1244,9 +1248,18 @@ For questions about this architecture:
 ---
 
 *Last updated: 2027-01-01*
-*Document version: 1.13*
+*Document version: 1.14*
 
 ## Changelog
+
+### Version 1.14 (2027-01-01)
+
+- Screen readers say the name of a directory entry before its buttons: focus
+  starts on a hidden copy of the name, `#directory-entry-title`.
+- Closing an entry on an iPhone returns to the link that opened it. So does
+  closing the feedback form opened from inside an entry.
+- An entry opened from a scrolled entry starts at the top, and Shift+Tab right
+  after opening a dialog stays inside it.
 
 ### Version 1.13 (2027-01-01)
 
